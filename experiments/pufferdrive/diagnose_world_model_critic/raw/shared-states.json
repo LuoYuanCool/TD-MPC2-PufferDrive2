@@ -1,0 +1,898 @@
+[
+  {
+    "source": "expert",
+    "map_id": 7681,
+    "t": 17,
+    "stratum": "offroad",
+    "reference_event_t": 17,
+    "state_id": 0
+  },
+  {
+    "source": "online",
+    "map_id": 4120,
+    "t": 10,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 1
+  },
+  {
+    "source": "online",
+    "map_id": 7429,
+    "t": 26,
+    "stratum": "outside_goal",
+    "reference_event_t": 53,
+    "state_id": 2
+  },
+  {
+    "source": "expert",
+    "map_id": 7468,
+    "t": 15,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 3
+  },
+  {
+    "source": "online",
+    "map_id": 3338,
+    "t": 3,
+    "stratum": "collision",
+    "reference_event_t": 4,
+    "state_id": 4
+  },
+  {
+    "source": "online",
+    "map_id": 4569,
+    "t": 16,
+    "stratum": "offroad",
+    "reference_event_t": 18,
+    "state_id": 5
+  },
+  {
+    "source": "expert",
+    "map_id": 6571,
+    "t": 0,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 6
+  },
+  {
+    "source": "expert",
+    "map_id": 9479,
+    "t": 73,
+    "stratum": "collision",
+    "reference_event_t": 75,
+    "state_id": 7
+  },
+  {
+    "source": "expert",
+    "map_id": 2980,
+    "t": 76,
+    "stratum": "collision",
+    "reference_event_t": 77,
+    "state_id": 8
+  },
+  {
+    "source": "expert",
+    "map_id": 8061,
+    "t": 5,
+    "stratum": "offroad",
+    "reference_event_t": 7,
+    "state_id": 9
+  },
+  {
+    "source": "online",
+    "map_id": 333,
+    "t": 54,
+    "stratum": "collision",
+    "reference_event_t": 56,
+    "state_id": 10
+  },
+  {
+    "source": "expert",
+    "map_id": 7159,
+    "t": 79,
+    "stratum": "collision",
+    "reference_event_t": 79,
+    "state_id": 11
+  },
+  {
+    "source": "expert",
+    "map_id": 6138,
+    "t": 16,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 12
+  },
+  {
+    "source": "expert",
+    "map_id": 365,
+    "t": 43,
+    "stratum": "collision",
+    "reference_event_t": 43,
+    "state_id": 13
+  },
+  {
+    "source": "expert",
+    "map_id": 4431,
+    "t": 44,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 14
+  },
+  {
+    "source": "online",
+    "map_id": 7007,
+    "t": 75,
+    "stratum": "collision",
+    "reference_event_t": 75,
+    "state_id": 15
+  },
+  {
+    "source": "expert",
+    "map_id": 296,
+    "t": 6,
+    "stratum": "collision",
+    "reference_event_t": 6,
+    "state_id": 16
+  },
+  {
+    "source": "online",
+    "map_id": 9584,
+    "t": 11,
+    "stratum": "outside_goal",
+    "reference_event_t": 12,
+    "state_id": 17
+  },
+  {
+    "source": "online",
+    "map_id": 3865,
+    "t": 52,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 18
+  },
+  {
+    "source": "expert",
+    "map_id": 1913,
+    "t": 55,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 19
+  },
+  {
+    "source": "online",
+    "map_id": 1024,
+    "t": 30,
+    "stratum": "offroad",
+    "reference_event_t": 30,
+    "state_id": 20
+  },
+  {
+    "source": "expert",
+    "map_id": 3608,
+    "t": 0,
+    "stratum": "offroad",
+    "reference_event_t": 0,
+    "state_id": 21
+  },
+  {
+    "source": "expert",
+    "map_id": 8912,
+    "t": 18,
+    "stratum": "collision",
+    "reference_event_t": 19,
+    "state_id": 22
+  },
+  {
+    "source": "online",
+    "map_id": 2442,
+    "t": 58,
+    "stratum": "collision",
+    "reference_event_t": 60,
+    "state_id": 23
+  },
+  {
+    "source": "expert",
+    "map_id": 5460,
+    "t": 67,
+    "stratum": "offroad",
+    "reference_event_t": 67,
+    "state_id": 24
+  },
+  {
+    "source": "online",
+    "map_id": 9419,
+    "t": 75,
+    "stratum": "collision",
+    "reference_event_t": 76,
+    "state_id": 25
+  },
+  {
+    "source": "online",
+    "map_id": 349,
+    "t": 8,
+    "stratum": "collision",
+    "reference_event_t": 10,
+    "state_id": 26
+  },
+  {
+    "source": "online",
+    "map_id": 2272,
+    "t": 69,
+    "stratum": "offroad",
+    "reference_event_t": 74,
+    "state_id": 27
+  },
+  {
+    "source": "online",
+    "map_id": 7387,
+    "t": 29,
+    "stratum": "collision",
+    "reference_event_t": 31,
+    "state_id": 28
+  },
+  {
+    "source": "online",
+    "map_id": 9714,
+    "t": 73,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 29
+  },
+  {
+    "source": "online",
+    "map_id": 3526,
+    "t": 48,
+    "stratum": "collision",
+    "reference_event_t": 53,
+    "state_id": 30
+  },
+  {
+    "source": "online",
+    "map_id": 8743,
+    "t": 3,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 31
+  },
+  {
+    "source": "expert",
+    "map_id": 9191,
+    "t": 16,
+    "stratum": "outside_goal",
+    "reference_event_t": 16,
+    "state_id": 32
+  },
+  {
+    "source": "online",
+    "map_id": 4622,
+    "t": 81,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 33
+  },
+  {
+    "source": "online",
+    "map_id": 8129,
+    "t": 61,
+    "stratum": "collision",
+    "reference_event_t": 63,
+    "state_id": 34
+  },
+  {
+    "source": "online",
+    "map_id": 8515,
+    "t": 0,
+    "stratum": "inside_goal",
+    "reference_event_t": 0,
+    "state_id": 35
+  },
+  {
+    "source": "expert",
+    "map_id": 1123,
+    "t": 16,
+    "stratum": "offroad",
+    "reference_event_t": 18,
+    "state_id": 36
+  },
+  {
+    "source": "expert",
+    "map_id": 7054,
+    "t": 56,
+    "stratum": "offroad",
+    "reference_event_t": 61,
+    "state_id": 37
+  },
+  {
+    "source": "expert",
+    "map_id": 2575,
+    "t": 46,
+    "stratum": "collision",
+    "reference_event_t": 47,
+    "state_id": 38
+  },
+  {
+    "source": "online",
+    "map_id": 4585,
+    "t": 0,
+    "stratum": "offroad",
+    "reference_event_t": 3,
+    "state_id": 39
+  },
+  {
+    "source": "online",
+    "map_id": 4835,
+    "t": 7,
+    "stratum": "outside_goal",
+    "reference_event_t": 8,
+    "state_id": 40
+  },
+  {
+    "source": "online",
+    "map_id": 9410,
+    "t": 84,
+    "stratum": "collision",
+    "reference_event_t": 89,
+    "state_id": 41
+  },
+  {
+    "source": "online",
+    "map_id": 3712,
+    "t": 39,
+    "stratum": "collision",
+    "reference_event_t": 41,
+    "state_id": 42
+  },
+  {
+    "source": "expert",
+    "map_id": 6932,
+    "t": 49,
+    "stratum": "collision",
+    "reference_event_t": 50,
+    "state_id": 43
+  },
+  {
+    "source": "expert",
+    "map_id": 7652,
+    "t": 83,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 44
+  },
+  {
+    "source": "online",
+    "map_id": 8099,
+    "t": 79,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 45
+  },
+  {
+    "source": "online",
+    "map_id": 1696,
+    "t": 58,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 46
+  },
+  {
+    "source": "expert",
+    "map_id": 323,
+    "t": 5,
+    "stratum": "offroad",
+    "reference_event_t": 6,
+    "state_id": 47
+  },
+  {
+    "source": "expert",
+    "map_id": 6846,
+    "t": 4,
+    "stratum": "offroad",
+    "reference_event_t": 9,
+    "state_id": 48
+  },
+  {
+    "source": "online",
+    "map_id": 2538,
+    "t": 36,
+    "stratum": "outside_goal",
+    "reference_event_t": 73,
+    "state_id": 49
+  },
+  {
+    "source": "online",
+    "map_id": 8324,
+    "t": 71,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 50
+  },
+  {
+    "source": "expert",
+    "map_id": 7750,
+    "t": 0,
+    "stratum": "inside_goal",
+    "reference_event_t": 0,
+    "state_id": 51
+  },
+  {
+    "source": "online",
+    "map_id": 6453,
+    "t": 12,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 52
+  },
+  {
+    "source": "expert",
+    "map_id": 1144,
+    "t": 0,
+    "stratum": "offroad",
+    "reference_event_t": 1,
+    "state_id": 53
+  },
+  {
+    "source": "online",
+    "map_id": 9937,
+    "t": 46,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 54
+  },
+  {
+    "source": "expert",
+    "map_id": 8807,
+    "t": 24,
+    "stratum": "offroad",
+    "reference_event_t": 25,
+    "state_id": 55
+  },
+  {
+    "source": "expert",
+    "map_id": 3387,
+    "t": 24,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 56
+  },
+  {
+    "source": "expert",
+    "map_id": 175,
+    "t": 55,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 57
+  },
+  {
+    "source": "online",
+    "map_id": 5590,
+    "t": 2,
+    "stratum": "collision",
+    "reference_event_t": 3,
+    "state_id": 58
+  },
+  {
+    "source": "online",
+    "map_id": 7495,
+    "t": 83,
+    "stratum": "collision",
+    "reference_event_t": 84,
+    "state_id": 59
+  },
+  {
+    "source": "online",
+    "map_id": 7283,
+    "t": 18,
+    "stratum": "outside_goal",
+    "reference_event_t": 21,
+    "state_id": 60
+  },
+  {
+    "source": "expert",
+    "map_id": 2990,
+    "t": 64,
+    "stratum": "outside_goal",
+    "reference_event_t": 65,
+    "state_id": 61
+  },
+  {
+    "source": "expert",
+    "map_id": 7690,
+    "t": 10,
+    "stratum": "collision",
+    "reference_event_t": 12,
+    "state_id": 62
+  },
+  {
+    "source": "expert",
+    "map_id": 2714,
+    "t": 9,
+    "stratum": "offroad",
+    "reference_event_t": 14,
+    "state_id": 63
+  },
+  {
+    "source": "online",
+    "map_id": 6102,
+    "t": 0,
+    "stratum": "inside_goal",
+    "reference_event_t": 0,
+    "state_id": 64
+  },
+  {
+    "source": "expert",
+    "map_id": 3370,
+    "t": 34,
+    "stratum": "collision",
+    "reference_event_t": 34,
+    "state_id": 65
+  },
+  {
+    "source": "online",
+    "map_id": 470,
+    "t": 6,
+    "stratum": "outside_goal",
+    "reference_event_t": 12,
+    "state_id": 66
+  },
+  {
+    "source": "online",
+    "map_id": 2348,
+    "t": 55,
+    "stratum": "offroad",
+    "reference_event_t": 55,
+    "state_id": 67
+  },
+  {
+    "source": "expert",
+    "map_id": 9192,
+    "t": 72,
+    "stratum": "collision",
+    "reference_event_t": 72,
+    "state_id": 68
+  },
+  {
+    "source": "expert",
+    "map_id": 7829,
+    "t": 75,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 69
+  },
+  {
+    "source": "online",
+    "map_id": 6994,
+    "t": 0,
+    "stratum": "offroad",
+    "reference_event_t": 2,
+    "state_id": 70
+  },
+  {
+    "source": "expert",
+    "map_id": 9648,
+    "t": 28,
+    "stratum": "collision",
+    "reference_event_t": 33,
+    "state_id": 71
+  },
+  {
+    "source": "expert",
+    "map_id": 9721,
+    "t": 41,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 72
+  },
+  {
+    "source": "expert",
+    "map_id": 7579,
+    "t": 12,
+    "stratum": "outside_goal",
+    "reference_event_t": 12,
+    "state_id": 73
+  },
+  {
+    "source": "online",
+    "map_id": 6249,
+    "t": 79,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 74
+  },
+  {
+    "source": "online",
+    "map_id": 3216,
+    "t": 41,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 75
+  },
+  {
+    "source": "online",
+    "map_id": 4762,
+    "t": 21,
+    "stratum": "outside_goal",
+    "reference_event_t": 21,
+    "state_id": 76
+  },
+  {
+    "source": "expert",
+    "map_id": 4317,
+    "t": 26,
+    "stratum": "offroad",
+    "reference_event_t": 28,
+    "state_id": 77
+  },
+  {
+    "source": "expert",
+    "map_id": 3722,
+    "t": 31,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 78
+  },
+  {
+    "source": "expert",
+    "map_id": 7900,
+    "t": 2,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 79
+  },
+  {
+    "source": "expert",
+    "map_id": 9670,
+    "t": 4,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 80
+  },
+  {
+    "source": "online",
+    "map_id": 9120,
+    "t": 55,
+    "stratum": "outside_goal",
+    "reference_event_t": 56,
+    "state_id": 81
+  },
+  {
+    "source": "expert",
+    "map_id": 7190,
+    "t": 29,
+    "stratum": "outside_goal",
+    "reference_event_t": 59,
+    "state_id": 82
+  },
+  {
+    "source": "expert",
+    "map_id": 2221,
+    "t": 71,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 83
+  },
+  {
+    "source": "online",
+    "map_id": 5560,
+    "t": 23,
+    "stratum": "offroad",
+    "reference_event_t": 23,
+    "state_id": 84
+  },
+  {
+    "source": "online",
+    "map_id": 3519,
+    "t": 20,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 85
+  },
+  {
+    "source": "online",
+    "map_id": 298,
+    "t": 73,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 86
+  },
+  {
+    "source": "online",
+    "map_id": 4595,
+    "t": 0,
+    "stratum": "offroad",
+    "reference_event_t": 2,
+    "state_id": 87
+  },
+  {
+    "source": "expert",
+    "map_id": 1385,
+    "t": 14,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 88
+  },
+  {
+    "source": "online",
+    "map_id": 1475,
+    "t": 43,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 89
+  },
+  {
+    "source": "expert",
+    "map_id": 2415,
+    "t": 44,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 90
+  },
+  {
+    "source": "online",
+    "map_id": 4366,
+    "t": 38,
+    "stratum": "collision",
+    "reference_event_t": 38,
+    "state_id": 91
+  },
+  {
+    "source": "expert",
+    "map_id": 9674,
+    "t": 58,
+    "stratum": "outside_goal",
+    "reference_event_t": 61,
+    "state_id": 92
+  },
+  {
+    "source": "online",
+    "map_id": 5569,
+    "t": 32,
+    "stratum": "offroad",
+    "reference_event_t": 33,
+    "state_id": 93
+  },
+  {
+    "source": "online",
+    "map_id": 7199,
+    "t": 58,
+    "stratum": "offroad",
+    "reference_event_t": 59,
+    "state_id": 94
+  },
+  {
+    "source": "online",
+    "map_id": 8007,
+    "t": 68,
+    "stratum": "clean_timeout",
+    "reference_event_t": 89,
+    "state_id": 95
+  },
+  {
+    "source": "expert",
+    "map_id": 7253,
+    "t": 0,
+    "stratum": "inside_goal",
+    "reference_event_t": 0,
+    "state_id": 96
+  },
+  {
+    "source": "online",
+    "map_id": 9223,
+    "t": 12,
+    "stratum": "collision",
+    "reference_event_t": 17,
+    "state_id": 97
+  },
+  {
+    "source": "expert",
+    "map_id": 9784,
+    "t": 41,
+    "stratum": "offroad",
+    "reference_event_t": 42,
+    "state_id": 98
+  },
+  {
+    "source": "online",
+    "map_id": 1198,
+    "t": 4,
+    "stratum": "offroad",
+    "reference_event_t": 6,
+    "state_id": 99
+  },
+  {
+    "source": "expert",
+    "map_id": 1351,
+    "t": 12,
+    "stratum": "offroad",
+    "reference_event_t": 12,
+    "state_id": 100
+  },
+  {
+    "source": "expert",
+    "map_id": 430,
+    "t": 23,
+    "stratum": "collision",
+    "reference_event_t": 23,
+    "state_id": 101
+  },
+  {
+    "source": "online",
+    "map_id": 8703,
+    "t": 1,
+    "stratum": "collision",
+    "reference_event_t": 6,
+    "state_id": 102
+  },
+  {
+    "source": "expert",
+    "map_id": 7277,
+    "t": 4,
+    "stratum": "collision",
+    "reference_event_t": 9,
+    "state_id": 103
+  },
+  {
+    "source": "online",
+    "map_id": 5582,
+    "t": 35,
+    "stratum": "outside_goal",
+    "reference_event_t": 35,
+    "state_id": 104
+  },
+  {
+    "source": "online",
+    "map_id": 7282,
+    "t": 35,
+    "stratum": "collision",
+    "reference_event_t": 40,
+    "state_id": 105
+  },
+  {
+    "source": "expert",
+    "map_id": 1044,
+    "t": 55,
+    "stratum": "outside_goal",
+    "reference_event_t": 58,
+    "state_id": 106
+  },
+  {
+    "source": "expert",
+    "map_id": 6518,
+    "t": 13,
+    "stratum": "offroad",
+    "reference_event_t": 15,
+    "state_id": 107
+  },
+  {
+    "source": "online",
+    "map_id": 2956,
+    "t": 65,
+    "stratum": "collision",
+    "reference_event_t": 70,
+    "state_id": 108
+  },
+  {
+    "source": "online",
+    "map_id": 9740,
+    "t": 42,
+    "stratum": "offroad",
+    "reference_event_t": 43,
+    "state_id": 109
+  },
+  {
+    "source": "expert",
+    "map_id": 919,
+    "t": 88,
+    "stratum": "offroad",
+    "reference_event_t": 88,
+    "state_id": 110
+  },
+  {
+    "source": "online",
+    "map_id": 6631,
+    "t": 54,
+    "stratum": "outside_goal",
+    "reference_event_t": 57,
+    "state_id": 111
+  }
+]

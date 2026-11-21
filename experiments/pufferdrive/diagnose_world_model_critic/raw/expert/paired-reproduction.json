@@ -1,0 +1,14 @@
+{
+  "closed": {
+    "states": 16,
+    "identical_repeated_native_trajectories": 16,
+    "identical_to_archived": 16,
+    "native_steps": 888
+  },
+  "planned": {
+    "states": 16,
+    "identical_repeated_native_trajectories": 16,
+    "identical_to_archived": 16,
+    "native_steps": 888
+  }
+}
