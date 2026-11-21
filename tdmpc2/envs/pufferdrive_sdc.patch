@@ -1,0 +1,146 @@
+--- drive.h
++++ drive.h
+@@ -835,27 +835,23 @@
+ void move_expert(Drive *env, float *actions, int agent_idx) {
+     Entity *agent = &env->entities[agent_idx];
+     int t = env->timestep;
+-    if (t < 0 || t >= agent->array_size) {
+-        agent->x = INVALID_POSITION;
+-        agent->y = INVALID_POSITION;
++    if (t < 0 || t >= agent->array_size || !agent->traj_valid[t]) {
++        agent->valid = 0;
++        agent->x = agent->y = INVALID_POSITION;
+         agent->z = 0.0f;
++        agent->vx = agent->vy = agent->vz = 0.0f;
+         agent->heading = 0.0f;
+         agent->heading_x = 1.0f;
+         agent->heading_y = 0.0f;
+         return;
+     }
+-    if (agent->traj_valid && agent->traj_valid[t] == 0) {
+-        agent->x = INVALID_POSITION;
+-        agent->y = INVALID_POSITION;
+-        agent->z = 0.0f;
+-        agent->heading = 0.0f;
+-        agent->heading_x = 1.0f;
+-        agent->heading_y = 0.0f;
+-        return;
+-    }
++    agent->valid = 1;
+     agent->x = agent->traj_x[t];
+     agent->y = agent->traj_y[t];
+     agent->z = agent->traj_z[t];
++    agent->vx = agent->traj_vx[t];
++    agent->vy = agent->traj_vy[t];
++    agent->vz = agent->traj_vz[t];
+     agent->heading = agent->traj_heading[t];
+     agent->heading_x = cosf(agent->heading);
+     agent->heading_y = sinf(agent->heading);
+@@ -1003,7 +999,7 @@
+     if (agent->respawn_timestep != -1)
+         return car_collided_with_index; // Skip respawning entities
+ 
+-    for (int i = 0; i < MAX_AGENTS; i++) {
++    for (int i = 0; i < env->num_actors; i++) {
+         int index = -1;
+         if (i < env->active_agent_count) {
+             index = env->active_agent_indices[i];
+@@ -1015,8 +1011,8 @@
+         if (index == agent_idx)
+             continue;
+         Entity *entity = &env->entities[index];
+-        if (entity->respawn_timestep != -1)
+-            continue; // Skip respawning entities
++        if (!entity->valid || entity->x == INVALID_POSITION || entity->respawn_timestep != -1)
++            continue;
+         float x1 = entity->x;
+         float y1 = entity->y;
+         float dist = ((x1 - agent->x) * (x1 - agent->x) + (y1 - agent->y) * (y1 - agent->y));
+@@ -1855,7 +1851,7 @@
+         // Relative Pos of other cars
+         int obs_idx = ego_dim;
+         int cars_seen = 0;
+-        for (int j = 0; j < MAX_AGENTS; j++) {
++        for (int j = 0; j < env->num_actors && cars_seen < MAX_AGENTS - 1; j++) {
+             int index = -1;
+             if (j < env->active_agent_count) {
+                 index = env->active_agent_indices[j];
+@@ -1871,7 +1867,7 @@
+             Entity *other_entity = &env->entities[index];
+             if (ego_entity->respawn_timestep != -1)
+                 continue;
+-            if (other_entity->respawn_timestep != -1)
++            if (!other_entity->valid || other_entity->x == INVALID_POSITION || other_entity->respawn_timestep != -1)
+                 continue;
+             // Store original relative positions
+             float dx = other_entity->x - ego_entity->x;
+@@ -2031,6 +2027,8 @@
+ void c_reset(Drive *env) {
+     env->timestep = env->init_steps;
+     set_start_position(env);
++    for (int i = 0; i < env->expert_static_agent_count; ++i)
++        move_expert(env, env->actions, env->expert_static_agent_indices[i]);
+     for (int x = 0; x < env->active_agent_count; x++) {
+         env->logs[x] = (Log){0};
+         int agent_idx = env->active_agent_indices[x];
+@@ -2088,13 +2086,9 @@
+     memset(env->truncations, 0, env->active_agent_count * sizeof(unsigned char));
+     env->timestep++;
+ 
+-    // Move static experts
+-    for (int i = 0; i < env->expert_static_agent_count; i++) {
+-        int expert_idx = env->expert_static_agent_indices[i];
+-        if (env->entities[expert_idx].x == INVALID_POSITION)
+-            continue;
+-        move_expert(env, env->actions, expert_idx);
+-    }
++    // Recheck log validity every frame, including after an occlusion or a late entry.
++    for (int i = 0; i < env->expert_static_agent_count; i++)
++        move_expert(env, env->actions, env->expert_static_agent_indices[i]);
+     // Process actions for all active agents
+     for (int i = 0; i < env->active_agent_count; i++) {
+         env->logs[i].score = 0.0f;
+@@ -2163,9 +2157,11 @@
+                 env->entities[agent_idx].current_goal_reached = 0;
+                 env->entities[agent_idx].goals_reached_this_episode += 1.0f;
+             } else { // Zero out the velocity so that the agent stops at the goal
++                env->logs[i].episode_return += env->reward_goal - env->rewards[i];
+                 env->rewards[i] = env->reward_goal;
+-                env->logs[i].episode_return = env->reward_goal;
+                 env->entities[agent_idx].stopped = 1;
++                if (env->goal_behavior == GOAL_STOP)
++                    env->entities[agent_idx].current_goal_reached = 1;
+                 env->entities[agent_idx].vx = env->entities[agent_idx].vy = 0.0f;
+                 env->entities[agent_idx].goals_reached_this_episode += 1.0f;
+             }
+@@ -2215,7 +2211,7 @@
+             env->truncations[i] = 1;
+         }
+         add_log(env);
+-        c_reset(env);
++        compute_observations(env);
+         return;
+     }
+ 
+@@ -2759,7 +2755,8 @@
+                 }
+             }
+ 
+-            if ((!is_active_agent && !is_static_agent) || env->entities[i].respawn_timestep != -1) {
++            if ((!is_active_agent && !is_static_agent) || !env->entities[i].valid ||
++                env->entities[i].x == INVALID_POSITION || env->entities[i].respawn_timestep != -1) {
+                 continue;
+             }
+             Vector3 position;
+@@ -3043,7 +3040,10 @@
+ 
+                 for (int i = 0; i < env->expert_static_agent_count; i++) {
+                     int idx = env->expert_static_agent_indices[i];
+-                    for (int t = env->init_steps; t < env->episode_length; t++) {
++                    Entity *expert = &env->entities[idx];
++                    for (int t = env->init_steps; t < env->episode_length && t < expert->array_size; t++) {
++                        if (!expert->traj_valid[t])
++                            continue;
+                         DrawSphere(
+                             (Vector3){env->entities[idx].traj_x[t], env->entities[idx].traj_y[t], Z_AGENT_DETAILS},
+                             0.15f, EXPERT_REPLAY);
