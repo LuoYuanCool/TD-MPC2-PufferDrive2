@@ -4,6 +4,8 @@
 #define NPY_NO_DEPRECATED_API NPY_1_7_API_VERSION
 #include <numpy/arrayobject.h>
 #include "drive.h"
+#include <float.h>
+#include "pufferdrive_ddr_v1.h"
 
 #define OBS_SIZE (EGO_FEATURES_CLASSIC + PARTNER_FEATURES * (MAX_AGENTS - 1) + \
                   ROAD_FEATURES * MAX_ROAD_SEGMENT_OBSERVATIONS)
@@ -19,7 +21,9 @@ typedef struct {
     double offroad_reward;
     float start_distance;
     int steps;
-    bool done;
+    bool done, use_ddr;
+    DDRParams ddr_params;
+    DDRHistory ddr_history;
 } Scenario;
 
 static void close_scenario(Scenario *scenario) {
@@ -89,7 +93,8 @@ static int configure_traffic(Drive *env) {
 
 static PyObject *open_scenario(PyObject *self, PyObject *args) {
     const char *path;
-    if (!PyArg_ParseTuple(args, "s", &path))
+    PyObject *params = NULL;
+    if (!PyArg_ParseTuple(args, "s|O!", &path, &PyDict_Type, &params))
         return NULL;
     FILE *file = fopen(path, "rb");
     if (!file)
@@ -107,6 +112,11 @@ static PyObject *open_scenario(PyObject *self, PyObject *args) {
     Scenario *scenario = calloc(1, sizeof(Scenario));
     if (!scenario)
         return PyErr_NoMemory();
+    if (params && ddr_read_params(params, &scenario->ddr_params) != 0) {
+        free(scenario);
+        return NULL;
+    }
+    scenario->use_ddr = params != NULL;
     Drive *env = &scenario->drive;
     *env = (Drive){.map_name = strdup(path), .action_type = 1, .dynamics_model = CLASSIC,
                    .control_mode = CONTROL_SDC_ONLY, .init_mode = INIT_ALL_VALID,
@@ -126,6 +136,8 @@ static PyObject *open_scenario(PyObject *self, PyObject *args) {
     }
     c_reset(env);
     scenario->start_distance = goal_distance(scenario);
+    scenario->ddr_history.previous_lane = -1;
+    scenario->ddr_history.unsafe = ego(scenario)->collision_state != 0;
     PyObject *capsule = PyCapsule_New(scenario, CAPSULE, destroy);
     if (!capsule)
         close_scenario(scenario);
@@ -145,13 +157,13 @@ static PyObject *observation(PyObject *self, PyObject *capsule) {
 
 static PyObject *step_many(PyObject *self, PyObject *args) {
     PyObject *handles;
-    PyArrayObject *selected, *events = NULL;
+    PyArrayObject *selected, *events = NULL, *components = NULL;
     PyArrayObject *actions, *obs, *rewards, *terminals, *truncations;
     int active, workers;
-    if (!PyArg_ParseTuple(args, "O!O!O!O!O!O!iiO!|O!", &PyList_Type, &handles,
+    if (!PyArg_ParseTuple(args, "O!O!O!O!O!O!iiO!|O!O!", &PyList_Type, &handles,
                           &PyArray_Type, &actions, &PyArray_Type, &obs, &PyArray_Type, &rewards,
                           &PyArray_Type, &terminals, &PyArray_Type, &truncations, &active, &workers,
-                          &PyArray_Type, &selected, &PyArray_Type, &events))
+                          &PyArray_Type, &selected, &PyArray_Type, &events, &PyArray_Type, &components))
         return NULL;
     if (active < 1 || active > PyList_Size(handles) || workers < 1 ||
         PyArray_TYPE(actions) != NPY_FLOAT32 || PyArray_TYPE(obs) != NPY_FLOAT32 ||
@@ -163,6 +175,9 @@ static PyObject *step_many(PyObject *self, PyObject *args) {
         PyArray_NDIM(obs) != 2 || PyArray_DIM(obs, 1) != OBS_SIZE || PyArray_DIM(obs, 0) < active ||
         PyArray_SIZE(rewards) < active || PyArray_SIZE(terminals) < active || PyArray_SIZE(truncations) < active ||
         PyArray_NDIM(selected) != 1 || PyArray_SIZE(selected) < active ||
+        (components && (PyArray_TYPE(components) != NPY_FLOAT32 || !PyArray_ISCARRAY(components) ||
+                        PyArray_NDIM(components) != 2 || PyArray_DIM(components, 0) < active ||
+                        PyArray_DIM(components, 1) != DDR_COUNT)) ||
         (events && (PyArray_TYPE(events) != NPY_UINT8 || !PyArray_ISCARRAY(events) ||
                     PyArray_NDIM(events) != 1 || PyArray_SIZE(events) < active))) {
         PyErr_SetString(PyExc_ValueError, "Invalid PufferDrive batch buffers");
@@ -177,6 +192,10 @@ static PyObject *step_many(PyObject *self, PyObject *args) {
         scenarios[i] = PyCapsule_GetPointer(PyList_GET_ITEM(handles, i), CAPSULE);
         if (!scenarios[i])
             return NULL;
+        if (scenarios[i]->use_ddr != (components != NULL)) {
+            PyErr_SetString(PyExc_ValueError, "DDR-v1 step buffers must match the scenario reward mode");
+            return NULL;
+        }
         if (scenarios[i]->done) {
             PyErr_Format(PyExc_RuntimeError, "Reset completed SDC scenario in slot %d before stepping", i);
             return NULL;
@@ -190,10 +209,12 @@ static PyObject *step_many(PyObject *self, PyObject *args) {
     float *observations = PyArray_DATA(obs), *rew = PyArray_DATA(rewards);
     npy_bool *term = PyArray_DATA(terminals), *trunc = PyArray_DATA(truncations);
     npy_uint8 *event = events ? PyArray_DATA(events) : NULL;
+    float *ddr_rows = components ? PyArray_DATA(components) : NULL;
     Py_BEGIN_ALLOW_THREADS
     #pragma omp parallel for num_threads(workers) if(active > 1)
     for (int i = 0; i < active; ++i) {
         if (!enabled[i]) {
+            if (ddr_rows) memset(ddr_rows + i * DDR_COUNT, 0, DDR_COUNT * sizeof(float));
             rew[i] = 0;
             term[i] = trunc[i] = false;
             if (event)
@@ -202,9 +223,14 @@ static PyObject *step_many(PyObject *self, PyObject *args) {
         }
         Scenario *scenario = scenarios[i];
         Drive *env = &scenario->drive;
+        Entity *sdc = ego(scenario);
+        DDRBefore before = {0};
+        if (ddr_rows) {
+            float signed_speed = copysignf(hypotf(sdc->vx, sdc->vy), sdc->vx*sdc->heading_x+sdc->vy*sdc->heading_y);
+            before = (DDRBefore){goal_distance(scenario), sdc->x, sdc->y, signed_speed, sdc->heading_x, sdc->heading_y};
+        }
         memcpy(env->actions, &act[i * 2], 2 * sizeof(float));
         c_step(env);
-        Entity *sdc = ego(scenario);
         bool reached = sdc->current_goal_reached;
         bool time_limit = env->truncations[0];
         if (reached && !time_limit)
@@ -224,6 +250,13 @@ static PyObject *step_many(PyObject *self, PyObject *args) {
             scenario->collision_reward += env->reward_vehicle_collision;
         else if (sdc->collision_state == OFFROAD)
             scenario->offroad_reward += env->reward_offroad_collision;
+        if (ddr_rows) {
+            float *v = ddr_rows + i * DDR_COUNT;
+            ddr_compute(env, sdc, &before, scenario->start_distance, goal_distance(scenario),
+                        act[i*2+1]*STEERING_VALUES[12], reached, sdc->collision_state == VEHICLE_COLLISION,
+                        sdc->collision_state == OFFROAD, &scenario->ddr_params, &scenario->ddr_history, v);
+            rew[i] = v[DDR_training_reward];
+        }
         ++scenario->steps;
     }
     Py_END_ALLOW_THREADS
@@ -307,6 +340,17 @@ PyMODINIT_FUNC PyInit__pufferdrive_sdc(void) {
     import_array();
     PyObject *result = PyModule_Create(&module);
     if (result) {
+#define DDR_NAME(k) #k,
+        const char *names[] = { DDR_COLUMNS(DDR_NAME) };
+#undef DDR_NAME
+        PyObject *columns = PyTuple_New(DDR_COUNT);
+        if (!columns) { Py_DECREF(result); return NULL; }
+        for (int i=0; i<DDR_COUNT; ++i) {
+            PyObject *name = PyUnicode_FromString(names[i]);
+            if (!name) { Py_DECREF(columns); Py_DECREF(result); return NULL; }
+            PyTuple_SET_ITEM(columns, i, name);
+        }
+        PyModule_AddObject(result, "DDR_COLUMNS", columns);
         PyModule_AddIntConstant(result, "OBS_SIZE", OBS_SIZE);
         PyModule_AddIntConstant(result, "MAX_EPISODE_STEPS", TRAJECTORY_LENGTH - 1);
         PyModule_AddIntConstant(result, "EGO_FEATURES", EGO_FEATURES_CLASSIC);

@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 
 import gymnasium as gym
@@ -5,6 +6,16 @@ import numpy as np
 import torch
 
 from envs import _pufferdrive_sdc as native
+
+
+def reward_parameters(cfg):
+    mode = getattr(cfg, "drive_reward_mode", "native")
+    if mode == "native":
+        return None
+    if mode != "ddr_v1":
+        raise ValueError(f"Unknown driving reward {mode}")
+    path = Path(getattr(cfg, "drive_reward_file", Path(__file__).with_name("ddr_v1.json")))
+    return json.loads(path.read_text())
 
 
 class ScenarioBatch:
@@ -15,7 +26,11 @@ class ScenarioBatch:
     max_episode_steps = native.MAX_EPISODE_STEPS
     adapter_version = native.ADAPTER_VERSION
 
-    def __init__(self, map_dir, num_maps, size, seed, workers=1):
+    def __init__(self, map_dir, num_maps, size, seed, workers=1, *, ddr_params=None):
+        self.ddr_params = ddr_params
+        self.reward_columns = tuple(native.DDR_COLUMNS) if ddr_params is not None else ()
+        self.components = np.zeros((size, len(self.reward_columns)), np.float32) if self.reward_columns else None
+        self.component_sums = np.zeros_like(self.components, dtype=np.float64) if self.reward_columns else None
         self.map_dir = Path(map_dir)
         self.num_maps = num_maps
         self.size = size
@@ -36,7 +51,12 @@ class ScenarioBatch:
             map_id = int(self.rng.integers(self.num_maps))
         if not 0 <= map_id < self.num_maps:
             raise ValueError(f"Map index {map_id} is outside [0, {self.num_maps})")
-        self.handles[index] = native.open_scenario(str(self.map_dir / f"map_{map_id:03d}.bin"))
+        path = str(self.map_dir / f"map_{map_id:03d}.bin")
+        if self.ddr_params is None:
+            self.handles[index] = native.open_scenario(path)
+        else:
+            self.handles[index] = native.open_scenario(path, self.ddr_params)
+            self.component_sums[index] = 0
         self.maps[index] = map_id
         self.obs[index] = native.observation(self.handles[index])
         self.terminated[index] = self.truncated[index] = False
@@ -65,15 +85,24 @@ class ScenarioBatch:
         if not np.isfinite(actions[:active][selected]).all():
             raise ValueError("SDC action contains NaN or infinity")
         np.clip(actions[:active], -1.0, 1.0, out=self.executed_actions[:active])
-        native.step_many(self.handles, self.executed_actions, self.obs, self.reward, self.terminated,
-                         self.truncated, active, self.workers, selected, self.event)
+        args = (self.handles, self.executed_actions, self.obs, self.reward, self.terminated,
+                self.truncated, active, self.workers, selected, self.event)
+        if self.components is None:
+            native.step_many(*args)
+        else:
+            native.step_many(*args, self.components)
+            self.component_sums[:active] += self.components[:active]
         return self.obs[:active], self.reward[:active], self.terminated[:active], self.truncated[:active]
 
     def rand_act(self):
         return self.rng.uniform(-1, 1, (self.size, 2)).astype(np.float32)
 
     def metrics(self, index):
-        return native.metrics(self.handles[index])
+        result = native.metrics(self.handles[index])
+        if self.component_sums is not None:
+            result.update({f"ddr_{key}_sum": float(value) for key, value in
+                           zip(self.reward_columns, self.component_sums[index])})
+        return result
 
     def snapshot(self, index):
         return native.snapshot(self.handles[index])
@@ -93,7 +122,7 @@ class PufferDriveSDC(gym.Env):
     max_episode_steps = ScenarioBatch.max_episode_steps
 
     def __init__(self, cfg):
-        self.batch = ScenarioBatch(cfg.drive_map_dir, cfg.drive_num_maps, 1, cfg.seed)
+        self.batch = ScenarioBatch(cfg.drive_map_dir, cfg.drive_num_maps, 1, cfg.seed, ddr_params=reward_parameters(cfg))
 
     def reset(self):
         return self.batch.reset()[0].copy()

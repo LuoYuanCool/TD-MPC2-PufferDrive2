@@ -14,7 +14,8 @@ from tensordict import TensorDict
 
 from common import math
 from common.buffer import Buffer
-from envs.pufferdrive import ScenarioBatch
+from envs.pufferdrive import ScenarioBatch, reward_parameters
+from trainer.pufferdrive_reward_log import RewardStepLog, restore_log_positions, write_validation
 from tdmpc2 import TDMPC2
 from trainer.pufferdrive_telemetry import GOAL_RADIUS, ExplorationInterval, goal_is_learnable, replay_statistics
 
@@ -241,6 +242,13 @@ def load_expert_replay(cfg, buffer, episode_file):
 
 
 def validation_ids(cfg):
+    source = getattr(cfg, "drive_validation_ids", None)
+    if source:
+        values = json.loads(Path(source).read_text())
+        if (len(values) != cfg.drive_eval_scenarios or len(set(values)) != len(values)
+                or not all(0 <= v < cfg.drive_num_maps for v in values)):
+            raise ValueError("Invalid fixed driving validation map list")
+        return values
     return np.random.default_rng(cfg.drive_eval_seed).choice(
         cfg.drive_num_maps, cfg.drive_eval_scenarios, replace=False,
     ).tolist()
@@ -251,7 +259,8 @@ def evaluate(policy, cfg, ids, *, record_actions=False):
     if not ids:
         raise ValueError("Evaluation requires at least one validation scene")
     batch_size = min(cfg.drive_envs, len(ids))
-    batch = ScenarioBatch(cfg.drive_validation_dir, cfg.drive_num_maps, batch_size, cfg.drive_eval_seed, cfg.drive_workers)
+    batch = ScenarioBatch(cfg.drive_validation_dir, cfg.drive_num_maps, batch_size, cfg.drive_eval_seed, cfg.drive_workers,
+                          ddr_params=reward_parameters(cfg))
     try:
         for offset in range(0, len(ids), batch_size):
             map_ids = ids[offset:offset + batch_size]
@@ -275,7 +284,7 @@ def evaluate(policy, cfg, ids, *, record_actions=False):
                 _, rewards, terminated, truncated = batch.step(action, selected=selected)
                 if actions is not None:
                     actions[step] = batch.executed_actions
-                returns += rewards
+                returns += rewards if batch.components is None else batch.components[:, batch.reward_columns.index("native_reward")]
                 ended = terminated | truncated
                 for slot in np.flatnonzero(ended):
                     row = dict(**batch.metrics(slot), map_id=map_ids[slot], episode_reward=returns[slot],
@@ -330,18 +339,34 @@ def train(cfg):
     if final.exists() and (root / "evaluations" / f"{label}.json").exists():
         return
 
-    env = ScenarioBatch(cfg.drive_map_dir, cfg.drive_num_maps, cfg.drive_envs, cfg.seed, cfg.drive_workers)
+    ddr_params = reward_parameters(cfg)
+    reward_mode = getattr(cfg, "drive_reward_mode", "native")
+    reward_tag = {"drive_reward_mode": reward_mode} if ddr_params is not None else {}
+    milestones = tuple(getattr(cfg, "drive_eval_steps", ()))
+    if milestones and (tuple(sorted(set(milestones))) != milestones or milestones[0] <= 0 or milestones[-1] != cfg.steps):
+        raise ValueError("Driving evaluation steps must increase to the complete training budget")
+    if ddr_params is not None:
+        saved_params = root / "configs" / "ddr-v1-used.json"
+        if saved_params.exists() and json.loads(saved_params.read_text()) != ddr_params:
+            raise ValueError("DDR reward parameters differ from this experiment")
+        saved_params.write_text(json.dumps(ddr_params, indent=2) + "\n")
+    env = ScenarioBatch(cfg.drive_map_dir, cfg.drive_num_maps, cfg.drive_envs, cfg.seed, cfg.drive_workers,
+                        ddr_params=ddr_params)
     agent = BatchedTDMPC2(cfg, cfg.drive_envs)
     buffer = BatchedReplay(cfg)
     replay_path = checkpoints / "resume.pt"
     step, updates, elapsed = 0, 0, 0.0
     lanes = None
+    log_offsets = {}
     expert_manifest = cfg.get("drive_expert_manifest")
     telemetry = ExplorationInterval() if cfg.get("drive_exploration_metrics", False) or expert_manifest else None
     if replay_path.exists():
         saved = torch.load(replay_path, map_location="cpu", mmap=True, weights_only=False)
         if saved.get("drive_adapter_version") != version:
             raise ValueError("Replay checkpoint belongs to a different PufferDrive adapter")
+        if saved.get("drive_reward_mode", "native") != reward_mode:
+            raise ValueError("Saved replay uses a different driving reward")
+        log_offsets = saved.get("ddr_log_positions", {})
         agent.load(saved)
         agent.optim.load_state_dict(saved["optimizer"])
         agent.pi_optim.load_state_dict(saved["policy_optimizer"])
@@ -362,6 +387,12 @@ def train(cfg):
     metrics_file = (root / "logs" / f"{label}.jsonl").open("a", buffering=1)
     episode_file = (root / "logs" / f"{label}-episodes.jsonl").open("a", buffering=1)
     eval_file = (root / "evaluations" / f"{label}-learning.jsonl").open("a", buffering=1)
+    logs = dict(metrics=metrics_file, episodes=episode_file, evaluation=eval_file)
+    reward_log = None
+    if ddr_params is not None:
+        restore_log_positions(logs, log_offsets)
+        reward_log = RewardStepLog(root, env, step)
+        native_index = env.reward_columns.index("native_reward")
     if not step and expert_manifest:
         load_expert_replay(cfg, buffer, episode_file)
     pynvml.nvmlInit()
@@ -371,6 +402,7 @@ def train(cfg):
     observations = np.empty((size, length + 1, *env.observation_space.shape), dtype=np.float32)
     actions = np.full((size, length + 1, 2), np.nan, dtype=np.float32)
     rewards = np.full((size, length + 1), np.nan, dtype=np.float32)
+    native_rewards = np.full_like(rewards, np.nan) if ddr_params is not None else None
     terminations = np.full_like(rewards, np.nan)
     truncations = np.zeros_like(rewards, dtype=bool)
     events = np.zeros_like(rewards, dtype=np.uint8)
@@ -387,6 +419,8 @@ def train(cfg):
                 raise RuntimeError("A saved in-flight scenario ended during checkpoint restoration")
             observations[selected, index] = obs[selected]
             rewards[selected, index] = reward[selected]
+            if native_rewards is not None:
+                native_rewards[selected, index] = env.components[selected, native_index]
             terminations[selected, index] = terminated[selected]
             truncations[selected, index] = truncated[selected]
             events[selected, index] = env.event[selected]
@@ -407,7 +441,7 @@ def train(cfg):
 
     while step < cfg.steps:
         before = step
-        eval_at = (step // cfg.eval_freq + 1) * cfg.eval_freq
+        eval_at = next(v for v in milestones if v > step) if milestones else (step // cfg.eval_freq + 1) * cfg.eval_freq
         save_at = (step // cfg.drive_checkpoint_freq + 1) * cfg.drive_checkpoint_freq
         active = min(size, cfg.steps - step, eval_at - step, save_at - step)
         if step < cfg.seed_steps:
@@ -428,6 +462,9 @@ def train(cfg):
         observations[indices, position] = obs
         actions[indices, position] = env.executed_actions[:active]
         rewards[indices, position] = reward
+        if reward_log is not None:
+            reward_log.add(env.components[:active])
+            native_rewards[indices, position] = env.components[:active, native_index]
         terminations[indices, position] = terminated
         truncations[indices, position] = truncated
         if telemetry is not None:
@@ -448,6 +485,8 @@ def train(cfg):
                 "terminated": torch.from_numpy(terminations[i, :end].copy()),
                 "truncated": torch.from_numpy(truncations[i, :end].copy()),
             }
+            if native_rewards is not None:
+                experience["native_reward"] = torch.from_numpy(native_rewards[i, :end].copy())
             if telemetry is not None:
                 telemetry.episodes.append(row)
                 experience["event"] = torch.from_numpy(events[i, :end].copy())
@@ -482,6 +521,8 @@ def train(cfg):
                          environment_seconds=environment_seconds, learning_seconds=learning_seconds)
             if telemetry is not None:
                 stats.update(telemetry.collect(cfg.horizon), **replay_statistics(buffer))
+            if reward_log is not None:
+                stats.update(reward_log.collect())
             write_jsonl(metrics_file, dict(stats, **last_info))
             print(f"{label} {step:,}/{cfg.steps:,} | {stats['sps']:.1f} SPS | {updates:,} updates | "
                   f"MPC {stats['planning_batch_ms']:.2f} ms/batch | GPU {stats['gpu_utilization']}%", flush=True)
@@ -492,13 +533,21 @@ def train(cfg):
         if step == eval_at and step < cfg.steps:
             count = min(cfg.eval_episodes, len(eval_ids))
             rows = evaluate_agent(agent, cfg, eval_ids[:count])
+            if milestones:
+                write_validation(root / "evaluations" / f"step-{step:08d}.json", step, rows, reward_mode)
             write_jsonl(eval_file, dict(env_steps=step, scenarios=count, **summary(rows)))
             if telemetry is not None:
                 print(f"Validation {step:,}: {len(rows)} scenes | {sum(row['success'] for row in rows):g} goals | "
                       f"{sum(row['clean_goal'] for row in rows)} clean goals from outside the goal radius", flush=True)
 
-        if step == save_at or step == cfg.steps or (checkpoint_requested and updates):
-            atomic_save(dict(model=agent.model.state_dict(), step=step, drive_adapter_version=version),
+        if step == save_at or step == cfg.steps or (milestones and step == eval_at) or (checkpoint_requested and updates):
+            saved_logs = {}
+            if reward_log is not None:
+                reward_log.sync()
+                for file in logs.values():
+                    file.flush()
+                saved_logs = {"ddr_log_positions": {key: file.tell() for key, file in logs.items()}}
+            atomic_save(dict(model=agent.model.state_dict(), step=step, drive_adapter_version=version, **reward_tag),
                         checkpoints / f"step-{step:08d}.pt")
             in_flight = dict(maps=env.maps.copy(), positions=positions.copy(), actions=actions.copy(),
                              plan_mean=agent.plan_mean.cpu()) if telemetry is not None else None
@@ -507,15 +556,19 @@ def train(cfg):
                              step=step, updates=updates, elapsed=perf_counter()-start, episodes=buffer.num_eps,
                              buffer=buffer._buffer.state_dict(), episode_boundaries=list(buffer.episodes),
                              total_replay_rows=buffer.total_rows, drive_adapter_version=version, torch_rng=torch.get_rng_state(),
-                             cuda_rng=torch.cuda.get_rng_state(), environment_rng=env.rng.bit_generator.state, lanes=in_flight), replay_path)
+                             cuda_rng=torch.cuda.get_rng_state(), environment_rng=env.rng.bit_generator.state, lanes=in_flight, **saved_logs, **reward_tag), replay_path)
             print(f"Saved {label} checkpoint at {step:,} environment steps", flush=True)
             checkpoint_requested = False
 
     env.close()
+    if reward_log is not None:
+        reward_log.file.close()
     atomic_save(dict(model=agent.model.state_dict(), step=step, updates=updates,
-                     elapsed_seconds=perf_counter()-start, training_end_unix=time(), drive_adapter_version=version), final)
+                     elapsed_seconds=perf_counter()-start, training_end_unix=time(), drive_adapter_version=version, **reward_tag), final)
     rows = evaluate_agent(agent, cfg, eval_ids, record_actions=telemetry is not None)
-    result = dict(seed=cfg.seed, env_steps=step, episodes=len(rows), drive_adapter_version=version,
+    if milestones:
+        write_validation(root / "evaluations" / f"step-{step:08d}.json", step, rows, reward_mode)
+    result = dict(seed=cfg.seed, env_steps=step, episodes=len(rows), drive_adapter_version=version, **reward_tag,
                   metrics=summary(rows), scenarios=rows)
     target = root / "evaluations" / f"{label}.json"
     pending = target.with_suffix(".tmp")

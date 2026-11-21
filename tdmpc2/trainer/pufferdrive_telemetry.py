@@ -54,8 +54,9 @@ def replay_statistics(buffer):
     events = field["event"][:population]
     length = torch.isfinite(rewards).sum()
     positive = (rewards > 0).sum()
-    counts = torch.stack((length, positive, (events == 1).sum(), (events == 2).sum())).tolist()
-    transitions, positive, collisions, offroad = counts
+    achieved = (field["terminated"][:population] == 1).sum()
+    counts = torch.stack((length, positive, (events == 1).sum(), (events == 2).sum(), achieved)).tolist()
+    transitions, positive, collisions, offroad, achieved = counts
 
     starts, choices = buffer.sampling_ranges()
     horizon = buffer.cfg.horizon
@@ -79,7 +80,7 @@ def replay_statistics(buffer):
         "replay_positive_fraction": positive / max(transitions, 1),
         "replay_collision_fraction": collisions / max(transitions, 1),
         "replay_offroad_fraction": offroad / max(transitions, 1),
-        "replay_success_fraction": positive / len(buffer.episodes),
+        "replay_success_fraction": achieved / len(buffer.episodes),
         "replay_eligible_episodes": eligible,
         "replay_eligible_successes": success_count,
         "replay_eligible_learnable_goals": learnable_count,
