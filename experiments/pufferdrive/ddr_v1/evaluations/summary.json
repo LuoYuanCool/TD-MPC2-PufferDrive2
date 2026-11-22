@@ -1,0 +1,1353 @@
+{
+  "env_steps": 10000000,
+  "updates": 10000000,
+  "seed": 1,
+  "gamma": 0.95,
+  "horizon": 3,
+  "seconds": 48709.51296631107,
+  "sps": 205.29870637212682,
+  "checkpoint": "checkpoints/tdmpc2-seed-1/final.pt",
+  "reward_parameters": {
+    "drive_weight": 0.03,
+    "risk_weight": 0.04,
+    "speed_weight": 0.01,
+    "comfort_weight": 0.002,
+    "goal_weight": 1.5,
+    "collision_weight": 0.5,
+    "offroad_weight": 0.5,
+    "progress_scale_m": 0.8,
+    "road_floor": 0.4,
+    "lateral_scale_m": 2.5,
+    "speed_factor_floor": 0.8,
+    "ttc_horizon_s": 3.0,
+    "free_speed_mps": 10.0,
+    "comfort_lateral_accel_mps2": 2.5,
+    "headway_s": 1.5,
+    "standstill_gap_m": 2.0,
+    "speed_tolerance_mps": 2.0,
+    "speed_tolerance_ratio": 0.3,
+    "overspeed_scale_mps": 5.0,
+    "jerk_scale_mps3": 8.0,
+    "steering_change_scale_rad": 0.15,
+    "jerk_share": 0.5,
+    "goal_ramp_m": 8.0,
+    "lane_match_radius_m": 12.0,
+    "lane_direction_penalty_m": 3.0,
+    "lane_switch_penalty_m": 0.35,
+    "curve_preview_m": 10.0,
+    "lead_lateral_margin_m": 0.25,
+    "lead_min_heading_cos": 0.5
+  },
+  "milestones": {
+    "Native": {
+      "500000": {
+        "arrival": {
+          "mean": 0.140625,
+          "n": 256,
+          "count": 36
+        },
+        "safe_outside": {
+          "mean": 0.013392857142857142,
+          "n": 224,
+          "count": 3
+        },
+        "safe_15m": {
+          "mean": 0.0,
+          "n": 181,
+          "count": 0
+        },
+        "collision": {
+          "mean": 0.40234375,
+          "n": 256,
+          "count": 103
+        },
+        "offroad": {
+          "mean": 0.46875,
+          "n": 256,
+          "count": 120
+        },
+        "timeout": {
+          "mean": 0.859375,
+          "n": 256,
+          "count": 220
+        },
+        "completion": {
+          "mean": 0.23786732251755893,
+          "n": 256
+        },
+        "speed": {
+          "mean": 3.3901614884252,
+          "n": 256
+        },
+        "native_return": {
+          "mean": -6.838855767273344,
+          "n": 256
+        }
+      },
+      "1000000": {
+        "arrival": {
+          "mean": 0.15625,
+          "n": 256,
+          "count": 40
+        },
+        "safe_outside": {
+          "mean": 0.017857142857142856,
+          "n": 224,
+          "count": 4
+        },
+        "safe_15m": {
+          "mean": 0.0,
+          "n": 181,
+          "count": 0
+        },
+        "collision": {
+          "mean": 0.42578125,
+          "n": 256,
+          "count": 109
+        },
+        "offroad": {
+          "mean": 0.359375,
+          "n": 256,
+          "count": 92
+        },
+        "timeout": {
+          "mean": 0.84375,
+          "n": 256,
+          "count": 216
+        },
+        "completion": {
+          "mean": 0.2999000111594796,
+          "n": 256
+        },
+        "speed": {
+          "mean": 3.3363637288314614,
+          "n": 256
+        },
+        "native_return": {
+          "mean": -5.728781569247076,
+          "n": 256
+        }
+      },
+      "2000000": {
+        "arrival": {
+          "mean": 0.16796875,
+          "n": 256,
+          "count": 43
+        },
+        "safe_outside": {
+          "mean": 0.04017857142857143,
+          "n": 224,
+          "count": 9
+        },
+        "safe_15m": {
+          "mean": 0.0055248618784530384,
+          "n": 181,
+          "count": 1
+        },
+        "collision": {
+          "mean": 0.44140625,
+          "n": 256,
+          "count": 113
+        },
+        "offroad": {
+          "mean": 0.34375,
+          "n": 256,
+          "count": 88
+        },
+        "timeout": {
+          "mean": 0.83203125,
+          "n": 256,
+          "count": 213
+        },
+        "completion": {
+          "mean": 0.33865598938427866,
+          "n": 256
+        },
+        "speed": {
+          "mean": 3.446605949317884,
+          "n": 256
+        },
+        "native_return": {
+          "mean": -5.735285023893084,
+          "n": 256
+        }
+      },
+      "5000000": {
+        "arrival": {
+          "mean": 0.1953125,
+          "n": 256,
+          "count": 50
+        },
+        "safe_outside": {
+          "mean": 0.0625,
+          "n": 224,
+          "count": 14
+        },
+        "safe_15m": {
+          "mean": 0.011049723756906077,
+          "n": 181,
+          "count": 2
+        },
+        "collision": {
+          "mean": 0.4140625,
+          "n": 256,
+          "count": 106
+        },
+        "offroad": {
+          "mean": 0.23828125,
+          "n": 256,
+          "count": 61
+        },
+        "timeout": {
+          "mean": 0.8046875,
+          "n": 256,
+          "count": 206
+        },
+        "completion": {
+          "mean": 0.40533952391706407,
+          "n": 256
+        },
+        "speed": {
+          "mean": 2.7672963947143128,
+          "n": 256
+        },
+        "native_return": {
+          "mean": -4.772774634653615,
+          "n": 256
+        }
+      },
+      "10000000": {
+        "arrival": {
+          "mean": 0.17578125,
+          "n": 256,
+          "count": 45
+        },
+        "safe_outside": {
+          "mean": 0.04017857142857143,
+          "n": 224,
+          "count": 9
+        },
+        "safe_15m": {
+          "mean": 0.022099447513812154,
+          "n": 181,
+          "count": 4
+        },
+        "collision": {
+          "mean": 0.4140625,
+          "n": 256,
+          "count": 106
+        },
+        "offroad": {
+          "mean": 0.19140625,
+          "n": 256,
+          "count": 49
+        },
+        "timeout": {
+          "mean": 0.82421875,
+          "n": 256,
+          "count": 211
+        },
+        "completion": {
+          "mean": 0.39687375142239034,
+          "n": 256
+        },
+        "speed": {
+          "mean": 2.8794450423970623,
+          "n": 256
+        },
+        "native_return": {
+          "mean": -4.9356164855526,
+          "n": 256
+        }
+      }
+    },
+    "DDR-v1": {
+      "250000": {
+        "arrival": {
+          "mean": 0.15625,
+          "n": 256,
+          "count": 40
+        },
+        "safe_outside": {
+          "mean": 0.03125,
+          "n": 224,
+          "count": 7
+        },
+        "safe_15m": {
+          "mean": 0.011049723756906077,
+          "n": 181,
+          "count": 2
+        },
+        "collision": {
+          "mean": 0.49609375,
+          "n": 256,
+          "count": 127
+        },
+        "offroad": {
+          "mean": 0.42578125,
+          "n": 256,
+          "count": 109
+        },
+        "timeout": {
+          "mean": 0.84375,
+          "n": 256,
+          "count": 216
+        },
+        "completion": {
+          "mean": 0.32007197360508144,
+          "n": 256
+        },
+        "speed": {
+          "mean": 3.9527762945466787,
+          "n": 256
+        },
+        "native_return": {
+          "mean": -7.8316644553269725,
+          "n": 256
+        }
+      },
+      "500000": {
+        "arrival": {
+          "mean": 0.1640625,
+          "n": 256,
+          "count": 42
+        },
+        "safe_outside": {
+          "mean": 0.03571428571428571,
+          "n": 224,
+          "count": 8
+        },
+        "safe_15m": {
+          "mean": 0.0,
+          "n": 181,
+          "count": 0
+        },
+        "collision": {
+          "mean": 0.41015625,
+          "n": 256,
+          "count": 105
+        },
+        "offroad": {
+          "mean": 0.44140625,
+          "n": 256,
+          "count": 113
+        },
+        "timeout": {
+          "mean": 0.8359375,
+          "n": 256,
+          "count": 214
+        },
+        "completion": {
+          "mean": 0.37921912991441786,
+          "n": 256
+        },
+        "speed": {
+          "mean": 3.898870409470021,
+          "n": 256
+        },
+        "native_return": {
+          "mean": -6.638755893334746,
+          "n": 256
+        }
+      },
+      "1000000": {
+        "arrival": {
+          "mean": 0.18359375,
+          "n": 256,
+          "count": 47
+        },
+        "safe_outside": {
+          "mean": 0.044642857142857144,
+          "n": 224,
+          "count": 10
+        },
+        "safe_15m": {
+          "mean": 0.0,
+          "n": 181,
+          "count": 0
+        },
+        "collision": {
+          "mean": 0.40234375,
+          "n": 256,
+          "count": 103
+        },
+        "offroad": {
+          "mean": 0.359375,
+          "n": 256,
+          "count": 92
+        },
+        "timeout": {
+          "mean": 0.81640625,
+          "n": 256,
+          "count": 209
+        },
+        "completion": {
+          "mean": 0.4200592050328851,
+          "n": 256
+        },
+        "speed": {
+          "mean": 3.6812527151417767,
+          "n": 256
+        },
+        "native_return": {
+          "mean": -5.452174194651889,
+          "n": 256
+        }
+      },
+      "2000000": {
+        "arrival": {
+          "mean": 0.19921875,
+          "n": 256,
+          "count": 51
+        },
+        "safe_outside": {
+          "mean": 0.04017857142857143,
+          "n": 224,
+          "count": 9
+        },
+        "safe_15m": {
+          "mean": 0.0055248618784530384,
+          "n": 181,
+          "count": 1
+        },
+        "collision": {
+          "mean": 0.45703125,
+          "n": 256,
+          "count": 117
+        },
+        "offroad": {
+          "mean": 0.34375,
+          "n": 256,
+          "count": 88
+        },
+        "timeout": {
+          "mean": 0.80078125,
+          "n": 256,
+          "count": 205
+        },
+        "completion": {
+          "mean": 0.47108831605874,
+          "n": 256
+        },
+        "speed": {
+          "mean": 3.7768379398062955,
+          "n": 256
+        },
+        "native_return": {
+          "mean": -5.40047671594948,
+          "n": 256
+        }
+      },
+      "5000000": {
+        "arrival": {
+          "mean": 0.19140625,
+          "n": 256,
+          "count": 49
+        },
+        "safe_outside": {
+          "mean": 0.044642857142857144,
+          "n": 224,
+          "count": 10
+        },
+        "safe_15m": {
+          "mean": 0.016574585635359115,
+          "n": 181,
+          "count": 3
+        },
+        "collision": {
+          "mean": 0.44140625,
+          "n": 256,
+          "count": 113
+        },
+        "offroad": {
+          "mean": 0.234375,
+          "n": 256,
+          "count": 60
+        },
+        "timeout": {
+          "mean": 0.80859375,
+          "n": 256,
+          "count": 207
+        },
+        "completion": {
+          "mean": 0.49264748697169125,
+          "n": 256
+        },
+        "speed": {
+          "mean": 3.607953140181981,
+          "n": 256
+        },
+        "native_return": {
+          "mean": -5.957252680207603,
+          "n": 256
+        }
+      },
+      "10000000": {
+        "arrival": {
+          "mean": 0.23828125,
+          "n": 256,
+          "count": 61
+        },
+        "safe_outside": {
+          "mean": 0.07142857142857142,
+          "n": 224,
+          "count": 16
+        },
+        "safe_15m": {
+          "mean": 0.03314917127071823,
+          "n": 181,
+          "count": 6
+        },
+        "collision": {
+          "mean": 0.37109375,
+          "n": 256,
+          "count": 95
+        },
+        "offroad": {
+          "mean": 0.2421875,
+          "n": 256,
+          "count": 62
+        },
+        "timeout": {
+          "mean": 0.76171875,
+          "n": 256,
+          "count": 195
+        },
+        "completion": {
+          "mean": 0.5635634555947036,
+          "n": 256
+        },
+        "speed": {
+          "mean": 3.89854136197531,
+          "n": 256
+        },
+        "native_return": {
+          "mean": -4.87568531933357,
+          "n": 256
+        }
+      }
+    }
+  },
+  "paired": {
+    "arrival": {
+      "mean": 0.0625,
+      "ci95": [
+        0.01953125,
+        0.10546875
+      ],
+      "up": 23,
+      "down": 7,
+      "equal": 226
+    },
+    "safe_outside": {
+      "mean": 0.03125,
+      "ci95": [
+        -0.008928571428571428,
+        0.07142857142857142
+      ],
+      "up": 15,
+      "down": 8,
+      "equal": 201
+    },
+    "safe_15m": {
+      "mean": 0.011049723756906077,
+      "ci95": [
+        -0.022099447513812154,
+        0.04419889502762431
+      ],
+      "up": 6,
+      "down": 4,
+      "equal": 171
+    },
+    "collision": {
+      "mean": -0.04296875,
+      "ci95": [
+        -0.109375,
+        0.01953125
+      ],
+      "up": 31,
+      "down": 42,
+      "equal": 183
+    },
+    "offroad": {
+      "mean": 0.05078125,
+      "ci95": [
+        -0.00390625,
+        0.10546875
+      ],
+      "up": 34,
+      "down": 21,
+      "equal": 201
+    },
+    "timeout": {
+      "mean": -0.0625,
+      "ci95": [
+        -0.10546875,
+        -0.0234375
+      ],
+      "up": 7,
+      "down": 23,
+      "equal": 226
+    },
+    "completion": {
+      "mean": 0.1666897041723132,
+      "ci95": [
+        0.12332757753902115,
+        0.20931882921722716
+      ],
+      "up": 159,
+      "down": 57,
+      "equal": 40
+    },
+    "speed": {
+      "mean": 1.0190963195782479,
+      "ci95": [
+        0.7441555366954353,
+        1.3013440127521803
+      ],
+      "up": 164,
+      "down": 60,
+      "equal": 32
+    },
+    "native_return": {
+      "mean": 0.059931166219030274,
+      "ci95": [
+        -1.0281069811921042,
+        1.1441260532502382
+      ],
+      "up": 101,
+      "down": 135,
+      "equal": 20
+    }
+  },
+  "historical_native_10m": {
+    "arrival": {
+      "mean": 0.1796875,
+      "n": 256,
+      "count": 46
+    },
+    "safe_outside": {
+      "mean": 0.04017857142857143,
+      "n": 224,
+      "count": 9
+    },
+    "safe_15m": {
+      "mean": 0.011049723756906077,
+      "n": 181,
+      "count": 2
+    },
+    "collision": {
+      "mean": 0.41796875,
+      "n": 256,
+      "count": 107
+    },
+    "offroad": {
+      "mean": 0.19921875,
+      "n": 256,
+      "count": 51
+    },
+    "timeout": {
+      "mean": 0.8203125,
+      "n": 256,
+      "count": 210
+    },
+    "completion": {
+      "mean": 0.39940239442512393,
+      "n": 256
+    },
+    "speed": {
+      "mean": 2.8665292744713518,
+      "n": 256
+    },
+    "native_return": {
+      "mean": -5.1648292654936085,
+      "n": 256
+    }
+  },
+  "training": {
+    "steps": 10000000,
+    "components": {
+      "progress": {
+        "n": 10000000,
+        "mean": 0.3533848458525825,
+        "std": 0.44298408263343797,
+        "min": -1.0,
+        "p05": -0.13756275177001953,
+        "p50": 0.19994735717773438,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "positive_fraction": 0.7809863,
+        "negative_fraction": 0.2189803,
+        "nonzero_fraction": 0.9999666
+      },
+      "road": {
+        "n": 10000000,
+        "mean": 0.7826413594129712,
+        "std": 0.24961642673878134,
+        "min": 0.0,
+        "p05": 0.4000000059604645,
+        "p50": 0.8908447027206421,
+        "p95": 0.9972200453281401,
+        "p99": 0.9995959997177124,
+        "max": 1.0,
+        "positive_fraction": 0.9653027,
+        "negative_fraction": 0.0,
+        "nonzero_fraction": 0.9653027
+      },
+      "safety": {
+        "n": 10000000,
+        "mean": 0.8747772336650312,
+        "std": 0.2914187450894905,
+        "min": 0.0,
+        "p05": 0.0,
+        "p50": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "positive_fraction": 0.936844,
+        "negative_fraction": 0.0,
+        "nonzero_fraction": 0.936844
+      },
+      "speed_score": {
+        "n": 10000000,
+        "mean": 0.38863108917338707,
+        "std": 0.3622729321160408,
+        "min": 0.0,
+        "p05": 0.018866710364818573,
+        "p50": 0.2589557021856308,
+        "p95": 0.9921899437904358,
+        "p99": 0.999692976474762,
+        "max": 1.0,
+        "positive_fraction": 0.9995569,
+        "negative_fraction": 0.0,
+        "nonzero_fraction": 0.9995569
+      },
+      "risk_cost": {
+        "n": 10000000,
+        "mean": 0.12522276633465565,
+        "std": 0.2914187450896679,
+        "min": 0.0,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "positive_fraction": 0.2437813,
+        "negative_fraction": 0.0,
+        "nonzero_fraction": 0.2437813
+      },
+      "overspeed_cost": {
+        "n": 10000000,
+        "mean": 0.10317686715914269,
+        "std": 0.28004757036268785,
+        "min": 0.0,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "positive_fraction": 0.2166953,
+        "negative_fraction": 0.0,
+        "nonzero_fraction": 0.2166953
+      },
+      "comfort_cost": {
+        "n": 10000000,
+        "mean": 0.6943904475711858,
+        "std": 0.30959855014117543,
+        "min": 0.0,
+        "p05": 0.05101369861513377,
+        "p50": 0.6897807121276855,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "positive_fraction": 0.9858218,
+        "negative_fraction": 0.0,
+        "nonzero_fraction": 0.9858218
+      },
+      "drive_reward": {
+        "n": 10000000,
+        "mean": 0.006959188967362387,
+        "std": 0.00952685980997229,
+        "min": -0.029992325231432915,
+        "p05": -0.0016118277912028133,
+        "p50": 0.0023767249658703804,
+        "p95": 0.027100440114736557,
+        "p99": 0.0295042116753757,
+        "max": 0.02999998815357685,
+        "positive_fraction": 0.7137666,
+        "negative_fraction": 0.1869881,
+        "nonzero_fraction": 0.9007547
+      },
+      "risk_reward": {
+        "n": 10000000,
+        "mean": -0.00500891054138275,
+        "std": 0.011656749542921886,
+        "min": -0.03999999910593033,
+        "p05": -0.03999999910593033,
+        "p50": -0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": -0.0,
+        "positive_fraction": 0.0,
+        "negative_fraction": 0.2437813,
+        "nonzero_fraction": 0.2437813
+      },
+      "speed_reward": {
+        "n": 10000000,
+        "mean": -0.0010317686485210008,
+        "std": 0.0028004756410258966,
+        "min": -0.009999999776482582,
+        "p05": -0.009999999776482582,
+        "p50": -0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": -0.0,
+        "positive_fraction": 0.0,
+        "negative_fraction": 0.2166953,
+        "nonzero_fraction": 0.2166953
+      },
+      "comfort_reward": {
+        "n": 10000000,
+        "mean": -0.0013887809611045005,
+        "std": 0.0006191971296941032,
+        "min": -0.0020000000949949026,
+        "p05": -0.0020000000949949026,
+        "p50": -0.0013795614941045642,
+        "p95": -0.00010202740122622503,
+        "p99": 0.0,
+        "max": -0.0,
+        "positive_fraction": 0.0,
+        "negative_fraction": 0.9858218,
+        "nonzero_fraction": 0.9858218
+      },
+      "goal_reward": {
+        "n": 10000000,
+        "mean": 0.0010106056880518795,
+        "std": 0.03627841245535187,
+        "min": 0.0,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 1.5,
+        "positive_fraction": 0.0010089,
+        "negative_fraction": 0.0,
+        "nonzero_fraction": 0.0010089
+      },
+      "collision_reward": {
+        "n": 10000000,
+        "mean": -0.03277715,
+        "std": 0.12375069065616363,
+        "min": -0.5,
+        "p05": -0.5,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "positive_fraction": 0.0,
+        "negative_fraction": 0.0655543,
+        "nonzero_fraction": 0.0655543
+      },
+      "offroad_reward": {
+        "n": 10000000,
+        "mean": -0.01734865,
+        "std": 0.09150600714257777,
+        "min": -0.5,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0,
+        "positive_fraction": 0.0,
+        "negative_fraction": 0.0346973,
+        "nonzero_fraction": 0.0346973
+      },
+      "training_reward": {
+        "n": 10000000,
+        "mean": -0.04958546529624539,
+        "std": 0.16481423951650245,
+        "min": -0.5519999861717224,
+        "p05": -0.5410037636756897,
+        "p50": -0.00014627969358116388,
+        "p95": 0.025226001255214202,
+        "p99": 0.02801083406433463,
+        "max": 1.5287768840789795,
+        "positive_fraction": 0.4903222,
+        "negative_fraction": 0.5096778,
+        "nonzero_fraction": 1.0
+      },
+      "native_reward": {
+        "n": 10000000,
+        "mean": -0.04997681249821299,
+        "std": 0.16141021153458,
+        "min": -0.5545408129692078,
+        "p05": -0.5014015436172485,
+        "p50": -0.0012259650393389165,
+        "p95": -0.0002593003446236253,
+        "p99": -6.68499284802242e-05,
+        "max": 1.0,
+        "positive_fraction": 0.0031082,
+        "negative_fraction": 0.9968918,
+        "nonzero_fraction": 1.0
+      },
+      "speed_mps": {
+        "n": 10000000,
+        "mean": 4.702911717985032,
+        "std": 4.940188859270357,
+        "min": 2.682209014892578e-07,
+        "p05": 0.10173860751092434,
+        "p50": 2.822758913040161,
+        "p95": 14.810024499893183,
+        "p99": 20.024338436126694,
+        "max": 38.12379837036133,
+        "positive_fraction": 1.0,
+        "negative_fraction": 0.0,
+        "nonzero_fraction": 1.0
+      },
+      "reference_speed_mps": {
+        "n": 10000000,
+        "mean": 8.110137477312616,
+        "std": 3.0093521957760903,
+        "min": 0.0,
+        "p05": 1.704339534044266,
+        "p50": 10.0,
+        "p95": 10.0,
+        "p99": 10.0,
+        "max": 10.0,
+        "positive_fraction": 0.9703974,
+        "negative_fraction": 0.0,
+        "nonzero_fraction": 0.9703974
+      },
+      "curve_speed_mps": {
+        "n": 10000000,
+        "mean": 8.966593526155448,
+        "std": 2.182122573486597,
+        "min": 1.7212156057357788,
+        "p05": 3.7477500438690186,
+        "p50": 10.0,
+        "p95": 10.0,
+        "p99": 10.0,
+        "max": 10.0,
+        "positive_fraction": 1.0,
+        "negative_fraction": 0.0,
+        "nonzero_fraction": 1.0
+      },
+      "lead_speed_limit_mps": {
+        "n": 10000000,
+        "mean": 9.05197118612921,
+        "std": 2.521788823098552,
+        "min": 0.0,
+        "p05": 1.704339534044266,
+        "p50": 10.0,
+        "p95": 10.0,
+        "p99": 10.0,
+        "max": 10.0,
+        "positive_fraction": 0.9703974,
+        "negative_fraction": 0.0,
+        "nonzero_fraction": 0.9703974
+      },
+      "ttc_capped_s": {
+        "n": 10000000,
+        "mean": 2.533386836061821,
+        "std": 0.9535601985199039,
+        "min": 0.0,
+        "p05": 0.0,
+        "p50": 3.0,
+        "p95": 3.0,
+        "p99": 3.0,
+        "max": 3.0,
+        "positive_fraction": 0.936844,
+        "negative_fraction": 0.0,
+        "nonzero_fraction": 0.936844
+      },
+      "lane_found": {
+        "n": 10000000,
+        "mean": 0.9504042,
+        "std": 0.21710839832295759,
+        "min": 0.0,
+        "p05": 1.0,
+        "p50": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "positive_fraction": 0.9504042,
+        "negative_fraction": 0.0,
+        "nonzero_fraction": 0.9504042
+      },
+      "threat": {
+        "n": 10000000,
+        "mean": 0.2437813,
+        "std": 0.4293622919753321,
+        "min": 0.0,
+        "p05": 0.0,
+        "p50": 0.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "max": 1.0,
+        "positive_fraction": 0.2437813,
+        "negative_fraction": 0.0,
+        "nonzero_fraction": 0.2437813
+      },
+      "longitudinal_jerk": {
+        "n": 10000000,
+        "mean": -0.008250772354735434,
+        "std": 36.809275924508,
+        "min": -80.00089263916016,
+        "p05": -71.34909934997559,
+        "p50": 0.0,
+        "p95": 71.12869300842284,
+        "p99": 79.41050758361816,
+        "max": 80.000732421875,
+        "positive_fraction": 0.4844468,
+        "negative_fraction": 0.4830121,
+        "nonzero_fraction": 0.9674589
+      },
+      "steering_change": {
+        "n": 10000000,
+        "mean": -0.0003369506451401627,
+        "std": 0.7180359193646386,
+        "min": -2.0,
+        "p05": -1.3713932156562805,
+        "p50": 0.0,
+        "p95": 1.3671351730823516,
+        "p99": 1.927974953651428,
+        "max": 2.0,
+        "positive_fraction": 0.4818619,
+        "negative_fraction": 0.4806532,
+        "nonzero_fraction": 0.9625151
+      }
+    },
+    "stages": [
+      {
+        "after_step": 0,
+        "through_step": 250000,
+        "steps": 250000,
+        "progress": 0.13537491875088936,
+        "road": 0.5843361804053784,
+        "safety": 0.8193499267976284,
+        "speed_score": 0.3811324217691043,
+        "risk_cost": 0.18065007318417714,
+        "overspeed_cost": 0.17654193515325425,
+        "comfort_cost": 0.6270244292259723,
+        "drive_reward": 0.0021189529466688617,
+        "risk_reward": -0.00722600276598611,
+        "speed_reward": -0.0017654193121045237,
+        "comfort_reward": -0.0012540489179104822,
+        "goal_reward": 0.0002948508389592171,
+        "collision_reward": -0.056326,
+        "offroad_reward": -0.061096,
+        "training_reward": -0.12525366680356784,
+        "native_reward": -0.11970660412511817,
+        "speed_mps": 6.097331070414643,
+        "reference_speed_mps": 8.291796148960803,
+        "curve_speed_mps": 9.208297216500283,
+        "lead_speed_limit_mps": 8.993227093967173,
+        "ttc_capped_s": 2.3700260269592155,
+        "lane_found": 0.807056,
+        "threat": 0.287224,
+        "longitudinal_jerk": -0.025666883141994477,
+        "steering_change": -2.7659325460903345e-05
+      },
+      {
+        "after_step": 250000,
+        "through_step": 500000,
+        "steps": 250000,
+        "progress": 0.22020815069276012,
+        "road": 0.6753426809927225,
+        "safety": 0.8419518268258571,
+        "speed_score": 0.3482075045337964,
+        "risk_cost": 0.15804817314749892,
+        "overspeed_cost": 0.11885544129415697,
+        "comfort_cost": 0.6662395390204012,
+        "drive_reward": 0.0032254750722318336,
+        "risk_reward": -0.006321926784128658,
+        "speed_reward": -0.0011885543863826029,
+        "comfort_reward": -0.0013324791413430316,
+        "goal_reward": 0.0002685161858201027,
+        "collision_reward": -0.048514,
+        "offroad_reward": -0.034148,
+        "training_reward": -0.08801096876142511,
+        "native_reward": -0.08372085712646889,
+        "speed_mps": 4.783152289412465,
+        "reference_speed_mps": 8.20405231870744,
+        "curve_speed_mps": 9.062489363274098,
+        "lead_speed_limit_mps": 9.029269356999848,
+        "ttc_capped_s": 2.4407582567018498,
+        "lane_found": 0.843804,
+        "threat": 0.265276,
+        "longitudinal_jerk": 0.028030533795058727,
+        "steering_change": -0.0005194886956601404
+      },
+      {
+        "after_step": 500000,
+        "through_step": 1000000,
+        "steps": 500000,
+        "progress": 0.24501173566256748,
+        "road": 0.7178528301629424,
+        "safety": 0.8526402845172882,
+        "speed_score": 0.3354788057321569,
+        "risk_cost": 0.1473597154853609,
+        "overspeed_cost": 0.12282873466526498,
+        "comfort_cost": 0.6773616671262553,
+        "drive_reward": 0.004032875574887589,
+        "risk_reward": -0.005894388487768823,
+        "speed_reward": -0.0012282873191795784,
+        "comfort_reward": -0.0013547233985456814,
+        "goal_reward": 0.0003939194440841675,
+        "collision_reward": -0.043286,
+        "offroad_reward": -0.025345,
+        "training_reward": -0.07268160395542812,
+        "native_reward": -0.06982622914660434,
+        "speed_mps": 4.7377966297092735,
+        "reference_speed_mps": 8.22735540028342,
+        "curve_speed_mps": 9.075166090050221,
+        "lead_speed_limit_mps": 9.057609784864509,
+        "ttc_capped_s": 2.471774550138098,
+        "lane_found": 0.871666,
+        "threat": 0.255972,
+        "longitudinal_jerk": 0.027497358047395944,
+        "steering_change": -0.0005528423053708393
+      },
+      {
+        "after_step": 1000000,
+        "through_step": 2000000,
+        "steps": 1000000,
+        "progress": 0.30070114518552504,
+        "road": 0.7566405087123513,
+        "safety": 0.862442601904571,
+        "speed_score": 0.3510881423034017,
+        "risk_cost": 0.1375573980927491,
+        "overspeed_cost": 0.12339882157448302,
+        "comfort_cost": 0.6918324640494111,
+        "drive_reward": 0.005321913220463255,
+        "risk_reward": -0.0055022958007274955,
+        "speed_reward": -0.0012339881881795205,
+        "comfort_reward": -0.00138366499382587,
+        "goal_reward": 0.0005879697246700525,
+        "collision_reward": -0.0374115,
+        "offroad_reward": -0.0189055,
+        "training_reward": -0.05852706584755399,
+        "native_reward": -0.057119015945244225,
+        "speed_mps": 4.760472614403557,
+        "reference_speed_mps": 8.153148214573605,
+        "curve_speed_mps": 9.014639386362076,
+        "lead_speed_limit_mps": 9.047463428292735,
+        "ttc_capped_s": 2.498496159935715,
+        "lane_found": 0.91425,
+        "threat": 0.250969,
+        "longitudinal_jerk": 0.0012383514188379048,
+        "steering_change": -0.00047494665842165706
+      },
+      {
+        "after_step": 2000000,
+        "through_step": 5000000,
+        "steps": 3000000,
+        "progress": 0.34999834678548575,
+        "road": 0.7874325349099934,
+        "safety": 0.8722630961542726,
+        "speed_score": 0.3837105522975145,
+        "risk_cost": 0.1277369038494347,
+        "overspeed_cost": 0.09634568666065951,
+        "comfort_cost": 0.6971620390916121,
+        "drive_reward": 0.006739412163536758,
+        "risk_reward": -0.005109476039745103,
+        "speed_reward": -0.0009634568450758668,
+        "comfort_reward": -0.0013943241444092193,
+        "goal_reward": 0.0009195486014087995,
+        "collision_reward": -0.03297033333333333,
+        "offroad_reward": -0.015997333333333332,
+        "training_reward": -0.04877596273560657,
+        "native_reward": -0.04896712685357499,
+        "speed_mps": 4.522709559190616,
+        "reference_speed_mps": 8.109847728848496,
+        "curve_speed_mps": 8.949234627547582,
+        "lead_speed_limit_mps": 9.0674375314221,
+        "ttc_capped_s": 2.5237928718508886,
+        "lane_found": 0.9580643333333333,
+        "threat": 0.248133,
+        "longitudinal_jerk": 0.006030524404667318,
+        "steering_change": -0.0004741993687682358
+      },
+      {
+        "after_step": 5000000,
+        "through_step": 10000000,
+        "steps": 5000000,
+        "progress": 0.394350127558329,
+        "road": 0.8067258700512767,
+        "safety": 0.8853789731236815,
+        "speed_score": 0.4068033416192003,
+        "risk_cost": 0.11462102687598104,
+        "overspeed_cost": 0.09681381571809522,
+        "comfort_cost": 0.6997178137525745,
+        "drive_reward": 0.008139839034076137,
+        "risk_reward": -0.0045848409724903,
+        "speed_reward": -0.0009681381355182584,
+        "comfort_reward": -0.0013994356939810353,
+        "goal_reward": 0.0012843279746770858,
+        "collision_reward": -0.0287192,
+        "offroad_reward": -0.0140211,
+        "training_reward": -0.04026854760782337,
+        "native_reward": -0.041995549717992686,
+        "speed_mps": 4.722299346612725,
+        "reference_speed_mps": 8.076208710989656,
+        "curve_speed_mps": 8.93966246051619,
+        "lead_speed_limit_mps": 9.047101366711821,
+        "ttc_capped_s": 2.5650820478290974,
+        "lane_found": 0.9734102,
+        "threat": 0.2352668,
+        "longitudinal_jerk": -0.023235447973431647,
+        "steering_change": -0.00021175070574191632
+      }
+    ],
+    "max_addition_error": 6.181653589010239e-08,
+    "stationary": 2123407,
+    "unsafe_steps": 1002516,
+    "unsafe_positive_drive": 0,
+    "lead_limited": 1502886,
+    "curve_limited": 1879362
+  },
+  "profiles": {
+    "DDR-v1": {
+      "parked_outside_timeouts": 16,
+      "outside_timeouts": 195,
+      "progress": 0.37581842200138027,
+      "road": 0.8057346846015652,
+      "risk_cost": 0.15279753044778396,
+      "comfort_cost": 0.67363898697458,
+      "overspeed_cost": 0.0885393396676811,
+      "reference_speed_mps": 7.958239035001266,
+      "speed_mps": 4.525947951197385
+    },
+    "Native": {
+      "parked_outside_timeouts": 49,
+      "outside_timeouts": 211,
+      "progress": 0.2081514341807261,
+      "road": 0.7890189009788361,
+      "risk_cost": 0.16207474260360583,
+      "comfort_cost": 0.6284169325559678,
+      "overspeed_cost": 0.09249729249756151,
+      "reference_speed_mps": 8.196743558289361,
+      "speed_mps": 3.2998998692628487
+    }
+  },
+  "cases": {
+    "safe_goal": {
+      "map_id": 2348,
+      "scenario_id": "695366461bd37341",
+      "length": 78,
+      "start_m": 45.29412841796875,
+      "mean_speed": 5.878286994420565,
+      "route_completion": 1.0,
+      "native_return": 0.684310257434845,
+      "training_return": 2.6755176747683436,
+      "drive_reward": 1.3838322637602687,
+      "risk_reward": -0.08226786469458602,
+      "speed_reward": 0.0,
+      "comfort_reward": -0.1260466639942024,
+      "goal_reward": 1.5,
+      "collision_reward": 0.0,
+      "offroad_reward": 0.0,
+      "collision_steps": 0.0,
+      "offroad_steps": 0.0,
+      "mean_progress": 0.6929310602255356,
+      "mean_safety": 0.9736320941876142,
+      "final_2s_parked": false
+    },
+    "collision": {
+      "map_id": 3018,
+      "scenario_id": "136e90da42a4dcc6",
+      "length": 90,
+      "start_m": 11.42513370513916,
+      "mean_speed": 1.2590945228158186,
+      "route_completion": 0.4005919098854065,
+      "native_return": -8.13785171508789,
+      "training_return": -8.966978438314982,
+      "drive_reward": 0.1494665022200934,
+      "risk_reward": -0.9886812724435003,
+      "speed_reward": -0.0002229012497991789,
+      "comfort_reward": -0.1275407126410446,
+      "goal_reward": 0.0,
+      "collision_reward": -8.0,
+      "offroad_reward": 0.0,
+      "collision_steps": 16.0,
+      "offroad_steps": 0.0,
+      "mean_progress": 0.06356689002778795,
+      "mean_safety": 0.7253663063049316,
+      "final_2s_parked": false
+    },
+    "offroad": {
+      "map_id": 357,
+      "scenario_id": "d2fb0260b1f3e3a",
+      "length": 23,
+      "start_m": 9.755781173706055,
+      "mean_speed": 4.342378989509914,
+      "route_completion": 1.0,
+      "native_return": -2.5790624618530273,
+      "training_return": -3.413112385198474,
+      "drive_reward": 0.17176632396876812,
+      "risk_reward": -0.050256852235179394,
+      "speed_reward": 0.0,
+      "comfort_reward": -0.03462191284052096,
+      "goal_reward": 0.0,
+      "collision_reward": 0.0,
+      "offroad_reward": -3.5,
+      "collision_steps": 0.0,
+      "offroad_steps": 7.0,
+      "mean_progress": 0.44256374887798144,
+      "mean_safety": 0.9453729857569155,
+      "final_2s_parked": false
+    },
+    "stopped": {
+      "map_id": 9628,
+      "scenario_id": "73e0fdf8ad64f24a",
+      "length": 90,
+      "start_m": 82.65386962890625,
+      "mean_speed": 1.0624706217087805,
+      "route_completion": 0.07114529609680176,
+      "native_return": -0.10301614552736282,
+      "training_return": 0.05905685725247167,
+      "drive_reward": 0.18534158489546826,
+      "risk_reward": -7.052531952922436e-05,
+      "speed_reward": -3.586832826840691e-05,
+      "comfort_reward": -0.12617833405386136,
+      "goal_reward": 0.0,
+      "collision_reward": 0.0,
+      "offroad_reward": 0.0,
+      "collision_steps": 0.0,
+      "offroad_steps": 0.0,
+      "mean_progress": 0.08167266845703125,
+      "mean_safety": 0.99998040927781,
+      "final_2s_parked": true
+    },
+    "timeout": {
+      "map_id": 4728,
+      "scenario_id": "fcff79597d67538f",
+      "length": 90,
+      "start_m": 181.14393615722656,
+      "mean_speed": 11.21051351759169,
+      "route_completion": 0.5363616943359375,
+      "native_return": -0.4294670522212982,
+      "training_return": 2.0528461476787925,
+      "drive_reward": 2.367791918106377,
+      "risk_reward": -0.012020931782899424,
+      "speed_reward": -0.18851461550835324,
+      "comfort_reward": -0.11441020786151057,
+      "goal_reward": 0.0,
+      "collision_reward": 0.0,
+      "offroad_reward": 0.0,
+      "collision_steps": 0.0,
+      "offroad_steps": 0.0,
+      "mean_progress": 0.9851786083645291,
+      "mean_safety": 0.9966608517699771,
+      "final_2s_parked": false
+    }
+  },
+  "replay": {
+    "finite": 986405,
+    "rewards_differ": 986405,
+    "dense_mean": -0.03771457015050326,
+    "native_mean": -0.039871597491691044
+  },
+  "native_equivalence_steps": 18967
+}
