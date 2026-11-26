@@ -1,0 +1,23 @@
+{
+  "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/ppr_v1/checkpoints/step-00100000.pt",
+  "start_updates": 100000,
+  "end_updates": 500000,
+  "start_ego_steps": 100000,
+  "reference_end_ego_steps": 500000,
+  "offline_update_budget": 400000,
+  "offline_milestones": [
+    50000,
+    150000,
+    400000
+  ],
+  "initialization_loaded": {
+    "optimizer": false,
+    "policy_optimizer": false,
+    "scale": false
+  },
+  "source_config": "/home/liangshuang/tdmpc2/experiments/pufferdrive/ppr_v1/configs/resolved.json",
+  "batch": 256,
+  "isolated_eval_seed": 20261119,
+  "ppo_buffer": "/home/liangshuang/tdmpc2/experiments/pufferdrive/ppr_v1/offline/manifest.json",
+  "new_online_training_steps": 0
+}

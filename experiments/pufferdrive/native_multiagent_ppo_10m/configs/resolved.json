@@ -1,0 +1,87 @@
+{
+  "seed": 1,
+  "steps": 10000000,
+  "milestones": [
+    1000000,
+    2000000,
+    5000000,
+    8000000,
+    10000000
+  ],
+  "training_envs": 125,
+  "workers": 16,
+  "rollout": 32,
+  "batch": 4000,
+  "recurrent_minibatches": 8,
+  "minibatch_target_steps": [
+    480,
+    512
+  ],
+  "update_epochs": 4,
+  "optimizer": "Adam",
+  "adam_epsilon": 1e-05,
+  "gamma": 0.98,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "vf_coef": 0.5,
+  "ent_coef": 0.005,
+  "value_clip": 0.2,
+  "max_grad_norm": 1.0,
+  "learning_rate": 0.0003,
+  "schedule": "linear over target steps, interpolated across PPO minibatch updates, final update at zero",
+  "policy_class": "pufferlib.ocean.torch.Recurrent(TanhDrive)",
+  "policy": {
+    "input_size": 64,
+    "hidden_size": 256,
+    "initial_log_std": -0.5,
+    "min_log_std": -5,
+    "max_log_std": 2
+  },
+  "rnn": {
+    "input_size": 256,
+    "hidden_size": 256
+  },
+  "target_initialization": "new random parameters",
+  "background_checkpoint": "/home/liangshuang/pufferdrive/experiments/ppo_continuous_baseline/checkpoints/step-2000158720.pt",
+  "background_teacher_steps": 2000158720,
+  "background_action": "frozen deterministic tanh(mean)",
+  "reward": "native target only",
+  "env": {
+    "num_agents": 1024,
+    "action_type": "continuous",
+    "dynamics_model": "classic",
+    "reward_vehicle_collision": -0.5,
+    "reward_offroad_collision": -0.5,
+    "dt": 0.1,
+    "reward_goal": 1.0,
+    "reward_goal_post_respawn": 0.25,
+    "goal_radius": 2.0,
+    "goal_speed": 100.0,
+    "goal_behavior": 0,
+    "goal_target_distance": 30.0,
+    "collision_behavior": 0,
+    "offroad_behavior": 0,
+    "episode_length": 91,
+    "resample_frequency": 910,
+    "termination_mode": 1,
+    "map_dir": "/home/liangshuang/pufferdrive/PufferDrive/resources/drive/binaries/training",
+    "num_maps": 10000,
+    "init_steps": 0,
+    "control_mode": "control_agents",
+    "init_mode": "create_all_valid",
+    "max_controlled_agents": 32,
+    "render_mode": 1
+  },
+  "training_dir": "/home/liangshuang/pufferdrive/PufferDrive/resources/drive/binaries/training",
+  "observation_shape": [
+    1121
+  ],
+  "action_shape": [
+    2
+  ],
+  "evaluation_dir": "/home/liangshuang/pufferdrive/PufferDrive/resources/drive/binaries/validation",
+  "evaluation_seed": 20261119,
+  "evaluation_envs": 16,
+  "validation_ids": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_tdmpc2/configs/validation-map-ids.json",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+}

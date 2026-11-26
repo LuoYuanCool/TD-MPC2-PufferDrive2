@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -eu
+cd -- "$(dirname -- "$0")"
+export PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 CUDA_VISIBLE_DEVICES=0 CUDA_HOME=/usr/local/cuda-12.8
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 TORCHINDUCTOR_COMPILE_THREADS=8
+export TORCHINDUCTOR_CACHE_DIR=/home/liangshuang/tdmpc2/.inductor-cache TORCHDYNAMO_INLINE_INBUILT_NN_MODULES=1 LAZY_LEGACY_OP=0
+exec /home/liangshuang/tdmpc2/.venv/bin/python -u "$@"

@@ -1,0 +1,194 @@
+{
+  "load_model_path": null,
+  "load_id": null,
+  "render_mode": "auto",
+  "save_frames": 0,
+  "gif_path": "eval.gif",
+  "fps": 15,
+  "max_runs": 200,
+  "wandb": true,
+  "wandb_project": "pufferdrive",
+  "wandb_group": "womd-ppo-continuous-baseline",
+  "neptune": false,
+  "neptune_name": "pufferai",
+  "neptune_project": "ablations",
+  "local_rank": 0,
+  "tag": null,
+  "sanity_maps": null,
+  "package": "ocean",
+  "env_name": "puffer_drive",
+  "policy_name": "TanhDrive",
+  "rnn_name": "Recurrent",
+  "max_suggestion_cost": 3600,
+  "vec": {
+    "backend": "Multiprocessing",
+    "num_envs": 16,
+    "num_workers": 16,
+    "batch_size": 4,
+    "zero_copy": true,
+    "seed": 42
+  },
+  "env": {
+    "num_agents": 1024,
+    "action_type": "continuous",
+    "dynamics_model": "classic",
+    "reward_vehicle_collision": -0.5,
+    "reward_offroad_collision": -0.5,
+    "dt": 0.1,
+    "reward_goal": 1.0,
+    "reward_goal_post_respawn": 0.25,
+    "goal_radius": 2.0,
+    "goal_speed": 100.0,
+    "goal_behavior": 0,
+    "goal_target_distance": 30.0,
+    "collision_behavior": 0,
+    "offroad_behavior": 0,
+    "episode_length": 91,
+    "resample_frequency": 910,
+    "termination_mode": 1,
+    "map_dir": "resources/drive/binaries/training",
+    "num_maps": 10000,
+    "init_steps": 0,
+    "control_mode": "control_agents",
+    "init_mode": "create_all_valid",
+    "max_controlled_agents": 32,
+    "render_mode": 1
+  },
+  "policy": {
+    "input_size": 64,
+    "hidden_size": 256,
+    "initial_log_std": -0.5,
+    "min_log_std": -5,
+    "max_log_std": 2
+  },
+  "rnn": {
+    "input_size": 256,
+    "hidden_size": 256
+  },
+  "train": {
+    "name": "pufferai",
+    "project": "ablations",
+    "seed": 42,
+    "torch_deterministic": true,
+    "cpu_offload": false,
+    "device": "cuda",
+    "optimizer": "muon",
+    "anneal_lr": true,
+    "precision": "float32",
+    "total_timesteps": 2000000000,
+    "learning_rate": 0.003,
+    "gamma": 0.98,
+    "gae_lambda": 0.95,
+    "update_epochs": 1,
+    "clip_coef": 0.2,
+    "vf_coef": 2,
+    "vf_clip_coef": 0.1999999999999999,
+    "max_grad_norm": 1,
+    "ent_coef": 0.005,
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.999,
+    "adam_eps": 1e-08,
+    "data_dir": "/home/liangshuang/pufferdrive/experiments/ppo_continuous_baseline/checkpoints",
+    "checkpoint_interval": 1000,
+    "batch_size": 524288,
+    "minibatch_size": 32768,
+    "max_minibatch_size": 32768,
+    "rollout_horizon": 32,
+    "compile": false,
+    "compile_mode": "max-autotune-no-cudagraphs",
+    "compile_fullgraph": true,
+    "vtrace_rho_clip": 1,
+    "vtrace_c_clip": 1,
+    "prio_alpha": 0.8499999999999999,
+    "prio_beta0": 0.8499999999999999,
+    "anneal_entropy": false,
+    "use_rnn": true
+  },
+  "sweep": {
+    "method": "Protein",
+    "metric": "score",
+    "goal": "maximize",
+    "downsample": 10,
+    "train": {
+      "learning_rate": {
+        "distribution": "log_normal",
+        "min": 0.001,
+        "mean": 0.003,
+        "max": 0.005,
+        "scale": "auto"
+      },
+      "ent_coef": {
+        "distribution": "log_normal",
+        "min": 0.001,
+        "mean": 0.005,
+        "max": 0.03,
+        "scale": "auto"
+      },
+      "gamma": {
+        "distribution": "log_normal",
+        "min": 0.97,
+        "mean": 0.98,
+        "max": 0.999,
+        "scale": "auto"
+      },
+      "gae_lambda": {
+        "distribution": "log_normal",
+        "min": 0.95,
+        "mean": 0.98,
+        "max": 0.999,
+        "scale": "auto"
+      }
+    }
+  },
+  "eval": {
+    "eval_interval": 500,
+    "map_dir": "resources/drive/binaries/training",
+    "num_eval_agents": 64,
+    "self_play_eval": true,
+    "human_replay_eval": false,
+    "render_select_mode": "first",
+    "render_human_replay_eval": false,
+    "render_self_play_eval": false,
+    "wosac_batch_size": 32,
+    "wosac_target_scenarios": 64,
+    "wosac_scenario_pool_size": 1000,
+    "wosac_max_batches": 100,
+    "backend": "PufferEnv",
+    "wosac_realism_eval": false,
+    "wosac_num_rollouts": 32,
+    "wosac_init_steps": 10,
+    "wosac_control_mode": "control_wosac",
+    "wosac_init_mode": "create_all_valid",
+    "wosac_goal_behavior": 2,
+    "wosac_goal_radius": 2.0,
+    "wosac_sanity_check": false,
+    "wosac_aggregate_results": true,
+    "wosac_eval_mode": "policy"
+  },
+  "controlled_exp": {
+    "train": {
+      "goal_speed": {
+        "values": [
+          10,
+          20,
+          30,
+          3
+        ]
+      },
+      "ent_coef": {
+        "values": [
+          0.001,
+          0.005,
+          0.01
+        ]
+      },
+      "seed": {
+        "values": [
+          42,
+          55,
+          1
+        ]
+      }
+    }
+  }
+}

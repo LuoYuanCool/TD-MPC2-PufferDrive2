@@ -1,0 +1,410 @@
+[
+  {
+    "model": "struct_mppi",
+    "step": 500000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1_struct_enc_10m/evaluations/mppi-00500000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 18,
+      "collision_rate": 10,
+      "offroad_rate": 13,
+      "timeout_rate": 18,
+      "episode_length": 56,
+      "collision_steps": 44,
+      "offroad_steps": 71,
+      "native_return_changed": 222
+    },
+    "archived_successes": 106,
+    "archived_outside_safe_successes": 46
+  },
+  {
+    "model": "struct_mppi",
+    "step": 1000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1_struct_enc_10m/evaluations/mppi-01000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 2,
+      "collision_rate": 6,
+      "offroad_rate": 5,
+      "timeout_rate": 2,
+      "episode_length": 56,
+      "collision_steps": 38,
+      "offroad_steps": 43,
+      "native_return_changed": 222
+    },
+    "archived_successes": 124,
+    "archived_outside_safe_successes": 58
+  },
+  {
+    "model": "struct_mppi",
+    "step": 2000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1_struct_enc_10m/evaluations/mppi-02000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 14,
+      "collision_rate": 12,
+      "offroad_rate": 14,
+      "timeout_rate": 14,
+      "episode_length": 80,
+      "collision_steps": 33,
+      "offroad_steps": 53,
+      "native_return_changed": 223
+    },
+    "archived_successes": 146,
+    "archived_outside_safe_successes": 74
+  },
+  {
+    "model": "struct_mppi",
+    "step": 5000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1_struct_enc_10m/evaluations/mppi-05000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 8,
+      "collision_rate": 11,
+      "offroad_rate": 13,
+      "timeout_rate": 8,
+      "episode_length": 89,
+      "collision_steps": 36,
+      "offroad_steps": 44,
+      "native_return_changed": 224
+    },
+    "archived_successes": 178,
+    "archived_outside_safe_successes": 88
+  },
+  {
+    "model": "struct_mppi",
+    "step": 8000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1_struct_enc_10m/evaluations/mppi-08000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 9,
+      "collision_rate": 9,
+      "offroad_rate": 14,
+      "timeout_rate": 9,
+      "episode_length": 92,
+      "collision_steps": 38,
+      "offroad_steps": 43,
+      "native_return_changed": 223
+    },
+    "archived_successes": 174,
+    "archived_outside_safe_successes": 82
+  },
+  {
+    "model": "struct_mppi",
+    "step": 10000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1_struct_enc_10m/evaluations/mppi-10000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 5,
+      "collision_rate": 8,
+      "offroad_rate": 12,
+      "timeout_rate": 5,
+      "episode_length": 86,
+      "collision_steps": 38,
+      "offroad_steps": 40,
+      "native_return_changed": 221
+    },
+    "archived_successes": 173,
+    "archived_outside_safe_successes": 87
+  },
+  {
+    "model": "struct_actor",
+    "step": 10000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1_struct_enc_10m/evaluations/actor-10000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 145,
+    "archived_outside_safe_successes": 65
+  },
+  {
+    "model": "flat_mppi",
+    "step": 500000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1/evaluations/mppi-00500000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 53,
+    "archived_outside_safe_successes": 16
+  },
+  {
+    "model": "flat_mppi",
+    "step": 1000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1/evaluations/mppi-01000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 58,
+    "archived_outside_safe_successes": 13
+  },
+  {
+    "model": "flat_mppi",
+    "step": 2000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1/evaluations/mppi-02000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 73,
+    "archived_outside_safe_successes": 19
+  },
+  {
+    "model": "flat_mppi",
+    "step": 5000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1/evaluations/mppi-05000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 98,
+    "archived_outside_safe_successes": 28
+  },
+  {
+    "model": "flat_mppi",
+    "step": 8000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1/evaluations/mppi-08000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 112,
+    "archived_outside_safe_successes": 41
+  },
+  {
+    "model": "flat_mppi",
+    "step": 10000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1/evaluations/mppi-10000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 115,
+    "archived_outside_safe_successes": 47
+  },
+  {
+    "model": "flat_actor",
+    "step": 10000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1/evaluations/actor-10000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 107,
+    "archived_outside_safe_successes": 45
+  },
+  {
+    "model": "p1",
+    "step": 1000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_nolstm_10m/evaluations/step-01000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 53,
+    "archived_outside_safe_successes": 16
+  },
+  {
+    "model": "p1",
+    "step": 2000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_nolstm_10m/evaluations/step-02000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 60,
+    "archived_outside_safe_successes": 22
+  },
+  {
+    "model": "p1",
+    "step": 5000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_nolstm_10m/evaluations/step-05000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 124,
+    "archived_outside_safe_successes": 75
+  },
+  {
+    "model": "p1",
+    "step": 8000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_nolstm_10m/evaluations/step-08000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 154,
+    "archived_outside_safe_successes": 92
+  },
+  {
+    "model": "p1",
+    "step": 10000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_nolstm_10m/evaluations/step-10000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 147,
+    "archived_outside_safe_successes": 85
+  },
+  {
+    "model": "p0",
+    "step": 1000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_10m/evaluations/step-01000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 71,
+    "archived_outside_safe_successes": 25
+  },
+  {
+    "model": "p0",
+    "step": 2000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_10m/evaluations/step-02000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 139,
+    "archived_outside_safe_successes": 85
+  },
+  {
+    "model": "p0",
+    "step": 5000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_10m/evaluations/step-05000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 145,
+    "archived_outside_safe_successes": 96
+  },
+  {
+    "model": "p0",
+    "step": 8000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_10m/evaluations/step-08000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 135,
+    "archived_outside_safe_successes": 82
+  },
+  {
+    "model": "p0",
+    "step": 10000000,
+    "archive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_10m/evaluations/step-10000000.csv",
+    "changed_scene_rows_per_metric": {
+      "success": 0,
+      "collision_rate": 0,
+      "offroad_rate": 0,
+      "timeout_rate": 0,
+      "episode_length": 0,
+      "collision_steps": 0,
+      "offroad_steps": 0,
+      "native_return_changed": 0
+    },
+    "archived_successes": 145,
+    "archived_outside_safe_successes": 99
+  }
+]

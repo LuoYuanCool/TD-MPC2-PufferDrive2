@@ -132,10 +132,26 @@ dmypy.json
 /.venv/
 /.inductor-cache/
 **/.pufferdrive-build*/
+**/compiler-cache/
+**/.ruff_cache/
+**/.env
+**/.env.*
+!**/.env.example
+**/.vscode/
+**/.idea/
+**/.ssh/
+**/.netrc
+**/.git-credentials
+**/credentials.json
+**/secrets.json
+**/native_state.so
 /experiments/pufferdrive/migration_fixed/h3-*-steps*/
 /experiments/pufferdrive/migration_fixed/h10-*-steps*/
 **/checkpoints/
 **/initial-replay/
+/experiments/pufferdrive/ppr_v1/offline/
+/experiments/pufferdrive/**/observations/
+/experiments/pufferdrive/**/raw/replay-*.npz
 **/binaries/
 **/logs/
 **/wandb/
@@ -149,6 +165,17 @@ dmypy.json
 *.pem
 id_rsa*
 id_ed25519*
+
+# Resolved input configuration and frozen background policy metadata.
+!/experiments/pufferdrive/migration_fixed/h3-10000000-steps/
+/experiments/pufferdrive/migration_fixed/h3-10000000-steps/*
+!/experiments/pufferdrive/migration_fixed/h3-10000000-steps/configs/
+/experiments/pufferdrive/migration_fixed/h3-10000000-steps/configs/*
+!/experiments/pufferdrive/migration_fixed/h3-10000000-steps/configs/tdmpc2-seed-1.json
+!/vendor/experiments/ppo_continuous_baseline/logs/
+/vendor/experiments/ppo_continuous_baseline/logs/*
+!/vendor/experiments/ppo_continuous_baseline/logs/resolved-config.json
+!/vendor/experiments/ppo_continuous_baseline/logs/complete.json
 
 # Generated upstream web demo packages
 /vendor/PufferDrive/docs/**/assets/game.data

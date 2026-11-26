@@ -1,0 +1,73 @@
+{
+  "training_target_steps": 10000000,
+  "training_updates": 10000000,
+  "trained_modules": {
+    "encoder": {
+      "changed_max_abs_500k_to_10m": 10.206140518188477,
+      "tensors": 24,
+      "adam_steps": 10000000,
+      "max_exp_avg_sq": 0.18487922847270966
+    },
+    "dynamics": {
+      "changed_max_abs_500k_to_10m": 24.906932830810547,
+      "tensors": 12,
+      "adam_steps": 10000000,
+      "max_exp_avg_sq": 7.799944796715863e-06
+    },
+    "reward": {
+      "changed_max_abs_500k_to_10m": 26.567216873168945,
+      "tensors": 10,
+      "adam_steps": 10000000,
+      "max_exp_avg_sq": 1.5942512732181058e-07
+    },
+    "termination": {
+      "changed_max_abs_500k_to_10m": 19.695266723632812,
+      "tensors": 10,
+      "adam_steps": 10000000,
+      "max_exp_avg_sq": 3.3320955594717816e-07
+    },
+    "critic": {
+      "changed_max_abs_500k_to_10m": 34.737247467041016,
+      "tensors": 10,
+      "adam_steps": 10000000,
+      "max_exp_avg_sq": 3.187656361092195e-08
+    },
+    "target_critic": {
+      "changed_max_abs_500k_to_10m": 34.741302490234375,
+      "tensors": 10
+    },
+    "policy_prior": {
+      "changed_max_abs_500k_to_10m": 19.961578369140625,
+      "tensors": 10,
+      "adam_steps": 10000000,
+      "max_exp_avg_sq": 1.3723006304644514e-06
+    }
+  },
+  "loss_windows": {
+    "450k_to_500k": {
+      "log_points": 9,
+      "means": {
+        "consistency_loss": 0.0004402046518710752,
+        "reward_loss": 0.12369929254055023,
+        "termination_loss": 0.0009028401776352742,
+        "value_loss": 0.3521508574485779,
+        "total_loss": 0.057291950202650495,
+        "grad_norm": 1.3427321803238657
+      }
+    },
+    "9950k_to_10m": {
+      "log_points": 13,
+      "means": {
+        "consistency_loss": 0.00011093527148029982,
+        "reward_loss": 0.13423797946709853,
+        "termination_loss": 9.444484981731176e-05,
+        "value_loss": 0.31846480186168963,
+        "total_loss": 0.04758342899955236,
+        "grad_norm": 0.3081151582300663
+      }
+    }
+  },
+  "native_evaluation_target_actions_verified": 14113,
+  "action_note": "Every selected MPPI action matched native target action-buffer contents immediately before c_step.",
+  "native_replay_capacity": 1000000
+}

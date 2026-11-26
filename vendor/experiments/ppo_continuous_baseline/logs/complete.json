@@ -1,0 +1,9 @@
+{
+  "agent_steps": 2000158720,
+  "updates": 3815,
+  "train_seconds": 6018.078179278877,
+  "final_checkpoint": "/home/liangshuang/pufferdrive/experiments/ppo_continuous_baseline/checkpoints/step-2000158720.pt",
+  "final_policy": "/home/liangshuang/pufferdrive/experiments/ppo_continuous_baseline/checkpoints/continuous-final-policy.pt",
+  "additional_untrained_collection_steps": 16777216,
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+}
