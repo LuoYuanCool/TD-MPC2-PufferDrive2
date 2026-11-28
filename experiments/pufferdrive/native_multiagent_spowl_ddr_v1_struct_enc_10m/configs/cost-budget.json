@@ -1,0 +1,41 @@
+{
+  "checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1_struct_enc_10m/checkpoints/resume.pt",
+  "steps": 10000000,
+  "updates": 10000000,
+  "storage_rows": 1000000,
+  "original_episode_count": 313218,
+  "replay_field_names": [
+    "obs",
+    "action",
+    "reward",
+    "event",
+    "terminated",
+    "truncated",
+    "episode"
+  ],
+  "chronological_rows": [
+    9312596,
+    10312596
+  ],
+  "episodes_retained": 28312,
+  "episodes_complete": 28311,
+  "cropped_fifo_episodes": 1,
+  "missing_prefix_rows": 2,
+  "initial_placeholders": 28311,
+  "valid_transitions": 971689,
+  "event_counts": {
+    "normal": 943754,
+    "collision": 11981,
+    "offroad": 15954
+  },
+  "endpoints_both_terminal_and_truncated": 5077,
+  "eligible_episodes": 21362,
+  "legal_windows": 921799,
+  "window_state_occurrences": 3687196,
+  "horizon": 3,
+  "action_event_alignment": "Row r>0 stores incoming action/reward/event and resultant observation; state row t has outgoing cost on row t+1. Cross-checked episode counts and boundaries.",
+  "sampler_weighting": "Equal eligible episodes, equal legal starts inside each, equal four state positions. Overlaps counted repeatedly. FIFO-retained suffix extends to original episode end.",
+  "gamma_cost": 0.997,
+  "empirical_cost_expectation": 0.5974784236045406,
+  "cost_limit": 0.2987392118022703
+}

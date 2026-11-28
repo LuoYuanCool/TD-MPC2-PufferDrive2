@@ -1,0 +1,916 @@
+{
+  "seed": 20261125,
+  "replicates": 20000,
+  "training_seed": 1,
+  "changed_archive_rows": {
+    "success": 2,
+    "collision_rate": 5,
+    "offroad_rate": 16
+  },
+  "comparisons": {
+    "256": {
+      "actor_only minus baseline": {
+        "success": {
+          "difference": -2.734375,
+          "ci95": [
+            -7.03125,
+            1.5625
+          ],
+          "unit": "pp"
+        },
+        "safe_success": {
+          "difference": 0.0,
+          "ci95": [
+            -5.078125,
+            5.078125
+          ],
+          "unit": "pp"
+        },
+        "collision_rate": {
+          "difference": 0.390625,
+          "ci95": [
+            -4.6875,
+            5.46875
+          ],
+          "unit": "pp"
+        },
+        "offroad_rate": {
+          "difference": -7.03125,
+          "ci95": [
+            -12.109375,
+            -1.953125
+          ],
+          "unit": "pp"
+        },
+        "timeout_rate": {
+          "difference": 2.734375,
+          "ci95": [
+            -1.5625,
+            7.03125
+          ],
+          "unit": "pp"
+        },
+        "dnf_rate": {
+          "difference": 3.515625,
+          "ci95": [
+            -1.171875,
+            8.203125
+          ],
+          "unit": "pp"
+        },
+        "route_completion": {
+          "difference": -1.2978183950676283,
+          "ci95": [
+            -3.8456084736814455,
+            1.1304285489832735
+          ],
+          "unit": "pp"
+        },
+        "average_speed": {
+          "difference": -0.21388532995251403,
+          "ci95": [
+            -0.41634813919110397,
+            -0.018746121813311648
+          ],
+          "unit": "native"
+        },
+        "episode_reward": {
+          "difference": 0.20268060361224904,
+          "ci95": [
+            -0.3830056668172353,
+            0.7461397329561353
+          ],
+          "unit": "native"
+        },
+        "ddr_episode_return": {
+          "difference": 0.17505852193254479,
+          "ci95": [
+            -0.4640649273913433,
+            0.7727105706875065
+          ],
+          "unit": "native"
+        },
+        "episode_cost": {
+          "difference": -0.3203125,
+          "ci95": [
+            -1.38671875,
+            0.81640625
+          ],
+          "unit": "native"
+        }
+      },
+      "reward_mppi minus baseline": {
+        "success": {
+          "difference": 2.734375,
+          "ci95": [
+            -1.171875,
+            6.640625
+          ],
+          "unit": "pp"
+        },
+        "safe_success": {
+          "difference": -2.34375,
+          "ci95": [
+            -7.421875,
+            2.734375
+          ],
+          "unit": "pp"
+        },
+        "collision_rate": {
+          "difference": 4.6875,
+          "ci95": [
+            0.0,
+            9.375
+          ],
+          "unit": "pp"
+        },
+        "offroad_rate": {
+          "difference": 1.953125,
+          "ci95": [
+            -3.90625,
+            7.8125
+          ],
+          "unit": "pp"
+        },
+        "timeout_rate": {
+          "difference": -2.734375,
+          "ci95": [
+            -6.640625,
+            1.171875
+          ],
+          "unit": "pp"
+        },
+        "dnf_rate": {
+          "difference": -4.6875,
+          "ci95": [
+            -9.375,
+            0.0
+          ],
+          "unit": "pp"
+        },
+        "route_completion": {
+          "difference": 1.3974234722309467,
+          "ci95": [
+            -0.9230239232106697,
+            3.789838244477893
+          ],
+          "unit": "pp"
+        },
+        "average_speed": {
+          "difference": 0.23704862126890489,
+          "ci95": [
+            0.08007654469316285,
+            0.39204726619954855
+          ],
+          "unit": "native"
+        },
+        "episode_reward": {
+          "difference": 0.023640940176973047,
+          "ci95": [
+            -0.6919431560902928,
+            0.7143233612979114
+          ],
+          "unit": "native"
+        },
+        "ddr_episode_return": {
+          "difference": -0.05689407703446392,
+          "ci95": [
+            -0.8318581553162392,
+            0.6805700208576081
+          ],
+          "unit": "native"
+        },
+        "episode_cost": {
+          "difference": 0.01171875,
+          "ci95": [
+            -1.3359375,
+            1.4140625
+          ],
+          "unit": "native"
+        }
+      },
+      "full_spowl minus baseline": {
+        "success": {
+          "difference": 4.296875,
+          "ci95": [
+            0.390625,
+            8.203125
+          ],
+          "unit": "pp"
+        },
+        "safe_success": {
+          "difference": 3.125,
+          "ci95": [
+            -1.5625,
+            7.8125
+          ],
+          "unit": "pp"
+        },
+        "collision_rate": {
+          "difference": 2.34375,
+          "ci95": [
+            -1.953125,
+            6.640625
+          ],
+          "unit": "pp"
+        },
+        "offroad_rate": {
+          "difference": -9.765625,
+          "ci95": [
+            -14.453125,
+            -5.078125
+          ],
+          "unit": "pp"
+        },
+        "timeout_rate": {
+          "difference": -4.296875,
+          "ci95": [
+            -8.203125,
+            -0.390625
+          ],
+          "unit": "pp"
+        },
+        "dnf_rate": {
+          "difference": 0.78125,
+          "ci95": [
+            -3.90625,
+            5.46875
+          ],
+          "unit": "pp"
+        },
+        "route_completion": {
+          "difference": 0.2291672766016999,
+          "ci95": [
+            -2.254477908118085,
+            2.7593183665312506
+          ],
+          "unit": "pp"
+        },
+        "average_speed": {
+          "difference": 0.019821620876100426,
+          "ci95": [
+            -0.16746984407918933,
+            0.1943258620510062
+          ],
+          "unit": "native"
+        },
+        "episode_reward": {
+          "difference": 0.5628077161323493,
+          "ci95": [
+            0.10442679460886072,
+            1.0166502125447392
+          ],
+          "unit": "native"
+        },
+        "ddr_episode_return": {
+          "difference": 0.5610831827450014,
+          "ci95": [
+            0.035737331128815164,
+            1.0722617079850407
+          ],
+          "unit": "native"
+        },
+        "episode_cost": {
+          "difference": -1.0,
+          "ci95": [
+            -1.8984375,
+            -0.0859375
+          ],
+          "unit": "native"
+        }
+      },
+      "reward_mppi minus actor_only": {
+        "success": {
+          "difference": 5.46875,
+          "ci95": [
+            1.171875,
+            9.765625
+          ],
+          "unit": "pp"
+        },
+        "safe_success": {
+          "difference": -2.34375,
+          "ci95": [
+            -7.421875,
+            2.734375
+          ],
+          "unit": "pp"
+        },
+        "collision_rate": {
+          "difference": 4.296875,
+          "ci95": [
+            -0.390625,
+            8.984375
+          ],
+          "unit": "pp"
+        },
+        "offroad_rate": {
+          "difference": 8.984375,
+          "ci95": [
+            4.296875,
+            14.0625
+          ],
+          "unit": "pp"
+        },
+        "timeout_rate": {
+          "difference": -5.46875,
+          "ci95": [
+            -9.765625,
+            -1.171875
+          ],
+          "unit": "pp"
+        },
+        "dnf_rate": {
+          "difference": -8.203125,
+          "ci95": [
+            -12.109375,
+            -4.296875
+          ],
+          "unit": "pp"
+        },
+        "route_completion": {
+          "difference": 2.695241867298575,
+          "ci95": [
+            0.40375330690496986,
+            5.134201594795921
+          ],
+          "unit": "pp"
+        },
+        "average_speed": {
+          "difference": 0.4509339512214189,
+          "ci95": [
+            0.2883163623068066,
+            0.6147938332400722
+          ],
+          "unit": "native"
+        },
+        "episode_reward": {
+          "difference": -0.179039663435276,
+          "ci95": [
+            -0.8872310163753541,
+            0.557208114202308
+          ],
+          "unit": "native"
+        },
+        "ddr_episode_return": {
+          "difference": -0.2319525989670087,
+          "ci95": [
+            -0.9674374636122305,
+            0.5204140916046008
+          ],
+          "unit": "native"
+        },
+        "episode_cost": {
+          "difference": 0.33203125,
+          "ci95": [
+            -1.07421875,
+            1.6758789062499915
+          ],
+          "unit": "native"
+        }
+      },
+      "full_spowl minus reward_mppi": {
+        "success": {
+          "difference": 1.5625,
+          "ci95": [
+            -1.5625,
+            4.6875
+          ],
+          "unit": "pp"
+        },
+        "safe_success": {
+          "difference": 5.46875,
+          "ci95": [
+            1.171875,
+            9.765625
+          ],
+          "unit": "pp"
+        },
+        "collision_rate": {
+          "difference": -2.34375,
+          "ci95": [
+            -6.25,
+            1.171875
+          ],
+          "unit": "pp"
+        },
+        "offroad_rate": {
+          "difference": -11.71875,
+          "ci95": [
+            -16.40625,
+            -7.03125
+          ],
+          "unit": "pp"
+        },
+        "timeout_rate": {
+          "difference": -1.5625,
+          "ci95": [
+            -4.6875,
+            1.5625
+          ],
+          "unit": "pp"
+        },
+        "dnf_rate": {
+          "difference": 5.46875,
+          "ci95": [
+            1.953125,
+            8.984375
+          ],
+          "unit": "pp"
+        },
+        "route_completion": {
+          "difference": -1.1682561956292465,
+          "ci95": [
+            -2.860231365031817,
+            0.4227049608208598
+          ],
+          "unit": "pp"
+        },
+        "average_speed": {
+          "difference": -0.21722700039280443,
+          "ci95": [
+            -0.3263454481587248,
+            -0.11200864715832254
+          ],
+          "unit": "native"
+        },
+        "episode_reward": {
+          "difference": 0.5391667759553762,
+          "ci95": [
+            0.05968096640043115,
+            1.0064227324888158
+          ],
+          "unit": "native"
+        },
+        "ddr_episode_return": {
+          "difference": 0.6179772597794653,
+          "ci95": [
+            0.12016301913507413,
+            1.1015712420055415
+          ],
+          "unit": "native"
+        },
+        "episode_cost": {
+          "difference": -1.01171875,
+          "ci95": [
+            -1.91796875,
+            -0.08203125
+          ],
+          "unit": "native"
+        }
+      }
+    },
+    "224": {
+      "actor_only minus baseline": {
+        "success": {
+          "difference": -3.125,
+          "ci95": [
+            -8.035714285714286,
+            1.7857142857142858
+          ],
+          "unit": "pp"
+        },
+        "safe_success": {
+          "difference": -0.44642857142857145,
+          "ci95": [
+            -6.25,
+            5.357142857142857
+          ],
+          "unit": "pp"
+        },
+        "collision_rate": {
+          "difference": 0.44642857142857145,
+          "ci95": [
+            -5.357142857142857,
+            6.25
+          ],
+          "unit": "pp"
+        },
+        "offroad_rate": {
+          "difference": -7.589285714285714,
+          "ci95": [
+            -13.392857142857142,
+            -1.7857142857142858
+          ],
+          "unit": "pp"
+        },
+        "timeout_rate": {
+          "difference": 3.125,
+          "ci95": [
+            -1.7857142857142858,
+            8.035714285714286
+          ],
+          "unit": "pp"
+        },
+        "dnf_rate": {
+          "difference": 4.017857142857143,
+          "ci95": [
+            -1.3392857142857142,
+            9.375
+          ],
+          "unit": "pp"
+        },
+        "route_completion": {
+          "difference": -1.4832210229344323,
+          "ci95": [
+            -4.328614106329367,
+            1.3622382151585466
+          ],
+          "unit": "pp"
+        },
+        "average_speed": {
+          "difference": -0.24444037708858743,
+          "ci95": [
+            -0.4704901372754221,
+            -0.020733485044976803
+          ],
+          "unit": "native"
+        },
+        "episode_reward": {
+          "difference": 0.23163497555685605,
+          "ci95": [
+            -0.44015191028196304,
+            0.8409061888908747
+          ],
+          "unit": "native"
+        },
+        "ddr_episode_return": {
+          "difference": 0.19769854827422165,
+          "ci95": [
+            -0.5397804992343846,
+            0.874412442666947
+          ],
+          "unit": "native"
+        },
+        "episode_cost": {
+          "difference": -0.36160714285714285,
+          "ci95": [
+            -1.5535714285714286,
+            0.9465401785714188
+          ],
+          "unit": "native"
+        }
+      },
+      "reward_mppi minus baseline": {
+        "success": {
+          "difference": 3.125,
+          "ci95": [
+            -1.3392857142857142,
+            7.589285714285714
+          ],
+          "unit": "pp"
+        },
+        "safe_success": {
+          "difference": -2.6785714285714284,
+          "ci95": [
+            -8.482142857142858,
+            3.125
+          ],
+          "unit": "pp"
+        },
+        "collision_rate": {
+          "difference": 5.357142857142857,
+          "ci95": [
+            0.44642857142857145,
+            10.714285714285714
+          ],
+          "unit": "pp"
+        },
+        "offroad_rate": {
+          "difference": 2.232142857142857,
+          "ci95": [
+            -4.464285714285714,
+            8.928571428571429
+          ],
+          "unit": "pp"
+        },
+        "timeout_rate": {
+          "difference": -3.125,
+          "ci95": [
+            -7.589285714285714,
+            1.3392857142857142
+          ],
+          "unit": "pp"
+        },
+        "dnf_rate": {
+          "difference": -5.357142857142857,
+          "ci95": [
+            -10.714285714285714,
+            0.0
+          ],
+          "unit": "pp"
+        },
+        "route_completion": {
+          "difference": 1.5970553968353676,
+          "ci95": [
+            -1.0264782420074734,
+            4.340906114523082
+          ],
+          "unit": "pp"
+        },
+        "average_speed": {
+          "difference": 0.2709127100216056,
+          "ci95": [
+            0.09301675655964939,
+            0.448121561763841
+          ],
+          "unit": "native"
+        },
+        "episode_reward": {
+          "difference": 0.027018217345112054,
+          "ci95": [
+            -0.7818356466684112,
+            0.8109815167448453
+          ],
+          "unit": "native"
+        },
+        "ddr_episode_return": {
+          "difference": -0.06509710470814818,
+          "ci95": [
+            -0.9472996723139612,
+            0.7760715275491943
+          ],
+          "unit": "native"
+        },
+        "episode_cost": {
+          "difference": 0.013392857142857142,
+          "ci95": [
+            -1.5178571428571428,
+            1.5893973214285615
+          ],
+          "unit": "native"
+        }
+      },
+      "full_spowl minus baseline": {
+        "success": {
+          "difference": 4.910714285714286,
+          "ci95": [
+            0.44642857142857145,
+            9.375
+          ],
+          "unit": "pp"
+        },
+        "safe_success": {
+          "difference": 3.5714285714285716,
+          "ci95": [
+            -1.7857142857142858,
+            8.928571428571429
+          ],
+          "unit": "pp"
+        },
+        "collision_rate": {
+          "difference": 2.6785714285714284,
+          "ci95": [
+            -2.232142857142857,
+            8.035714285714286
+          ],
+          "unit": "pp"
+        },
+        "offroad_rate": {
+          "difference": -11.160714285714286,
+          "ci95": [
+            -16.517857142857142,
+            -5.803571428571429
+          ],
+          "unit": "pp"
+        },
+        "timeout_rate": {
+          "difference": -4.910714285714286,
+          "ci95": [
+            -9.375,
+            -0.44642857142857145
+          ],
+          "unit": "pp"
+        },
+        "dnf_rate": {
+          "difference": 0.8928571428571429,
+          "ci95": [
+            -4.464285714285714,
+            6.25
+          ],
+          "unit": "pp"
+        },
+        "route_completion": {
+          "difference": 0.26190545897337153,
+          "ci95": [
+            -2.5627453640780473,
+            3.1031762436460446
+          ],
+          "unit": "pp"
+        },
+        "average_speed": {
+          "difference": 0.022653281001257648,
+          "ci95": [
+            -0.19027261067666612,
+            0.2231762616832755
+          ],
+          "unit": "native"
+        },
+        "episode_reward": {
+          "difference": 0.6432088184369705,
+          "ci95": [
+            0.11611850915503033,
+            1.1599534992852665
+          ],
+          "unit": "native"
+        },
+        "ddr_episode_return": {
+          "difference": 0.6411405739181321,
+          "ci95": [
+            0.04037539586860654,
+            1.2238131694420202
+          ],
+          "unit": "native"
+        },
+        "episode_cost": {
+          "difference": -1.1428571428571428,
+          "ci95": [
+            -2.1607142857142856,
+            -0.09375
+          ],
+          "unit": "native"
+        }
+      },
+      "reward_mppi minus actor_only": {
+        "success": {
+          "difference": 6.25,
+          "ci95": [
+            1.7857142857142858,
+            11.160714285714286
+          ],
+          "unit": "pp"
+        },
+        "safe_success": {
+          "difference": -2.232142857142857,
+          "ci95": [
+            -8.035714285714286,
+            3.125
+          ],
+          "unit": "pp"
+        },
+        "collision_rate": {
+          "difference": 4.910714285714286,
+          "ci95": [
+            -0.44642857142857145,
+            10.267857142857142
+          ],
+          "unit": "pp"
+        },
+        "offroad_rate": {
+          "difference": 9.821428571428571,
+          "ci95": [
+            4.464285714285714,
+            15.625
+          ],
+          "unit": "pp"
+        },
+        "timeout_rate": {
+          "difference": -6.25,
+          "ci95": [
+            -11.160714285714286,
+            -1.7857142857142858
+          ],
+          "unit": "pp"
+        },
+        "dnf_rate": {
+          "difference": -9.375,
+          "ci95": [
+            -13.839285714285714,
+            -4.910714285714286
+          ],
+          "unit": "pp"
+        },
+        "route_completion": {
+          "difference": 3.0802764197697994,
+          "ci95": [
+            0.458246257588213,
+            5.8595868487744704
+          ],
+          "unit": "pp"
+        },
+        "average_speed": {
+          "difference": 0.515353087110193,
+          "ci95": [
+            0.33183949094332604,
+            0.6987308105819702
+          ],
+          "unit": "native"
+        },
+        "episode_reward": {
+          "difference": -0.204616758211744,
+          "ci95": [
+            -1.0173095712283957,
+            0.6355187636445734
+          ],
+          "unit": "native"
+        },
+        "ddr_episode_return": {
+          "difference": -0.2627956529823698,
+          "ci95": [
+            -1.1024475604190378,
+            0.5974136474127014
+          ],
+          "unit": "native"
+        },
+        "episode_cost": {
+          "difference": 0.375,
+          "ci95": [
+            -1.2277901785714285,
+            1.928683035714276
+          ],
+          "unit": "native"
+        }
+      },
+      "full_spowl minus reward_mppi": {
+        "success": {
+          "difference": 1.7857142857142858,
+          "ci95": [
+            -1.7857142857142858,
+            5.357142857142857
+          ],
+          "unit": "pp"
+        },
+        "safe_success": {
+          "difference": 6.25,
+          "ci95": [
+            1.3392857142857142,
+            11.160714285714286
+          ],
+          "unit": "pp"
+        },
+        "collision_rate": {
+          "difference": -2.6785714285714284,
+          "ci95": [
+            -7.142857142857143,
+            1.3392857142857142
+          ],
+          "unit": "pp"
+        },
+        "offroad_rate": {
+          "difference": -13.392857142857142,
+          "ci95": [
+            -18.75,
+            -8.035714285714286
+          ],
+          "unit": "pp"
+        },
+        "timeout_rate": {
+          "difference": -1.7857142857142858,
+          "ci95": [
+            -5.357142857142857,
+            1.7857142857142858
+          ],
+          "unit": "pp"
+        },
+        "dnf_rate": {
+          "difference": 6.25,
+          "ci95": [
+            2.232142857142857,
+            10.267857142857142
+          ],
+          "unit": "pp"
+        },
+        "route_completion": {
+          "difference": -1.335149937861996,
+          "ci95": [
+            -3.279512649071214,
+            0.47470238448179924
+          ],
+          "unit": "pp"
+        },
+        "average_speed": {
+          "difference": -0.24825942902034795,
+          "ci95": [
+            -0.37219645334501456,
+            -0.1281463814409588
+          ],
+          "unit": "native"
+        },
+        "episode_reward": {
+          "difference": 0.6161906010918585,
+          "ci95": [
+            0.06812420752573162,
+            1.1477356682463058
+          ],
+          "unit": "native"
+        },
+        "ddr_episode_return": {
+          "difference": 0.7062376786262803,
+          "ci95": [
+            0.13569369128507522,
+            1.2618411640050191
+          ],
+          "unit": "native"
+        },
+        "episode_cost": {
+          "difference": -1.15625,
+          "ci95": [
+            -2.1919642857142856,
+            -0.09810267857143831
+          ],
+          "unit": "native"
+        }
+      }
+    }
+  }
+}

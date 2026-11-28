@@ -143,3 +143,9 @@ PY
 专家初始化组在 7,624,832 步保存了模型、优化器、回放和续训状态。权重、数据、日志和完整评估保存在实验服务器。
 
 上游文档与许可随附。 [TD-MPC2 原文档](README-TDMPC2.md) [PufferDrive 2.0](vendor/PufferDrive/README.md) [TD-MPC2 许可](LICENSE) [PufferDrive 许可](vendor/PufferDrive/LICENSE)
+
+## Structured SPOWL-V1
+
+结构化 TD-MPC2 增加了安全成本世界模型、增广拉格朗日策略更新、双约束 MPPI 和 Bootstrap 动作复核。使用原生多智能体 PufferDrive 2.0、DDR-v1 和冻结背景 PPO。
+
+[实现与复现](experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/README.md) · [10M 实验报告](experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/REPORT.md)
