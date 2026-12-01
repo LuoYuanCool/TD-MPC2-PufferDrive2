@@ -1,0 +1,7 @@
+{
+  "sat_temperature_m": 0.12,
+  "edge_temperature_m": 0.12,
+  "lane_temperature_m": 0.24,
+  "w_geo": 0.05700387805700302,
+  "delta": 0.1
+}

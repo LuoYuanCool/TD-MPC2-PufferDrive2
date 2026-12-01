@@ -1,0 +1,1538 @@
+[
+  {
+    "scenario_id": "6b9c03aece1de25b",
+    "target_track_id": 1105,
+    "mean": 3.4753370208804246,
+    "violation_rate": 0.6851851851851851
+  },
+  {
+    "scenario_id": "b55ffb55a0e0818c",
+    "target_track_id": 680,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "7af3c558a614eea1",
+    "target_track_id": 3696,
+    "mean": 1.3004855127870198,
+    "violation_rate": 0.28048780487804886
+  },
+  {
+    "scenario_id": "d018515d47383df1",
+    "target_track_id": 1601,
+    "mean": 11.256616777224396,
+    "violation_rate": 0.8203125
+  },
+  {
+    "scenario_id": "c79b4bd185b933ae",
+    "target_track_id": 4638,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "8a5512082056c4d0",
+    "target_track_id": 2139,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "8e5d944c5cc0e1c4",
+    "target_track_id": 8859,
+    "mean": 0.5286502625669731,
+    "violation_rate": 0.55
+  },
+  {
+    "scenario_id": "a838d70ad5b309d0",
+    "target_track_id": 4515,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "7f1bd9f32b19355e",
+    "target_track_id": 1191,
+    "mean": 0.45160207190595847,
+    "violation_rate": 0.16477272727272727
+  },
+  {
+    "scenario_id": "63ee7deaa239a913",
+    "target_track_id": 39,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "c2c1d83e3d83ea63",
+    "target_track_id": 2248,
+    "mean": 0.7414046127302698,
+    "violation_rate": 0.8238636363636362
+  },
+  {
+    "scenario_id": "92808234702f7b64",
+    "target_track_id": 1070,
+    "mean": 9.725167842269247,
+    "violation_rate": 0.7395833333333333
+  },
+  {
+    "scenario_id": "11b7c415740971b0",
+    "target_track_id": 62,
+    "mean": 35.270323826076854,
+    "violation_rate": 0.9971590909090909
+  },
+  {
+    "scenario_id": "f5ad129b5d24a99a",
+    "target_track_id": 147,
+    "mean": 11.277328831840013,
+    "violation_rate": 0.6803278688524592
+  },
+  {
+    "scenario_id": "136e90da42a4dcc6",
+    "target_track_id": 109,
+    "mean": 8.997797461956333,
+    "violation_rate": 0.9886363636363636
+  },
+  {
+    "scenario_id": "e60fbdc1a9ee0665",
+    "target_track_id": 1725,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "c1ddd238efb8f0d7",
+    "target_track_id": 4532,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "e43c16a8c68ae55f",
+    "target_track_id": 5634,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "345a3b2c4eee3e79",
+    "target_track_id": 3812,
+    "mean": 8.339051467995136,
+    "violation_rate": 0.5476190476190477
+  },
+  {
+    "scenario_id": "a3a7b85d4be25b17",
+    "target_track_id": 1098,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "49b615604481c3a6",
+    "target_track_id": 3551,
+    "mean": 2.9499634359598303,
+    "violation_rate": 0.35795454545454547
+  },
+  {
+    "scenario_id": "1a8056713997db80",
+    "target_track_id": 2004,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "e5beb72d7888a63f",
+    "target_track_id": 1294,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "4aad0a857ec1117c",
+    "target_track_id": 1144,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "73e0fdf8ad64f24a",
+    "target_track_id": 590,
+    "mean": 0.7138210092833731,
+    "violation_rate": 0.7897727272727273
+  },
+  {
+    "scenario_id": "8ac277c695408068",
+    "target_track_id": 4141,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "eff9aee8cb44c23f",
+    "target_track_id": 185,
+    "mean": 0.5711117835143064,
+    "violation_rate": 0.2102272727272727
+  },
+  {
+    "scenario_id": "1523ba865b8b0e92",
+    "target_track_id": 6714,
+    "mean": 1.1804267906971468,
+    "violation_rate": 0.32386363636363635
+  },
+  {
+    "scenario_id": "208bcf4e96a46c24",
+    "target_track_id": 854,
+    "mean": 6.841843598085651,
+    "violation_rate": 0.8037974683544304
+  },
+  {
+    "scenario_id": "7a064a1b75569033",
+    "target_track_id": 290,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "88812c979a461ee1",
+    "target_track_id": 997,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "2adbbb873ab1b2bb",
+    "target_track_id": 201,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "e8bb5b5c454418a0",
+    "target_track_id": 2233,
+    "mean": 5.296245870034974,
+    "violation_rate": 0.7738095238095238
+  },
+  {
+    "scenario_id": "4e249b169b9ab19a",
+    "target_track_id": 53,
+    "mean": 2.294219678761751,
+    "violation_rate": 0.5625
+  },
+  {
+    "scenario_id": "115f889cc0f6cab5",
+    "target_track_id": 696,
+    "mean": 3.9386540811826913,
+    "violation_rate": 0.8333333333333334
+  },
+  {
+    "scenario_id": "dd5b0b9d29fa1dce",
+    "target_track_id": 816,
+    "mean": 0.40359354612881987,
+    "violation_rate": 0.4261363636363636
+  },
+  {
+    "scenario_id": "66c5feb96e0ba96f",
+    "target_track_id": 2512,
+    "mean": 3.947217727435764,
+    "violation_rate": 0.30113636363636365
+  },
+  {
+    "scenario_id": "29ebf5734fdefbe8",
+    "target_track_id": 532,
+    "mean": 0.7888200668748683,
+    "violation_rate": 0.8243243243243243
+  },
+  {
+    "scenario_id": "c4f5468269e82ea6",
+    "target_track_id": 3952,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "e8d6b1b09962d619",
+    "target_track_id": 2719,
+    "mean": 2.318083342846343,
+    "violation_rate": 0.34375000000000006
+  },
+  {
+    "scenario_id": "62815da7532fc3b8",
+    "target_track_id": 243,
+    "mean": 0.9501416281772718,
+    "violation_rate": 0.9910714285714285
+  },
+  {
+    "scenario_id": "e154c638f3f2b587",
+    "target_track_id": 3798,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "abc82edcdf892d6a",
+    "target_track_id": 882,
+    "mean": 0.20068748901959374,
+    "violation_rate": 0.20270270270270271
+  },
+  {
+    "scenario_id": "6b23ea1b705fc085",
+    "target_track_id": 2180,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "f19395e3aa3666e",
+    "target_track_id": 1312,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "aa3ae9d33bb9ad4b",
+    "target_track_id": 345,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "b7d2e68bba6a6b8e",
+    "target_track_id": 2509,
+    "mean": 3.1103554668049957,
+    "violation_rate": 0.4357142857142857
+  },
+  {
+    "scenario_id": "92de7fc5f4a3d84c",
+    "target_track_id": 3354,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "26012d8de3d7c83b",
+    "target_track_id": 29,
+    "mean": 4.391067676562746,
+    "violation_rate": 0.99375
+  },
+  {
+    "scenario_id": "fe77ad61f90a2819",
+    "target_track_id": 3246,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "98bdf7830c3303c2",
+    "target_track_id": 1145,
+    "mean": 6.616481742638246,
+    "violation_rate": 0.9715909090909091
+  },
+  {
+    "scenario_id": "572543ae8c27b575",
+    "target_track_id": 132,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "17908516e7e4e99c",
+    "target_track_id": 1090,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "f2424e5740e16fe6",
+    "target_track_id": 2542,
+    "mean": 5.037539099499561,
+    "violation_rate": 0.8962264150943395
+  },
+  {
+    "scenario_id": "2c2e0f9882f308ea",
+    "target_track_id": 131,
+    "mean": 1.623173543045143,
+    "violation_rate": 0.859375
+  },
+  {
+    "scenario_id": "57696f633c1a169",
+    "target_track_id": 1542,
+    "mean": 2.3189194543147074,
+    "violation_rate": 0.8333333333333334
+  },
+  {
+    "scenario_id": "d1b1ec7be7755b88",
+    "target_track_id": 842,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "9662e4e1b2dbd06a",
+    "target_track_id": 2836,
+    "mean": 18.257272540815325,
+    "violation_rate": 0.9914772727272727
+  },
+  {
+    "scenario_id": "bbd4325b11e4918b",
+    "target_track_id": 5302,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "3faa20bffdab53e",
+    "target_track_id": 2028,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "4f4ba26a88d4377",
+    "target_track_id": 8107,
+    "mean": 9.794165560067393,
+    "violation_rate": 0.9928571428571429
+  },
+  {
+    "scenario_id": "97b45830bb6dab04",
+    "target_track_id": 3045,
+    "mean": 6.906075461593457,
+    "violation_rate": 0.9919354838709677
+  },
+  {
+    "scenario_id": "94435fb877977bfa",
+    "target_track_id": 259,
+    "mean": 1.4611734249100279,
+    "violation_rate": 0.78125
+  },
+  {
+    "scenario_id": "ec211bd06e730f24",
+    "target_track_id": 1782,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "58b46ada7e32dcc8",
+    "target_track_id": 301,
+    "mean": 2.33289143463723,
+    "violation_rate": 0.24431818181818182
+  },
+  {
+    "scenario_id": "dc95ad0f2a0eb4d5",
+    "target_track_id": 1228,
+    "mean": 0.3967788942597742,
+    "violation_rate": 0.1534090909090909
+  },
+  {
+    "scenario_id": "724e908b3de2695b",
+    "target_track_id": 3235,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "b0dc32642eac8186",
+    "target_track_id": 1906,
+    "mean": 0.3524033710978725,
+    "violation_rate": 0.1534090909090909
+  },
+  {
+    "scenario_id": "acac97f03feab6e",
+    "target_track_id": 367,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "6c4c7a4d6f79ddf8",
+    "target_track_id": 1415,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "681f5709c8ab07a2",
+    "target_track_id": 1438,
+    "mean": 1.9374100626364752,
+    "violation_rate": 0.2897727272727273
+  },
+  {
+    "scenario_id": "ba2a46c79d6475cb",
+    "target_track_id": 469,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "f3b18c54f72d028",
+    "target_track_id": 79,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "ae58b1fe5223fba1",
+    "target_track_id": 3947,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "f96912248e70e82b",
+    "target_track_id": 818,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "b102bb7f1cda8b1c",
+    "target_track_id": 2260,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "636e268e3ce09a5d",
+    "target_track_id": 435,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "e10a581f8f7141ea",
+    "target_track_id": 1742,
+    "mean": 2.946454447621619,
+    "violation_rate": 0.639240506329114
+  },
+  {
+    "scenario_id": "bb1b94bfabb2c59f",
+    "target_track_id": 705,
+    "mean": 4.739319387352222,
+    "violation_rate": 0.41477272727272724
+  },
+  {
+    "scenario_id": "dcf682bc4cafed2f",
+    "target_track_id": 1683,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "80398574fbe6a16d",
+    "target_track_id": 3885,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "3068b44a0e6d8317",
+    "target_track_id": 909,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "a301022765dcd59e",
+    "target_track_id": 2510,
+    "mean": 0.9262853967674355,
+    "violation_rate": 0.2556818181818182
+  },
+  {
+    "scenario_id": "101c25888a0fcf63",
+    "target_track_id": 1214,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "9c427c709cce8055",
+    "target_track_id": 3856,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "7277575a9b03f46",
+    "target_track_id": 2015,
+    "mean": 2.9464053330054396,
+    "violation_rate": 0.43150684931506844
+  },
+  {
+    "scenario_id": "ac711d334f5e8abe",
+    "target_track_id": 8158,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "6c509dced4d1fb97",
+    "target_track_id": 2831,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "bc7b95369a704178",
+    "target_track_id": 247,
+    "mean": 0.13522745116041654,
+    "violation_rate": 0.08522727272727272
+  },
+  {
+    "scenario_id": "dcec3657343de955",
+    "target_track_id": 1288,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "1fddc0fdcc83d2bb",
+    "target_track_id": 130,
+    "mean": 0.09345224094057102,
+    "violation_rate": 0.039772727272727265
+  },
+  {
+    "scenario_id": "ec3b4a1fccb6b91",
+    "target_track_id": 1955,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "73ff5ea2ab50a4fe",
+    "target_track_id": 3491,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "13fe5bb300932fc7",
+    "target_track_id": 4748,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "ef523325691095fc",
+    "target_track_id": 2566,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "bec594c0d45543a5",
+    "target_track_id": 1161,
+    "mean": 6.093969787153584,
+    "violation_rate": 0.9673913043478259
+  },
+  {
+    "scenario_id": "d5e4ef87caebab34",
+    "target_track_id": 2311,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "159b1f239eceb1ef",
+    "target_track_id": 3771,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "a4004e8e38529114",
+    "target_track_id": 3399,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "84afacbe498759c5",
+    "target_track_id": 2462,
+    "mean": 2.3170821406692816,
+    "violation_rate": 0.516393442622951
+  },
+  {
+    "scenario_id": "c8adb7cdb2461335",
+    "target_track_id": 3630,
+    "mean": 0.1340397580584712,
+    "violation_rate": 0.13461538461538466
+  },
+  {
+    "scenario_id": "ddd7cc439786016a",
+    "target_track_id": 132,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "a97a563b7e5d3007",
+    "target_track_id": 1232,
+    "mean": 2.1073484934966746,
+    "violation_rate": 0.3125
+  },
+  {
+    "scenario_id": "a88cb7f1303330d",
+    "target_track_id": 10343,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "543f05c868157d8c",
+    "target_track_id": 130,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "2dfc9b44472687e5",
+    "target_track_id": 3678,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "4599fdb98cce1c09",
+    "target_track_id": 476,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "fcff79597d67538f",
+    "target_track_id": 1188,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "46eca0e867aa9bd9",
+    "target_track_id": 68,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "2c33034761e8c06c",
+    "target_track_id": 1898,
+    "mean": 17.30366788931462,
+    "violation_rate": 0.9941860465116279
+  },
+  {
+    "scenario_id": "df96e758e21779da",
+    "target_track_id": 1340,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "1d2ac278f0f2bbe3",
+    "target_track_id": 1485,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "fde30c0f8bb8ec11",
+    "target_track_id": 1061,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "129db584368b278c",
+    "target_track_id": 5608,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "8f88cd1d38253ada",
+    "target_track_id": 725,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "d34e503f66ed8ba4",
+    "target_track_id": 170,
+    "mean": 4.481276335490387,
+    "violation_rate": 0.8580246913580246
+  },
+  {
+    "scenario_id": "67c4d4e00b285066",
+    "target_track_id": 4555,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "9caa66e19818ad62",
+    "target_track_id": 4920,
+    "mean": 3.7980192939955355,
+    "violation_rate": 0.34027777777777773
+  },
+  {
+    "scenario_id": "e39fbec43726e413",
+    "target_track_id": 2143,
+    "mean": 1.7507544843184055,
+    "violation_rate": 0.9840425531914894
+  },
+  {
+    "scenario_id": "79c841e3a3ca28fb",
+    "target_track_id": 4377,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "90575c94793b1662",
+    "target_track_id": 6779,
+    "mean": 0.8774865492768582,
+    "violation_rate": 0.8928571428571429
+  },
+  {
+    "scenario_id": "890b0cac6d43ee27",
+    "target_track_id": 2086,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "b000147baf416cc8",
+    "target_track_id": 1502,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "d4433ee311cfa61c",
+    "target_track_id": 1216,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "e5a20ef9cef6f513",
+    "target_track_id": 1963,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "be8fdd150e6fa6a5",
+    "target_track_id": 3226,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "4a73cc8c25209686",
+    "target_track_id": 4649,
+    "mean": 10.208170096499499,
+    "violation_rate": 0.9916666666666666
+  },
+  {
+    "scenario_id": "d9d943d9c590fb2c",
+    "target_track_id": 4417,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "1b4b174ae38e66ed",
+    "target_track_id": 2838,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "d2fb0260b1f3e3a",
+    "target_track_id": 4737,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "421346a0c88af333",
+    "target_track_id": 862,
+    "mean": 2.721059526303027,
+    "violation_rate": 0.3125
+  },
+  {
+    "scenario_id": "ea7cb81bd898adc3",
+    "target_track_id": 600,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "59e4ab656af8caea",
+    "target_track_id": 3556,
+    "mean": 0.7431231055645465,
+    "violation_rate": 0.23295454545454547
+  },
+  {
+    "scenario_id": "e388919ab5cdbc86",
+    "target_track_id": 101,
+    "mean": 2.8595601623505797,
+    "violation_rate": 0.41477272727272724
+  },
+  {
+    "scenario_id": "80526e57441675b9",
+    "target_track_id": 1825,
+    "mean": 0.7881834200614017,
+    "violation_rate": 0.16477272727272727
+  },
+  {
+    "scenario_id": "2e17f65d5e0f1be",
+    "target_track_id": 1339,
+    "mean": 1.3823550486973117,
+    "violation_rate": 0.17613636363636362
+  },
+  {
+    "scenario_id": "2206086fb4210dfc",
+    "target_track_id": 2701,
+    "mean": 4.267275908713846,
+    "violation_rate": 0.9945652173913043
+  },
+  {
+    "scenario_id": "727830b42db0b22e",
+    "target_track_id": 78,
+    "mean": 4.958748537030197,
+    "violation_rate": 0.7965116279069768
+  },
+  {
+    "scenario_id": "f42b655502fe5b3e",
+    "target_track_id": 1898,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "380d3800ecfa071b",
+    "target_track_id": 586,
+    "mean": 3.184762110228171,
+    "violation_rate": 0.2897727272727273
+  },
+  {
+    "scenario_id": "df45a9bb9e6cb705",
+    "target_track_id": 1073,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "d5435535ed9677c5",
+    "target_track_id": 2316,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "519d8f12e000f139",
+    "target_track_id": 3409,
+    "mean": 3.0715393622717713,
+    "violation_rate": 0.6416666666666667
+  },
+  {
+    "scenario_id": "41ba355db6848a2f",
+    "target_track_id": 2942,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "71e7d0034483a5d5",
+    "target_track_id": 64,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "d7b20df5521510ff",
+    "target_track_id": 1298,
+    "mean": 2.1302663810352533,
+    "violation_rate": 0.48701298701298706
+  },
+  {
+    "scenario_id": "26e66f8aa6085d1d",
+    "target_track_id": 331,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "8516dcaa7047b360",
+    "target_track_id": 810,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "fac3f0d79abd94c0",
+    "target_track_id": 3061,
+    "mean": 7.753256665455827,
+    "violation_rate": 0.5655737704918034
+  },
+  {
+    "scenario_id": "d41fff47e43a6ea1",
+    "target_track_id": 4435,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "96bbf23212c3f201",
+    "target_track_id": 2835,
+    "mean": 6.767397496385453,
+    "violation_rate": 0.9147727272727273
+  },
+  {
+    "scenario_id": "5cbdf80d7a0f93ef",
+    "target_track_id": 827,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "b610409eee123617",
+    "target_track_id": 1823,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "d2946a885ef1034b",
+    "target_track_id": 7968,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "b2b6ed905b9ec5dc",
+    "target_track_id": 1777,
+    "mean": 0.5692253280004168,
+    "violation_rate": 0.30113636363636365
+  },
+  {
+    "scenario_id": "bde7da8fe6c4c17d",
+    "target_track_id": 3317,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "fca5b9f391462731",
+    "target_track_id": 1098,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "3a9379df0c06c31f",
+    "target_track_id": 794,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "1081536c3484a484",
+    "target_track_id": 3620,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "c823a4e59bd63a17",
+    "target_track_id": 1038,
+    "mean": 5.685459100820094,
+    "violation_rate": 0.5399999999999999
+  },
+  {
+    "scenario_id": "950ce3a80c3c1d87",
+    "target_track_id": 896,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "68c5eb7c00ef5510",
+    "target_track_id": 4141,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "3c530bbab5e454e8",
+    "target_track_id": 576,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "4514e8a87fdc3cb2",
+    "target_track_id": 3461,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "b2a2bd3ca3b66464",
+    "target_track_id": 3321,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "d19e8aa04c877236",
+    "target_track_id": 403,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "5036c092ace1236a",
+    "target_track_id": 1968,
+    "mean": 0.944306754752153,
+    "violation_rate": 0.19090909090909092
+  },
+  {
+    "scenario_id": "c1f742e881dc0bc2",
+    "target_track_id": 4649,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "fb4c109bf8f5ae15",
+    "target_track_id": 4867,
+    "mean": 0.17233623571469134,
+    "violation_rate": 0.17613636363636362
+  },
+  {
+    "scenario_id": "3a7c04d2bd7807eb",
+    "target_track_id": 4563,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "aae21a9e33aa01b1",
+    "target_track_id": 981,
+    "mean": 4.5403170400768325,
+    "violation_rate": 0.35915492957746475
+  },
+  {
+    "scenario_id": "e4434063b26e33d3",
+    "target_track_id": 156,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "1ba9218714ff2205",
+    "target_track_id": 2945,
+    "mean": 2.408354254052,
+    "violation_rate": 0.6698113207547169
+  },
+  {
+    "scenario_id": "6ddbaa0e546532c6",
+    "target_track_id": 2563,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "abecdbde56be0b42",
+    "target_track_id": 1883,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "67ca85890e486d02",
+    "target_track_id": 2454,
+    "mean": 34.04095079505617,
+    "violation_rate": 0.9971590909090909
+  },
+  {
+    "scenario_id": "83df721ad82f5cac",
+    "target_track_id": 1131,
+    "mean": 4.191962850524924,
+    "violation_rate": 0.7000000000000001
+  },
+  {
+    "scenario_id": "d7cc75a3101eead8",
+    "target_track_id": 2469,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "5c262d6aa5728250",
+    "target_track_id": 4306,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "b3872f4478107031",
+    "target_track_id": 2387,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "83d7e71abff67e62",
+    "target_track_id": 4141,
+    "mean": 0.25820358649282343,
+    "violation_rate": 0.26704545454545453
+  },
+  {
+    "scenario_id": "695366461bd37341",
+    "target_track_id": 56,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "5900dc4fea103082",
+    "target_track_id": 4141,
+    "mean": 4.150119558516638,
+    "violation_rate": 0.44029850746268645
+  },
+  {
+    "scenario_id": "b0a04c8842f2fea0",
+    "target_track_id": 1938,
+    "mean": 1.1383874074649964,
+    "violation_rate": 0.3125
+  },
+  {
+    "scenario_id": "b33f97df291f91de",
+    "target_track_id": 135,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "8a4447208bfe34a2",
+    "target_track_id": 2929,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "ba1669ca1c4874ca",
+    "target_track_id": 4271,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "9e4643a024271680",
+    "target_track_id": 3390,
+    "mean": 2.4292783983729263,
+    "violation_rate": 0.46875
+  },
+  {
+    "scenario_id": "4c25a14a6736212f",
+    "target_track_id": 882,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "d93f9b6f0e8a771b",
+    "target_track_id": 3161,
+    "mean": 1.024246803660606,
+    "violation_rate": 0.37000000000000005
+  },
+  {
+    "scenario_id": "2c0767313b28883b",
+    "target_track_id": 3354,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "587803f94fff22c5",
+    "target_track_id": 1024,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "26597a5a95c142ef",
+    "target_track_id": 1564,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "aa159317c7b29873",
+    "target_track_id": 3080,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "9f189f3b89de44d",
+    "target_track_id": 6910,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "7b5a3c4b81faada7",
+    "target_track_id": 4632,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "e66473fba863c1f",
+    "target_track_id": 6018,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "19d992298d377f21",
+    "target_track_id": 1702,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "9ca47356ab637d80",
+    "target_track_id": 182,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "8dc10685fa066fc5",
+    "target_track_id": 4998,
+    "mean": 2.3228763907252548,
+    "violation_rate": 0.3125
+  },
+  {
+    "scenario_id": "bf74bcf09a685f54",
+    "target_track_id": 3175,
+    "mean": 5.455089247404676,
+    "violation_rate": 0.4261363636363636
+  },
+  {
+    "scenario_id": "2959dfb2383f191f",
+    "target_track_id": 2219,
+    "mean": 14.201454371726786,
+    "violation_rate": 0.8352272727272727
+  },
+  {
+    "scenario_id": "c063fb2642a312d6",
+    "target_track_id": 2704,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "3120d73163b8e88d",
+    "target_track_id": 1452,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "371cf035d676f2a7",
+    "target_track_id": 3299,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "331138b5c8a5bd18",
+    "target_track_id": 392,
+    "mean": 1.0417937936260542,
+    "violation_rate": 0.16477272727272727
+  },
+  {
+    "scenario_id": "687aaca9f505201",
+    "target_track_id": 5301,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "14176d10de230870",
+    "target_track_id": 124,
+    "mean": 1.3575244642764417,
+    "violation_rate": 0.23295454545454547
+  },
+  {
+    "scenario_id": "39f8e5c36e51ceb0",
+    "target_track_id": 2976,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "5d89f48c49b0657c",
+    "target_track_id": 3582,
+    "mean": 0.5913768799557201,
+    "violation_rate": 0.6420454545454546
+  },
+  {
+    "scenario_id": "7283f322e3444192",
+    "target_track_id": 6372,
+    "mean": 0.9624020768764401,
+    "violation_rate": 0.32222222222222224
+  },
+  {
+    "scenario_id": "b054624270844cdc",
+    "target_track_id": 1860,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "29488a4d614b4e4",
+    "target_track_id": 2731,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "aab94deff272ba4d",
+    "target_track_id": 5665,
+    "mean": 12.739019385207676,
+    "violation_rate": 0.7876712328767123
+  },
+  {
+    "scenario_id": "90bcba9ae24f181",
+    "target_track_id": 1248,
+    "mean": 1.1383874074649964,
+    "violation_rate": 0.3125
+  },
+  {
+    "scenario_id": "8a01f5fd38074b1e",
+    "target_track_id": 2280,
+    "mean": 2.167341266112835,
+    "violation_rate": 0.7394366197183098
+  },
+  {
+    "scenario_id": "d30e43f50f7d5bd3",
+    "target_track_id": 1580,
+    "mean": 2.7339351496546476,
+    "violation_rate": 0.5170454545454546
+  },
+  {
+    "scenario_id": "532720f1568146f4",
+    "target_track_id": 2710,
+    "mean": 3.745562947684244,
+    "violation_rate": 0.43617021276595747
+  },
+  {
+    "scenario_id": "a5da0765eba1106a",
+    "target_track_id": 2277,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "59f1195d84425084",
+    "target_track_id": 2128,
+    "mean": 5.396396166696852,
+    "violation_rate": 0.8352272727272727
+  },
+  {
+    "scenario_id": "f168f828cd927a65",
+    "target_track_id": 1898,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "f04341facafbf83f",
+    "target_track_id": 1237,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "88490c6d436a576f",
+    "target_track_id": 4319,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "2e26d8c059506494",
+    "target_track_id": 2110,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "fb828f837b84642b",
+    "target_track_id": 3472,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "37a442a7faf78c6d",
+    "target_track_id": 7921,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "f4212e72b4391284",
+    "target_track_id": 10165,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "e4e34e4e85fcefd0",
+    "target_track_id": 892,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "34cd8f76b1be398c",
+    "target_track_id": 1539,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "5d3ce8b82d2f5608",
+    "target_track_id": 2842,
+    "mean": 0.3068630625873178,
+    "violation_rate": 0.3169014084507042
+  },
+  {
+    "scenario_id": "f69ba35d2a687c9",
+    "target_track_id": 2981,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "98f4cc265c9280d5",
+    "target_track_id": 6296,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "2ee34548b5a59bc7",
+    "target_track_id": 3106,
+    "mean": 8.203377896152727,
+    "violation_rate": 0.9880952380952381
+  },
+  {
+    "scenario_id": "dc37ba25a8e3d6d4",
+    "target_track_id": 684,
+    "mean": 1.9083853647159683,
+    "violation_rate": 0.40322580645161304
+  },
+  {
+    "scenario_id": "f4a8ca681ef534b4",
+    "target_track_id": 1460,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "c0e42717755c1c11",
+    "target_track_id": 160,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "f2b59ca7e5c581e4",
+    "target_track_id": 277,
+    "mean": 0.40359354612881987,
+    "violation_rate": 0.4261363636363636
+  },
+  {
+    "scenario_id": "a6bb0cb8083a5c67",
+    "target_track_id": 465,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "3b83b67060b6e796",
+    "target_track_id": 82,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "d4c1f0be48ea8a73",
+    "target_track_id": 7175,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "a431137a9fa4a1db",
+    "target_track_id": 713,
+    "mean": 3.6393078518778728,
+    "violation_rate": 0.6193181818181818
+  },
+  {
+    "scenario_id": "bd4218a5bbe4051",
+    "target_track_id": 7048,
+    "mean": 6.709895512322689,
+    "violation_rate": 0.9791666666666666
+  },
+  {
+    "scenario_id": "2cff15627e18ee96",
+    "target_track_id": 1993,
+    "mean": 5.975537763137333,
+    "violation_rate": 0.9968750000000001
+  },
+  {
+    "scenario_id": "955ac75f9dd2ca1c",
+    "target_track_id": 2376,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "93481368ecf12e3e",
+    "target_track_id": 2554,
+    "mean": 1.057076502032608,
+    "violation_rate": 0.3806818181818181
+  },
+  {
+    "scenario_id": "e259af0fadca129f",
+    "target_track_id": 1989,
+    "mean": 4.003497133356257,
+    "violation_rate": 0.4830508474576271
+  },
+  {
+    "scenario_id": "1dcf489331d963e2",
+    "target_track_id": 3827,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "3f4ba69807d09547",
+    "target_track_id": 3170,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "b2125a1343c05f35",
+    "target_track_id": 3187,
+    "mean": 2.78961612127946,
+    "violation_rate": 0.9861111111111112
+  },
+  {
+    "scenario_id": "b7f119a6c0ca39c9",
+    "target_track_id": 2035,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "864ba8308eeec24c",
+    "target_track_id": 6687,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "d2a072c10443125a",
+    "target_track_id": 1379,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "481db0d975883d94",
+    "target_track_id": 196,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "21f5d4602187717e",
+    "target_track_id": 2927,
+    "mean": null,
+    "violation_rate": null
+  },
+  {
+    "scenario_id": "548b5c5ade71146b",
+    "target_track_id": 141,
+    "mean": 0.0,
+    "violation_rate": 0.0
+  },
+  {
+    "scenario_id": "bb7878c7679dcbab",
+    "target_track_id": 147,
+    "mean": 7.425131205157748,
+    "violation_rate": 0.8833333333333334
+  }
+]

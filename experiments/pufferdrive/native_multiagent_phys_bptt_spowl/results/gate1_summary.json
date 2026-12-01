@@ -1,0 +1,1021 @@
+{
+  "passed": true,
+  "enabled_channel": "both",
+  "decisions": {
+    "reward": {
+      "eligible": true,
+      "requirements": {
+        "native_kinematics": true,
+        "internal_fd": true,
+        "same_objective_direction_ci": true,
+        "superior_to_implicit_short": true,
+        "no_clear_native_cost_degradation": true,
+        "native_objective_beats_random": true
+      }
+    },
+    "cost": {
+      "eligible": true,
+      "requirements": {
+        "native_kinematics": true,
+        "internal_fd": true,
+        "same_objective_direction_ci": true,
+        "superior_to_implicit_short": true,
+        "no_clear_native_cost_degradation": true,
+        "native_objective_beats_random": true
+      }
+    }
+  },
+  "actor_reconstruction": {
+    "status": "diagnostic_only",
+    "previous_limit": 0.05,
+    "measured_p95": 0.33701661229133606
+  },
+  "scenario_bootstrap": 20000,
+  "primary_horizon": 3,
+  "snapshot_checks": [
+    {
+      "offset": 0,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 7,
+      "identical_control_branches": 21
+    },
+    {
+      "offset": 16,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 5,
+      "identical_control_branches": 15
+    },
+    {
+      "offset": 32,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 9,
+      "identical_control_branches": 27
+    },
+    {
+      "offset": 48,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 6,
+      "identical_control_branches": 18
+    },
+    {
+      "offset": 64,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 7,
+      "identical_control_branches": 21
+    },
+    {
+      "offset": 80,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 4,
+      "identical_control_branches": 12
+    },
+    {
+      "offset": 96,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 6,
+      "identical_control_branches": 18
+    },
+    {
+      "offset": 112,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 3,
+      "identical_control_branches": 9
+    },
+    {
+      "offset": 128,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 6,
+      "identical_control_branches": 18
+    },
+    {
+      "offset": 144,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 5,
+      "identical_control_branches": 15
+    },
+    {
+      "offset": 160,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 5,
+      "identical_control_branches": 15
+    },
+    {
+      "offset": 176,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 2,
+      "identical_control_branches": 6
+    },
+    {
+      "offset": 192,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 3,
+      "identical_control_branches": 9
+    },
+    {
+      "offset": 208,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 5,
+      "identical_control_branches": 15
+    },
+    {
+      "offset": 224,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 2,
+      "identical_control_branches": 6
+    },
+    {
+      "offset": 240,
+      "observations_max_error": 0.0,
+      "ddr_max_error": 0.0,
+      "anchors": 5,
+      "identical_control_branches": 15
+    }
+  ],
+  "horizons": {
+    "1-reward": {
+      "comparators": {
+        "implicit_full": {
+          "direction_paired_delta": [
+            0.47058823529411764,
+            0.34328358208955223,
+            0.5942028985507246
+          ],
+          "direction_pairs": 68,
+          "cosine_paired_delta": [
+            0.7803211259201636,
+            0.5642300354931048,
+            0.9912781651502063
+          ]
+        },
+        "implicit_short": {
+          "direction_paired_delta": [
+            0.4117647058823529,
+            0.28125,
+            0.5428571428571428
+          ],
+          "direction_pairs": 68,
+          "cosine_paired_delta": [
+            0.7618077170219374,
+            0.5571401659015883,
+            0.9584824460064215
+          ]
+        }
+      },
+      "task": {
+        "native_ddr": {
+          "plus_vs_base": [
+            0.0072741409359664165,
+            -0.001878939833032847,
+            0.024345842981887415
+          ],
+          "plus_vs_random": [
+            0.004168711282545701,
+            -0.0005186886554838565,
+            0.0127995528194263
+          ]
+        },
+        "native_cost": {
+          "plus_vs_base": [
+            -0.014705882352941176,
+            -0.046875,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.007352941176470588,
+            -0.0234375,
+            0.0
+          ]
+        },
+        "collision": {
+          "plus_vs_base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plus_vs_random": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "offroad": {
+          "plus_vs_base": [
+            -0.014705882352941176,
+            -0.046875,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.007352941176470588,
+            -0.0234375,
+            0.0
+          ]
+        },
+        "full_native_ddr": {
+          "plus_vs_base": [
+            0.012081926911539961,
+            -0.011310366465408731,
+            0.0425471153103015
+          ],
+          "plus_vs_random": [
+            0.007732608216159901,
+            -0.005034098430012766,
+            0.023258825396379284
+          ]
+        },
+        "full_native_cost": {
+          "plus_vs_base": [
+            -0.042560492766498835,
+            -0.12422152315687027,
+            0.028587309761751754
+          ],
+          "plus_vs_random": [
+            0.015716626212333492,
+            -0.02695720534338499,
+            0.06370108116409288
+          ]
+        },
+        "full_collision": {
+          "plus_vs_base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plus_vs_random": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full_offroad": {
+          "plus_vs_base": [
+            -0.014705882352941176,
+            -0.046875,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.007352941176470588,
+            -0.0234375,
+            0.0
+          ]
+        }
+      },
+      "valid": 68,
+      "directional_accuracy": [
+        0.9558823529411765,
+        0.9,
+        1.0
+      ],
+      "internal_sign_agreement": [
+        0.9558823529411765,
+        0.9,
+        1.0
+      ],
+      "internal_comparable": 68,
+      "native_cosine": [
+        0.8680667573814449,
+        0.7589285922299004,
+        0.9559737160210019
+      ]
+    },
+    "1-cost": {
+      "comparators": {
+        "implicit_full": {
+          "direction_paired_delta": [
+            0.4489795918367347,
+            0.3110919540229885,
+            0.5909090909090909
+          ],
+          "direction_pairs": 49,
+          "cosine_paired_delta": [
+            0.9196905941063022,
+            0.6884457069649417,
+            1.149969452286083
+          ]
+        },
+        "implicit_short": {
+          "direction_paired_delta": [
+            0.4857142857142857,
+            0.2972972972972973,
+            0.6666666666666666
+          ],
+          "direction_pairs": 35,
+          "cosine_paired_delta": [
+            0.8569203066563672,
+            0.5993982383001789,
+            1.100984174068877
+          ]
+        }
+      },
+      "task": {
+        "native_ddr": {
+          "plus_vs_base": [
+            0.009682313498790162,
+            -0.0017253934135272478,
+            0.033009563323139424
+          ],
+          "plus_vs_random": [
+            0.0012442713330249088,
+            0.00015606570975958473,
+            0.002715249973020158
+          ]
+        },
+        "native_cost": {
+          "plus_vs_base": [
+            -0.019230769230769232,
+            -0.06382978723404255,
+            0.0
+          ],
+          "plus_vs_random": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "collision": {
+          "plus_vs_base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plus_vs_random": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "offroad": {
+          "plus_vs_base": [
+            -0.019230769230769232,
+            -0.06382978723404255,
+            0.0
+          ],
+          "plus_vs_random": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full_native_ddr": {
+          "plus_vs_base": [
+            0.012144497140710087,
+            -0.022771788097792067,
+            0.05306535630516446
+          ],
+          "plus_vs_random": [
+            -0.0015920105169442422,
+            -0.026658090044146196,
+            0.023279523918555513
+          ]
+        },
+        "full_native_cost": {
+          "plus_vs_base": [
+            -0.03872025548142466,
+            -0.11530364869982446,
+            0.034526514121315154
+          ],
+          "plus_vs_random": [
+            0.06980283958699209,
+            -0.06980744975720812,
+            0.244208600175028
+          ]
+        },
+        "full_collision": {
+          "plus_vs_base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plus_vs_random": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "full_offroad": {
+          "plus_vs_base": [
+            0.0,
+            -0.05555555555555555,
+            0.056630986937588335
+          ],
+          "plus_vs_random": [
+            0.019230769230769232,
+            0.0,
+            0.06382978723404255
+          ]
+        }
+      },
+      "valid": 52,
+      "directional_accuracy": [
+        0.9591836734693877,
+        0.8936170212765957,
+        1.0
+      ],
+      "internal_sign_agreement": [
+        0.9375,
+        0.86,
+        1.0
+      ],
+      "internal_comparable": 48,
+      "native_cosine": [
+        0.8774083957268596,
+        0.7533092159170155,
+        0.9718012265173058
+      ]
+    },
+    "3-reward": {
+      "comparators": {
+        "implicit_full": {
+          "direction_paired_delta": [
+            0.4810126582278481,
+            0.358974358974359,
+            0.6
+          ],
+          "direction_pairs": 79,
+          "cosine_paired_delta": [
+            0.8130271254072062,
+            0.6893841405377021,
+            0.9411356677482821
+          ]
+        },
+        "implicit_short": {
+          "direction_paired_delta": [
+            0.35443037974683544,
+            0.25316455696202533,
+            0.4625
+          ],
+          "direction_pairs": 79,
+          "cosine_paired_delta": [
+            0.7701324380767656,
+            0.6532413962841349,
+            0.8901621114958659
+          ]
+        }
+      },
+      "task": {
+        "native_ddr": {
+          "plus_vs_base": [
+            0.01303695137406216,
+            0.0003959256739937148,
+            0.03227850258745116
+          ],
+          "plus_vs_random": [
+            0.004222022117147977,
+            0.000498913378629741,
+            0.011246930704533673
+          ]
+        },
+        "native_cost": {
+          "plus_vs_base": [
+            -0.025240620253164557,
+            -0.06321530379746836,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.006329113924050633,
+            -0.019230769230769232,
+            0.0
+          ]
+        },
+        "collision": {
+          "plus_vs_base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plus_vs_random": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "offroad": {
+          "plus_vs_base": [
+            -0.02531645569620253,
+            -0.06329113924050633,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.006329113924050633,
+            -0.019230769230769232,
+            0.0
+          ]
+        },
+        "full_native_ddr": {
+          "plus_vs_base": [
+            0.012751077176500087,
+            -0.03524011257809846,
+            0.056541870266002714
+          ],
+          "plus_vs_random": [
+            0.005116317030672271,
+            -0.041604478131669474,
+            0.05036539349610056
+          ]
+        },
+        "full_native_cost": {
+          "plus_vs_base": [
+            0.09445343130923496,
+            -0.574313547977162,
+            0.9276375836633082
+          ],
+          "plus_vs_random": [
+            -0.10466206467146912,
+            -0.9780970899989656,
+            0.8107632717039627
+          ]
+        },
+        "full_collision": {
+          "plus_vs_base": [
+            -0.012658227848101266,
+            -0.038461538461538464,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.02531645569620253,
+            -0.06329113924050633,
+            0.0
+          ]
+        },
+        "full_offroad": {
+          "plus_vs_base": [
+            -0.012658227848101266,
+            -0.05263157894736842,
+            0.02564102564102564
+          ],
+          "plus_vs_random": [
+            0.0,
+            -0.0189873417721519,
+            0.0189873417721519
+          ]
+        }
+      },
+      "valid": 79,
+      "directional_accuracy": [
+        0.9746835443037974,
+        0.9367088607594937,
+        1.0
+      ],
+      "internal_sign_agreement": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "internal_comparable": 79,
+      "native_cosine": [
+        0.8861778034526296,
+        0.8315920497378644,
+        0.9318380905152036
+      ]
+    },
+    "3-cost": {
+      "comparators": {
+        "implicit_full": {
+          "direction_paired_delta": [
+            0.40350877192982454,
+            0.2799852941176471,
+            0.5344827586206896
+          ],
+          "direction_pairs": 57,
+          "cosine_paired_delta": [
+            0.9042215545642467,
+            0.7500024613986601,
+            1.062377510479
+          ]
+        },
+        "implicit_short": {
+          "direction_paired_delta": [
+            0.2857142857142857,
+            0.14814814814814814,
+            0.42592592592592593
+          ],
+          "direction_pairs": 49,
+          "cosine_paired_delta": [
+            0.7319464945977949,
+            0.6104449253939552,
+            0.8547949683439812
+          ]
+        }
+      },
+      "task": {
+        "native_ddr": {
+          "plus_vs_base": [
+            0.023131432853915612,
+            0.0002563107118476182,
+            0.05167571941469737
+          ],
+          "plus_vs_random": [
+            0.023606726560956304,
+            0.004044629501334297,
+            0.04996786446774145
+          ]
+        },
+        "native_cost": {
+          "plus_vs_base": [
+            -0.046734515625,
+            -0.10494884605263156,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.0467578828125,
+            -0.0997257516826923,
+            -0.007553030303030303
+          ]
+        },
+        "collision": {
+          "plus_vs_base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plus_vs_random": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "offroad": {
+          "plus_vs_base": [
+            -0.046875,
+            -0.10526315789473684,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.0390625,
+            -0.08955223880597014,
+            0.0
+          ]
+        },
+        "full_native_ddr": {
+          "plus_vs_base": [
+            0.07562005509500125,
+            0.0282615570956524,
+            0.1328135929694474
+          ],
+          "plus_vs_random": [
+            0.06521326885820056,
+            0.021531787936985892,
+            0.12061621453862677
+          ]
+        },
+        "full_native_cost": {
+          "plus_vs_base": [
+            -0.35359779449807816,
+            -0.7477024106070446,
+            -0.09120424864441125
+          ],
+          "plus_vs_random": [
+            -0.20735746185241244,
+            -0.4039934230749015,
+            -0.06400869107225561
+          ]
+        },
+        "full_collision": {
+          "plus_vs_base": [
+            -0.015625,
+            -0.05,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.0234375,
+            -0.0625,
+            0.0
+          ]
+        },
+        "full_offroad": {
+          "plus_vs_base": [
+            -0.03125,
+            -0.08064516129032258,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.0234375,
+            -0.06349206349206349,
+            0.0
+          ]
+        }
+      },
+      "valid": 64,
+      "directional_accuracy": [
+        0.9655172413793104,
+        0.9122807017543859,
+        1.0
+      ],
+      "internal_sign_agreement": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "internal_comparable": 58,
+      "native_cosine": [
+        0.8742941576359471,
+        0.8028889138163602,
+        0.9359279081864565
+      ]
+    },
+    "5-reward": {
+      "comparators": {
+        "implicit_full": {
+          "direction_paired_delta": [
+            0.4177215189873418,
+            0.3037974683544304,
+            0.5316455696202531
+          ],
+          "direction_pairs": 79,
+          "cosine_paired_delta": [
+            0.7749462466802203,
+            0.6314548278211923,
+            0.9104137526793045
+          ]
+        },
+        "implicit_short": {
+          "direction_paired_delta": [
+            0.2911392405063291,
+            0.17721518987341772,
+            0.4050632911392405
+          ],
+          "direction_pairs": 79,
+          "cosine_paired_delta": [
+            0.7349293403434539,
+            0.5955581041716359,
+            0.8681439502333677
+          ]
+        }
+      },
+      "task": {
+        "native_ddr": {
+          "plus_vs_base": [
+            0.019385812490960417,
+            -0.0041526768268886375,
+            0.046128240629441666
+          ],
+          "plus_vs_random": [
+            0.0279516125727103,
+            0.0009802810803424265,
+            0.057769521019582784
+          ]
+        },
+        "native_cost": {
+          "plus_vs_base": [
+            -0.03778526548101266,
+            -0.09171245390361842,
+            0.0125446452278481
+          ],
+          "plus_vs_random": [
+            -0.056640037291139235,
+            -0.12091319473873718,
+            7.560793670886101e-05
+          ]
+        },
+        "collision": {
+          "plus_vs_base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plus_vs_random": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "offroad": {
+          "plus_vs_base": [
+            -0.012658227848101266,
+            -0.038461538461538464,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.006329113924050633,
+            -0.0379746835443038,
+            0.01875
+          ]
+        },
+        "full_native_ddr": {
+          "plus_vs_base": [
+            0.04596451630036973,
+            0.0033831286825379064,
+            0.09727120752998013
+          ],
+          "plus_vs_random": [
+            0.04919998705048484,
+            0.009418908872197132,
+            0.09279860663942258
+          ]
+        },
+        "full_native_cost": {
+          "plus_vs_base": [
+            -0.017789714493965565,
+            -0.25952260132966765,
+            0.2744723347557529
+          ],
+          "plus_vs_random": [
+            -0.008103057219120774,
+            -0.2305591161406291,
+            0.32145838409833183
+          ]
+        },
+        "full_collision": {
+          "plus_vs_base": [
+            -0.012658227848101266,
+            -0.038461538461538464,
+            0.0
+          ],
+          "plus_vs_random": [
+            0.0,
+            -0.0379746835443038,
+            0.0379746835443038
+          ]
+        },
+        "full_offroad": {
+          "plus_vs_base": [
+            -0.012658227848101266,
+            -0.038461538461538464,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.006329113924050633,
+            -0.0379746835443038,
+            0.01875
+          ]
+        }
+      },
+      "valid": 79,
+      "directional_accuracy": [
+        0.9493670886075949,
+        0.8987017202207076,
+        0.9875
+      ],
+      "internal_sign_agreement": [
+        0.9873417721518988,
+        0.9615384615384616,
+        1.0
+      ],
+      "internal_comparable": 79,
+      "native_cosine": [
+        0.8359624253712157,
+        0.7584316966363567,
+        0.9012638202573081
+      ]
+    },
+    "5-cost": {
+      "comparators": {
+        "implicit_full": {
+          "direction_paired_delta": [
+            0.4576271186440678,
+            0.3125,
+            0.6
+          ],
+          "direction_pairs": 59,
+          "cosine_paired_delta": [
+            0.8930709900799298,
+            0.7253503815743668,
+            1.0570031670587006
+          ]
+        },
+        "implicit_short": {
+          "direction_paired_delta": [
+            0.34545454545454546,
+            0.21153846153846154,
+            0.48214285714285715
+          ],
+          "direction_pairs": 55,
+          "cosine_paired_delta": [
+            0.7343568670368201,
+            0.5876868566612975,
+            0.875543168576634
+          ]
+        }
+      },
+      "task": {
+        "native_ddr": {
+          "plus_vs_base": [
+            0.015283585538461065,
+            -0.011304152216704916,
+            0.04409384942432617
+          ],
+          "plus_vs_random": [
+            -0.00092836247452343,
+            -0.03600930073127051,
+            0.028799935154334922
+          ]
+        },
+        "native_cost": {
+          "plus_vs_base": [
+            -0.029411500397058827,
+            -0.08932862686567164,
+            0.028315056371428567
+          ],
+          "plus_vs_random": [
+            0.0070235785011911744,
+            -0.05779703805797102,
+            0.08596043015080435
+          ]
+        },
+        "collision": {
+          "plus_vs_base": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "plus_vs_random": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "offroad": {
+          "plus_vs_base": [
+            -0.029411764705882353,
+            -0.07462686567164178,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.022058823529411766,
+            -0.058823529411764705,
+            0.0
+          ]
+        },
+        "full_native_ddr": {
+          "plus_vs_base": [
+            0.0476327603423632,
+            -0.00013675142685331862,
+            0.10811310967335777
+          ],
+          "plus_vs_random": [
+            0.02947856024296121,
+            -0.018900316275158237,
+            0.08286925364020009
+          ]
+        },
+        "full_native_cost": {
+          "plus_vs_base": [
+            -0.15170993677941838,
+            -0.3717557021624535,
+            0.011853644159988895
+          ],
+          "plus_vs_random": [
+            -0.22962472989224506,
+            -0.6299159640890356,
+            0.03630611487633791
+          ]
+        },
+        "full_collision": {
+          "plus_vs_base": [
+            -0.029411764705882353,
+            -0.07462686567164178,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.029411764705882353,
+            -0.07462686567164178,
+            0.0
+          ]
+        },
+        "full_offroad": {
+          "plus_vs_base": [
+            -0.029411764705882353,
+            -0.07462686567164178,
+            0.0
+          ],
+          "plus_vs_random": [
+            -0.022058823529411766,
+            -0.058823529411764705,
+            0.0
+          ]
+        }
+      },
+      "valid": 68,
+      "directional_accuracy": [
+        0.9166666666666666,
+        0.8392857142857143,
+        0.9824561403508771
+      ],
+      "internal_sign_agreement": [
+        0.9836065573770492,
+        0.9473684210526315,
+        1.0
+      ],
+      "internal_comparable": 61,
+      "native_cosine": [
+        0.7855117874491574,
+        0.669915140747246,
+        0.8848066712158646
+      ]
+    }
+  }
+}

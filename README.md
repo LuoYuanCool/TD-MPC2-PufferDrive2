@@ -149,3 +149,9 @@ PY
 结构化 TD-MPC2 增加了安全成本世界模型、增广拉格朗日策略更新、双约束 MPPI 和 Bootstrap 动作复核。使用原生多智能体 PufferDrive 2.0、DDR-v1 和冻结背景 PPO。
 
 [实现与复现](experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/README.md) · [10M 实验报告](experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/REPORT.md)
+
+## Phys-BPTT 与 Phys-Detached
+
+在 Structured SPOWL-V1 上对照纯 SPOWL、三步物理反传和仅保留当步物理梯度的训练路径。三组使用同一个 10M 存档各续训 200K 步，并用同一 256 场景评估。
+
+[代码、配置与复现](experiments/pufferdrive/native_multiagent_phys_bptt_spowl/README.md) · [Gate 1 / Gate 2 报告](experiments/pufferdrive/native_multiagent_phys_bptt_spowl/REPORT.md) · [B0 / B1 / B2 消融报告](experiments/pufferdrive/native_multiagent_phys_bptt_spowl/REPORT_B2_ABLATION.md)

@@ -1,0 +1,9 @@
+{
+  "bptt_coef": 0.13847100589720732,
+  "pilot_spowl_norm": 0.00795498676598072,
+  "pilot_physics_norm": 0.005744875408709049,
+  "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/checkpoints/resume.pt",
+  "channel": "both",
+  "detach_bptt_dynamics": false,
+  "encoder_grad_is_none": true
+}

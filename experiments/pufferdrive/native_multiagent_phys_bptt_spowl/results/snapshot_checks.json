@@ -1,0 +1,114 @@
+[
+  {
+    "offset": 0,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 7,
+    "identical_control_branches": 21
+  },
+  {
+    "offset": 16,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 5,
+    "identical_control_branches": 15
+  },
+  {
+    "offset": 32,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 9,
+    "identical_control_branches": 27
+  },
+  {
+    "offset": 48,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 6,
+    "identical_control_branches": 18
+  },
+  {
+    "offset": 64,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 7,
+    "identical_control_branches": 21
+  },
+  {
+    "offset": 80,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 4,
+    "identical_control_branches": 12
+  },
+  {
+    "offset": 96,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 6,
+    "identical_control_branches": 18
+  },
+  {
+    "offset": 112,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 3,
+    "identical_control_branches": 9
+  },
+  {
+    "offset": 128,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 6,
+    "identical_control_branches": 18
+  },
+  {
+    "offset": 144,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 5,
+    "identical_control_branches": 15
+  },
+  {
+    "offset": 160,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 5,
+    "identical_control_branches": 15
+  },
+  {
+    "offset": 176,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 2,
+    "identical_control_branches": 6
+  },
+  {
+    "offset": 192,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 3,
+    "identical_control_branches": 9
+  },
+  {
+    "offset": 208,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 5,
+    "identical_control_branches": 15
+  },
+  {
+    "offset": 224,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 2,
+    "identical_control_branches": 6
+  },
+  {
+    "offset": 240,
+    "observations_max_error": 0.0,
+    "ddr_max_error": 0.0,
+    "anchors": 5,
+    "identical_control_branches": 15
+  }
+]

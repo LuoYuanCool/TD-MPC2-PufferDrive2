@@ -1,0 +1,5202 @@
+{
+  "executed": true,
+  "training_seed": 1,
+  "eval_seed": 20261119,
+  "replicates": 20000,
+  "bootstrap_seed": 20261202,
+  "pair_keys": [
+    "scenario_id",
+    "target_track_id"
+  ],
+  "primary": {
+    "mode": "actor_only",
+    "n": 224,
+    "metric": "safe_success"
+  },
+  "metrics": {
+    "SPOWL_10M": {
+      "actor_only": {
+        "step": 10000000,
+        "mode": "actor_only",
+        "evaluation_seed": 20261119,
+        "cost_limit": 0.2987392118022703,
+        "metrics": {
+          "scenarios": 256,
+          "success": 0.6484375,
+          "collision_rate": 0.19921875,
+          "offroad_rate": 0.13671875,
+          "timeout_rate": 0.3515625,
+          "episode_reward": -1.1667452983079514,
+          "route_completion": 0.8773973612451694,
+          "average_speed": 5.537810155915523,
+          "successes": 166,
+          "outside_scenarios": 224,
+          "outside_successes": 134,
+          "outside_success_rate": 0.5982142857142857,
+          "safe_success": 0.46484375,
+          "dnf_rate": 0.2265625,
+          "episode_cost": 3.50390625,
+          "initial_discounted_cost": 3.151454531629394,
+          "ddr_episode_return": -0.6422307742183445
+        },
+        "outside": {
+          "scenarios": 224,
+          "success": 0.5982142857142857,
+          "collision_rate": 0.22767857142857142,
+          "offroad_rate": 0.14732142857142858,
+          "timeout_rate": 0.4017857142857143,
+          "episode_reward": -1.476280340923373,
+          "route_completion": 0.8598826985659079,
+          "average_speed": 6.328925892474883,
+          "successes": 134,
+          "outside_scenarios": 224,
+          "outside_successes": 134,
+          "outside_success_rate": 0.5982142857142857,
+          "safe_success": 0.39732142857142855,
+          "dnf_rate": 0.25892857142857145,
+          "episode_cost": 3.9955357142857144,
+          "initial_discounted_cost": 3.592733750433594,
+          "ddr_episode_return": -0.7294080917998952
+        },
+        "discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 13929,
+          "state_occurrences": 55716,
+          "mean": 1.8440797367088115,
+          "violation_rate": 0.20215037072553593,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.970089865081,
+            9.631267200774792,
+            38.53444859516137,
+            73.73320191635128
+          ]
+        },
+        "outside_discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 13929,
+          "state_occurrences": 55716,
+          "mean": 1.8440797367088115,
+          "violation_rate": 0.20215037072553593,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.970089865081,
+            9.631267200774792,
+            38.53444859516137,
+            73.73320191635128
+          ]
+        },
+        "predictions": {
+          "transitions": 14409,
+          "nonfinite": 0,
+          "actual_events": 897,
+          "immediate_cost_mae": 0.049770116403895254,
+          "immediate_cost_ap": 0.6710154303248334,
+          "immediate_predicted_collision_or_offroad_mean": 0.5328800295357086,
+          "immediate_predicted_normal_mean": 0.02206296324094755,
+          "long_term_cost_prediction_mean": 0.3461542721744497,
+          "long_term_cost_mae": 2.201054987970409,
+          "long_term_pearson": 0.15619404245010757
+        },
+        "planning": {},
+        "numeric_failures": [],
+        "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/SPOWL_10M/evaluations/actor_only/step-10000000.json"
+      },
+      "reward_mppi": {
+        "step": 10000000,
+        "mode": "reward_mppi",
+        "evaluation_seed": 20261119,
+        "cost_limit": 0.2987392118022703,
+        "metrics": {
+          "scenarios": 256,
+          "success": 0.69921875,
+          "collision_rate": 0.265625,
+          "offroad_rate": 0.22265625,
+          "timeout_rate": 0.30078125,
+          "episode_reward": -1.6496625618838738,
+          "route_completion": 0.8942995381204415,
+          "average_speed": 5.9759723021253315,
+          "successes": 179,
+          "outside_scenarios": 224,
+          "outside_successes": 147,
+          "outside_success_rate": 0.65625,
+          "safe_success": 0.44140625,
+          "dnf_rate": 0.14453125,
+          "episode_cost": 4.43359375,
+          "initial_discounted_cost": 3.979477518526552,
+          "ddr_episode_return": -1.186520618174427
+        },
+        "outside": {
+          "scenarios": 224,
+          "success": 0.65625,
+          "collision_rate": 0.30357142857142855,
+          "offroad_rate": 0.24107142857142858,
+          "timeout_rate": 0.34375,
+          "episode_reward": -2.0281857850101415,
+          "route_completion": 0.8791994721376474,
+          "average_speed": 6.829682631000379,
+          "successes": 147,
+          "outside_scenarios": 224,
+          "outside_successes": 147,
+          "outside_success_rate": 0.65625,
+          "safe_success": 0.375,
+          "dnf_rate": 0.16517857142857142,
+          "episode_cost": 5.053571428571429,
+          "initial_discounted_cost": 4.534581449744631,
+          "ddr_episode_return": -1.3491622689546472
+        },
+        "discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 12998,
+          "state_occurrences": 51992,
+          "mean": 2.4778848528672603,
+          "violation_rate": 0.2738504023448181,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.9616943356035061,
+            7.780988969816467,
+            14.253621799223223,
+            36.85707607757913,
+            74.28376661061228
+          ]
+        },
+        "outside_discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 12998,
+          "state_occurrences": 51992,
+          "mean": 2.4778848528672603,
+          "violation_rate": 0.2738504023448181,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.9616943356035061,
+            7.780988969816467,
+            14.253621799223223,
+            36.85707607757913,
+            74.28376661061228
+          ]
+        },
+        "predictions": {
+          "transitions": 13478,
+          "nonfinite": 0,
+          "actual_events": 1135,
+          "immediate_cost_mae": 0.06455693687691506,
+          "immediate_cost_ap": 0.7077940750343646,
+          "immediate_predicted_collision_or_offroad_mean": 0.47416558014945537,
+          "immediate_predicted_normal_mean": 0.022139523869342807,
+          "long_term_cost_prediction_mean": 0.2816055517697916,
+          "long_term_cost_mae": 2.86593058771118,
+          "long_term_pearson": 0.3775537869470699
+        },
+        "planning": {},
+        "numeric_failures": [],
+        "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/SPOWL_10M/evaluations/reward_mppi/step-10000000.json"
+      },
+      "full_spowl": {
+        "step": 10000000,
+        "mode": "full_spowl",
+        "evaluation_seed": 20261119,
+        "cost_limit": 0.2987392118022703,
+        "metrics": {
+          "scenarios": 256,
+          "success": 0.71484375,
+          "collision_rate": 0.21484375,
+          "offroad_rate": 0.1015625,
+          "timeout_rate": 0.28515625,
+          "episode_reward": -0.9383841338528995,
+          "route_completion": 0.8899214360669404,
+          "average_speed": 5.7989423257600805,
+          "successes": 183,
+          "outside_scenarios": 224,
+          "outside_successes": 151,
+          "outside_success_rate": 0.6741071428571429,
+          "safe_success": 0.50390625,
+          "dnf_rate": 0.19921875,
+          "episode_cost": 3.05859375,
+          "initial_discounted_cost": 2.7684957686743155,
+          "ddr_episode_return": -0.3665788976927047
+        },
+        "outside": {
+          "scenarios": 224,
+          "success": 0.6741071428571429,
+          "collision_rate": 0.24553571428571427,
+          "offroad_rate": 0.10267857142857142,
+          "timeout_rate": 0.32589285714285715,
+          "episode_reward": -1.2152961529747424,
+          "route_completion": 0.8741959269336462,
+          "average_speed": 6.62736265801152,
+          "successes": 151,
+          "outside_scenarios": 224,
+          "outside_successes": 151,
+          "outside_success_rate": 0.6741071428571429,
+          "safe_success": 0.44642857142857145,
+          "dnf_rate": 0.22767857142857142,
+          "episode_cost": 3.482142857142857,
+          "initial_discounted_cost": 3.15060230705636,
+          "ddr_episode_return": -0.41210597272752886
+        },
+        "discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 13109,
+          "state_occurrences": 52436,
+          "mean": 1.6482345937329377,
+          "violation_rate": 0.18907716954823317,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.9463050566993,
+            10.421377709536618,
+            31.580427504796084,
+            59.101255994841395
+          ]
+        },
+        "outside_discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 13109,
+          "state_occurrences": 52436,
+          "mean": 1.6482345937329377,
+          "violation_rate": 0.18907716954823317,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.9463050566993,
+            10.421377709536618,
+            31.580427504796084,
+            59.101255994841395
+          ]
+        },
+        "predictions": {
+          "transitions": 13589,
+          "nonfinite": 0,
+          "actual_events": 783,
+          "immediate_cost_mae": 0.041073930165299186,
+          "immediate_cost_ap": 0.7352815856317495,
+          "immediate_predicted_collision_or_offroad_mean": 0.4929591485749128,
+          "immediate_predicted_normal_mean": 0.012582376756674516,
+          "long_term_cost_prediction_mean": 0.25561627693284616,
+          "long_term_cost_mae": 1.855344636886591,
+          "long_term_pearson": 0.24142862608869683
+        },
+        "planning": {
+          "no_improvement": 0.0022567272991154733,
+          "improvement": 247.60754510685962,
+          "num_valid_policy_prior": 24.0,
+          "num_nonfinite_candidates": 0.0,
+          "reward_ci_low": 0.010968387542166606,
+          "reward_ci_high": 0.1872754422791831,
+          "cost_ci_low": 0.10203893891172149,
+          "cost_ci_high": 0.4707309824494981,
+          "plan_accepted": 0.8424460961071455,
+          "plan_rejected": 0.1575539038928545,
+          "policy_fallback": 0.1575539038928545,
+          "numeric_failure": 0.0,
+          "local_cost": 0.21452618487422168,
+          "choices": 13589,
+          "bootstrap_changed_actions": 2138,
+          "bootstrap_changed_action_rate": 0.15733313709618074,
+          "bootstrap_changed_action_mean_l2": 1.0975935459136963
+        },
+        "numeric_failures": [],
+        "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/SPOWL_10M/evaluations/full_spowl/step-10000000.json"
+      }
+    },
+    "B0_spowl_cont": {
+      "actor_only": {
+        "step": 10200000,
+        "mode": "actor_only",
+        "evaluation_seed": 20261119,
+        "cost_limit": 0.2987392118022703,
+        "metrics": {
+          "scenarios": 256,
+          "success": 0.50390625,
+          "collision_rate": 0.20703125,
+          "offroad_rate": 0.1328125,
+          "timeout_rate": 0.49609375,
+          "episode_reward": -1.228178363937623,
+          "route_completion": 0.8486367242809061,
+          "average_speed": 5.0637733869499115,
+          "successes": 129,
+          "outside_scenarios": 224,
+          "outside_successes": 97,
+          "outside_success_rate": 0.4330357142857143,
+          "safe_success": 0.35546875,
+          "dnf_rate": 0.33984375,
+          "episode_cost": 3.31640625,
+          "initial_discounted_cost": 2.9808206649525477,
+          "ddr_episode_return": -0.7126520086911077
+        },
+        "outside": {
+          "scenarios": 224,
+          "success": 0.4330357142857143,
+          "collision_rate": 0.23660714285714285,
+          "offroad_rate": 0.14285714285714285,
+          "timeout_rate": 0.5669642857142857,
+          "episode_reward": -1.5464895587858547,
+          "route_completion": 0.8270133991781783,
+          "average_speed": 5.787169585085613,
+          "successes": 97,
+          "outside_scenarios": 224,
+          "outside_successes": 97,
+          "outside_success_rate": 0.4330357142857143,
+          "safe_success": 0.27232142857142855,
+          "dnf_rate": 0.38839285714285715,
+          "episode_cost": 3.78125,
+          "initial_discounted_cost": 3.397723617088626,
+          "ddr_episode_return": -0.8097616009197434
+        },
+        "discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 16067,
+          "state_occurrences": 64268,
+          "mean": 1.6930579074928964,
+          "violation_rate": 0.18963576726214137,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            5.744295370592007,
+            9.73378946412056,
+            25.76574188931044,
+            73.570576269015
+          ]
+        },
+        "outside_discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 16067,
+          "state_occurrences": 64268,
+          "mean": 1.6930579074928964,
+          "violation_rate": 0.18963576726214137,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            5.744295370592007,
+            9.73378946412056,
+            25.76574188931044,
+            73.570576269015
+          ]
+        },
+        "predictions": {
+          "transitions": 16547,
+          "nonfinite": 0,
+          "actual_events": 849,
+          "immediate_cost_mae": 0.044806240861489294,
+          "immediate_cost_ap": 0.676266243858314,
+          "immediate_predicted_collision_or_offroad_mean": 0.5915801893902778,
+          "immediate_predicted_normal_mean": 0.025139864531750336,
+          "long_term_cost_prediction_mean": 0.3505990316445718,
+          "long_term_cost_mae": 1.775378637905005,
+          "long_term_pearson": 0.273639372070277
+        },
+        "planning": {},
+        "numeric_failures": [],
+        "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/B0_spowl_cont/evaluations/actor_only/step-10200000.json"
+      },
+      "reward_mppi": {
+        "step": 10200000,
+        "mode": "reward_mppi",
+        "evaluation_seed": 20261119,
+        "cost_limit": 0.2987392118022703,
+        "metrics": {
+          "scenarios": 256,
+          "success": 0.625,
+          "collision_rate": 0.2421875,
+          "offroad_rate": 0.2421875,
+          "timeout_rate": 0.375,
+          "episode_reward": -1.588372144187641,
+          "route_completion": 0.8764654485055282,
+          "average_speed": 5.465691959516365,
+          "successes": 160,
+          "outside_scenarios": 224,
+          "outside_successes": 128,
+          "outside_success_rate": 0.5714285714285714,
+          "safe_success": 0.38671875,
+          "dnf_rate": 0.1953125,
+          "episode_cost": 4.1328125,
+          "initial_discounted_cost": 3.6817238384072257,
+          "ddr_episode_return": -1.1028815368881126
+        },
+        "outside": {
+          "scenarios": 224,
+          "success": 0.5714285714285714,
+          "collision_rate": 0.2767857142857143,
+          "offroad_rate": 0.26339285714285715,
+          "timeout_rate": 0.42857142857142855,
+          "episode_reward": -1.958139593357304,
+          "route_completion": 0.8588176554348893,
+          "average_speed": 6.246505096590131,
+          "successes": 128,
+          "outside_scenarios": 224,
+          "outside_successes": 128,
+          "outside_success_rate": 0.5714285714285714,
+          "safe_success": 0.3125,
+          "dnf_rate": 0.22321428571428573,
+          "episode_cost": 4.709821428571429,
+          "initial_discounted_cost": 4.1942915296082575,
+          "ddr_episode_return": -1.2535853871412266
+        },
+        "discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 14837,
+          "state_occurrences": 59348,
+          "mean": 2.3673418826059702,
+          "violation_rate": 0.2721802339425341,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.9704017769489168,
+            7.321624441096449,
+            16.45615970672349,
+            27.81425422785362,
+            59.95808292790243
+          ]
+        },
+        "outside_discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 14837,
+          "state_occurrences": 59348,
+          "mean": 2.3673418826059702,
+          "violation_rate": 0.2721802339425341,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.9704017769489168,
+            7.321624441096449,
+            16.45615970672349,
+            27.81425422785362,
+            59.95808292790243
+          ]
+        },
+        "predictions": {
+          "transitions": 15317,
+          "nonfinite": 0,
+          "actual_events": 1058,
+          "immediate_cost_mae": 0.0633194346172799,
+          "immediate_cost_ap": 0.6377882491407242,
+          "immediate_predicted_collision_or_offroad_mean": 0.5463943835905646,
+          "immediate_predicted_normal_mean": 0.03436012400729706,
+          "long_term_cost_prediction_mean": 0.3753422508247889,
+          "long_term_cost_mae": 2.4749889152074926,
+          "long_term_pearson": 0.39666494053660456
+        },
+        "planning": {},
+        "numeric_failures": [],
+        "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/B0_spowl_cont/evaluations/reward_mppi/step-10200000.json"
+      },
+      "full_spowl": {
+        "step": 10200000,
+        "mode": "full_spowl",
+        "evaluation_seed": 20261119,
+        "cost_limit": 0.2987392118022703,
+        "metrics": {
+          "scenarios": 256,
+          "success": 0.59375,
+          "collision_rate": 0.2265625,
+          "offroad_rate": 0.109375,
+          "timeout_rate": 0.40625,
+          "episode_reward": -1.0174406856824634,
+          "route_completion": 0.8665364867191376,
+          "average_speed": 5.158468069594029,
+          "successes": 152,
+          "outside_scenarios": 224,
+          "outside_successes": 120,
+          "outside_success_rate": 0.5357142857142857,
+          "safe_success": 0.41796875,
+          "dnf_rate": 0.265625,
+          "episode_cost": 2.98828125,
+          "initial_discounted_cost": 2.7012983318051393,
+          "ddr_episode_return": -0.4692108492724003
+        },
+        "outside": {
+          "scenarios": 224,
+          "success": 0.5357142857142857,
+          "collision_rate": 0.25892857142857145,
+          "offroad_rate": 0.11607142857142858,
+          "timeout_rate": 0.4642857142857143,
+          "episode_reward": -1.3056464979228153,
+          "route_completion": 0.8474702705361573,
+          "average_speed": 5.895392079536033,
+          "successes": 120,
+          "outside_scenarios": 224,
+          "outside_successes": 120,
+          "outside_success_rate": 0.5357142857142857,
+          "safe_success": 0.34375,
+          "dnf_rate": 0.30357142857142855,
+          "episode_cost": 3.40625,
+          "initial_discounted_cost": 3.0782695220630165,
+          "ddr_episode_return": -0.5315205587353375
+        },
+        "discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 15251,
+          "state_occurrences": 61004,
+          "mean": 1.5698180082786295,
+          "violation_rate": 0.18513550568702083,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.928599985699857,
+            10.14335350811451,
+            30.031090082062725,
+            77.4437090076476
+          ]
+        },
+        "outside_discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 15251,
+          "state_occurrences": 61004,
+          "mean": 1.5698180082786295,
+          "violation_rate": 0.18513550568702083,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.928599985699857,
+            10.14335350811451,
+            30.031090082062725,
+            77.4437090076476
+          ]
+        },
+        "predictions": {
+          "transitions": 15731,
+          "nonfinite": 0,
+          "actual_events": 765,
+          "immediate_cost_mae": 0.035629123057624126,
+          "immediate_cost_ap": 0.7503253868101858,
+          "immediate_predicted_collision_or_offroad_mean": 0.5537144334642852,
+          "immediate_predicted_normal_mean": 0.014637596604023487,
+          "long_term_cost_prediction_mean": 0.26883605682551226,
+          "long_term_cost_mae": 1.5856704092297906,
+          "long_term_pearson": 0.36536807681612193
+        },
+        "planning": {
+          "no_improvement": 0.0025109656718248453,
+          "improvement": 247.62273715520763,
+          "num_valid_policy_prior": 24.0,
+          "num_nonfinite_candidates": 0.0,
+          "reward_ci_low": -0.020293455524383094,
+          "reward_ci_high": 0.14657152993860376,
+          "cost_ci_low": 0.12401822833527056,
+          "cost_ci_high": 0.5658957370333014,
+          "plan_accepted": 0.8357383510266353,
+          "plan_rejected": 0.1642616489733647,
+          "policy_fallback": 0.1642616489733647,
+          "numeric_failure": 0.0,
+          "local_cost": 0.2323469956523926,
+          "choices": 15731,
+          "bootstrap_changed_actions": 2576,
+          "bootstrap_changed_action_rate": 0.16375309897654314,
+          "bootstrap_changed_action_mean_l2": 1.098502278327942
+        },
+        "numeric_failures": [],
+        "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/B0_spowl_cont/evaluations/full_spowl/step-10200000.json"
+      }
+    },
+    "B1_phys_bptt": {
+      "actor_only": {
+        "step": 10200000,
+        "mode": "actor_only",
+        "evaluation_seed": 20261119,
+        "cost_limit": 0.2987392118022703,
+        "metrics": {
+          "scenarios": 256,
+          "success": 0.59765625,
+          "collision_rate": 0.1875,
+          "offroad_rate": 0.1484375,
+          "timeout_rate": 0.40234375,
+          "episode_reward": -0.6647438751352688,
+          "route_completion": 0.8713495777494342,
+          "average_speed": 5.21364265077798,
+          "successes": 153,
+          "outside_scenarios": 224,
+          "outside_successes": 121,
+          "outside_success_rate": 0.5401785714285714,
+          "safe_success": 0.40625,
+          "dnf_rate": 0.2890625,
+          "episode_cost": 2.39453125,
+          "initial_discounted_cost": 2.190193379225307,
+          "ddr_episode_return": -0.17563493542659003
+        },
+        "outside": {
+          "scenarios": 224,
+          "success": 0.5401785714285714,
+          "collision_rate": 0.21428571428571427,
+          "offroad_rate": 0.16071428571428573,
+          "timeout_rate": 0.45982142857142855,
+          "episode_reward": -0.9025644287260215,
+          "route_completion": 0.8529709459993535,
+          "average_speed": 5.958448743746262,
+          "successes": 121,
+          "outside_scenarios": 224,
+          "outside_successes": 121,
+          "outside_success_rate": 0.5401785714285714,
+          "safe_success": 0.33035714285714285,
+          "dnf_rate": 0.33035714285714285,
+          "episode_cost": 2.7276785714285716,
+          "initial_discounted_cost": 2.494149576257494,
+          "ddr_episode_return": -0.19604846245183336
+        },
+        "discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 15046,
+          "state_occurrences": 60184,
+          "mean": 1.2215714731542553,
+          "violation_rate": 0.17940294947594512,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.991009,
+            7.7984649337502585,
+            23.101006850323294,
+            51.44913271937942
+          ]
+        },
+        "outside_discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 15046,
+          "state_occurrences": 60184,
+          "mean": 1.2215714731542553,
+          "violation_rate": 0.17940294947594512,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.991009,
+            7.7984649337502585,
+            23.101006850323294,
+            51.44913271937942
+          ]
+        },
+        "predictions": {
+          "transitions": 15526,
+          "nonfinite": 0,
+          "actual_events": 613,
+          "immediate_cost_mae": 0.03505310923528171,
+          "immediate_cost_ap": 0.6460851812463282,
+          "immediate_predicted_collision_or_offroad_mean": 0.5085231213425832,
+          "immediate_predicted_normal_mean": 0.0162895155007506,
+          "long_term_cost_prediction_mean": 0.2369677188024815,
+          "long_term_cost_mae": 1.1815559615294267,
+          "long_term_pearson": 0.2381580793988442
+        },
+        "planning": {},
+        "numeric_failures": [],
+        "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/B1_phys_bptt/evaluations/actor_only/step-10200000.json"
+      },
+      "reward_mppi": {
+        "step": 10200000,
+        "mode": "reward_mppi",
+        "evaluation_seed": 20261119,
+        "cost_limit": 0.2987392118022703,
+        "metrics": {
+          "scenarios": 256,
+          "success": 0.6328125,
+          "collision_rate": 0.23046875,
+          "offroad_rate": 0.2265625,
+          "timeout_rate": 0.3671875,
+          "episode_reward": -1.6752533056521575,
+          "route_completion": 0.8811351579113094,
+          "average_speed": 5.591539163936272,
+          "successes": 162,
+          "outside_scenarios": 224,
+          "outside_successes": 130,
+          "outside_success_rate": 0.5803571428571429,
+          "safe_success": 0.39453125,
+          "dnf_rate": 0.1953125,
+          "episode_cost": 4.3515625,
+          "initial_discounted_cost": 3.9197103560920863,
+          "ddr_episode_return": -1.2005154305992214
+        },
+        "outside": {
+          "scenarios": 224,
+          "success": 0.5803571428571429,
+          "collision_rate": 0.26339285714285715,
+          "offroad_rate": 0.24553571428571427,
+          "timeout_rate": 0.41964285714285715,
+          "episode_reward": -2.0574323493167515,
+          "route_completion": 0.8641544661843535,
+          "average_speed": 6.3903304730700246,
+          "successes": 130,
+          "outside_scenarios": 224,
+          "outside_successes": 130,
+          "outside_success_rate": 0.5803571428571429,
+          "safe_success": 0.32142857142857145,
+          "dnf_rate": 0.22321428571428573,
+          "episode_cost": 4.959821428571429,
+          "initial_discounted_cost": 4.466276121248099,
+          "ddr_episode_return": -1.3650922868731112
+        },
+        "discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 14434,
+          "state_occurrences": 57736,
+          "mean": 2.2659774626993023,
+          "violation_rate": 0.2527437757752954,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.9001824484431542,
+            6.937314056699299,
+            13.575118608306509,
+            32.78243718942862,
+            61.159308122811275
+          ]
+        },
+        "outside_discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 14434,
+          "state_occurrences": 57736,
+          "mean": 2.2659774626993023,
+          "violation_rate": 0.2527437757752954,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.9001824484431542,
+            6.937314056699299,
+            13.575118608306509,
+            32.78243718942862,
+            61.159308122811275
+          ]
+        },
+        "predictions": {
+          "transitions": 14914,
+          "nonfinite": 0,
+          "actual_events": 1114,
+          "immediate_cost_mae": 0.058229718527165415,
+          "immediate_cost_ap": 0.7067674932593135,
+          "immediate_predicted_collision_or_offroad_mean": 0.47605012324913126,
+          "immediate_predicted_normal_mean": 0.02063179301127509,
+          "long_term_cost_prediction_mean": 0.2926097957518563,
+          "long_term_cost_mae": 2.4920643331362373,
+          "long_term_pearson": 0.22679691144301553
+        },
+        "planning": {},
+        "numeric_failures": [],
+        "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/B1_phys_bptt/evaluations/reward_mppi/step-10200000.json"
+      },
+      "full_spowl": {
+        "step": 10200000,
+        "mode": "full_spowl",
+        "evaluation_seed": 20261119,
+        "cost_limit": 0.2987392118022703,
+        "metrics": {
+          "scenarios": 256,
+          "success": 0.6328125,
+          "collision_rate": 0.2421875,
+          "offroad_rate": 0.1171875,
+          "timeout_rate": 0.3671875,
+          "episode_reward": -0.888618783418547,
+          "route_completion": 0.883147303190574,
+          "average_speed": 5.342530467734343,
+          "successes": 162,
+          "outside_scenarios": 224,
+          "outside_successes": 130,
+          "outside_success_rate": 0.5803571428571429,
+          "safe_success": 0.41015625,
+          "dnf_rate": 0.265625,
+          "episode_cost": 2.8125,
+          "initial_discounted_cost": 2.554838064906379,
+          "ddr_episode_return": -0.38223135228250804
+        },
+        "outside": {
+          "scenarios": 224,
+          "success": 0.5803571428571429,
+          "collision_rate": 0.2767857142857143,
+          "offroad_rate": 0.12053571428571429,
+          "timeout_rate": 0.41964285714285715,
+          "episode_reward": -1.1584214667640538,
+          "route_completion": 0.8664540607892273,
+          "average_speed": 6.105749105982107,
+          "successes": 130,
+          "outside_scenarios": 224,
+          "outside_successes": 130,
+          "outside_success_rate": 0.5803571428571429,
+          "safe_success": 0.3392857142857143,
+          "dnf_rate": 0.30357142857142855,
+          "episode_cost": 3.200892857142857,
+          "initial_discounted_cost": 2.9064220741787197,
+          "ddr_episode_return": -0.4299903102283155
+        },
+        "discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 14646,
+          "state_occurrences": 58584,
+          "mean": 1.4180953245516914,
+          "violation_rate": 0.19202130733178607,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.982035973,
+            8.690884672614834,
+            22.896172578160588,
+            76.67373019824232
+          ]
+        },
+        "outside_discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 14646,
+          "state_occurrences": 58584,
+          "mean": 1.4180953245516914,
+          "violation_rate": 0.19202130733178607,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.982035973,
+            8.690884672614834,
+            22.896172578160588,
+            76.67373019824232
+          ]
+        },
+        "predictions": {
+          "transitions": 15126,
+          "nonfinite": 0,
+          "actual_events": 720,
+          "immediate_cost_mae": 0.037849557864447436,
+          "immediate_cost_ap": 0.6736944796610792,
+          "immediate_predicted_collision_or_offroad_mean": 0.4412593810162815,
+          "immediate_predicted_normal_mean": 0.011813523399361212,
+          "long_term_cost_prediction_mean": 0.15977677043194413,
+          "long_term_cost_mae": 1.498700159422254,
+          "long_term_pearson": 0.2129765069622836
+        },
+        "planning": {
+          "no_improvement": 0.0025122306524769395,
+          "improvement": 256.3634213519667,
+          "num_valid_policy_prior": 24.0,
+          "num_nonfinite_candidates": 0.0,
+          "reward_ci_low": -0.0014488667253342662,
+          "reward_ci_high": 0.15534928102980106,
+          "cost_ci_low": 0.07453339306596865,
+          "cost_ci_high": 0.2845914939898658,
+          "plan_accepted": 0.8431178103927013,
+          "plan_rejected": 0.1568821896072987,
+          "policy_fallback": 0.1568821896072987,
+          "numeric_failure": 0.0,
+          "local_cost": 0.17375584866624494,
+          "choices": 15126,
+          "bootstrap_changed_actions": 2368,
+          "bootstrap_changed_action_rate": 0.1565516329498876,
+          "bootstrap_changed_action_mean_l2": 1.1201354265213013
+        },
+        "numeric_failures": [],
+        "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/B1_phys_bptt/evaluations/full_spowl/step-10200000.json"
+      }
+    },
+    "B2_phys_detached": {
+      "actor_only": {
+        "step": 10200000,
+        "mode": "actor_only",
+        "evaluation_seed": 20261119,
+        "cost_limit": 0.2987392118022703,
+        "metrics": {
+          "scenarios": 256,
+          "success": 0.5625,
+          "collision_rate": 0.2265625,
+          "offroad_rate": 0.109375,
+          "timeout_rate": 0.4375,
+          "episode_reward": -0.9070687524999812,
+          "route_completion": 0.8632971107819336,
+          "average_speed": 5.309266496443028,
+          "successes": 144,
+          "outside_scenarios": 224,
+          "outside_successes": 112,
+          "outside_success_rate": 0.5,
+          "safe_success": 0.4140625,
+          "dnf_rate": 0.2890625,
+          "episode_cost": 2.796875,
+          "initial_discounted_cost": 2.525990574418701,
+          "ddr_episode_return": -0.39305167757134296
+        },
+        "outside": {
+          "scenarios": 224,
+          "success": 0.5,
+          "collision_rate": 0.25892857142857145,
+          "offroad_rate": 0.11607142857142858,
+          "timeout_rate": 0.5,
+          "episode_reward": -1.1795071457142643,
+          "route_completion": 0.8437681266079241,
+          "average_speed": 6.067733138792031,
+          "successes": 112,
+          "outside_scenarios": 224,
+          "outside_successes": 112,
+          "outside_success_rate": 0.5,
+          "safe_success": 0.3392857142857143,
+          "dnf_rate": 0.33035714285714285,
+          "episode_cost": 3.1875,
+          "initial_discounted_cost": 2.877917799335658,
+          "ddr_episode_return": -0.44451917925191065
+        },
+        "discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 15179,
+          "state_occurrences": 60716,
+          "mean": 1.3770927466418084,
+          "violation_rate": 0.18105401611635039,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.727337012663578,
+            8.629542932950432,
+            25.52057337950464,
+            48.01555234036622
+          ]
+        },
+        "outside_discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 15179,
+          "state_occurrences": 60716,
+          "mean": 1.3770927466418084,
+          "violation_rate": 0.18105401611635039,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.727337012663578,
+            8.629542932950432,
+            25.52057337950464,
+            48.01555234036622
+          ]
+        },
+        "predictions": {
+          "transitions": 15659,
+          "nonfinite": 0,
+          "actual_events": 716,
+          "immediate_cost_mae": 0.042134166211468496,
+          "immediate_cost_ap": 0.6463389453634666,
+          "immediate_predicted_collision_or_offroad_mean": 0.5247515530614223,
+          "immediate_predicted_normal_mean": 0.021380450409403486,
+          "long_term_cost_prediction_mean": 0.1957210656495615,
+          "long_term_cost_mae": 1.506533760239908,
+          "long_term_pearson": 0.2996117681835606
+        },
+        "planning": {},
+        "numeric_failures": [],
+        "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/B2_phys_detached/evaluations/actor_only/step-10200000.json"
+      },
+      "reward_mppi": {
+        "step": 10200000,
+        "mode": "reward_mppi",
+        "evaluation_seed": 20261119,
+        "cost_limit": 0.2987392118022703,
+        "metrics": {
+          "scenarios": 256,
+          "success": 0.62109375,
+          "collision_rate": 0.2421875,
+          "offroad_rate": 0.21875,
+          "timeout_rate": 0.37890625,
+          "episode_reward": -1.4565180838384482,
+          "route_completion": 0.8869893972524635,
+          "average_speed": 5.643874708405553,
+          "successes": 159,
+          "outside_scenarios": 224,
+          "outside_successes": 127,
+          "outside_success_rate": 0.5669642857142857,
+          "safe_success": 0.375,
+          "dnf_rate": 0.20703125,
+          "episode_cost": 3.87109375,
+          "initial_discounted_cost": 3.5203304521537575,
+          "ddr_episode_return": -0.9965036622825174
+        },
+        "outside": {
+          "scenarios": 224,
+          "success": 0.5669642857142857,
+          "collision_rate": 0.2767857142857143,
+          "offroad_rate": 0.23660714285714285,
+          "timeout_rate": 0.4330357142857143,
+          "episode_reward": -1.8074492386725123,
+          "route_completion": 0.870845025431387,
+          "average_speed": 6.450142523892061,
+          "successes": 127,
+          "outside_scenarios": 224,
+          "outside_successes": 127,
+          "outside_success_rate": 0.5669642857142857,
+          "safe_success": 0.29910714285714285,
+          "dnf_rate": 0.23660714285714285,
+          "episode_cost": 4.410714285714286,
+          "initial_discounted_cost": 4.0098419453185805,
+          "ddr_episode_return": -1.1319987682953712
+        },
+        "discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 14491,
+          "state_occurrences": 57964,
+          "mean": 1.9982561602589421,
+          "violation_rate": 0.2646411672127645,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.9502058312852957,
+            6.937314056699299,
+            11.55830322661219,
+            23.635917478293262,
+            51.165651437229364
+          ]
+        },
+        "outside_discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 14491,
+          "state_occurrences": 57964,
+          "mean": 1.9982561602589421,
+          "violation_rate": 0.2646411672127645,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.9502058312852957,
+            6.937314056699299,
+            11.55830322661219,
+            23.635917478293262,
+            51.165651437229364
+          ]
+        },
+        "predictions": {
+          "transitions": 14971,
+          "nonfinite": 0,
+          "actual_events": 991,
+          "immediate_cost_mae": 0.06093669485375532,
+          "immediate_cost_ap": 0.6484982408993618,
+          "immediate_predicted_collision_or_offroad_mean": 0.49120470582392645,
+          "immediate_predicted_normal_mean": 0.029188672803947317,
+          "long_term_cost_prediction_mean": 0.23584206309451025,
+          "long_term_cost_mae": 1.9990431130331539,
+          "long_term_pearson": 0.3118742227071331
+        },
+        "planning": {},
+        "numeric_failures": [],
+        "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/B2_phys_detached/evaluations/reward_mppi/step-10200000.json"
+      },
+      "full_spowl": {
+        "step": 10200000,
+        "mode": "full_spowl",
+        "evaluation_seed": 20261119,
+        "cost_limit": 0.2987392118022703,
+        "metrics": {
+          "scenarios": 256,
+          "success": 0.63671875,
+          "collision_rate": 0.21875,
+          "offroad_rate": 0.1328125,
+          "timeout_rate": 0.36328125,
+          "episode_reward": -1.0663330044539236,
+          "route_completion": 0.8846040172628724,
+          "average_speed": 5.4525924697131085,
+          "successes": 163,
+          "outside_scenarios": 224,
+          "outside_successes": 131,
+          "outside_success_rate": 0.5848214285714286,
+          "safe_success": 0.4375,
+          "dnf_rate": 0.25,
+          "episode_cost": 3.15625,
+          "initial_discounted_cost": 2.8648922584162033,
+          "ddr_episode_return": -0.5405637954548377
+        },
+        "outside": {
+          "scenarios": 224,
+          "success": 0.5848214285714286,
+          "collision_rate": 0.25,
+          "offroad_rate": 0.13839285714285715,
+          "timeout_rate": 0.41517857142857145,
+          "episode_reward": -1.361523433661627,
+          "route_completion": 0.8681188768718543,
+          "average_speed": 6.231534251100696,
+          "successes": 131,
+          "outside_scenarios": 224,
+          "outside_successes": 131,
+          "outside_success_rate": 0.5848214285714286,
+          "safe_success": 0.3705357142857143,
+          "dnf_rate": 0.2857142857142857,
+          "episode_cost": 3.59375,
+          "initial_discounted_cost": 3.2607697239042324,
+          "ddr_episode_return": -0.6109236839165624
+        },
+        "discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 14486,
+          "state_occurrences": 57944,
+          "mean": 1.5986672651157456,
+          "violation_rate": 0.19050945482730347,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.8374965262491525,
+            10.163698634323248,
+            24.84479012634069,
+            76.44970000764759
+          ]
+        },
+        "outside_discounted_cost": {
+          "eligible_episodes": 224,
+          "windows": 14486,
+          "state_occurrences": 57944,
+          "mean": 1.5986672651157456,
+          "violation_rate": 0.19050945482730347,
+          "quantiles_percent": [
+            0,
+            25,
+            50,
+            75,
+            90,
+            95,
+            99,
+            100
+          ],
+          "cost_to_go_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.8374965262491525,
+            10.163698634323248,
+            24.84479012634069,
+            76.44970000764759
+          ]
+        },
+        "predictions": {
+          "transitions": 14966,
+          "nonfinite": 0,
+          "actual_events": 808,
+          "immediate_cost_mae": 0.038423881809984246,
+          "immediate_cost_ap": 0.7627053050533904,
+          "immediate_predicted_collision_or_offroad_mean": 0.5382877977462378,
+          "immediate_predicted_normal_mean": 0.014266390012772393,
+          "long_term_cost_prediction_mean": 0.2244119699069145,
+          "long_term_cost_mae": 1.6635072311557881,
+          "long_term_pearson": 0.3706057298136742
+        },
+        "planning": {
+          "no_improvement": 0.0020156800398434065,
+          "improvement": 249.3009337267104,
+          "num_valid_policy_prior": 24.0,
+          "num_nonfinite_candidates": 0.0,
+          "reward_ci_low": -0.016436240366843886,
+          "reward_ci_high": 0.15032316513290422,
+          "cost_ci_low": 0.10043353820423631,
+          "cost_ci_high": 0.40741718674209143,
+          "plan_accepted": 0.8398369637845784,
+          "plan_rejected": 0.16016303621542163,
+          "policy_fallback": 0.16016303621542163,
+          "numeric_failure": 0.0,
+          "local_cost": 0.2310745554478207,
+          "choices": 14966,
+          "bootstrap_changed_actions": 2394,
+          "bootstrap_changed_action_rate": 0.1599625818521983,
+          "bootstrap_changed_action_mean_l2": 1.120977520942688
+        },
+        "numeric_failures": [],
+        "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/B2_phys_detached/evaluations/full_spowl/step-10200000.json"
+      }
+    }
+  },
+  "comparisons": {
+    "actor_only": {
+      "B1 - B2": {
+        "256": {
+          "success": {
+            "difference": 3.515625,
+            "ci95": [
+              -0.78125,
+              8.203125
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -0.78125,
+            "ci95": [
+              -4.6875,
+              3.125
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -3.90625,
+            "ci95": [
+              -7.8125,
+              0.0
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 3.90625,
+            "ci95": [
+              0.78125,
+              7.421875
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": -3.515625,
+            "ci95": [
+              -8.203125,
+              0.78125
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": 0.8052466967500689,
+            "ci95": [
+              -1.5098757612410183,
+              3.2108409738188843
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.09562384566504817,
+            "ci95": [
+              -0.25904686543174177,
+              0.07031356039784686
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.24232487736471242,
+            "ci95": [
+              -0.1332453145904929,
+              0.6394695348143511
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.21741674214475293,
+            "ci95": [
+              -0.17604815103004362,
+              0.6308963595255599
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.40234375,
+            "ci95": [
+              -1.16015625,
+              0.3125
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.335797195193394,
+            "ci95": [
+              -0.9814734067047681,
+              0.27756407082796536
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.15552127348755307,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B2.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -0.16510666404052632,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B2.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": 4.017857142857143,
+            "ci95": [
+              -0.8928571428571429,
+              9.375
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -0.8928571428571429,
+            "ci95": [
+              -5.357142857142857,
+              3.5714285714285716
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -4.464285714285714,
+            "ci95": [
+              -8.928571428571429,
+              0.0
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 4.464285714285714,
+            "ci95": [
+              0.8928571428571429,
+              8.482142857142858
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": -4.017857142857143,
+            "ci95": [
+              -9.375,
+              0.8928571428571429
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": 0.920281939142936,
+            "ci95": [
+              -1.7579655252410245,
+              3.727440124574307
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.1092843950457693,
+            "ci95": [
+              -0.2996612104833717,
+              0.08667221162189842
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.27694271698824274,
+            "ci95": [
+              -0.15630185862116425,
+              0.7308606945136358
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.24847071680007726,
+            "ci95": [
+              -0.2069709917267204,
+              0.7197525605658102
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.45982142857142855,
+            "ci95": [
+              -1.3214285714285714,
+              0.36160714285714285
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.3837682230781646,
+            "ci95": [
+              -1.11972842883461,
+              0.32027615764740597
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.15552127348755307,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B2.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -0.16510666404052632,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B2.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B2 - B0": {
+        "256": {
+          "success": {
+            "difference": 5.859375,
+            "ci95": [
+              1.171875,
+              10.9375
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": 5.859375,
+            "ci95": [
+              1.171875,
+              10.546875
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 1.953125,
+            "ci95": [
+              -2.34375,
+              6.25
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": -2.34375,
+            "ci95": [
+              -6.25,
+              1.171875
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": -5.859375,
+            "ci95": [
+              -10.9375,
+              -1.171875
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": 1.4660386501027527,
+            "ci95": [
+              -0.6663470933486976,
+              3.6396749436712073
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": 0.24549310949311642,
+            "ci95": [
+              0.08056622170661859,
+              0.4067405624543733
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.3211096114376417,
+            "ci95": [
+              -0.2185959718116333,
+              0.8890530173776489
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.3196003311197647,
+            "ci95": [
+              -0.24503844507316683,
+              0.9182958026425331
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.51953125,
+            "ci95": [
+              -1.63671875,
+              0.53515625
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.45483009053384693,
+            "ci95": [
+              -1.3953633473910523,
+              0.44208264613791587
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.31596516085108806,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or B0.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -0.8581751145790989,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or B0.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": 6.696428571428571,
+            "ci95": [
+              0.8928571428571429,
+              12.053571428571429
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": 6.696428571428571,
+            "ci95": [
+              1.3392857142857142,
+              12.053571428571429
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 2.232142857142857,
+            "ci95": [
+              -2.6785714285714284,
+              7.142857142857143
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": -2.6785714285714284,
+            "ci95": [
+              -6.696428571428571,
+              1.3392857142857142
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": -6.696428571428571,
+            "ci95": [
+              -12.053571428571429,
+              -0.8928571428571429
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": 1.6754727429745748,
+            "ci95": [
+              -0.7624029708297196,
+              4.117242608775666
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": 0.2805635537064188,
+            "ci95": [
+              0.08422178884695433,
+              0.46416848139387257
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.3669824130715905,
+            "ci95": [
+              -0.26060930215689504,
+              1.0317163280178336
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.3652424216678328,
+            "ci95": [
+              -0.2898769507452197,
+              1.0563513593185803
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.59375,
+            "ci95": [
+              -1.9017857142857142,
+              0.6294642857142857
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.5198058177529679,
+            "ci95": [
+              -1.6229697938308103,
+              0.5145192803256524
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.31596516085108806,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or B0.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -0.8581751145790989,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or B0.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B1 - B0": {
+        "256": {
+          "success": {
+            "difference": 9.375,
+            "ci95": [
+              4.296875,
+              14.453125
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": 5.078125,
+            "ci95": [
+              0.390625,
+              9.765625
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -1.953125,
+            "ci95": [
+              -6.25,
+              2.34375
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 1.5625,
+            "ci95": [
+              -2.34375,
+              5.46875
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": -9.375,
+            "ci95": [
+              -14.453125,
+              -4.296875
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": 2.271285346852822,
+            "ci95": [
+              0.08994712412843645,
+              4.486392901403404
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": 0.14986926382806828,
+            "ci95": [
+              -0.02053525952318997,
+              0.31413831026013483
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.5634344888023541,
+            "ci95": [
+              0.10502429758570485,
+              1.0931749950617267
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.5370170732645176,
+            "ci95": [
+              0.04174159335591253,
+              1.1067389167314983
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.921875,
+            "ci95": [
+              -1.96875,
+              -0.01953125
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.790627285727241,
+            "ci95": [
+              -1.7008965381497196,
+              -0.0015287564288021145
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.4714864343386411,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B0.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -1.023281778619625,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B0.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": 10.714285714285714,
+            "ci95": [
+              5.357142857142857,
+              16.517857142857142
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": 5.803571428571429,
+            "ci95": [
+              0.44642857142857145,
+              11.160714285714286
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -2.232142857142857,
+            "ci95": [
+              -7.142857142857143,
+              2.6785714285714284
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 1.7857142857142858,
+            "ci95": [
+              -2.6785714285714284,
+              6.25
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": -10.714285714285714,
+            "ci95": [
+              -16.517857142857142,
+              -5.357142857142857
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": 2.595754682117511,
+            "ci95": [
+              0.1044568465831096,
+              5.12027567813157
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": 0.17127915866064947,
+            "ci95": [
+              -0.026575030611866807,
+              0.3586946499556021
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.6439251300598333,
+            "ci95": [
+              0.12024877663178261,
+              1.2534236954690208
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.61371313846791,
+            "ci95": [
+              0.0368288361380877,
+              1.2764884192433354
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -1.0535714285714286,
+            "ci95": [
+              -2.2589285714285716,
+              -0.022321428571428572
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.9035740408311325,
+            "ci95": [
+              -1.9564246965421777,
+              0.0036330648565520104
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.4714864343386411,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B0.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -1.023281778619625,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B0.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B0 - SPOWL 10M": {
+        "256": {
+          "success": {
+            "difference": -14.453125,
+            "ci95": [
+              -19.53125,
+              -9.375
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -10.9375,
+            "ci95": [
+              -15.625,
+              -6.25
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 0.78125,
+            "ci95": [
+              -3.125,
+              4.6875
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": -0.390625,
+            "ci95": [
+              -3.90625,
+              3.125
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 14.453125,
+            "ci95": [
+              9.375,
+              19.53125
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -2.876063696426338,
+            "ci95": [
+              -4.904293458603058,
+              -0.8680631794058306
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.4740367689656112,
+            "ci95": [
+              -0.6237302860568105,
+              -0.3248730410765956
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": -0.061433065629671546,
+            "ci95": [
+              -0.4305554741855639,
+              0.3265617850353688
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.07042123447276316,
+            "ci95": [
+              -0.47653984914489583,
+              0.349805067744567
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.1875,
+            "ci95": [
+              -0.9609375,
+              0.54296875
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.17063386667684674,
+            "ci95": [
+              -0.8440854739455022,
+              0.47546857876447113
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.15102182921591512,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B0 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -1.2514603463394558,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B0 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": -16.517857142857142,
+            "ci95": [
+              -22.321428571428573,
+              -11.160714285714286
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -12.5,
+            "ci95": [
+              -17.857142857142858,
+              -7.142857142857143
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 0.8928571428571429,
+            "ci95": [
+              -3.5714285714285716,
+              5.357142857142857
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": -0.44642857142857145,
+            "ci95": [
+              -4.464285714285714,
+              3.5714285714285716
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 16.517857142857142,
+            "ci95": [
+              11.160714285714286,
+              22.321428571428573
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -3.2869299387729582,
+            "ci95": [
+              -5.600984376045269,
+              -0.99352360747869
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.5417563073892699,
+            "ci95": [
+              -0.7107824122340121,
+              -0.3709632814105816
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": -0.07020921786248177,
+            "ci95": [
+              -0.4866692454145183,
+              0.3760649049836587
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.08035350911984818,
+            "ci95": [
+              -0.5431546480729966,
+              0.40932131112079556
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.21428571428571427,
+            "ci95": [
+              -1.09375,
+              0.6160714285714286
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.19501013334496772,
+            "ci95": [
+              -0.9701519412684444,
+              0.5378625629093423
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.15102182921591512,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B0 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -1.2514603463394558,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B0 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B1 - SPOWL 10M": {
+        "256": {
+          "success": {
+            "difference": -5.078125,
+            "ci95": [
+              -9.765625,
+              -0.390625
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -5.859375,
+            "ci95": [
+              -10.15625,
+              -1.5625
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -1.171875,
+            "ci95": [
+              -5.078125,
+              2.734375
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 1.171875,
+            "ci95": [
+              -3.125,
+              5.46875
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 5.078125,
+            "ci95": [
+              0.390625,
+              9.765625
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -0.6047783495735168,
+            "ci95": [
+              -3.025901506654636,
+              1.7948760858456538
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.3241675051375429,
+            "ci95": [
+              -0.498389963916181,
+              -0.156466376325192
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.5020014231726826,
+            "ci95": [
+              -0.013669730766122344,
+              1.103838510237311
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.4665958387917545,
+            "ci95": [
+              -0.07697653377563483,
+              1.098751070197189
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -1.109375,
+            "ci95": [
+              -2.28125,
+              -0.12109375
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.9612611524040877,
+            "ci95": [
+              -1.9686547601953917,
+              -0.10823912250068127
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.6225082635545562,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -2.274742124959081,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": -5.803571428571429,
+            "ci95": [
+              -11.160714285714286,
+              -0.44642857142857145
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -6.696428571428571,
+            "ci95": [
+              -11.607142857142858,
+              -1.7857142857142858
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -1.3392857142857142,
+            "ci95": [
+              -5.803571428571429,
+              3.125
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 1.3392857142857142,
+            "ci95": [
+              -3.5714285714285716,
+              6.25
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 5.803571428571429,
+            "ci95": [
+              0.44642857142857145,
+              11.160714285714286
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -0.6911752566554475,
+            "ci95": [
+              -3.3945954257207074,
+              2.059951022544209
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.3704771487286204,
+            "ci95": [
+              -0.5682034461371898,
+              -0.17225404353612275
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.5737159121973515,
+            "ci95": [
+              -0.020285953776277257,
+              1.2693889008206978
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.5333596293480618,
+            "ci95": [
+              -0.09184400624813803,
+              1.262495371103879
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -1.2678571428571428,
+            "ci95": [
+              -2.611607142857143,
+              -0.12053571428571429
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -1.0985841741761002,
+            "ci95": [
+              -2.2579124371359893,
+              -0.11232820075184675
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.6225082635545562,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -2.274742124959081,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B2 - SPOWL 10M": {
+        "256": {
+          "success": {
+            "difference": -8.59375,
+            "ci95": [
+              -13.28125,
+              -3.90625
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -5.078125,
+            "ci95": [
+              -10.15625,
+              0.0
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 2.734375,
+            "ci95": [
+              -1.5625,
+              7.03125
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": -2.734375,
+            "ci95": [
+              -6.640625,
+              1.171875
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 8.59375,
+            "ci95": [
+              3.90625,
+              13.28125
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -1.4100250463235857,
+            "ci95": [
+              -3.9450067220626828,
+              1.1166666683484796
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.2285436594724948,
+            "ci95": [
+              -0.41059959527234086,
+              -0.0470137194666996
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.25967654580797017,
+            "ci95": [
+              -0.31295431015141817,
+              0.88488608345408
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.24917909664700155,
+            "ci95": [
+              -0.34719341657143343,
+              0.8917702024434616
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.70703125,
+            "ci95": [
+              -1.89453125,
+              0.390625
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.6254639572106935,
+            "ci95": [
+              -1.6375328945803262,
+              0.3115476827345909
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.46698699006700317,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -2.109635460918555,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": -9.821428571428571,
+            "ci95": [
+              -15.178571428571429,
+              -4.464285714285714
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -5.803571428571429,
+            "ci95": [
+              -11.607142857142858,
+              -0.44642857142857145
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 3.125,
+            "ci95": [
+              -1.7857142857142858,
+              8.035714285714286
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": -3.125,
+            "ci95": [
+              -7.589285714285714,
+              1.3392857142857142
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 9.821428571428571,
+            "ci95": [
+              4.464285714285714,
+              15.178571428571429
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -1.6114571957983839,
+            "ci95": [
+              -4.47433620469926,
+              1.3030990800749767
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.26119275368285116,
+            "ci95": [
+              -0.4734231136470077,
+              -0.05157219051322151
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.2967731952091088,
+            "ci95": [
+              -0.36016074143625476,
+              1.0066507194015022
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.2848889125479846,
+            "ci95": [
+              -0.39021148350187673,
+              1.0225785687760822
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.8080357142857143,
+            "ci95": [
+              -2.1651785714285716,
+              0.45089285714285715
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.7148159510979355,
+            "ci95": [
+              -1.8710171829309026,
+              0.35817230430300506
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.46698699006700317,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -2.109635460918555,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        }
+      }
+    },
+    "reward_mppi": {
+      "B1 - B2": {
+        "256": {
+          "success": {
+            "difference": 1.171875,
+            "ci95": [
+              -3.125,
+              5.46875
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": 1.953125,
+            "ci95": [
+              -2.34375,
+              6.25
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -1.171875,
+            "ci95": [
+              -4.6875,
+              2.34375
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 0.78125,
+            "ci95": [
+              -3.515625,
+              5.46875
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": -1.171875,
+            "ci95": [
+              -5.46875,
+              3.125
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -0.5854239341154226,
+            "ci95": [
+              -2.4442604620289985,
+              1.2192757113823771
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.05233554446928121,
+            "ci95": [
+              -0.18217238595893898,
+              0.07417622262035943
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": -0.2187352218137093,
+            "ci95": [
+              -0.7627400822024781,
+              0.24980638354565515
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.20401176831670398,
+            "ci95": [
+              -0.7584566035262792,
+              0.28119852207514123
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": 0.48046875,
+            "ci95": [
+              -0.4375,
+              1.5390625
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": 0.39937990393832884,
+            "ci95": [
+              -0.39921713712223883,
+              1.316475186998556
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": 0.2677213024403602,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B2.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -1.1897391437469096,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B2.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": 1.3392857142857142,
+            "ci95": [
+              -3.5714285714285716,
+              6.25
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": 2.232142857142857,
+            "ci95": [
+              -2.6785714285714284,
+              7.142857142857143
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -1.3392857142857142,
+            "ci95": [
+              -5.357142857142857,
+              2.6785714285714284
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 0.8928571428571429,
+            "ci95": [
+              -4.017857142857143,
+              5.803571428571429
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": -1.3392857142857142,
+            "ci95": [
+              -6.25,
+              3.5714285714285716
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -0.6690559247033402,
+            "ci95": [
+              -2.8156918086966742,
+              1.3897098618627466
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.05981205082203566,
+            "ci95": [
+              -0.2076419850569184,
+              0.08607561585807633
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": -0.2499831106442392,
+            "ci95": [
+              -0.8401797565175231,
+              0.2785690539162094
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.23309351857774022,
+            "ci95": [
+              -0.8433486499341268,
+              0.32063913227778307
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": 0.5491071428571429,
+            "ci95": [
+              -0.48671874999999987,
+              1.7098214285714286
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": 0.45643417592951874,
+            "ci95": [
+              -0.44496991302287414,
+              1.4664006995959666
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": 0.2677213024403602,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B2.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -1.1897391437469096,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B2.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B2 - B0": {
+        "256": {
+          "success": {
+            "difference": -0.390625,
+            "ci95": [
+              -4.296875,
+              3.515625
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -1.171875,
+            "ci95": [
+              -5.078125,
+              2.734375
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 0.0,
+            "ci95": [
+              -3.90625,
+              3.90625
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": -2.34375,
+            "ci95": [
+              -6.640625,
+              1.953125
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 0.390625,
+            "ci95": [
+              -3.515625,
+              4.296875
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": 1.0523948746935388,
+            "ci95": [
+              -0.528385687565623,
+              2.71935829819196
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": 0.1781827488891884,
+            "ci95": [
+              0.06908805662074374,
+              0.28875367755699755
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.1318540603491929,
+            "ci95": [
+              -0.2981253291115552,
+              0.5888634919152997
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.10637787460559522,
+            "ci95": [
+              -0.3571566992305992,
+              0.5880049686804893
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.26171875,
+            "ci95": [
+              -1.17578125,
+              0.6015625
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.16139338625346805,
+            "ci95": [
+              -0.939036285737455,
+              0.5822410264988725
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.3690857223470281,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or B0.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -0.7539066729769617,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or B0.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": -0.44642857142857145,
+            "ci95": [
+              -4.910714285714286,
+              4.017857142857143
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -1.3392857142857142,
+            "ci95": [
+              -5.803571428571429,
+              3.125
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 0.0,
+            "ci95": [
+              -4.464285714285714,
+              4.464285714285714
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": -2.6785714285714284,
+            "ci95": [
+              -7.589285714285714,
+              1.7857142857142858
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 0.44642857142857145,
+            "ci95": [
+              -4.017857142857143,
+              4.910714285714286
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": 1.2027369996497583,
+            "ci95": [
+              -0.6059912400161258,
+              3.111635091387262
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": 0.2036374273019296,
+            "ci95": [
+              0.07775349074717054,
+              0.3300223122348524
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.1506903546847919,
+            "ci95": [
+              -0.3418014415312342,
+              0.6744921402664678
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.12158661884585545,
+            "ci95": [
+              -0.4085225578618755,
+              0.6692445897778463
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.29910714285714285,
+            "ci95": [
+              -1.34375,
+              0.6919642857142857
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.1844495842896777,
+            "ci95": [
+              -1.071821604015755,
+              0.6627678269815106
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.3690857223470281,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or B0.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -0.7539066729769617,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or B0.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B1 - B0": {
+        "256": {
+          "success": {
+            "difference": 0.78125,
+            "ci95": [
+              -3.125,
+              4.6875
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": 0.78125,
+            "ci95": [
+              -3.125,
+              4.6875
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -1.171875,
+            "ci95": [
+              -4.6875,
+              2.34375
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": -1.5625,
+            "ci95": [
+              -5.859375,
+              2.734375
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": -0.78125,
+            "ci95": [
+              -4.6875,
+              3.125
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": 0.4669709405781158,
+            "ci95": [
+              -1.5131854878488862,
+              2.425433687567162
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": 0.12584720441990715,
+            "ci95": [
+              0.006452881536738172,
+              0.2405697413235836
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": -0.08688116146451641,
+            "ci95": [
+              -0.6265070934838376,
+              0.4371540857631054
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.09763389371110875,
+            "ci95": [
+              -0.6481475087749492,
+              0.44799190225645574
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": 0.21875,
+            "ci95": [
+              -0.8125,
+              1.28125
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": 0.2379865176848609,
+            "ci95": [
+              -0.646644185411913,
+              1.1524437246688959
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.10136441990666789,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B0.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -1.9436458167238713,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B0.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": 0.8928571428571429,
+            "ci95": [
+              -3.5714285714285716,
+              5.803571428571429
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": 0.8928571428571429,
+            "ci95": [
+              -3.5714285714285716,
+              5.357142857142857
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -1.3392857142857142,
+            "ci95": [
+              -5.357142857142857,
+              2.6785714285714284
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": -1.7857142857142858,
+            "ci95": [
+              -6.696428571428571,
+              3.125
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": -0.8928571428571429,
+            "ci95": [
+              -5.803571428571429,
+              3.5714285714285716
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": 0.5336810749464183,
+            "ci95": [
+              -1.7248813982936126,
+              2.7606613466917405
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": 0.14382537647989393,
+            "ci95": [
+              0.006635728457140043,
+              0.2760039888464519
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": -0.09929275595944732,
+            "ci95": [
+              -0.6910567407152364,
+              0.5024545101257472
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.11150689973188475,
+            "ci95": [
+              -0.7181217367068516,
+              0.5090316662391919
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": 0.25,
+            "ci95": [
+              -0.9419642857142857,
+              1.40625
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": 0.27198459163984107,
+            "ci95": [
+              -0.7486904189926262,
+              1.2678351946850235
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.10136441990666789,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B0.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -1.9436458167238713,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B0.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B0 - SPOWL 10M": {
+        "256": {
+          "success": {
+            "difference": -7.421875,
+            "ci95": [
+              -12.109375,
+              -3.125
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -5.46875,
+            "ci95": [
+              -10.15625,
+              -0.78125
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -2.34375,
+            "ci95": [
+              -7.03125,
+              2.34375
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 1.953125,
+            "ci95": [
+              -2.34375,
+              6.25
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 7.421875,
+            "ci95": [
+              3.125,
+              12.109375
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -1.7834089614913369,
+            "ci95": [
+              -3.78715440216189,
+              0.19565631578060724
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.5102803426089677,
+            "ci95": [
+              -0.6519126439620665,
+              -0.37192382906612015
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.06129041769623278,
+            "ci95": [
+              -0.45074641943854404,
+              0.5914580288301448
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.08363908128631437,
+            "ci95": [
+              -0.46296810606493394,
+              0.6437596366003865
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.30078125,
+            "ci95": [
+              -1.35546875,
+              0.72265625
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.29775368011932646,
+            "ci95": [
+              -1.2136769599204729,
+              0.5908722893968245
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.11054297026129012,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B0 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -0.16701684022840113,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B0 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": -8.482142857142858,
+            "ci95": [
+              -13.392857142857142,
+              -3.5714285714285716
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -6.25,
+            "ci95": [
+              -11.607142857142858,
+              -0.8928571428571429
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -2.6785714285714284,
+            "ci95": [
+              -8.035714285714286,
+              2.6785714285714284
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 2.232142857142857,
+            "ci95": [
+              -2.6785714285714284,
+              7.142857142857143
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 8.482142857142858,
+            "ci95": [
+              3.5714285714285716,
+              13.392857142857142
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -2.0381816702758138,
+            "ci95": [
+              -4.3344710374225315,
+              0.25798649883013364
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.5831775344102488,
+            "ci95": [
+              -0.7401694894006604,
+              -0.42707577058221335
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.07004619165283746,
+            "ci95": [
+              -0.509698841892906,
+              0.6756548439545248
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.09557688181342071,
+            "ci95": [
+              -0.5219363942712562,
+              0.7395494786727114
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.34375,
+            "ci95": [
+              -1.5447544642857143,
+              0.8080357142857143
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.34028992013637316,
+            "ci95": [
+              -1.3865769720557866,
+              0.6594131469541497
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.11054297026129012,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B0 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -0.16701684022840113,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B0 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B1 - SPOWL 10M": {
+        "256": {
+          "success": {
+            "difference": -6.640625,
+            "ci95": [
+              -10.9375,
+              -2.34375
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -4.6875,
+            "ci95": [
+              -8.984375,
+              -0.390625
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -3.515625,
+            "ci95": [
+              -7.041015624999991,
+              0.0
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 0.390625,
+            "ci95": [
+              -3.90625,
+              4.6875
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 6.640625,
+            "ci95": [
+              2.34375,
+              10.9375
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -1.316438020913221,
+            "ci95": [
+              -3.2335339138474244,
+              0.636655519896683
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.38443313818906055,
+            "ci95": [
+              -0.5327938191425492,
+              -0.23966085317741553
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": -0.02559074376828363,
+            "ci95": [
+              -0.7503974764278338,
+              0.682418464410279
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.01399481242479439,
+            "ci95": [
+              -0.7641122598910891,
+              0.7193181585744002
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.08203125,
+            "ci95": [
+              -1.484375,
+              1.33984375
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.059767162434465504,
+            "ci95": [
+              -1.270001629355402,
+              1.1732330520399479
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.211907390167958,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -2.1106626569522726,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": -7.589285714285714,
+            "ci95": [
+              -12.5,
+              -2.6785714285714284
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -5.357142857142857,
+            "ci95": [
+              -10.267857142857142,
+              -0.44642857142857145
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -4.017857142857143,
+            "ci95": [
+              -8.035714285714286,
+              0.0
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 0.44642857142857145,
+            "ci95": [
+              -4.464285714285714,
+              5.357142857142857
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 7.589285714285714,
+            "ci95": [
+              2.6785714285714284,
+              12.5
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -1.5045005953293955,
+            "ci95": [
+              -3.690219176310581,
+              0.7373001055965082
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.439352157930355,
+            "ci95": [
+              -0.6045601145980061,
+              -0.27522606616062767
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": -0.02924656430660986,
+            "ci95": [
+              -0.8278213241628394,
+              0.7792990534566119
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.015930017918464046,
+            "ci95": [
+              -0.8409512622933782,
+              0.8251519109350347
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.09375,
+            "ci95": [
+              -1.6785714285714286,
+              1.46875
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.06830532849653204,
+            "ci95": [
+              -1.4421586550762597,
+              1.2943943677160794
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.211907390167958,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -2.1106626569522726,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B2 - SPOWL 10M": {
+        "256": {
+          "success": {
+            "difference": -7.8125,
+            "ci95": [
+              -12.5,
+              -3.515625
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -6.640625,
+            "ci95": [
+              -11.328125,
+              -1.953125
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -2.34375,
+            "ci95": [
+              -6.640625,
+              1.953125
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": -0.390625,
+            "ci95": [
+              -5.078125,
+              4.296875
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 7.8125,
+            "ci95": [
+              3.515625,
+              12.5
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -0.7310140867977981,
+            "ci95": [
+              -2.5354100171174614,
+              1.1128070215832655
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.3320975937197794,
+            "ci95": [
+              -0.47465814184690375,
+              -0.18954698743710205
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.19314447804542567,
+            "ci95": [
+              -0.3730241438393592,
+              0.7825332365581918
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.1900169558919096,
+            "ci95": [
+              -0.4196241840402665,
+              0.8147667338476685
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.5625,
+            "ci95": [
+              -1.73046875,
+              0.55859375
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.45914706637279457,
+            "ci95": [
+              -1.460843316614048,
+              0.5082682890653452
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.4796286926083182,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -0.9209235132053628,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": -8.928571428571429,
+            "ci95": [
+              -14.285714285714286,
+              -4.017857142857143
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -7.589285714285714,
+            "ci95": [
+              -12.946428571428571,
+              -2.232142857142857
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -2.6785714285714284,
+            "ci95": [
+              -7.589285714285714,
+              2.232142857142857
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": -0.44642857142857145,
+            "ci95": [
+              -5.803571428571429,
+              4.910714285714286
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 8.928571428571429,
+            "ci95": [
+              4.017857142857143,
+              14.285714285714286
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -0.835444670626055,
+            "ci95": [
+              -2.939470304480678,
+              1.295654113025312
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.37954010710831937,
+            "ci95": [
+              -0.5433294875677903,
+              -0.21784242600056195
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.22073654633762935,
+            "ci95": [
+              -0.41456900399437285,
+              0.9026169213473983
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.21716350065927617,
+            "ci95": [
+              -0.46833306904878436,
+              0.9456334403151728
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.6428571428571429,
+            "ci95": [
+              -1.9910714285714286,
+              0.6160714285714286
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.5247395044260509,
+            "ci95": [
+              -1.6769824557526443,
+              0.5542933328100101
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.4796286926083182,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -0.9209235132053628,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        }
+      }
+    },
+    "full_spowl": {
+      "B1 - B2": {
+        "256": {
+          "success": {
+            "difference": -0.390625,
+            "ci95": [
+              -3.515625,
+              2.734375
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -2.734375,
+            "ci95": [
+              -6.25,
+              0.78125
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 2.34375,
+            "ci95": [
+              -1.171875,
+              5.859375
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": -1.5625,
+            "ci95": [
+              -5.46875,
+              1.953125
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 0.390625,
+            "ci95": [
+              -2.734375,
+              3.515625
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -0.14567140722984673,
+            "ci95": [
+              -1.2617952152909517,
+              0.9733144184445958
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.11006200197876581,
+            "ci95": [
+              -0.19494216616653542,
+              -0.02558256660988838
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.1777142210353766,
+            "ci95": [
+              -0.2404389013664934,
+              0.5814504500394131
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.15833244317232964,
+            "ci95": [
+              -0.27260588193747043,
+              0.5831874738310683
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.34375,
+            "ci95": [
+              -1.1328125,
+              0.4609375
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.3100541935098238,
+            "ci95": [
+              -0.9889056732736305,
+              0.37714362070307916
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.18057194056405423,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B2.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": 0.15118525044826026,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B2.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": -0.44642857142857145,
+            "ci95": [
+              -4.017857142857143,
+              3.125
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -3.125,
+            "ci95": [
+              -7.142857142857143,
+              0.8928571428571429
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 2.6785714285714284,
+            "ci95": [
+              -1.3392857142857142,
+              6.696428571428571
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": -1.7857142857142858,
+            "ci95": [
+              -6.25,
+              2.6785714285714284
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 0.44642857142857145,
+            "ci95": [
+              -3.125,
+              4.017857142857143
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -0.16648160826268224,
+            "ci95": [
+              -1.4475236466470152,
+              1.0914940414025986
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.1257851451185895,
+            "ci95": [
+              -0.22613452144339197,
+              -0.02999541411299954
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.20310196689757326,
+            "ci95": [
+              -0.27676775242769025,
+              0.6668381525970701
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.18093337368824688,
+            "ci95": [
+              -0.3200747211342999,
+              0.6699535829136989
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.39285714285714285,
+            "ci95": [
+              -1.2991071428571428,
+              0.5357142857142857
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.354347649725513,
+            "ci95": [
+              -1.1344363697263695,
+              0.4430572829641668
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.18057194056405423,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B2.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": 0.15118525044826026,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B2.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B2 - B0": {
+        "256": {
+          "success": {
+            "difference": 4.296875,
+            "ci95": [
+              0.78125,
+              7.8125
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": 1.953125,
+            "ci95": [
+              -2.34375,
+              6.25
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -0.78125,
+            "ci95": [
+              -4.296875,
+              2.734375
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 2.34375,
+            "ci95": [
+              -1.5625,
+              6.25
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": -4.296875,
+            "ci95": [
+              -7.8125,
+              -0.78125
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": 1.8067530543734822,
+            "ci95": [
+              0.8000670632407216,
+              2.944604788732761
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": 0.29412440011907925,
+            "ci95": [
+              0.2033391965785194,
+              0.3846103205745175
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": -0.048892318771460275,
+            "ci95": [
+              -0.3119928341580222,
+              0.22824869886129812
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.07135294618243737,
+            "ci95": [
+              -0.36106424450175467,
+              0.23310878346429975
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": 0.16796875,
+            "ci95": [
+              -0.3828125,
+              0.69140625
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": 0.1635939266110635,
+            "ci95": [
+              -0.30240877932441124,
+              0.6106068632585063
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": 0.028849256837116144,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or B0.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": 0.5373949140282636,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or B0.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": 4.910714285714286,
+            "ci95": [
+              0.8928571428571429,
+              8.928571428571429
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": 2.6785714285714284,
+            "ci95": [
+              -1.7857142857142858,
+              7.589285714285714
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": -0.8928571428571429,
+            "ci95": [
+              -4.910714285714286,
+              3.125
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 2.232142857142857,
+            "ci95": [
+              -2.232142857142857,
+              6.696428571428571
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": -4.910714285714286,
+            "ci95": [
+              -8.928571428571429,
+              -0.8928571428571429
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": 2.0648606335696935,
+            "ci95": [
+              0.9501297400667432,
+              3.3332205135179214
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": 0.3361421715646621,
+            "ci95": [
+              0.23565492125104923,
+              0.437542562799684
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": -0.055876935738811744,
+            "ci95": [
+              -0.35334230182428356,
+              0.25772938429703446
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.07940312518122486,
+            "ci95": [
+              -0.40859102917171813,
+              0.2677269778044303
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": 0.1875,
+            "ci95": [
+              -0.4375,
+              0.7767857142857143
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": 0.1825002018412154,
+            "ci95": [
+              -0.3510716272052228,
+              0.6853146150188538
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": 0.028849256837116144,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or B0.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": 0.5373949140282636,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or B0.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B1 - B0": {
+        "256": {
+          "success": {
+            "difference": 3.90625,
+            "ci95": [
+              0.0,
+              7.8125
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -0.78125,
+            "ci95": [
+              -5.078125,
+              3.515625
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 1.5625,
+            "ci95": [
+              -2.34375,
+              5.46875
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 0.78125,
+            "ci95": [
+              -2.734375,
+              4.296875
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": -3.90625,
+            "ci95": [
+              -7.8125,
+              0.0
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": 1.6610816471436352,
+            "ci95": [
+              0.3920506946387787,
+              3.1022718431060383
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": 0.18406239814031347,
+            "ci95": [
+              0.08357287933226228,
+              0.28429319372048667
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.12882190226391632,
+            "ci95": [
+              -0.25155376182384437,
+              0.5004695796509405
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.08697949698989227,
+            "ci95": [
+              -0.30938687527180914,
+              0.47678423387272884
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.17578125,
+            "ci95": [
+              -0.89453125,
+              0.5546875
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.14646026689876035,
+            "ci95": [
+              -0.7622475098249148,
+              0.4860148961424024
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.1517226837269381,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B0.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": 0.6885801644765238,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B0.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": 4.464285714285714,
+            "ci95": [
+              0.0,
+              8.928571428571429
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -0.44642857142857145,
+            "ci95": [
+              -4.910714285714286,
+              4.464285714285714
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 1.7857142857142858,
+            "ci95": [
+              -2.232142857142857,
+              6.25
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 0.44642857142857145,
+            "ci95": [
+              -3.125,
+              4.017857142857143
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": -4.464285714285714,
+            "ci95": [
+              -8.928571428571429,
+              0.0
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": 1.8983790253070119,
+            "ci95": [
+              0.42908463151064874,
+              3.5215489535479003
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": 0.21035702644607257,
+            "ci95": [
+              0.09686847547536932,
+              0.32511729178161214
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.1472250311587615,
+            "ci95": [
+              -0.2953984924900139,
+              0.579748148767496
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": 0.10153024850702204,
+            "ci95": [
+              -0.3544446374812925,
+              0.5519533843337256
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.20535714285714285,
+            "ci95": [
+              -1.0446428571428572,
+              0.6339285714285714
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.17184744788429754,
+            "ci95": [
+              -0.8933312257562648,
+              0.5515762150441144
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.1517226837269381,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B0.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": 0.6885801644765238,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or B0.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B0 - SPOWL 10M": {
+        "256": {
+          "success": {
+            "difference": -12.109375,
+            "ci95": [
+              -16.796875,
+              -7.8125
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -8.59375,
+            "ci95": [
+              -13.28125,
+              -3.90625
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 1.171875,
+            "ci95": [
+              -2.734375,
+              5.078125
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 0.78125,
+            "ci95": [
+              -2.34375,
+              3.90625
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 12.109375,
+            "ci95": [
+              7.8125,
+              16.796875
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -2.3384949347802837,
+            "ci95": [
+              -4.523727107127786,
+              -0.13796448316179274
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.64047425616605,
+            "ci95": [
+              -0.7778114801243,
+              -0.5044422484576871
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": -0.07905655182956384,
+            "ci95": [
+              -0.5057969156526062,
+              0.365955758735926
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.10263195157969562,
+            "ci95": [
+              -0.5485772476340756,
+              0.35071187268693865
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.0703125,
+            "ci95": [
+              -0.91015625,
+              0.7421875
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.06719743686917556,
+            "ci95": [
+              -0.7795278964701692,
+              0.6222581018374602
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.07841658545430819,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B0 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -0.39416638612123356,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B0 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": -13.839285714285714,
+            "ci95": [
+              -19.196428571428573,
+              -8.928571428571429
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -10.267857142857142,
+            "ci95": [
+              -15.625,
+              -5.357142857142857
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 1.3392857142857142,
+            "ci95": [
+              -3.125,
+              5.803571428571429
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 1.3392857142857142,
+            "ci95": [
+              -2.232142857142857,
+              4.910714285714286
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 13.839285714285714,
+            "ci95": [
+              8.928571428571429,
+              19.196428571428573
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -2.6725656397488957,
+            "ci95": [
+              -5.131232567346048,
+              -0.21603707978465297
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.7319705784754857,
+            "ci95": [
+              -0.8842113329176595,
+              -0.5799110284097821
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": -0.09035034494807295,
+            "ci95": [
+              -0.5846536884440285,
+              0.42177395670163337
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.11941458600780866,
+            "ci95": [
+              -0.6356076672925071,
+              0.4061017296895749
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.07589285714285714,
+            "ci95": [
+              -1.0491071428571428,
+              0.8616071428571429
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.07233278499334357,
+            "ci95": [
+              -0.894099445878591,
+              0.7186797325221936
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.07841658545430819,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B0 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": -0.39416638612123356,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B0 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B1 - SPOWL 10M": {
+        "256": {
+          "success": {
+            "difference": -8.203125,
+            "ci95": [
+              -12.109375,
+              -4.296875
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -9.375,
+            "ci95": [
+              -14.0625,
+              -4.6875
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 2.734375,
+            "ci95": [
+              -0.78125,
+              6.640625
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 1.5625,
+            "ci95": [
+              -1.953125,
+              5.46875
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 8.203125,
+            "ci95": [
+              4.296875,
+              12.109375
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -0.6774132876366483,
+            "ci95": [
+              -2.5875795439672773,
+              1.3325148535425293
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.4564118580257365,
+            "ci95": [
+              -0.5949589509630455,
+              -0.3186677039520954
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.049765350434352484,
+            "ci95": [
+              -0.317231745932178,
+              0.45753270646331495
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.015652454589803355,
+            "ci95": [
+              -0.4056140119532824,
+              0.41536569466964435
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.24609375,
+            "ci95": [
+              -1.03125,
+              0.46484375
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.21365770376793594,
+            "ci95": [
+              -0.8914004826524465,
+              0.4020098440212731
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.23013926918124628,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": 0.29441377835529026,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": -9.375,
+            "ci95": [
+              -13.839285714285714,
+              -4.910714285714286
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -10.714285714285714,
+            "ci95": [
+              -16.071428571428573,
+              -5.357142857142857
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 3.125,
+            "ci95": [
+              -0.8928571428571429,
+              7.142857142857143
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 1.7857142857142858,
+            "ci95": [
+              -2.6785714285714284,
+              6.25
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 9.375,
+            "ci95": [
+              4.910714285714286,
+              13.839285714285714
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -0.774186614441884,
+            "ci95": [
+              -3.0191041967941867,
+              1.5178935863631757
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.5216135520294133,
+            "ci95": [
+              -0.6769971333552833,
+              -0.3644296846797264
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": 0.05687468621068855,
+            "ci95": [
+              -0.36702857639962444,
+              0.5339984070877699
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.01788433750078663,
+            "ci95": [
+              -0.46901248849134203,
+              0.4863404775131183
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": -0.28125,
+            "ci95": [
+              -1.1964285714285714,
+              0.5357142857142857
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": -0.24418023287764118,
+            "ci95": [
+              -1.0362804048731933,
+              0.46432914948649484
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.23013926918124628,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": 0.29441377835529026,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B1 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        }
+      },
+      "B2 - SPOWL 10M": {
+        "256": {
+          "success": {
+            "difference": -7.8125,
+            "ci95": [
+              -12.109375,
+              -3.515625
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -6.640625,
+            "ci95": [
+              -10.9375,
+              -2.34375
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 0.390625,
+            "ci95": [
+              -3.125,
+              3.90625
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 3.125,
+            "ci95": [
+              -0.390625,
+              6.640625
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 7.8125,
+            "ci95": [
+              3.515625,
+              12.109375
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -0.5317418804068016,
+            "ci95": [
+              -2.531473731905476,
+              1.574754152837669
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.34634985604697077,
+            "ci95": [
+              -0.48422014415209175,
+              -0.20716991239009494
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": -0.1279488706010241,
+            "ci95": [
+              -0.5952197336745353,
+              0.3621356740444041
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.173984897762133,
+            "ci95": [
+              -0.6687434621225179,
+              0.3347645341651378
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": 0.09765625,
+            "ci95": [
+              -0.84375,
+              1.0078125
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": 0.09639648974188797,
+            "ci95": [
+              -0.7094137484137492,
+              0.8730078498043395
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.04956732861719204,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": 0.14322852790703,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        },
+        "224": {
+          "success": {
+            "difference": -8.928571428571429,
+            "ci95": [
+              -13.839285714285714,
+              -4.017857142857143
+            ],
+            "unit": "pp"
+          },
+          "safe_success": {
+            "difference": -7.589285714285714,
+            "ci95": [
+              -12.946428571428571,
+              -2.6785714285714284
+            ],
+            "unit": "pp"
+          },
+          "collision_rate": {
+            "difference": 0.44642857142857145,
+            "ci95": [
+              -3.5714285714285716,
+              4.910714285714286
+            ],
+            "unit": "pp"
+          },
+          "offroad_rate": {
+            "difference": 3.5714285714285716,
+            "ci95": [
+              -0.44642857142857145,
+              7.589285714285714
+            ],
+            "unit": "pp"
+          },
+          "timeout_rate": {
+            "difference": 8.928571428571429,
+            "ci95": [
+              4.017857142857143,
+              13.839285714285714
+            ],
+            "unit": "pp"
+          },
+          "route_completion": {
+            "difference": -0.6077050061792016,
+            "ci95": [
+              -2.9010951702836634,
+              1.7909918191758394
+            ],
+            "unit": "pp"
+          },
+          "average_speed": {
+            "difference": -0.39582840691082366,
+            "ci95": [
+              -0.5518955825223584,
+              -0.24021218318149393
+            ],
+            "unit": "native"
+          },
+          "episode_reward": {
+            "difference": -0.1462272806868847,
+            "ci95": [
+              -0.6817459165248546,
+              0.4000421405735169
+            ],
+            "unit": "native"
+          },
+          "ddr_episode_return": {
+            "difference": -0.19881771118903352,
+            "ci95": [
+              -0.7616316716894374,
+              0.37146114488901705
+            ],
+            "unit": "native"
+          },
+          "episode_cost": {
+            "difference": 0.11160714285714286,
+            "ci95": [
+              -0.9419642857142857,
+              1.1428571428571428
+            ],
+            "unit": "native"
+          },
+          "initial_discounted_cost": {
+            "difference": 0.11016741684787187,
+            "ci95": [
+              -0.7897908900514592,
+              0.994713527144371
+            ],
+            "unit": "native"
+          },
+          "window_discounted_cost_to_go": {
+            "difference": -0.04956732861719204,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or SPOWL 10M.",
+            "unit": "native"
+          },
+          "window_budget_violation_rate": {
+            "difference": 0.14322852790703,
+            "ci95": null,
+            "reason": "Missing paired state-window contribution in B2 or SPOWL 10M.",
+            "unit": "pp"
+          }
+        }
+      }
+    }
+  },
+  "conclusion": {
+    "temporal_effect": "跨时间增量的区间覆盖零，当前未分辨两条路径的效果差异。",
+    "local_effect": "局部物理梯度比纯 SPOWL 提高了目标外无事故到达率。",
+    "continuation_regression": "续训后主要指标明确低于 10M 起点的组为 B0、B1、B2。",
+    "next_stage": "建议先在相同预算下补足独立 Seed 并核实续训退化，再决定是否扩展到 10M。",
+    "versus_start": {
+      "B0": {
+        "difference": -12.5,
+        "ci95": [
+          -17.857142857142858,
+          -7.142857142857143
+        ],
+        "unit": "pp"
+      },
+      "B1": {
+        "difference": -6.696428571428571,
+        "ci95": [
+          -11.607142857142858,
+          -1.7857142857142858
+        ],
+        "unit": "pp"
+      },
+      "B2": {
+        "difference": -5.803571428571429,
+        "ci95": [
+          -11.607142857142858,
+          -0.44642857142857145
+        ],
+        "unit": "pp"
+      }
+    }
+  }
+}

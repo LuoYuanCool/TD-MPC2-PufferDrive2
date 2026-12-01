@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "synthetic_fd_max_abs_error": 2.0094393608487734e-13,
+  "bitwise_parameter_updates": true,
+  "bitwise_preclip_gradients": true,
+  "bitwise_optimizer_step_gradients": true,
+  "encoder_has_no_auxiliary_gradients": true,
+  "physical_only_gradient_layer_norms": [
+    0.0038480113726109266,
+    0.0011316321324557066,
+    0.00040570669807493687,
+    0.0011779023334383965,
+    0.002872461685910821,
+    0.00023358201724477112,
+    0.0006877637933939695,
+    0.0010967568960040808,
+    0.010579866357147694,
+    0.0011429948499426246
+  ],
+  "combined_gradient_norm": 0.026299523189663887
+}

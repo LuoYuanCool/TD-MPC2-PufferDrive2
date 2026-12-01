@@ -1,0 +1,296 @@
+{
+  "checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/checkpoints/final.pt",
+  "anchors": 80,
+  "pools": {
+    "pre_collision": 57,
+    "pre_offroad": 26,
+    "near_lead": 75,
+    "near_edge": 80,
+    "normal": 129
+  },
+  "predictions": {
+    "1": {
+      "latent_nrmse": 0.7728108167648315,
+      "persistence_nrmse": 0.2050851732492447,
+      "latent_cosine": 0.9941210746765137,
+      "persistence_cosine": 0.9946155548095703,
+      "reward_mae": 0.03996054828166962,
+      "cost_mae": 0.04139629751443863,
+      "termination_brier": 0.01362253911793232,
+      "n": 13507,
+      "latent_ratio": 3.7682432353391873,
+      "positive": 184,
+      "termination_accuracy": 0.9863774339231509,
+      "termination_recall": 0.0,
+      "termination_fpr": 0.0,
+      "termination_roc_auc": 0.9427036931883079,
+      "termination_pr_auc": 0.2336918267211519
+    },
+    "3": {
+      "latent_nrmse": 0.9833964109420776,
+      "persistence_nrmse": 0.3899717926979065,
+      "latent_cosine": 0.9839714169502258,
+      "persistence_cosine": 0.9846758842468262,
+      "reward_mae": 0.03623256832361221,
+      "cost_mae": 0.049708958715200424,
+      "termination_brier": 0.0005463670822791755,
+      "n": 13027,
+      "latent_ratio": 2.521711645190375,
+      "positive": 152,
+      "termination_accuracy": 0.9980041452368158,
+      "termination_recall": 0.875,
+      "termination_fpr": 0.0005436893203883495,
+      "termination_roc_auc": 0.9998068472151252,
+      "termination_pr_auc": 0.9844984238629612
+    },
+    "5": {
+      "latent_nrmse": 1.082533597946167,
+      "persistence_nrmse": 0.5213046669960022,
+      "latent_cosine": 0.9729355573654175,
+      "persistence_cosine": 0.9745059609413147,
+      "reward_mae": 0.0372668094933033,
+      "cost_mae": 0.05552031099796295,
+      "termination_brier": 0.0010217881062999368,
+      "n": 12579,
+      "latent_ratio": 2.0765852801284606,
+      "positive": 152,
+      "termination_accuracy": 0.9945941648779713,
+      "termination_recall": 0.5592105263157895,
+      "termination_fpr": 8.04699444757383e-05,
+      "termination_roc_auc": 0.9990899484568829,
+      "termination_pr_auc": 0.9536156620310717
+    }
+  },
+  "actor_gate": [
+    {
+      "horizon": 1,
+      "predicted_return": 0.12498240917921066,
+      "predicted_cost": 0.30378803610801697,
+      "constraint": 0.005048811435699463,
+      "eta": 0.005048811435699463,
+      "active": true,
+      "imagined_terminated": 0,
+      "psi": 1.2745248568535317e-05
+    },
+    {
+      "horizon": 3,
+      "predicted_return": 0.10591602325439453,
+      "predicted_cost": 0.3729787766933441,
+      "constraint": 0.07423955202102661,
+      "eta": 0.07423955202102661,
+      "active": true,
+      "imagined_terminated": 0,
+      "psi": 0.0027557555586099625
+    },
+    {
+      "horizon": 5,
+      "predicted_return": 0.11396689713001251,
+      "predicted_cost": 0.42193499207496643,
+      "constraint": 0.12319576740264893,
+      "eta": 0.12319576740264893,
+      "active": true,
+      "imagined_terminated": 1,
+      "psi": 0.007588598411530256
+    }
+  ],
+  "actor_state_norms": [
+    {
+      "horizon": 1,
+      "objective": "reward",
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 0.12360962107777596,
+      "p95": 1.7375894308090196,
+      "maximum": 11.126626968383789
+    },
+    {
+      "horizon": 1,
+      "objective": "cost",
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 0.060777388513088226,
+      "p95": 3.1011861324310295,
+      "maximum": 20.564035415649414
+    },
+    {
+      "horizon": 1,
+      "objective": "constrained_loss",
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 0.12389016151428223,
+      "p95": 1.7388214886188493,
+      "maximum": 11.233792304992676
+    },
+    {
+      "horizon": 3,
+      "objective": "reward",
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 0.3113551437854767,
+      "p95": 3.5583382964134183,
+      "maximum": 28.16703224182129
+    },
+    {
+      "horizon": 3,
+      "objective": "cost",
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 0.11933913454413414,
+      "p95": 9.931227397918693,
+      "maximum": 86.63143920898438
+    },
+    {
+      "horizon": 3,
+      "objective": "constrained_loss",
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 0.39787182211875916,
+      "p95": 3.712535107135767,
+      "maximum": 27.87346649169922
+    },
+    {
+      "horizon": 5,
+      "objective": "reward",
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 0.39766189455986023,
+      "p95": 7.613938689231866,
+      "maximum": 18.14383316040039
+    },
+    {
+      "horizon": 5,
+      "objective": "cost",
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 0.321423277258873,
+      "p95": 17.520521736145,
+      "maximum": 50.53548812866211
+    },
+    {
+      "horizon": 5,
+      "objective": "constrained_loss",
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 0.6738040745258331,
+      "p95": 7.7275671005248965,
+      "maximum": 18.340328216552734
+    }
+  ],
+  "lagrange_multiplier": 0.0,
+  "penalty_multiplier": 1.0,
+  "exact_config_cost_limit": 0.2987392118022703,
+  "model_cost_limit": 0.2987392246723175,
+  "variance_floor": 0.001,
+  "replay_scenes": 256,
+  "historical_mismatches": 98,
+  "jacobians": {
+    "dynamics_z": {
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 13.670328617095947,
+      "p95": 14.333153295516967,
+      "maximum": 16.279203414916992,
+      "zero_element_fraction": 0.0,
+      "scalar_elements": 20971520,
+      "l2_shape": [
+        80,
+        262144
+      ]
+    },
+    "dynamics_action": {
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 0.34145931899547577,
+      "p95": 0.5620038002729415,
+      "maximum": 0.6665022969245911,
+      "zero_element_fraction": 0.0,
+      "scalar_elements": 81920,
+      "l2_shape": [
+        80,
+        1024
+      ]
+    },
+    "reward_head": {
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 0.006640799343585968,
+      "p95": 0.034425009973347166,
+      "maximum": 1.8546864986419678,
+      "zero_element_fraction": 0.0,
+      "scalar_elements": 160,
+      "l2_shape": [
+        80,
+        2
+      ]
+    },
+    "cost_head": {
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 17,
+      "median": 1.1213948255317518e-05,
+      "p95": 0.6219012886285782,
+      "maximum": 3.0847654342651367,
+      "zero_element_fraction": 0.0,
+      "scalar_elements": 160,
+      "l2_shape": [
+        80,
+        2
+      ]
+    },
+    "reward_q_ensemble_mean": {
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 0.0127437524497509,
+      "p95": 0.25958733558654773,
+      "maximum": 0.9930824041366577,
+      "zero_element_fraction": 0.0,
+      "scalar_elements": 160,
+      "l2_shape": [
+        80,
+        2
+      ]
+    },
+    "online_cost_value": {
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 0.0063241515308618546,
+      "p95": 0.27296637296676596,
+      "maximum": 2.312917709350586,
+      "zero_element_fraction": 0.0,
+      "scalar_elements": 160,
+      "l2_shape": [
+        80,
+        2
+      ]
+    },
+    "target_cost_value": {
+      "n": 80,
+      "nonfinite": 0,
+      "zeros": 0,
+      "median": 0.0064663097728043795,
+      "p95": 0.3486266747117041,
+      "maximum": 2.171224594116211,
+      "zero_element_fraction": 0.0,
+      "scalar_elements": 160,
+      "l2_shape": [
+        80,
+        2
+      ]
+    }
+  },
+  "prediction_window_scope": "all valid in-episode windows; final state at H, head errors over all H steps"
+}

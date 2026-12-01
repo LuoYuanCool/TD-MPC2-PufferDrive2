@@ -1,0 +1,12 @@
+{
+  "start": 10000000,
+  "steps": 200000,
+  "updates": 200000,
+  "seconds": 4294.926120302989,
+  "numeric_failures": 0,
+  "coefficient": 0.0,
+  "channel": "none",
+  "path": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/B0_spowl_cont/checkpoints/final.pt",
+  "completed": true,
+  "cuda_graph_replayed": true
+}

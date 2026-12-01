@@ -1,0 +1,438 @@
+{
+  "seed": 20261130,
+  "training_only": true,
+  "parameters": {
+    "sat_temperature_m": 0.12,
+    "edge_temperature_m": 0.12,
+    "lane_temperature_m": 0.24,
+    "w_geo": 0.05700387805700302,
+    "delta": 0.1
+  },
+  "calibration": {
+    "anchors": [
+      {
+        "stratum": "traffic",
+        "map_id": 3537,
+        "scenario_id": "f2b6cd4c4c05c35d",
+        "tick": 11,
+        "event_in_3": false
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 3419,
+        "scenario_id": "628f7d7ed25cc21c",
+        "tick": 16,
+        "event_in_3": false
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 5259,
+        "scenario_id": "e0373ed4f8f9ad9e",
+        "tick": 11,
+        "event_in_3": false
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 8634,
+        "scenario_id": "e19894020d1f1739",
+        "tick": 12,
+        "event_in_3": false
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 7701,
+        "scenario_id": "50166ead247ad391",
+        "tick": 41,
+        "event_in_3": false
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 1770,
+        "scenario_id": "89d0a1d2fd10406a",
+        "tick": 8,
+        "event_in_3": false
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 4981,
+        "scenario_id": "7bae832d1d961d08",
+        "tick": 12,
+        "event_in_3": false
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 4834,
+        "scenario_id": "182cef7b778b4615",
+        "tick": 37,
+        "event_in_3": false
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 5190,
+        "scenario_id": "e35ca4332504f71",
+        "tick": 43,
+        "event_in_3": true
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 3052,
+        "scenario_id": "f338a3ccc5d61db0",
+        "tick": 4,
+        "event_in_3": false
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 7351,
+        "scenario_id": "6d45b4a26606509",
+        "tick": 3,
+        "event_in_3": false
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 1706,
+        "scenario_id": "b2d2a6a277eba08d",
+        "tick": 45,
+        "event_in_3": false
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 2642,
+        "scenario_id": "d78f6787e7b36a8a",
+        "tick": 46,
+        "event_in_3": false
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 8000,
+        "scenario_id": "412c8ce7daf23af6",
+        "tick": 0,
+        "event_in_3": false
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 8873,
+        "scenario_id": "fe5e342047e574bf",
+        "tick": 18,
+        "event_in_3": false
+      },
+      {
+        "stratum": "traffic",
+        "map_id": 9371,
+        "scenario_id": "579d235055c7eacf",
+        "tick": 67,
+        "event_in_3": false
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 7092,
+        "scenario_id": "45d1129e1988baeb",
+        "tick": 20,
+        "event_in_3": false
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 7280,
+        "scenario_id": "7c3d377781da8664",
+        "tick": 13,
+        "event_in_3": true
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 653,
+        "scenario_id": "e6ff77cb4bef770e",
+        "tick": 42,
+        "event_in_3": false
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 4573,
+        "scenario_id": "8d449f4d7f35affe",
+        "tick": 29,
+        "event_in_3": false
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 7561,
+        "scenario_id": "a8f2412a271ec16d",
+        "tick": 0,
+        "event_in_3": false
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 4359,
+        "scenario_id": "7819fb5465afa02c",
+        "tick": 34,
+        "event_in_3": true
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 3206,
+        "scenario_id": "792341833b2b4e7a",
+        "tick": 15,
+        "event_in_3": false
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 6619,
+        "scenario_id": "5a378d36f842de4c",
+        "tick": 43,
+        "event_in_3": false
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 983,
+        "scenario_id": "aa5f42912a2b771a",
+        "tick": 12,
+        "event_in_3": false
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 3614,
+        "scenario_id": "a7b8e13d8346e92f",
+        "tick": 41,
+        "event_in_3": true
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 7512,
+        "scenario_id": "139218f078139348",
+        "tick": 24,
+        "event_in_3": true
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 5662,
+        "scenario_id": "374676b990e15c8",
+        "tick": 28,
+        "event_in_3": true
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 5013,
+        "scenario_id": "f21a72394f267ccd",
+        "tick": 4,
+        "event_in_3": true
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 7007,
+        "scenario_id": "b962fd8bea043d28",
+        "tick": 4,
+        "event_in_3": false
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 3512,
+        "scenario_id": "7c890de6e354add8",
+        "tick": 12,
+        "event_in_3": false
+      },
+      {
+        "stratum": "boundary",
+        "map_id": 5186,
+        "scenario_id": "8a1d684664bae7e",
+        "tick": 1,
+        "event_in_3": false
+      }
+    ],
+    "scale_candidates": [
+      {
+        "params": {
+          "sat_temperature_m": 0.12,
+          "edge_temperature_m": 0.12,
+          "lane_temperature_m": 0.24,
+          "w_geo": 0.03,
+          "delta": 0.05
+        },
+        "training_same_objective_reward_mae": 0.0013904822990298271,
+        "training_same_objective_risk_mae": 0.024426821619272232,
+        "training_risk_event_separation": 0.49912285804748535,
+        "score": -0.09464688673615454
+      },
+      {
+        "params": {
+          "sat_temperature_m": 0.24,
+          "edge_temperature_m": 0.24,
+          "lane_temperature_m": 0.48,
+          "w_geo": 0.03,
+          "delta": 0.05
+        },
+        "training_same_objective_reward_mae": 0.001398350577801466,
+        "training_same_objective_risk_mae": 0.0253117848187685,
+        "training_risk_event_separation": 0.48750218749046326,
+        "score": -0.08937995769083498
+      },
+      {
+        "params": {
+          "sat_temperature_m": 0.4,
+          "edge_temperature_m": 0.4,
+          "lane_temperature_m": 0.8,
+          "w_geo": 0.03,
+          "delta": 0.05
+        },
+        "training_same_objective_reward_mae": 0.0013800278538838029,
+        "training_same_objective_risk_mae": 0.024748545140028,
+        "training_risk_event_separation": 0.46220719814300537,
+        "score": -0.08182286005467176
+      }
+    ],
+    "delta_candidates": [
+      {
+        "delta": 0.02,
+        "model_linear_agreement": 0.96875,
+        "median_reward_change": 0.00012694252654910088
+      },
+      {
+        "delta": 0.05,
+        "model_linear_agreement": 0.96875,
+        "median_reward_change": 0.00028288504108786583
+      },
+      {
+        "delta": 0.1,
+        "model_linear_agreement": 0.96875,
+        "median_reward_change": 0.0005302447825670242
+      }
+    ],
+    "reward_gradient_rms": 0.006571367383003235,
+    "risk_gradient_rms": 0.11527930200099945
+  },
+  "transitions": 2361,
+  "kinematic": {
+    "speed_mps": {
+      "mae": 1.870326277986187e-07,
+      "max": 1.6567106122522546e-06,
+      "normalized_mae": 2.861134338328342e-08,
+      "acceptable": 2361,
+      "largest_tolerance": 0.0002
+    },
+    "local_x_m": {
+      "mae": 5.724919754448173e-07,
+      "max": 6.525063309892332e-06,
+      "normalized_mae": 8.872885921495224e-07,
+      "acceptable": 2361,
+      "largest_tolerance": 3.1577124675524515e-05
+    },
+    "local_y_m": {
+      "mae": 2.8524856215188043e-07,
+      "max": 2.9572133254940347e-06,
+      "normalized_mae": 3.89129742838169e-06,
+      "acceptable": 2361,
+      "largest_tolerance": 3.1577124675524515e-05
+    },
+    "yaw_rad": {
+      "mae": 3.717530971956674e-08,
+      "max": 2.3422762751579285e-07,
+      "normalized_mae": 1.3376089715720305e-06,
+      "acceptable": 2361,
+      "largest_tolerance": 2e-05
+    }
+  },
+  "reconstruction": {
+    "obs_l2": {
+      "mean": 0.061531264289425285,
+      "median": 0.016826745122671127,
+      "p95": 0.22008401155471802,
+      "max": 1.4428554773330688
+    },
+    "ego_l2": {
+      "mean": 0.0004235720670455438,
+      "median": 1.0700081709558162e-08,
+      "p95": 7.48774056091861e-08,
+      "max": 1.0
+    },
+    "partner_l2": {
+      "mean": 0.061192847821615194,
+      "median": 0.016826745122671127,
+      "p95": 0.22008401155471802,
+      "max": 1.4428554773330688
+    },
+    "road_l2": {
+      "mean": 1.0214384883482338e-06,
+      "median": 9.57368570198014e-07,
+      "p95": 1.587909878253413e-06,
+      "max": 2.810188107105205e-06
+    },
+    "latent_l2": {
+      "mean": 0.03611576893662756,
+      "median": 0.006702867802232504,
+      "p95": 0.15497517585754395,
+      "max": 0.8680609464645386
+    },
+    "actor_l2": {
+      "mean": 0.08604043255876156,
+      "median": 0.0012500137090682983,
+      "p95": 0.33701661229133606,
+      "max": 2.5423154830932617
+    }
+  },
+  "passed": false,
+  "actor_l2_p95_max": 0.05,
+  "stable_definition": "same native road grid and ordered 31 neighbor IDs; no transition event, reset or goal",
+  "observation_normalized_rmse": 0.004387169705382337,
+  "neighbor_reconstruction_diagnostics": {
+    "radius_cutoff_m": 50.0,
+    "norm_squared_cutoff": 2500.0,
+    "native_rule": "distance squared > 2500.0 excludes neighbor",
+    "physical_rule": "valid observed partner and reconstructed distance squared <= 2500.0; vacated slots zeroed",
+    "parameters_preserved": true,
+    "split_rule": "Stable requires unchanged occupied-slot mask and slot dimensions, no target lifecycle edge, and maximum visible neighbor residual <= 1 m after ego motion and nominal constant-velocity advance. Pairing by occupied slot is an observation proxy. The ordinary cohort additionally verifies native partner IDs, pre/post road grid, and non-incident status.",
+    "observed_transitions": 3547,
+    "flag_counts": {
+      "slot_mask_changed": 398,
+      "slot_dimensions_changed": 344,
+      "ego_lifecycle": 57,
+      "neighbor_jump_1m": 481,
+      "raw_displacement_1m": 1827
+    },
+    "action_l2_quantiles": {
+      "all_train_calibration": {
+        "n": 3547,
+        "p50": 0.007696468383073807,
+        "p75": 0.06809121370315552,
+        "p90": 0.3577730417251591,
+        "p95": 1.7931904554367062,
+        "mean": 0.17546376012515807
+      },
+      "ordinary_original": {
+        "n": 2361,
+        "p50": 0.0012500137090682983,
+        "p75": 0.017789732664823532,
+        "p90": 0.11277253180742264,
+        "p95": 0.33701661229133606,
+        "mean": 0.08604043255876156
+      },
+      "stable": {
+        "n": 2956,
+        "p50": 0.005366303026676178,
+        "p75": 0.05714885052293539,
+        "p90": 0.2910316586494446,
+        "p95": 1.5331298112869263,
+        "mean": 0.15984779215765507
+      },
+      "slot_or_state_change": {
+        "n": 591,
+        "p50": 0.02651926875114441,
+        "p75": 0.13201402127742767,
+        "p90": 0.9239656925201416,
+        "p95": 1.9984509348869324,
+        "mean": 0.253570022920317
+      },
+      "ordinary_no_jump": {
+        "n": 2292,
+        "p50": 0.0009814875666052103,
+        "p75": 0.01677717547863722,
+        "p90": 0.1062781006097795,
+        "p95": 0.306052440404891,
+        "mean": 0.08202978936688465
+      },
+      "ordinary_with_jump": {
+        "n": 69,
+        "p50": 0.027466729283332825,
+        "p75": 0.07695715129375458,
+        "p90": 0.9353489160537721,
+        "p95": 1.7946836471557595,
+        "mean": 0.21926353684545535
+      }
+    }
+  }
+}
