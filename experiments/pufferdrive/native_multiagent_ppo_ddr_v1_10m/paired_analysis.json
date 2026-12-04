@@ -1,0 +1,535 @@
+{
+  "source_csv": {
+    "ppo_native": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_10m/per_scene_10m.csv",
+    "ppo_ddr": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_10m/per_scene_10m.csv",
+    "td_mppi": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1/per_scene_10m_mppi.csv",
+    "td_actor": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1/per_scene_10m_actor.csv"
+  },
+  "pairing_keys": [
+    "scenario_id",
+    "target_track_id"
+  ],
+  "checked_start_conditions": [
+    "map_id",
+    "target_entity_index",
+    "start_goal_distance"
+  ],
+  "full_scenarios": 256,
+  "outside_scenarios": 224,
+  "outside_definition": "initial goal distance >= 2 m",
+  "bootstrap": {
+    "replicates": 20000,
+    "seed": 20261125,
+    "method": "paired percentile; resample scenes within 256 and 224 separately",
+    "estimand": "first model minus second; pp for rates, raw units for return",
+    "confidence": 0.95,
+    "contrasts": {
+      "td_mppi_minus_td_actor": {
+        "first": "td_mppi",
+        "second": "td_actor",
+        "estimates": {
+          "success_256": {
+            "n": 256,
+            "difference": 3.125,
+            "ci95": [
+              -1.953125,
+              8.203125
+            ],
+            "unit": "percentage_points"
+          },
+          "collision_256": {
+            "n": 256,
+            "difference": 4.296875,
+            "ci95": [
+              -1.171875,
+              9.375
+            ],
+            "unit": "percentage_points"
+          },
+          "offroad_256": {
+            "n": 256,
+            "difference": 5.078125,
+            "ci95": [
+              0.0,
+              10.15625
+            ],
+            "unit": "percentage_points"
+          },
+          "native_return_256": {
+            "n": 256,
+            "difference": -0.1259318675459875,
+            "ci95": [
+              -0.7013179304407248,
+              0.46734378277267247
+            ],
+            "unit": "native_episode_return"
+          },
+          "success_224": {
+            "n": 224,
+            "difference": 3.5714285714285716,
+            "ci95": [
+              -2.232142857142857,
+              9.375
+            ],
+            "unit": "percentage_points"
+          },
+          "clean_arrival_224": {
+            "n": 224,
+            "difference": 0.8928571428571429,
+            "ci95": [
+              -4.017857142857143,
+              5.803571428571429
+            ],
+            "unit": "percentage_points"
+          }
+        }
+      },
+      "ppo_ddr_minus_ppo_native": {
+        "first": "ppo_ddr",
+        "second": "ppo_native",
+        "estimates": {
+          "success_256": {
+            "n": 256,
+            "difference": -1.171875,
+            "ci95": [
+              -5.46875,
+              3.125
+            ],
+            "unit": "percentage_points"
+          },
+          "collision_256": {
+            "n": 256,
+            "difference": -0.78125,
+            "ci95": [
+              -5.078125,
+              3.90625
+            ],
+            "unit": "percentage_points"
+          },
+          "offroad_256": {
+            "n": 256,
+            "difference": 4.296875,
+            "ci95": [
+              0.0,
+              8.984375
+            ],
+            "unit": "percentage_points"
+          },
+          "native_return_256": {
+            "n": 256,
+            "difference": -0.32642695322415904,
+            "ci95": [
+              -0.7685710445295832,
+              0.07205135848239015
+            ],
+            "unit": "native_episode_return"
+          },
+          "success_224": {
+            "n": 224,
+            "difference": -1.3392857142857142,
+            "ci95": [
+              -6.25,
+              3.5714285714285716
+            ],
+            "unit": "percentage_points"
+          },
+          "clean_arrival_224": {
+            "n": 224,
+            "difference": 0.8928571428571429,
+            "ci95": [
+              -4.464285714285714,
+              6.25
+            ],
+            "unit": "percentage_points"
+          }
+        }
+      },
+      "ppo_ddr_minus_td_mppi": {
+        "first": "ppo_ddr",
+        "second": "td_mppi",
+        "estimates": {
+          "success_256": {
+            "n": 256,
+            "difference": 11.71875,
+            "ci95": [
+              5.078125,
+              18.359375
+            ],
+            "unit": "percentage_points"
+          },
+          "collision_256": {
+            "n": 256,
+            "difference": -13.28125,
+            "ci95": [
+              -19.140625,
+              -7.421875
+            ],
+            "unit": "percentage_points"
+          },
+          "offroad_256": {
+            "n": 256,
+            "difference": -9.765625,
+            "ci95": [
+              -15.234375,
+              -4.296875
+            ],
+            "unit": "percentage_points"
+          },
+          "native_return_256": {
+            "n": 256,
+            "difference": 1.760521528317238,
+            "ci95": [
+              1.1154868195591168,
+              2.4428535979030133
+            ],
+            "unit": "native_episode_return"
+          },
+          "success_224": {
+            "n": 224,
+            "difference": 13.392857142857142,
+            "ci95": [
+              5.803571428571429,
+              20.535714285714285
+            ],
+            "unit": "percentage_points"
+          },
+          "clean_arrival_224": {
+            "n": 224,
+            "difference": 23.214285714285715,
+            "ci95": [
+              16.517857142857142,
+              29.910714285714285
+            ],
+            "unit": "percentage_points"
+          }
+        }
+      }
+    }
+  },
+  "outcome_definition": {
+    "clean_arrival": "success and no collision or offroad",
+    "incident_arrival": "success with collision or offroad",
+    "pure_timeout": "no success and no collision or offroad",
+    "incident_without_arrival": "no success with collision or offroad"
+  },
+  "outside_outcomes": {
+    "ppo_native": {
+      "clean_arrival": {
+        "count": 97,
+        "n": 224,
+        "percent": 43.30357142857143
+      },
+      "incident_arrival": {
+        "count": 19,
+        "n": 224,
+        "percent": 8.482142857142858
+      },
+      "pure_timeout": {
+        "count": 69,
+        "n": 224,
+        "percent": 30.803571428571427
+      },
+      "incident_without_arrival": {
+        "count": 39,
+        "n": 224,
+        "percent": 17.410714285714285
+      }
+    },
+    "ppo_ddr": {
+      "clean_arrival": {
+        "count": 99,
+        "n": 224,
+        "percent": 44.19642857142857
+      },
+      "incident_arrival": {
+        "count": 14,
+        "n": 224,
+        "percent": 6.25
+      },
+      "pure_timeout": {
+        "count": 66,
+        "n": 224,
+        "percent": 29.464285714285715
+      },
+      "incident_without_arrival": {
+        "count": 45,
+        "n": 224,
+        "percent": 20.089285714285715
+      }
+    },
+    "td_mppi": {
+      "clean_arrival": {
+        "count": 47,
+        "n": 224,
+        "percent": 20.982142857142858
+      },
+      "incident_arrival": {
+        "count": 36,
+        "n": 224,
+        "percent": 16.071428571428573
+      },
+      "pure_timeout": {
+        "count": 56,
+        "n": 224,
+        "percent": 25.0
+      },
+      "incident_without_arrival": {
+        "count": 85,
+        "n": 224,
+        "percent": 37.94642857142857
+      }
+    },
+    "td_actor": {
+      "clean_arrival": {
+        "count": 45,
+        "n": 224,
+        "percent": 20.089285714285715
+      },
+      "incident_arrival": {
+        "count": 30,
+        "n": 224,
+        "percent": 13.392857142857142
+      },
+      "pure_timeout": {
+        "count": 78,
+        "n": 224,
+        "percent": 34.82142857142857
+      },
+      "incident_without_arrival": {
+        "count": 71,
+        "n": 224,
+        "percent": 31.696428571428573
+      }
+    }
+  },
+  "distance_bands": {
+    "2_to_under_25": {
+      "n": 82,
+      "models": {
+        "ppo_native": {
+          "arrival": {
+            "count": 57,
+            "n": 82,
+            "percent": 69.51219512195122
+          },
+          "pure_timeout": {
+            "count": 16,
+            "n": 82,
+            "percent": 19.51219512195122
+          }
+        },
+        "ppo_ddr": {
+          "arrival": {
+            "count": 58,
+            "n": 82,
+            "percent": 70.73170731707317
+          },
+          "pure_timeout": {
+            "count": 12,
+            "n": 82,
+            "percent": 14.634146341463415
+          }
+        },
+        "td_mppi": {
+          "arrival": {
+            "count": 41,
+            "n": 82,
+            "percent": 50.0
+          },
+          "pure_timeout": {
+            "count": 17,
+            "n": 82,
+            "percent": 20.73170731707317
+          }
+        },
+        "td_actor": {
+          "arrival": {
+            "count": 34,
+            "n": 82,
+            "percent": 41.46341463414634
+          },
+          "pure_timeout": {
+            "count": 18,
+            "n": 82,
+            "percent": 21.951219512195124
+          }
+        }
+      }
+    },
+    "25_to_50_inclusive": {
+      "n": 55,
+      "models": {
+        "ppo_native": {
+          "arrival": {
+            "count": 27,
+            "n": 55,
+            "percent": 49.09090909090909
+          },
+          "pure_timeout": {
+            "count": 15,
+            "n": 55,
+            "percent": 27.272727272727273
+          }
+        },
+        "ppo_ddr": {
+          "arrival": {
+            "count": 31,
+            "n": 55,
+            "percent": 56.36363636363637
+          },
+          "pure_timeout": {
+            "count": 18,
+            "n": 55,
+            "percent": 32.72727272727273
+          }
+        },
+        "td_mppi": {
+          "arrival": {
+            "count": 28,
+            "n": 55,
+            "percent": 50.90909090909091
+          },
+          "pure_timeout": {
+            "count": 6,
+            "n": 55,
+            "percent": 10.909090909090908
+          }
+        },
+        "td_actor": {
+          "arrival": {
+            "count": 29,
+            "n": 55,
+            "percent": 52.72727272727273
+          },
+          "pure_timeout": {
+            "count": 13,
+            "n": 55,
+            "percent": 23.636363636363637
+          }
+        }
+      }
+    },
+    "over_50": {
+      "n": 87,
+      "models": {
+        "ppo_native": {
+          "arrival": {
+            "count": 32,
+            "n": 87,
+            "percent": 36.7816091954023
+          },
+          "pure_timeout": {
+            "count": 38,
+            "n": 87,
+            "percent": 43.67816091954023
+          }
+        },
+        "ppo_ddr": {
+          "arrival": {
+            "count": 24,
+            "n": 87,
+            "percent": 27.586206896551722
+          },
+          "pure_timeout": {
+            "count": 36,
+            "n": 87,
+            "percent": 41.37931034482759
+          }
+        },
+        "td_mppi": {
+          "arrival": {
+            "count": 14,
+            "n": 87,
+            "percent": 16.091954022988507
+          },
+          "pure_timeout": {
+            "count": 33,
+            "n": 87,
+            "percent": 37.93103448275862
+          }
+        },
+        "td_actor": {
+          "arrival": {
+            "count": 12,
+            "n": 87,
+            "percent": 13.793103448275861
+          },
+          "pure_timeout": {
+            "count": 47,
+            "n": 87,
+            "percent": 54.02298850574713
+          }
+        }
+      }
+    }
+  },
+  "mppi_vs_actor_outside": {
+    "success": {
+      "n": 224,
+      "counts": {
+        "only_mppi": 26,
+        "only_actor": 18,
+        "both": 57,
+        "neither": 123
+      }
+    },
+    "clean_arrival": {
+      "n": 224,
+      "counts": {
+        "only_mppi": 17,
+        "only_actor": 15,
+        "both": 30,
+        "neither": 162
+      }
+    }
+  },
+  "ppo_native_clean_outside_97": {
+    "n": 97,
+    "models": {
+      "td_mppi": {
+        "clean_arrival": {
+          "count": 32,
+          "n": 97,
+          "percent": 32.98969072164948
+        },
+        "incident_arrival": {
+          "count": 15,
+          "n": 97,
+          "percent": 15.463917525773196
+        },
+        "pure_timeout": {
+          "count": 27,
+          "n": 97,
+          "percent": 27.835051546391753
+        },
+        "incident_without_arrival": {
+          "count": 23,
+          "n": 97,
+          "percent": 23.711340206185568
+        }
+      },
+      "ppo_ddr": {
+        "clean_arrival": {
+          "count": 80,
+          "n": 97,
+          "percent": 82.47422680412372
+        },
+        "incident_arrival": {
+          "count": 6,
+          "n": 97,
+          "percent": 6.185567010309279
+        },
+        "pure_timeout": {
+          "count": 10,
+          "n": 97,
+          "percent": 10.309278350515465
+        },
+        "incident_without_arrival": {
+          "count": 1,
+          "n": 97,
+          "percent": 1.0309278350515463
+        }
+      }
+    }
+  }
+}

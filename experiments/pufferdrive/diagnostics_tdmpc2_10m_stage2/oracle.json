@@ -1,0 +1,377 @@
+{
+  "coverage": {
+    "collision": {
+      "ppo_min": 0.5771632361132651,
+      "ppo_within_025": 0.0321875,
+      "ppo_within_05": 0.115234375,
+      "brake_min": 0.361199313912075,
+      "brake_within_025": 0.2005859375,
+      "brake_within_05": 0.3690234375,
+      "states_needing_prior_backfill": 0,
+      "total_unique_backfill": 0,
+      "actor_median_rank_percent": 96.28180039138942,
+      "actor_mean_state_median_rank_percent": 80.3894324853229,
+      "ppo_states_within_025": 17,
+      "ppo_states_within_05": 27,
+      "brake_states_within_025": 35,
+      "brake_states_within_05": 38
+    },
+    "offroad": {
+      "ppo_min": 0.6620855412352831,
+      "ppo_within_025": 0.0616015625,
+      "ppo_within_05": 0.1409375,
+      "brake_min": 0.25900590907782317,
+      "brake_within_025": 0.26390625,
+      "brake_within_05": 0.3785546875,
+      "states_needing_prior_backfill": 1,
+      "total_unique_backfill": 1,
+      "actor_median_rank_percent": 95.8904109589041,
+      "actor_mean_state_median_rank_percent": 80.6027397260274,
+      "ppo_states_within_025": 15,
+      "ppo_states_within_05": 23,
+      "brake_states_within_025": 39,
+      "brake_states_within_05": 43
+    }
+  },
+  "top1": {
+    "collision": {
+      "original": {
+        "states": 50,
+        "top1_true_G5": -1.4202899690214934,
+        "incident_rate": 0.92,
+        "top1_incidents": 46,
+        "mean_state_spearman": -0.18564370519372864,
+        "rankable_states": 50,
+        "top1_ties": 0,
+        "regret_within_16": 0.5034323474710233
+      },
+      "q0": {
+        "states": 50,
+        "top1_true_G5": -1.2808627469118616,
+        "incident_rate": 0.84,
+        "top1_incidents": 42,
+        "mean_state_spearman": -0.05634565453274425,
+        "rankable_states": 50,
+        "top1_ties": 0,
+        "regret_within_16": 0.36400512536139185
+      },
+      "q02": {
+        "states": 50,
+        "top1_true_G5": -1.3625380819447495,
+        "incident_rate": 0.9,
+        "top1_incidents": 45,
+        "mean_state_spearman": -0.1353135739706891,
+        "rankable_states": 50,
+        "top1_ties": 0,
+        "regret_within_16": 0.44568046039427955
+      },
+      "oracle": {
+        "states": 50,
+        "top1_true_G5": -0.9168576215504699,
+        "incident_rate": 0.72,
+        "top1_incidents": 36,
+        "mean_state_spearman": 1.0,
+        "rankable_states": 50,
+        "top1_ties": 0,
+        "regret_within_16": 0.0
+      }
+    },
+    "offroad": {
+      "original": {
+        "states": 50,
+        "top1_true_G5": -1.1145432881626676,
+        "incident_rate": 0.84,
+        "top1_incidents": 42,
+        "mean_state_spearman": -0.20837533262678762,
+        "rankable_states": 50,
+        "top1_ties": 0,
+        "regret_within_16": 0.5125010946002072
+      },
+      "q0": {
+        "states": 50,
+        "top1_true_G5": -1.1282464763919453,
+        "incident_rate": 0.84,
+        "top1_incidents": 42,
+        "mean_state_spearman": -0.1422934068234722,
+        "rankable_states": 50,
+        "top1_ties": 0,
+        "regret_within_16": 0.5262042828294848
+      },
+      "q02": {
+        "states": 50,
+        "top1_true_G5": -1.1467668182407107,
+        "incident_rate": 0.86,
+        "top1_incidents": 43,
+        "mean_state_spearman": -0.1385877842726836,
+        "rankable_states": 50,
+        "top1_ties": 0,
+        "regret_within_16": 0.5447246246782502
+      },
+      "oracle": {
+        "states": 50,
+        "top1_true_G5": -0.6020421935624602,
+        "incident_rate": 0.54,
+        "top1_incidents": 27,
+        "mean_state_spearman": 1.0,
+        "rankable_states": 50,
+        "top1_ties": 0,
+        "regret_within_16": 0.0
+      }
+    }
+  },
+  "flips": {
+    "n": 224,
+    "counts": {
+      "both": 37,
+      "neither": 173,
+      "archive_only": 10,
+      "replay_only": 4
+    },
+    "flip_flags": [
+      "arrived",
+      "collision",
+      "offroad"
+    ],
+    "changed": [
+      {
+        "map_id": 2538,
+        "scenario_id": "b55ffb55a0e0818c",
+        "target_track_id": 680,
+        "direction": "archive_only",
+        "historical": [
+          1,
+          0,
+          0
+        ],
+        "replay": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "map_id": 9271,
+        "scenario_id": "92de7fc5f4a3d84c",
+        "target_track_id": 3354,
+        "direction": "archive_only",
+        "historical": [
+          1,
+          0,
+          0
+        ],
+        "replay": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "map_id": 8943,
+        "scenario_id": "4599fdb98cce1c09",
+        "target_track_id": 476,
+        "direction": "archive_only",
+        "historical": [
+          1,
+          0,
+          0
+        ],
+        "replay": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "map_id": 9223,
+        "scenario_id": "fde30c0f8bb8ec11",
+        "target_track_id": 1061,
+        "direction": "archive_only",
+        "historical": [
+          1,
+          0,
+          0
+        ],
+        "replay": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "map_id": 3865,
+        "scenario_id": "8f88cd1d38253ada",
+        "target_track_id": 725,
+        "direction": "replay_only",
+        "historical": [
+          0,
+          0,
+          0
+        ],
+        "replay": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "map_id": 4416,
+        "scenario_id": "2206086fb4210dfc",
+        "target_track_id": 2701,
+        "direction": "archive_only",
+        "historical": [
+          1,
+          0,
+          0
+        ],
+        "replay": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "map_id": 3216,
+        "scenario_id": "df45a9bb9e6cb705",
+        "target_track_id": 1073,
+        "direction": "replay_only",
+        "historical": [
+          0,
+          1,
+          0
+        ],
+        "replay": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "map_id": 3620,
+        "scenario_id": "950ce3a80c3c1d87",
+        "target_track_id": 896,
+        "direction": "archive_only",
+        "historical": [
+          1,
+          0,
+          0
+        ],
+        "replay": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "map_id": 7829,
+        "scenario_id": "b0a04c8842f2fea0",
+        "target_track_id": 1938,
+        "direction": "archive_only",
+        "historical": [
+          1,
+          0,
+          0
+        ],
+        "replay": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "map_id": 9120,
+        "scenario_id": "b33f97df291f91de",
+        "target_track_id": 135,
+        "direction": "archive_only",
+        "historical": [
+          1,
+          0,
+          0
+        ],
+        "replay": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "map_id": 2951,
+        "scenario_id": "19d992298d377f21",
+        "target_track_id": 1702,
+        "direction": "archive_only",
+        "historical": [
+          1,
+          0,
+          0
+        ],
+        "replay": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "map_id": 7495,
+        "scenario_id": "2ee34548b5a59bc7",
+        "target_track_id": 3106,
+        "direction": "replay_only",
+        "historical": [
+          0,
+          0,
+          0
+        ],
+        "replay": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "map_id": 2983,
+        "scenario_id": "481db0d975883d94",
+        "target_track_id": 196,
+        "direction": "archive_only",
+        "historical": [
+          1,
+          0,
+          0
+        ],
+        "replay": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "map_id": 9988,
+        "scenario_id": "548b5c5ade71146b",
+        "target_track_id": 141,
+        "direction": "replay_only",
+        "historical": [
+          0,
+          0,
+          0
+        ],
+        "replay": [
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "attribution": "Matched target, initial distance and seed. The archive has episode outcomes, not per-step random draws/candidate banks; the two end-to-end runs alone cannot identify CUDA Graph versus numerical or MPPI sampling effects."
+  },
+  "eligible_states": {
+    "collision": 299,
+    "offroad": 343
+  },
+  "branches": 1600,
+  "seed": 20261119,
+  "max_prefix_obs_error": 0.0,
+  "prior_candidates": 24,
+  "gaussian_candidates": 488,
+  "bank_size": 512,
+  "representatives": 16,
+  "ranking": "0th percentile = highest predicted J; median over all 24 prior ranks across each stratum, mean of per-state distance minima and candidate proportions. Equal scores take midranks.",
+  "selection": "Unique entire 3x2 sequences. Top4, four prior IDs, favoring distinct plans; exact aliases refer to the same simulated sequence; missing distinct slots are supplemented by unused uniformly sampled sequences, two nearest each reference, four random remaining. Top-1 score ties choose lowest original candidate index. Oracle is the best of these 16 by actual discounted DDR only.",
+  "continuation": "Three forced candidate actions, followed by original MPPI at ticks 4/5. Same evaluation lane/tick RNG across alternatives; shadow replanning at ticks 2/3 maintains time-aligned warm start. Stop on true termination or time limit. Background frozen deterministic PPO throughout."
+}

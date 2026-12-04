@@ -1,0 +1,56 @@
+{
+  "original": {
+    "population": "cal_val deterministic only; both all real states and H=3 real nonabsorbed endpoint cohort (time index >=3); scene clustered resampling",
+    "absolute_overall_reward_bias_max": 0.15,
+    "absolute_overall_cost_bias_max": 0.65,
+    "timeout_cost_pearson_min": 0.5,
+    "timeout_cost_pearson_lower95_min": 0.085,
+    "overall_rank_spearman_min_each": 0.5,
+    "reference": "observed discounted suffix (censored on timeout), separately report bootstrap-completed value against identical frozen pre-cal target for before/after; Gate uses observed suffix to avoid circular validation; report timeout limitations"
+  },
+  "original_result": {
+    "real": {
+      "reward_bias": false,
+      "cost_bias": true,
+      "cost_timeout_pearson": false,
+      "cost_timeout_lower_ci": true,
+      "reward_rank": true,
+      "cost_rank": true
+    },
+    "real_H3": {
+      "reward_bias": false,
+      "cost_bias": true,
+      "cost_timeout_pearson": false,
+      "cost_timeout_lower_ci": true,
+      "reward_rank": true,
+      "cost_rank": true
+    }
+  },
+  "original_audit": {
+    "scenes": 48,
+    "horizon": 3,
+    "prefixes_per_generator": 4,
+    "elite": 2,
+    "nonelite": 2,
+    "severe_if": "among predicted-safe candidate tails at least 20% empirically exceed budget (>=20 predicted-safe candidates) OR nonpositive within-scene cost rank with >=12 informative scenes; qualification of A2-Post only"
+  },
+  "cost_limit": 0.2987392118022703,
+  "source": [
+    "configs/protocol.json",
+    "results/gate_a.json",
+    "results/planner_terminal_audit.json"
+  ],
+  "population": "cal_audit deterministic Actor only, all actual states and real H3 endpoint cohort t>=3; thresholds and strict lower CI comparator unchanged",
+  "reference": "natural termination: full observed return; timeout: target-bootstrapped on last pre-reset observation. Q-G_finite is descriptive for timeouts. Primary common reference uses frozen pre-calibration targets for pre/post; additionally report moving EMA-target bootstrap.",
+  "labels": "deterministic Actor and post-prefix continuation: MC with target tail on timeout; stochastic and early prefix: one-step target; last prefix action: MC with deterministic continuation",
+  "selection": "cal_val only; never cal_audit; no model or threshold selection on audits",
+  "training_ensemble": "native stochastic reward target min of two decoded heads, original cost target aggregate; five independent two-hot losses",
+  "eval_ensemble": "mean of five individually decoded online heads; target-tail reference uses explicit target operator",
+  "tests": {
+    "PASS": "both deterministic cohorts meet all original numerical criteria on the corrected reference",
+    "FAIL": "a defined criterion fails",
+    "INCONCLUSIVE": "required statistic or its CI undefined and no measured failure"
+  },
+  "audit_scope": "terminal severity is reported separately from Gate A, as in Stage 5; no subsequent stage authorized",
+  "interval": "20000 scene-cluster paired bootstrap draws for audit; all candidate metrics within each cluster retained"
+}

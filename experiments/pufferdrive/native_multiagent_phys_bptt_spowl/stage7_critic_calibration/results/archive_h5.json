@@ -1,0 +1,182 @@
+{
+  "P0": {
+    "counts": {
+      "stage5_safe": 143,
+      "stage6_safe": 146,
+      "any_outcome_flip": 4,
+      "safe_flip": 3
+    },
+    "blocks": [
+      {
+        "offset": 0,
+        "equal_returns": 3,
+        "stage6_write": "2026-12-03T19:45:38.236811"
+      },
+      {
+        "offset": 16,
+        "equal_returns": 16,
+        "stage6_write": "2026-12-03T17:00:06.155956"
+      },
+      {
+        "offset": 32,
+        "equal_returns": 0,
+        "stage6_write": "2026-12-03T19:46:09.000548"
+      },
+      {
+        "offset": 48,
+        "equal_returns": 16,
+        "stage6_write": "2026-12-03T17:00:05.830955"
+      },
+      {
+        "offset": 64,
+        "equal_returns": 1,
+        "stage6_write": "2026-12-03T19:46:39.057623"
+      },
+      {
+        "offset": 80,
+        "equal_returns": 16,
+        "stage6_write": "2026-12-03T17:00:35.926081"
+      },
+      {
+        "offset": 96,
+        "equal_returns": 3,
+        "stage6_write": "2026-12-03T19:47:09.578962"
+      },
+      {
+        "offset": 112,
+        "equal_returns": 16,
+        "stage6_write": "2026-12-03T17:00:35.757081"
+      },
+      {
+        "offset": 128,
+        "equal_returns": 0,
+        "stage6_write": "2026-12-03T19:47:40.330515"
+      },
+      {
+        "offset": 144,
+        "equal_returns": 16,
+        "stage6_write": "2026-12-03T17:01:06.486203"
+      },
+      {
+        "offset": 160,
+        "equal_returns": 3,
+        "stage6_write": "2026-12-03T19:48:10.320216"
+      },
+      {
+        "offset": 176,
+        "equal_returns": 16,
+        "stage6_write": "2026-12-03T17:01:06.335203"
+      },
+      {
+        "offset": 192,
+        "equal_returns": 3,
+        "stage6_write": "2026-12-03T19:48:40.867059"
+      },
+      {
+        "offset": 208,
+        "equal_returns": 16,
+        "stage6_write": "2026-12-03T17:01:36.428317"
+      },
+      {
+        "offset": 224,
+        "equal_returns": 6,
+        "stage6_write": "2026-12-03T19:49:11.591010"
+      },
+      {
+        "offset": 240,
+        "equal_returns": 16,
+        "stage6_write": "2026-12-03T17:01:36.439317"
+      }
+    ]
+  },
+  "P1": {
+    "counts": {
+      "stage5_safe": 148,
+      "stage6_safe": 140,
+      "any_outcome_flip": 19,
+      "safe_flip": 14
+    },
+    "blocks": [
+      {
+        "offset": 0,
+        "equal_returns": 1,
+        "stage6_write": "2026-12-03T19:54:55.896916"
+      },
+      {
+        "offset": 16,
+        "equal_returns": 2,
+        "stage6_write": "2026-12-03T19:35:07.668149"
+      },
+      {
+        "offset": 32,
+        "equal_returns": 0,
+        "stage6_write": "2026-12-03T19:56:36.545092"
+      },
+      {
+        "offset": 48,
+        "equal_returns": 1,
+        "stage6_write": "2026-12-03T19:36:45.095693"
+      },
+      {
+        "offset": 64,
+        "equal_returns": 1,
+        "stage6_write": "2026-12-03T19:58:17.223083"
+      },
+      {
+        "offset": 80,
+        "equal_returns": 4,
+        "stage6_write": "2026-12-03T19:38:22.925338"
+      },
+      {
+        "offset": 96,
+        "equal_returns": 3,
+        "stage6_write": "2026-12-03T19:59:38.237004"
+      },
+      {
+        "offset": 112,
+        "equal_returns": 3,
+        "stage6_write": "2026-12-03T19:40:01.318390"
+      },
+      {
+        "offset": 128,
+        "equal_returns": 0,
+        "stage6_write": "2026-12-03T20:00:26.090291"
+      },
+      {
+        "offset": 144,
+        "equal_returns": 3,
+        "stage6_write": "2026-12-03T19:41:39.200242"
+      },
+      {
+        "offset": 160,
+        "equal_returns": 3,
+        "stage6_write": "2026-12-03T20:01:13.890559"
+      },
+      {
+        "offset": 176,
+        "equal_returns": 2,
+        "stage6_write": "2026-12-03T19:43:15.705959"
+      },
+      {
+        "offset": 192,
+        "equal_returns": 3,
+        "stage6_write": "2026-12-03T20:02:01.668811"
+      },
+      {
+        "offset": 208,
+        "equal_returns": 1,
+        "stage6_write": "2026-12-03T19:44:46.209308"
+      },
+      {
+        "offset": 224,
+        "equal_returns": 7,
+        "stage6_write": "2026-12-03T20:02:49.328046"
+      },
+      {
+        "offset": 240,
+        "equal_returns": 2,
+        "stage6_write": "2026-12-03T19:46:16.342539"
+      }
+    ]
+  }
+}

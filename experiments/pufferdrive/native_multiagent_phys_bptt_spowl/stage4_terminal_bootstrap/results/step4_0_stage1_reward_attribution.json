@@ -1,0 +1,5172 @@
+{
+  "status": "PASS",
+  "verified_assets": {
+    "resume": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/checkpoints/resume.pt",
+    "sha256": "aadd2688d81076e30653738e30c6b32d5db3a064a0dec91795b23866ad1a91d7",
+    "step": 10000000,
+    "updates": 10000000,
+    "stage1_candidate": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/stage1_partner_dynamics/checkpoints/P1_h1_drop15.pt",
+    "stage1_sha256": "95fa6e6f706038d68f453ea0102f5b921932b0126f17580b13a34421658d69bc",
+    "frozen_tau": 0.02,
+    "r_max": 2.33525224685669,
+    "psi_max": 1.6508692619204468,
+    "checked_scene_overlap": 0,
+    "archived_validation_files": 16,
+    "git_branch": "main",
+    "expected_branch_available": false,
+    "working_tree_preserved": true
+  },
+  "valid_scenes": 79,
+  "results": {
+    "P1_minus_P0": {
+      "native_ddr": {
+        "n": 79,
+        "mean": -0.0001836813016664944,
+        "median": 0.0,
+        "IQR": 9.499490261077881e-08,
+        "p5": -0.0003992825746536254,
+        "p25": -9.499490261077881e-08,
+        "p75": 0.0,
+        "p95": 0.0003122758120298385,
+        "wins": 16,
+        "losses": 22,
+        "ties": 41,
+        "worst5": [
+          {
+            "scenario_id": "a431137a9fa4a1db",
+            "tick": 32,
+            "stratum": "near_lead",
+            "no_initial_history": false,
+            "difference": -0.021587811526842415,
+            "smooth_delta": 0.0003562397323548794,
+            "native_prefix_delta": -0.021587811526842415,
+            "proxy_disagreement": true
+          },
+          {
+            "scenario_id": "58b46ada7e32dcc8",
+            "tick": 3,
+            "stratum": "pre_offroad",
+            "no_initial_history": false,
+            "difference": -0.0016661258414387703,
+            "smooth_delta": -0.0005576142575591803,
+            "native_prefix_delta": -0.0016661258414387703,
+            "proxy_disagreement": false
+          },
+          {
+            "scenario_id": "3faa20bffdab53e",
+            "tick": 31,
+            "stratum": "pre_offroad",
+            "no_initial_history": false,
+            "difference": -0.0010368376970291138,
+            "smooth_delta": 0.002681598183698952,
+            "native_prefix_delta": -0.0010368376970291138,
+            "proxy_disagreement": true
+          },
+          {
+            "scenario_id": "380d3800ecfa071b",
+            "tick": 21,
+            "stratum": "pre_collision",
+            "no_initial_history": false,
+            "difference": -0.0005762279033660889,
+            "smooth_delta": 0.0007862446364015341,
+            "native_prefix_delta": -0.0005762279033660889,
+            "proxy_disagreement": true
+          },
+          {
+            "scenario_id": "6b9c03aece1de25b",
+            "tick": 12,
+            "stratum": "pre_collision",
+            "no_initial_history": false,
+            "difference": -0.0003796219825744629,
+            "smooth_delta": -0.00030121859163045883,
+            "native_prefix_delta": -0.0003796219825744629,
+            "proxy_disagreement": false
+          }
+        ]
+      },
+      "smooth_reward": {
+        "n": 79,
+        "mean": 5.570748855830119e-05,
+        "median": 0.0,
+        "IQR": 2.7939677238464355e-09,
+        "p5": -7.318455027416342e-05,
+        "p25": 0.0,
+        "p75": 2.7939677238464355e-09,
+        "p95": 0.0003849278111829319,
+        "wins": 20,
+        "losses": 17,
+        "ties": 42,
+        "worst5": [
+          {
+            "scenario_id": "58b46ada7e32dcc8",
+            "tick": 3,
+            "stratum": "pre_offroad",
+            "no_initial_history": false,
+            "difference": -0.0005576142575591803,
+            "smooth_delta": -0.0005576142575591803,
+            "native_prefix_delta": -0.0016661258414387703,
+            "proxy_disagreement": false
+          },
+          {
+            "scenario_id": "fe77ad61f90a2819",
+            "tick": 5,
+            "stratum": "near_edge",
+            "no_initial_history": false,
+            "difference": -0.0005418843356892467,
+            "smooth_delta": -0.0005418843356892467,
+            "native_prefix_delta": -0.0003495125565677881,
+            "proxy_disagreement": false
+          },
+          {
+            "scenario_id": "6b9c03aece1de25b",
+            "tick": 12,
+            "stratum": "pre_collision",
+            "no_initial_history": false,
+            "difference": -0.00030121859163045883,
+            "smooth_delta": -0.00030121859163045883,
+            "native_prefix_delta": -0.0003796219825744629,
+            "proxy_disagreement": false
+          },
+          {
+            "scenario_id": "fb4c109bf8f5ae15",
+            "tick": 22,
+            "stratum": "near_lead",
+            "no_initial_history": false,
+            "difference": -0.0002439076779410243,
+            "smooth_delta": -0.0002439076779410243,
+            "native_prefix_delta": -0.00018562562763690948,
+            "proxy_disagreement": false
+          },
+          {
+            "scenario_id": "bec594c0d45543a5",
+            "tick": 2,
+            "stratum": "pre_offroad",
+            "no_initial_history": false,
+            "difference": -5.4215313866734505e-05,
+            "smooth_delta": -5.4215313866734505e-05,
+            "native_prefix_delta": 0.00025346968322992325,
+            "proxy_disagreement": true
+          }
+        ]
+      },
+      "full_native_ddr": {
+        "n": 79,
+        "mean": 0.013626888284157252,
+        "median": 0.0,
+        "IQR": 6.5407948568463326e-06,
+        "p5": -0.0017950201872736211,
+        "p25": -6.538466550409794e-06,
+        "p75": 2.3283064365386963e-09,
+        "p95": 0.008569076575804491,
+        "wins": 21,
+        "losses": 23,
+        "ties": 35,
+        "worst5": [
+          {
+            "scenario_id": "fe77ad61f90a2819",
+            "tick": 5,
+            "stratum": "near_edge",
+            "no_initial_history": false,
+            "difference": -0.04913473027409054,
+            "smooth_delta": -0.0005418843356892467,
+            "native_prefix_delta": -0.0003495125565677881,
+            "proxy_disagreement": false
+          },
+          {
+            "scenario_id": "a431137a9fa4a1db",
+            "tick": 32,
+            "stratum": "near_lead",
+            "no_initial_history": false,
+            "difference": -0.021897217695368454,
+            "smooth_delta": 0.0003562397323548794,
+            "native_prefix_delta": -0.021587811526842415,
+            "proxy_disagreement": true
+          },
+          {
+            "scenario_id": "bec594c0d45543a5",
+            "tick": 2,
+            "stratum": "pre_offroad",
+            "no_initial_history": false,
+            "difference": -0.014929085038602352,
+            "smooth_delta": -5.4215313866734505e-05,
+            "native_prefix_delta": 0.00025346968322992325,
+            "proxy_disagreement": true
+          },
+          {
+            "scenario_id": "4aad0a857ec1117c",
+            "tick": 19,
+            "stratum": "normal",
+            "no_initial_history": false,
+            "difference": -0.0030627851374447346,
+            "smooth_delta": 2.7474015951156616e-08,
+            "native_prefix_delta": 1.1920928955078125e-07,
+            "proxy_disagreement": false
+          },
+          {
+            "scenario_id": "3faa20bffdab53e",
+            "tick": 31,
+            "stratum": "pre_offroad",
+            "no_initial_history": false,
+            "difference": -0.0016541574150323868,
+            "smooth_delta": 0.002681598183698952,
+            "native_prefix_delta": -0.0010368376970291138,
+            "proxy_disagreement": true
+          }
+        ]
+      }
+    },
+    "P1_minus_random": {
+      "native_ddr": {
+        "n": 79,
+        "mean": 0.004062305656600673,
+        "median": 0.0006351601332426071,
+        "IQR": 0.0011729930993169546,
+        "p5": -0.00017064532730728382,
+        "p25": 0.0002895214129239321,
+        "p75": 0.0014625145122408867,
+        "p95": 0.003297134675085527,
+        "wins": 69,
+        "losses": 10,
+        "ties": 0,
+        "worst5": [
+          {
+            "scenario_id": "a431137a9fa4a1db",
+            "tick": 32,
+            "stratum": "near_lead",
+            "no_initial_history": false,
+            "difference": -0.03335692919790745,
+            "smooth_delta": 0.0013384183403104544,
+            "native_prefix_delta": -0.03335692919790745,
+            "proxy_disagreement": true
+          },
+          {
+            "scenario_id": "90575c94793b1662",
+            "tick": 9,
+            "stratum": "pre_collision",
+            "no_initial_history": false,
+            "difference": -0.0007327075581997633,
+            "smooth_delta": 0.00023456272901967168,
+            "native_prefix_delta": -0.0007327075581997633,
+            "proxy_disagreement": true
+          },
+          {
+            "scenario_id": "519d8f12e000f139",
+            "tick": 17,
+            "stratum": "pre_collision",
+            "no_initial_history": false,
+            "difference": -0.0004097744822502136,
+            "smooth_delta": 0.0032567394227953628,
+            "native_prefix_delta": -0.0004097744822502136,
+            "proxy_disagreement": true
+          },
+          {
+            "scenario_id": "9caa66e19818ad62",
+            "tick": 18,
+            "stratum": "pre_collision",
+            "no_initial_history": false,
+            "difference": -0.00029587745666503906,
+            "smooth_delta": 0.006738670635968447,
+            "native_prefix_delta": -0.00029587745666503906,
+            "proxy_disagreement": true
+          },
+          {
+            "scenario_id": "fb4c109bf8f5ae15",
+            "tick": 22,
+            "stratum": "near_lead",
+            "no_initial_history": false,
+            "difference": -0.0001567306462675333,
+            "smooth_delta": 0.00014839987125014886,
+            "native_prefix_delta": -0.0001567306462675333,
+            "proxy_disagreement": true
+          }
+        ]
+      },
+      "smooth_reward": {
+        "n": 79,
+        "mean": 0.0005833447439374451,
+        "median": 0.000282929977402091,
+        "IQR": 0.0003647580063272926,
+        "p5": 6.943205080460757e-05,
+        "p25": 0.00016649766868681581,
+        "p75": 0.0005312556750141084,
+        "p95": 0.0024797091435175386,
+        "wins": 78,
+        "losses": 1,
+        "ties": 0,
+        "worst5": [
+          {
+            "scenario_id": "fe77ad61f90a2819",
+            "tick": 5,
+            "stratum": "near_edge",
+            "no_initial_history": false,
+            "difference": -4.9602505896473303e-05,
+            "smooth_delta": -4.9602505896473303e-05,
+            "native_prefix_delta": 0.014882225979818031,
+            "proxy_disagreement": true
+          },
+          {
+            "scenario_id": "136e90da42a4dcc6",
+            "tick": 17,
+            "stratum": "pre_offroad",
+            "no_initial_history": false,
+            "difference": 1.9106344552710652e-05,
+            "smooth_delta": 1.9106344552710652e-05,
+            "native_prefix_delta": 5.336105823516846e-05,
+            "proxy_disagreement": false
+          },
+          {
+            "scenario_id": "88812c979a461ee1",
+            "tick": 32,
+            "stratum": "near_edge",
+            "no_initial_history": false,
+            "difference": 4.644261207431555e-05,
+            "smooth_delta": 4.644261207431555e-05,
+            "native_prefix_delta": 0.00021005701273679733,
+            "proxy_disagreement": false
+          },
+          {
+            "scenario_id": "fac3f0d79abd94c0",
+            "tick": 28,
+            "stratum": "pre_offroad",
+            "no_initial_history": false,
+            "difference": 5.1898969104513526e-05,
+            "smooth_delta": 5.1898969104513526e-05,
+            "native_prefix_delta": 0.00017725909128785133,
+            "proxy_disagreement": false
+          },
+          {
+            "scenario_id": "4514e8a87fdc3cb2",
+            "tick": 3,
+            "stratum": "normal",
+            "no_initial_history": false,
+            "difference": 7.138017099350691e-05,
+            "smooth_delta": 7.138017099350691e-05,
+            "native_prefix_delta": 0.00028274813666939735,
+            "proxy_disagreement": false
+          }
+        ]
+      },
+      "full_native_ddr": {
+        "n": 79,
+        "mean": 0.01866640837183166,
+        "median": 0.0011241501197218895,
+        "IQR": 0.004488291189773008,
+        "p5": -0.025597118632867934,
+        "p25": -0.0007211274350993335,
+        "p75": 0.0037671637546736747,
+        "p95": 0.12362553356326715,
+        "wins": 52,
+        "losses": 27,
+        "ties": 0,
+        "worst5": [
+          {
+            "scenario_id": "f96912248e70e82b",
+            "tick": 10,
+            "stratum": "pre_offroad",
+            "no_initial_history": false,
+            "difference": -0.6178989769978216,
+            "smooth_delta": 0.0002783007366815582,
+            "native_prefix_delta": 0.001998055959120393,
+            "proxy_disagreement": false
+          },
+          {
+            "scenario_id": "26012d8de3d7c83b",
+            "tick": 19,
+            "stratum": "pre_offroad",
+            "no_initial_history": false,
+            "difference": -0.30684052780270576,
+            "smooth_delta": 0.0006106989458203316,
+            "native_prefix_delta": 0.0014715595170855522,
+            "proxy_disagreement": false
+          },
+          {
+            "scenario_id": "a431137a9fa4a1db",
+            "tick": 32,
+            "stratum": "near_lead",
+            "no_initial_history": false,
+            "difference": -0.03706470926408656,
+            "smooth_delta": 0.0013384183403104544,
+            "native_prefix_delta": -0.03335692919790745,
+            "proxy_disagreement": true
+          },
+          {
+            "scenario_id": "f2424e5740e16fe6",
+            "tick": 40,
+            "stratum": "pre_collision",
+            "no_initial_history": false,
+            "difference": -0.02596543077379465,
+            "smooth_delta": 0.0007938886992633343,
+            "native_prefix_delta": 2.397596836090088e-05,
+            "proxy_disagreement": false
+          },
+          {
+            "scenario_id": "11b7c415740971b0",
+            "tick": 13,
+            "stratum": "near_lead",
+            "no_initial_history": false,
+            "difference": -0.025556195061653852,
+            "smooth_delta": 0.001026508747600019,
+            "native_prefix_delta": 0.012214499991387129,
+            "proxy_disagreement": false
+          }
+        ]
+      }
+    }
+  },
+  "per_scene": {
+    "P1_minus_P0/native_ddr": {
+      "115f889cc0f6cab5": {
+        "scenario_id": "115f889cc0f6cab5",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -6.619468331336975e-05,
+        "smooth_delta": -8.032657206058502e-08,
+        "native_prefix_delta": -6.619468331336975e-05,
+        "proxy_disagreement": false
+      },
+      "11b7c415740971b0": {
+        "scenario_id": "11b7c415740971b0",
+        "tick": 13,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0025528762489557266,
+        "smooth_delta": -4.05025202780962e-05,
+        "native_prefix_delta": 0.0025528762489557266,
+        "proxy_disagreement": true
+      },
+      "136e90da42a4dcc6": {
+        "scenario_id": "136e90da42a4dcc6",
+        "tick": 17,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "1d2ac278f0f2bbe3": {
+        "scenario_id": "1d2ac278f0f2bbe3",
+        "tick": 12,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "1dcf489331d963e2": {
+        "scenario_id": "1dcf489331d963e2",
+        "tick": 34,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -1.5739351511001587e-07,
+        "smooth_delta": -4.563480615615845e-08,
+        "native_prefix_delta": -1.5739351511001587e-07,
+        "proxy_disagreement": false
+      },
+      "1fddc0fdcc83d2bb": {
+        "scenario_id": "1fddc0fdcc83d2bb",
+        "tick": 0,
+        "stratum": "pre_collision",
+        "no_initial_history": true,
+        "difference": 3.571063280105591e-05,
+        "smooth_delta": 1.0067131370306015e-05,
+        "native_prefix_delta": 3.571063280105591e-05,
+        "proxy_disagreement": false
+      },
+      "26012d8de3d7c83b": {
+        "scenario_id": "26012d8de3d7c83b",
+        "tick": 19,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "26e66f8aa6085d1d": {
+        "scenario_id": "26e66f8aa6085d1d",
+        "tick": 42,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "2959dfb2383f191f": {
+        "scenario_id": "2959dfb2383f191f",
+        "tick": 45,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "2c33034761e8c06c": {
+        "scenario_id": "2c33034761e8c06c",
+        "tick": 18,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "2cff15627e18ee96": {
+        "scenario_id": "2cff15627e18ee96",
+        "tick": 4,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": -6.981194019317627e-06,
+        "smooth_delta": 1.6812467947602272e-05,
+        "native_prefix_delta": -6.981194019317627e-06,
+        "proxy_disagreement": true
+      },
+      "331138b5c8a5bd18": {
+        "scenario_id": "331138b5c8a5bd18",
+        "tick": 62,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "380d3800ecfa071b": {
+        "scenario_id": "380d3800ecfa071b",
+        "tick": 21,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0005762279033660889,
+        "smooth_delta": 0.0007862446364015341,
+        "native_prefix_delta": -0.0005762279033660889,
+        "proxy_disagreement": true
+      },
+      "3b83b67060b6e796": {
+        "scenario_id": "3b83b67060b6e796",
+        "tick": 70,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "3f4ba69807d09547": {
+        "scenario_id": "3f4ba69807d09547",
+        "tick": 4,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -2.980232238769531e-07,
+        "smooth_delta": 5.122274160385132e-09,
+        "native_prefix_delta": -2.980232238769531e-07,
+        "proxy_disagreement": true
+      },
+      "3faa20bffdab53e": {
+        "scenario_id": "3faa20bffdab53e",
+        "tick": 31,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -0.0010368376970291138,
+        "smooth_delta": 0.002681598183698952,
+        "native_prefix_delta": -0.0010368376970291138,
+        "proxy_disagreement": true
+      },
+      "41ba355db6848a2f": {
+        "scenario_id": "41ba355db6848a2f",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "4514e8a87fdc3cb2": {
+        "scenario_id": "4514e8a87fdc3cb2",
+        "tick": 3,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 2.7939677238464355e-09,
+        "smooth_delta": 2.3283064365386963e-10,
+        "native_prefix_delta": 2.7939677238464355e-09,
+        "proxy_disagreement": false
+      },
+      "49b615604481c3a6": {
+        "scenario_id": "49b615604481c3a6",
+        "tick": 29,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0003238394856452942,
+        "smooth_delta": 0.0006431205206354207,
+        "native_prefix_delta": 0.0003238394856452942,
+        "proxy_disagreement": false
+      },
+      "4aad0a857ec1117c": {
+        "scenario_id": "4aad0a857ec1117c",
+        "tick": 19,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 1.1920928955078125e-07,
+        "smooth_delta": 2.7474015951156616e-08,
+        "native_prefix_delta": 1.1920928955078125e-07,
+        "proxy_disagreement": false
+      },
+      "4c25a14a6736212f": {
+        "scenario_id": "4c25a14a6736212f",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 4.656612873077393e-10,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": true
+      },
+      "519d8f12e000f139": {
+        "scenario_id": "519d8f12e000f139",
+        "tick": 17,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0001123473048210144,
+        "smooth_delta": 0.000192878651432693,
+        "native_prefix_delta": 0.0001123473048210144,
+        "proxy_disagreement": false
+      },
+      "57696f633c1a169": {
+        "scenario_id": "57696f633c1a169",
+        "tick": 25,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0003736913204193115,
+        "smooth_delta": 0.0001063391100615263,
+        "native_prefix_delta": -0.0003736913204193115,
+        "proxy_disagreement": true
+      },
+      "58b46ada7e32dcc8": {
+        "scenario_id": "58b46ada7e32dcc8",
+        "tick": 3,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -0.0016661258414387703,
+        "smooth_delta": -0.0005576142575591803,
+        "native_prefix_delta": -0.0016661258414387703,
+        "proxy_disagreement": false
+      },
+      "5c262d6aa5728250": {
+        "scenario_id": "5c262d6aa5728250",
+        "tick": 14,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "5cbdf80d7a0f93ef": {
+        "scenario_id": "5cbdf80d7a0f93ef",
+        "tick": 19,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 2.6942230761051178e-05,
+        "smooth_delta": 6.873859092593193e-06,
+        "native_prefix_delta": 2.6942230761051178e-05,
+        "proxy_disagreement": false
+      },
+      "5d89f48c49b0657c": {
+        "scenario_id": "5d89f48c49b0657c",
+        "tick": 71,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "62815da7532fc3b8": {
+        "scenario_id": "62815da7532fc3b8",
+        "tick": 7,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "681f5709c8ab07a2": {
+        "scenario_id": "681f5709c8ab07a2",
+        "tick": 53,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "6b9c03aece1de25b": {
+        "scenario_id": "6b9c03aece1de25b",
+        "tick": 12,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0003796219825744629,
+        "smooth_delta": -0.00030121859163045883,
+        "native_prefix_delta": -0.0003796219825744629,
+        "proxy_disagreement": false
+      },
+      "6c4c7a4d6f79ddf8": {
+        "scenario_id": "6c4c7a4d6f79ddf8",
+        "tick": 1,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "6c509dced4d1fb97": {
+        "scenario_id": "6c509dced4d1fb97",
+        "tick": 18,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -4.170835018157959e-05,
+        "smooth_delta": -1.574726775288582e-05,
+        "native_prefix_delta": -4.170835018157959e-05,
+        "proxy_disagreement": false
+      },
+      "7283f322e3444192": {
+        "scenario_id": "7283f322e3444192",
+        "tick": 3,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "7af3c558a614eea1": {
+        "scenario_id": "7af3c558a614eea1",
+        "tick": 7,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -4.76837158203125e-07,
+        "smooth_delta": -3.6722049117088318e-06,
+        "native_prefix_delta": -4.76837158203125e-07,
+        "proxy_disagreement": false
+      },
+      "7f1bd9f32b19355e": {
+        "scenario_id": "7f1bd9f32b19355e",
+        "tick": 11,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0005965759046375751,
+        "smooth_delta": 0.00020993627549614757,
+        "native_prefix_delta": 0.0005965759046375751,
+        "proxy_disagreement": false
+      },
+      "80526e57441675b9": {
+        "scenario_id": "80526e57441675b9",
+        "tick": 11,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "84afacbe498759c5": {
+        "scenario_id": "84afacbe498759c5",
+        "tick": 27,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.00031099095940589905,
+        "smooth_delta": 8.528586477041245e-05,
+        "native_prefix_delta": 0.00031099095940589905,
+        "proxy_disagreement": false
+      },
+      "88812c979a461ee1": {
+        "scenario_id": "88812c979a461ee1",
+        "tick": 32,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "90575c94793b1662": {
+        "scenario_id": "90575c94793b1662",
+        "tick": 9,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.00020983535796403885,
+        "smooth_delta": 3.9286911487579346e-05,
+        "native_prefix_delta": 0.00020983535796403885,
+        "proxy_disagreement": false
+      },
+      "92808234702f7b64": {
+        "scenario_id": "92808234702f7b64",
+        "tick": 26,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "950ce3a80c3c1d87": {
+        "scenario_id": "950ce3a80c3c1d87",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "9662e4e1b2dbd06a": {
+        "scenario_id": "9662e4e1b2dbd06a",
+        "tick": 7,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -4.785601049661636e-06,
+        "smooth_delta": -2.8155482141301036e-06,
+        "native_prefix_delta": -4.785601049661636e-06,
+        "proxy_disagreement": false
+      },
+      "96bbf23212c3f201": {
+        "scenario_id": "96bbf23212c3f201",
+        "tick": 70,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "9caa66e19818ad62": {
+        "scenario_id": "9caa66e19818ad62",
+        "tick": 18,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -1.1920928955078125e-07,
+        "smooth_delta": 2.0302832126617432e-07,
+        "native_prefix_delta": -1.1920928955078125e-07,
+        "proxy_disagreement": true
+      },
+      "9f189f3b89de44d": {
+        "scenario_id": "9f189f3b89de44d",
+        "tick": 1,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -7.078051567077637e-08,
+        "smooth_delta": -9.080395102500916e-09,
+        "native_prefix_delta": -7.078051567077637e-08,
+        "proxy_disagreement": false
+      },
+      "a431137a9fa4a1db": {
+        "scenario_id": "a431137a9fa4a1db",
+        "tick": 32,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -0.021587811526842415,
+        "smooth_delta": 0.0003562397323548794,
+        "native_prefix_delta": -0.021587811526842415,
+        "proxy_disagreement": true
+      },
+      "a97a563b7e5d3007": {
+        "scenario_id": "a97a563b7e5d3007",
+        "tick": 21,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 1.9550323486328125e-05,
+        "smooth_delta": 1.1495314538478851e-05,
+        "native_prefix_delta": 1.9550323486328125e-05,
+        "proxy_disagreement": false
+      },
+      "aae21a9e33aa01b1": {
+        "scenario_id": "aae21a9e33aa01b1",
+        "tick": 8,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "abc82edcdf892d6a": {
+        "scenario_id": "abc82edcdf892d6a",
+        "tick": 33,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "b054624270844cdc": {
+        "scenario_id": "b054624270844cdc",
+        "tick": 85,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "b0dc32642eac8186": {
+        "scenario_id": "b0dc32642eac8186",
+        "tick": 13,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 5.224160850048065e-05,
+        "smooth_delta": -9.374460205435753e-06,
+        "native_prefix_delta": 5.224160850048065e-05,
+        "proxy_disagreement": true
+      },
+      "b2a2bd3ca3b66464": {
+        "scenario_id": "b2a2bd3ca3b66464",
+        "tick": 32,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 2.7939677238464355e-09,
+        "smooth_delta": 1.1641532182693481e-10,
+        "native_prefix_delta": 2.7939677238464355e-09,
+        "proxy_disagreement": false
+      },
+      "b610409eee123617": {
+        "scenario_id": "b610409eee123617",
+        "tick": 15,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.00741437915712595,
+        "smooth_delta": 0.0009120390459429473,
+        "native_prefix_delta": 0.00741437915712595,
+        "proxy_disagreement": false
+      },
+      "b7d2e68bba6a6b8e": {
+        "scenario_id": "b7d2e68bba6a6b8e",
+        "tick": 2,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "bb1b94bfabb2c59f": {
+        "scenario_id": "bb1b94bfabb2c59f",
+        "tick": 31,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "bec594c0d45543a5": {
+        "scenario_id": "bec594c0d45543a5",
+        "tick": 2,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.00025346968322992325,
+        "smooth_delta": -5.4215313866734505e-05,
+        "native_prefix_delta": 0.00025346968322992325,
+        "proxy_disagreement": true
+      },
+      "c2c1d83e3d83ea63": {
+        "scenario_id": "c2c1d83e3d83ea63",
+        "tick": 53,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "c4f5468269e82ea6": {
+        "scenario_id": "c4f5468269e82ea6",
+        "tick": 4,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "d2a072c10443125a": {
+        "scenario_id": "d2a072c10443125a",
+        "tick": 66,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "d30e43f50f7d5bd3": {
+        "scenario_id": "d30e43f50f7d5bd3",
+        "tick": 48,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -1.0728836059570312e-06,
+        "smooth_delta": 1.3366341590881348e-05,
+        "native_prefix_delta": -1.0728836059570312e-06,
+        "proxy_disagreement": true
+      },
+      "d4433ee311cfa61c": {
+        "scenario_id": "d4433ee311cfa61c",
+        "tick": 19,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "d5435535ed9677c5": {
+        "scenario_id": "d5435535ed9677c5",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "dc37ba25a8e3d6d4": {
+        "scenario_id": "dc37ba25a8e3d6d4",
+        "tick": 7,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "dd5b0b9d29fa1dce": {
+        "scenario_id": "dd5b0b9d29fa1dce",
+        "tick": 40,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "ddd7cc439786016a": {
+        "scenario_id": "ddd7cc439786016a",
+        "tick": 54,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "e154c638f3f2b587": {
+        "scenario_id": "e154c638f3f2b587",
+        "tick": 38,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -3.7206336855888367e-07,
+        "smooth_delta": -8.055940270423889e-08,
+        "native_prefix_delta": -3.7206336855888367e-07,
+        "proxy_disagreement": false
+      },
+      "e43c16a8c68ae55f": {
+        "scenario_id": "e43c16a8c68ae55f",
+        "tick": 48,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "e5beb72d7888a63f": {
+        "scenario_id": "e5beb72d7888a63f",
+        "tick": 32,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 9.313225746154785e-10,
+        "smooth_delta": -7.683411240577698e-09,
+        "native_prefix_delta": 9.313225746154785e-10,
+        "proxy_disagreement": true
+      },
+      "e8bb5b5c454418a0": {
+        "scenario_id": "e8bb5b5c454418a0",
+        "tick": 27,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0001259446144104004,
+        "smooth_delta": 0.00010913703590631485,
+        "native_prefix_delta": -0.0001259446144104004,
+        "proxy_disagreement": true
+      },
+      "e8d6b1b09962d619": {
+        "scenario_id": "e8d6b1b09962d619",
+        "tick": 33,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "ef523325691095fc": {
+        "scenario_id": "ef523325691095fc",
+        "tick": 8,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "f2424e5740e16fe6": {
+        "scenario_id": "f2424e5740e16fe6",
+        "tick": 40,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -5.960464477539063e-08,
+        "smooth_delta": 1.715775579214096e-05,
+        "native_prefix_delta": -5.960464477539063e-08,
+        "proxy_disagreement": true
+      },
+      "f3b18c54f72d028": {
+        "scenario_id": "f3b18c54f72d028",
+        "tick": 46,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 2.8349459171295166e-06,
+        "smooth_delta": -2.108141779899597e-05,
+        "native_prefix_delta": 2.8349459171295166e-06,
+        "proxy_disagreement": true
+      },
+      "f42b655502fe5b3e": {
+        "scenario_id": "f42b655502fe5b3e",
+        "tick": 3,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "f96912248e70e82b": {
+        "scenario_id": "f96912248e70e82b",
+        "tick": 10,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -1.884670928120613e-05,
+        "smooth_delta": -4.96680149808526e-06,
+        "native_prefix_delta": -1.884670928120613e-05,
+        "proxy_disagreement": false
+      },
+      "fac3f0d79abd94c0": {
+        "scenario_id": "fac3f0d79abd94c0",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "fb4c109bf8f5ae15": {
+        "scenario_id": "fb4c109bf8f5ae15",
+        "tick": 22,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -0.00018562562763690948,
+        "smooth_delta": -0.0002439076779410243,
+        "native_prefix_delta": -0.00018562562763690948,
+        "proxy_disagreement": false
+      },
+      "fcff79597d67538f": {
+        "scenario_id": "fcff79597d67538f",
+        "tick": 37,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "fe77ad61f90a2819": {
+        "scenario_id": "fe77ad61f90a2819",
+        "tick": 5,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": -0.0003495125565677881,
+        "smooth_delta": -0.0005418843356892467,
+        "native_prefix_delta": -0.0003495125565677881,
+        "proxy_disagreement": false
+      }
+    },
+    "P1_minus_P0/smooth_reward": {
+      "115f889cc0f6cab5": {
+        "scenario_id": "115f889cc0f6cab5",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -8.032657206058502e-08,
+        "smooth_delta": -8.032657206058502e-08,
+        "native_prefix_delta": -6.619468331336975e-05,
+        "proxy_disagreement": false
+      },
+      "11b7c415740971b0": {
+        "scenario_id": "11b7c415740971b0",
+        "tick": 13,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -4.05025202780962e-05,
+        "smooth_delta": -4.05025202780962e-05,
+        "native_prefix_delta": 0.0025528762489557266,
+        "proxy_disagreement": true
+      },
+      "136e90da42a4dcc6": {
+        "scenario_id": "136e90da42a4dcc6",
+        "tick": 17,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "1d2ac278f0f2bbe3": {
+        "scenario_id": "1d2ac278f0f2bbe3",
+        "tick": 12,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "1dcf489331d963e2": {
+        "scenario_id": "1dcf489331d963e2",
+        "tick": 34,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -4.563480615615845e-08,
+        "smooth_delta": -4.563480615615845e-08,
+        "native_prefix_delta": -1.5739351511001587e-07,
+        "proxy_disagreement": false
+      },
+      "1fddc0fdcc83d2bb": {
+        "scenario_id": "1fddc0fdcc83d2bb",
+        "tick": 0,
+        "stratum": "pre_collision",
+        "no_initial_history": true,
+        "difference": 1.0067131370306015e-05,
+        "smooth_delta": 1.0067131370306015e-05,
+        "native_prefix_delta": 3.571063280105591e-05,
+        "proxy_disagreement": false
+      },
+      "26012d8de3d7c83b": {
+        "scenario_id": "26012d8de3d7c83b",
+        "tick": 19,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "26e66f8aa6085d1d": {
+        "scenario_id": "26e66f8aa6085d1d",
+        "tick": 42,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "2959dfb2383f191f": {
+        "scenario_id": "2959dfb2383f191f",
+        "tick": 45,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "2c33034761e8c06c": {
+        "scenario_id": "2c33034761e8c06c",
+        "tick": 18,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "2cff15627e18ee96": {
+        "scenario_id": "2cff15627e18ee96",
+        "tick": 4,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 1.6812467947602272e-05,
+        "smooth_delta": 1.6812467947602272e-05,
+        "native_prefix_delta": -6.981194019317627e-06,
+        "proxy_disagreement": true
+      },
+      "331138b5c8a5bd18": {
+        "scenario_id": "331138b5c8a5bd18",
+        "tick": 62,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "380d3800ecfa071b": {
+        "scenario_id": "380d3800ecfa071b",
+        "tick": 21,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0007862446364015341,
+        "smooth_delta": 0.0007862446364015341,
+        "native_prefix_delta": -0.0005762279033660889,
+        "proxy_disagreement": true
+      },
+      "3b83b67060b6e796": {
+        "scenario_id": "3b83b67060b6e796",
+        "tick": 70,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "3f4ba69807d09547": {
+        "scenario_id": "3f4ba69807d09547",
+        "tick": 4,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 5.122274160385132e-09,
+        "smooth_delta": 5.122274160385132e-09,
+        "native_prefix_delta": -2.980232238769531e-07,
+        "proxy_disagreement": true
+      },
+      "3faa20bffdab53e": {
+        "scenario_id": "3faa20bffdab53e",
+        "tick": 31,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.002681598183698952,
+        "smooth_delta": 0.002681598183698952,
+        "native_prefix_delta": -0.0010368376970291138,
+        "proxy_disagreement": true
+      },
+      "41ba355db6848a2f": {
+        "scenario_id": "41ba355db6848a2f",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "4514e8a87fdc3cb2": {
+        "scenario_id": "4514e8a87fdc3cb2",
+        "tick": 3,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 2.3283064365386963e-10,
+        "smooth_delta": 2.3283064365386963e-10,
+        "native_prefix_delta": 2.7939677238464355e-09,
+        "proxy_disagreement": false
+      },
+      "49b615604481c3a6": {
+        "scenario_id": "49b615604481c3a6",
+        "tick": 29,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0006431205206354207,
+        "smooth_delta": 0.0006431205206354207,
+        "native_prefix_delta": 0.0003238394856452942,
+        "proxy_disagreement": false
+      },
+      "4aad0a857ec1117c": {
+        "scenario_id": "4aad0a857ec1117c",
+        "tick": 19,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 2.7474015951156616e-08,
+        "smooth_delta": 2.7474015951156616e-08,
+        "native_prefix_delta": 1.1920928955078125e-07,
+        "proxy_disagreement": false
+      },
+      "4c25a14a6736212f": {
+        "scenario_id": "4c25a14a6736212f",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 4.656612873077393e-10,
+        "smooth_delta": 4.656612873077393e-10,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": true
+      },
+      "519d8f12e000f139": {
+        "scenario_id": "519d8f12e000f139",
+        "tick": 17,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.000192878651432693,
+        "smooth_delta": 0.000192878651432693,
+        "native_prefix_delta": 0.0001123473048210144,
+        "proxy_disagreement": false
+      },
+      "57696f633c1a169": {
+        "scenario_id": "57696f633c1a169",
+        "tick": 25,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0001063391100615263,
+        "smooth_delta": 0.0001063391100615263,
+        "native_prefix_delta": -0.0003736913204193115,
+        "proxy_disagreement": true
+      },
+      "58b46ada7e32dcc8": {
+        "scenario_id": "58b46ada7e32dcc8",
+        "tick": 3,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -0.0005576142575591803,
+        "smooth_delta": -0.0005576142575591803,
+        "native_prefix_delta": -0.0016661258414387703,
+        "proxy_disagreement": false
+      },
+      "5c262d6aa5728250": {
+        "scenario_id": "5c262d6aa5728250",
+        "tick": 14,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "5cbdf80d7a0f93ef": {
+        "scenario_id": "5cbdf80d7a0f93ef",
+        "tick": 19,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 6.873859092593193e-06,
+        "smooth_delta": 6.873859092593193e-06,
+        "native_prefix_delta": 2.6942230761051178e-05,
+        "proxy_disagreement": false
+      },
+      "5d89f48c49b0657c": {
+        "scenario_id": "5d89f48c49b0657c",
+        "tick": 71,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "62815da7532fc3b8": {
+        "scenario_id": "62815da7532fc3b8",
+        "tick": 7,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "681f5709c8ab07a2": {
+        "scenario_id": "681f5709c8ab07a2",
+        "tick": 53,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "6b9c03aece1de25b": {
+        "scenario_id": "6b9c03aece1de25b",
+        "tick": 12,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.00030121859163045883,
+        "smooth_delta": -0.00030121859163045883,
+        "native_prefix_delta": -0.0003796219825744629,
+        "proxy_disagreement": false
+      },
+      "6c4c7a4d6f79ddf8": {
+        "scenario_id": "6c4c7a4d6f79ddf8",
+        "tick": 1,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "6c509dced4d1fb97": {
+        "scenario_id": "6c509dced4d1fb97",
+        "tick": 18,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -1.574726775288582e-05,
+        "smooth_delta": -1.574726775288582e-05,
+        "native_prefix_delta": -4.170835018157959e-05,
+        "proxy_disagreement": false
+      },
+      "7283f322e3444192": {
+        "scenario_id": "7283f322e3444192",
+        "tick": 3,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "7af3c558a614eea1": {
+        "scenario_id": "7af3c558a614eea1",
+        "tick": 7,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -3.6722049117088318e-06,
+        "smooth_delta": -3.6722049117088318e-06,
+        "native_prefix_delta": -4.76837158203125e-07,
+        "proxy_disagreement": false
+      },
+      "7f1bd9f32b19355e": {
+        "scenario_id": "7f1bd9f32b19355e",
+        "tick": 11,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.00020993627549614757,
+        "smooth_delta": 0.00020993627549614757,
+        "native_prefix_delta": 0.0005965759046375751,
+        "proxy_disagreement": false
+      },
+      "80526e57441675b9": {
+        "scenario_id": "80526e57441675b9",
+        "tick": 11,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "84afacbe498759c5": {
+        "scenario_id": "84afacbe498759c5",
+        "tick": 27,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 8.528586477041245e-05,
+        "smooth_delta": 8.528586477041245e-05,
+        "native_prefix_delta": 0.00031099095940589905,
+        "proxy_disagreement": false
+      },
+      "88812c979a461ee1": {
+        "scenario_id": "88812c979a461ee1",
+        "tick": 32,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "90575c94793b1662": {
+        "scenario_id": "90575c94793b1662",
+        "tick": 9,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 3.9286911487579346e-05,
+        "smooth_delta": 3.9286911487579346e-05,
+        "native_prefix_delta": 0.00020983535796403885,
+        "proxy_disagreement": false
+      },
+      "92808234702f7b64": {
+        "scenario_id": "92808234702f7b64",
+        "tick": 26,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "950ce3a80c3c1d87": {
+        "scenario_id": "950ce3a80c3c1d87",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "9662e4e1b2dbd06a": {
+        "scenario_id": "9662e4e1b2dbd06a",
+        "tick": 7,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -2.8155482141301036e-06,
+        "smooth_delta": -2.8155482141301036e-06,
+        "native_prefix_delta": -4.785601049661636e-06,
+        "proxy_disagreement": false
+      },
+      "96bbf23212c3f201": {
+        "scenario_id": "96bbf23212c3f201",
+        "tick": 70,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "9caa66e19818ad62": {
+        "scenario_id": "9caa66e19818ad62",
+        "tick": 18,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 2.0302832126617432e-07,
+        "smooth_delta": 2.0302832126617432e-07,
+        "native_prefix_delta": -1.1920928955078125e-07,
+        "proxy_disagreement": true
+      },
+      "9f189f3b89de44d": {
+        "scenario_id": "9f189f3b89de44d",
+        "tick": 1,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -9.080395102500916e-09,
+        "smooth_delta": -9.080395102500916e-09,
+        "native_prefix_delta": -7.078051567077637e-08,
+        "proxy_disagreement": false
+      },
+      "a431137a9fa4a1db": {
+        "scenario_id": "a431137a9fa4a1db",
+        "tick": 32,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0003562397323548794,
+        "smooth_delta": 0.0003562397323548794,
+        "native_prefix_delta": -0.021587811526842415,
+        "proxy_disagreement": true
+      },
+      "a97a563b7e5d3007": {
+        "scenario_id": "a97a563b7e5d3007",
+        "tick": 21,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 1.1495314538478851e-05,
+        "smooth_delta": 1.1495314538478851e-05,
+        "native_prefix_delta": 1.9550323486328125e-05,
+        "proxy_disagreement": false
+      },
+      "aae21a9e33aa01b1": {
+        "scenario_id": "aae21a9e33aa01b1",
+        "tick": 8,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "abc82edcdf892d6a": {
+        "scenario_id": "abc82edcdf892d6a",
+        "tick": 33,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "b054624270844cdc": {
+        "scenario_id": "b054624270844cdc",
+        "tick": 85,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "b0dc32642eac8186": {
+        "scenario_id": "b0dc32642eac8186",
+        "tick": 13,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -9.374460205435753e-06,
+        "smooth_delta": -9.374460205435753e-06,
+        "native_prefix_delta": 5.224160850048065e-05,
+        "proxy_disagreement": true
+      },
+      "b2a2bd3ca3b66464": {
+        "scenario_id": "b2a2bd3ca3b66464",
+        "tick": 32,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 1.1641532182693481e-10,
+        "smooth_delta": 1.1641532182693481e-10,
+        "native_prefix_delta": 2.7939677238464355e-09,
+        "proxy_disagreement": false
+      },
+      "b610409eee123617": {
+        "scenario_id": "b610409eee123617",
+        "tick": 15,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0009120390459429473,
+        "smooth_delta": 0.0009120390459429473,
+        "native_prefix_delta": 0.00741437915712595,
+        "proxy_disagreement": false
+      },
+      "b7d2e68bba6a6b8e": {
+        "scenario_id": "b7d2e68bba6a6b8e",
+        "tick": 2,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "bb1b94bfabb2c59f": {
+        "scenario_id": "bb1b94bfabb2c59f",
+        "tick": 31,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "bec594c0d45543a5": {
+        "scenario_id": "bec594c0d45543a5",
+        "tick": 2,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -5.4215313866734505e-05,
+        "smooth_delta": -5.4215313866734505e-05,
+        "native_prefix_delta": 0.00025346968322992325,
+        "proxy_disagreement": true
+      },
+      "c2c1d83e3d83ea63": {
+        "scenario_id": "c2c1d83e3d83ea63",
+        "tick": 53,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "c4f5468269e82ea6": {
+        "scenario_id": "c4f5468269e82ea6",
+        "tick": 4,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "d2a072c10443125a": {
+        "scenario_id": "d2a072c10443125a",
+        "tick": 66,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "d30e43f50f7d5bd3": {
+        "scenario_id": "d30e43f50f7d5bd3",
+        "tick": 48,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 1.3366341590881348e-05,
+        "smooth_delta": 1.3366341590881348e-05,
+        "native_prefix_delta": -1.0728836059570312e-06,
+        "proxy_disagreement": true
+      },
+      "d4433ee311cfa61c": {
+        "scenario_id": "d4433ee311cfa61c",
+        "tick": 19,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "d5435535ed9677c5": {
+        "scenario_id": "d5435535ed9677c5",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "dc37ba25a8e3d6d4": {
+        "scenario_id": "dc37ba25a8e3d6d4",
+        "tick": 7,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "dd5b0b9d29fa1dce": {
+        "scenario_id": "dd5b0b9d29fa1dce",
+        "tick": 40,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "ddd7cc439786016a": {
+        "scenario_id": "ddd7cc439786016a",
+        "tick": 54,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "e154c638f3f2b587": {
+        "scenario_id": "e154c638f3f2b587",
+        "tick": 38,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -8.055940270423889e-08,
+        "smooth_delta": -8.055940270423889e-08,
+        "native_prefix_delta": -3.7206336855888367e-07,
+        "proxy_disagreement": false
+      },
+      "e43c16a8c68ae55f": {
+        "scenario_id": "e43c16a8c68ae55f",
+        "tick": 48,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "e5beb72d7888a63f": {
+        "scenario_id": "e5beb72d7888a63f",
+        "tick": 32,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -7.683411240577698e-09,
+        "smooth_delta": -7.683411240577698e-09,
+        "native_prefix_delta": 9.313225746154785e-10,
+        "proxy_disagreement": true
+      },
+      "e8bb5b5c454418a0": {
+        "scenario_id": "e8bb5b5c454418a0",
+        "tick": 27,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.00010913703590631485,
+        "smooth_delta": 0.00010913703590631485,
+        "native_prefix_delta": -0.0001259446144104004,
+        "proxy_disagreement": true
+      },
+      "e8d6b1b09962d619": {
+        "scenario_id": "e8d6b1b09962d619",
+        "tick": 33,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "ef523325691095fc": {
+        "scenario_id": "ef523325691095fc",
+        "tick": 8,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "f2424e5740e16fe6": {
+        "scenario_id": "f2424e5740e16fe6",
+        "tick": 40,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 1.715775579214096e-05,
+        "smooth_delta": 1.715775579214096e-05,
+        "native_prefix_delta": -5.960464477539063e-08,
+        "proxy_disagreement": true
+      },
+      "f3b18c54f72d028": {
+        "scenario_id": "f3b18c54f72d028",
+        "tick": 46,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -2.108141779899597e-05,
+        "smooth_delta": -2.108141779899597e-05,
+        "native_prefix_delta": 2.8349459171295166e-06,
+        "proxy_disagreement": true
+      },
+      "f42b655502fe5b3e": {
+        "scenario_id": "f42b655502fe5b3e",
+        "tick": 3,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "f96912248e70e82b": {
+        "scenario_id": "f96912248e70e82b",
+        "tick": 10,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -4.96680149808526e-06,
+        "smooth_delta": -4.96680149808526e-06,
+        "native_prefix_delta": -1.884670928120613e-05,
+        "proxy_disagreement": false
+      },
+      "fac3f0d79abd94c0": {
+        "scenario_id": "fac3f0d79abd94c0",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "fb4c109bf8f5ae15": {
+        "scenario_id": "fb4c109bf8f5ae15",
+        "tick": 22,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -0.0002439076779410243,
+        "smooth_delta": -0.0002439076779410243,
+        "native_prefix_delta": -0.00018562562763690948,
+        "proxy_disagreement": false
+      },
+      "fcff79597d67538f": {
+        "scenario_id": "fcff79597d67538f",
+        "tick": 37,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "fe77ad61f90a2819": {
+        "scenario_id": "fe77ad61f90a2819",
+        "tick": 5,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": -0.0005418843356892467,
+        "smooth_delta": -0.0005418843356892467,
+        "native_prefix_delta": -0.0003495125565677881,
+        "proxy_disagreement": false
+      }
+    },
+    "P1_minus_P0/full_native_ddr": {
+      "115f889cc0f6cab5": {
+        "scenario_id": "115f889cc0f6cab5",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.010390540934167802,
+        "smooth_delta": -8.032657206058502e-08,
+        "native_prefix_delta": -6.619468331336975e-05,
+        "proxy_disagreement": false
+      },
+      "11b7c415740971b0": {
+        "scenario_id": "11b7c415740971b0",
+        "tick": 13,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 1.1052258889103541,
+        "smooth_delta": -4.05025202780962e-05,
+        "native_prefix_delta": 0.0025528762489557266,
+        "proxy_disagreement": true
+      },
+      "136e90da42a4dcc6": {
+        "scenario_id": "136e90da42a4dcc6",
+        "tick": 17,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "1d2ac278f0f2bbe3": {
+        "scenario_id": "1d2ac278f0f2bbe3",
+        "tick": 12,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "1dcf489331d963e2": {
+        "scenario_id": "1dcf489331d963e2",
+        "tick": 34,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -0.0014074404025450349,
+        "smooth_delta": -4.563480615615845e-08,
+        "native_prefix_delta": -1.5739351511001587e-07,
+        "proxy_disagreement": false
+      },
+      "1fddc0fdcc83d2bb": {
+        "scenario_id": "1fddc0fdcc83d2bb",
+        "tick": 0,
+        "stratum": "pre_collision",
+        "no_initial_history": true,
+        "difference": 0.0011003761683241464,
+        "smooth_delta": 1.0067131370306015e-05,
+        "native_prefix_delta": 3.571063280105591e-05,
+        "proxy_disagreement": false
+      },
+      "26012d8de3d7c83b": {
+        "scenario_id": "26012d8de3d7c83b",
+        "tick": 19,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "26e66f8aa6085d1d": {
+        "scenario_id": "26e66f8aa6085d1d",
+        "tick": 42,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "2959dfb2383f191f": {
+        "scenario_id": "2959dfb2383f191f",
+        "tick": 45,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "2c33034761e8c06c": {
+        "scenario_id": "2c33034761e8c06c",
+        "tick": 18,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "2cff15627e18ee96": {
+        "scenario_id": "2cff15627e18ee96",
+        "tick": 4,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.00027084768225904554,
+        "smooth_delta": 1.6812467947602272e-05,
+        "native_prefix_delta": -6.981194019317627e-06,
+        "proxy_disagreement": true
+      },
+      "331138b5c8a5bd18": {
+        "scenario_id": "331138b5c8a5bd18",
+        "tick": 62,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "380d3800ecfa071b": {
+        "scenario_id": "380d3800ecfa071b",
+        "tick": 21,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.00144403257581871,
+        "smooth_delta": 0.0007862446364015341,
+        "native_prefix_delta": -0.0005762279033660889,
+        "proxy_disagreement": true
+      },
+      "3b83b67060b6e796": {
+        "scenario_id": "3b83b67060b6e796",
+        "tick": 70,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "3f4ba69807d09547": {
+        "scenario_id": "3f4ba69807d09547",
+        "tick": 4,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.019052508680033498,
+        "smooth_delta": 5.122274160385132e-09,
+        "native_prefix_delta": -2.980232238769531e-07,
+        "proxy_disagreement": true
+      },
+      "3faa20bffdab53e": {
+        "scenario_id": "3faa20bffdab53e",
+        "tick": 31,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -0.0016541574150323868,
+        "smooth_delta": 0.002681598183698952,
+        "native_prefix_delta": -0.0010368376970291138,
+        "proxy_disagreement": true
+      },
+      "41ba355db6848a2f": {
+        "scenario_id": "41ba355db6848a2f",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -1.1855736374855042e-06,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "4514e8a87fdc3cb2": {
+        "scenario_id": "4514e8a87fdc3cb2",
+        "tick": 3,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 1.862645149230957e-09,
+        "smooth_delta": 2.3283064365386963e-10,
+        "native_prefix_delta": 2.7939677238464355e-09,
+        "proxy_disagreement": false
+      },
+      "49b615604481c3a6": {
+        "scenario_id": "49b615604481c3a6",
+        "tick": 29,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0003455992100498406,
+        "smooth_delta": 0.0006431205206354207,
+        "native_prefix_delta": 0.0003238394856452942,
+        "proxy_disagreement": false
+      },
+      "4aad0a857ec1117c": {
+        "scenario_id": "4aad0a857ec1117c",
+        "tick": 19,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -0.0030627851374447346,
+        "smooth_delta": 2.7474015951156616e-08,
+        "native_prefix_delta": 1.1920928955078125e-07,
+        "proxy_disagreement": false
+      },
+      "4c25a14a6736212f": {
+        "scenario_id": "4c25a14a6736212f",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 4.656612873077393e-10,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": true
+      },
+      "519d8f12e000f139": {
+        "scenario_id": "519d8f12e000f139",
+        "tick": 17,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 3.5510369343683124e-05,
+        "smooth_delta": 0.000192878651432693,
+        "native_prefix_delta": 0.0001123473048210144,
+        "proxy_disagreement": false
+      },
+      "57696f633c1a169": {
+        "scenario_id": "57696f633c1a169",
+        "tick": 25,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0007537305355072021,
+        "smooth_delta": 0.0001063391100615263,
+        "native_prefix_delta": -0.0003736913204193115,
+        "proxy_disagreement": true
+      },
+      "58b46ada7e32dcc8": {
+        "scenario_id": "58b46ada7e32dcc8",
+        "tick": 3,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.006918904282429139,
+        "smooth_delta": -0.0005576142575591803,
+        "native_prefix_delta": -0.0016661258414387703,
+        "proxy_disagreement": false
+      },
+      "5c262d6aa5728250": {
+        "scenario_id": "5c262d6aa5728250",
+        "tick": 14,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "5cbdf80d7a0f93ef": {
+        "scenario_id": "5cbdf80d7a0f93ef",
+        "tick": 19,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 4.775542765855789e-05,
+        "smooth_delta": 6.873859092593193e-06,
+        "native_prefix_delta": 2.6942230761051178e-05,
+        "proxy_disagreement": false
+      },
+      "5d89f48c49b0657c": {
+        "scenario_id": "5d89f48c49b0657c",
+        "tick": 71,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "62815da7532fc3b8": {
+        "scenario_id": "62815da7532fc3b8",
+        "tick": 7,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "681f5709c8ab07a2": {
+        "scenario_id": "681f5709c8ab07a2",
+        "tick": 53,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "6b9c03aece1de25b": {
+        "scenario_id": "6b9c03aece1de25b",
+        "tick": 12,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.00044386740773916245,
+        "smooth_delta": -0.00030121859163045883,
+        "native_prefix_delta": -0.0003796219825744629,
+        "proxy_disagreement": false
+      },
+      "6c4c7a4d6f79ddf8": {
+        "scenario_id": "6c4c7a4d6f79ddf8",
+        "tick": 1,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "6c509dced4d1fb97": {
+        "scenario_id": "6c509dced4d1fb97",
+        "tick": 18,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.004800475056981668,
+        "smooth_delta": -1.574726775288582e-05,
+        "native_prefix_delta": -4.170835018157959e-05,
+        "proxy_disagreement": false
+      },
+      "7283f322e3444192": {
+        "scenario_id": "7283f322e3444192",
+        "tick": 3,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "7af3c558a614eea1": {
+        "scenario_id": "7af3c558a614eea1",
+        "tick": 7,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.00015729863662272692,
+        "smooth_delta": -3.6722049117088318e-06,
+        "native_prefix_delta": -4.76837158203125e-07,
+        "proxy_disagreement": false
+      },
+      "7f1bd9f32b19355e": {
+        "scenario_id": "7f1bd9f32b19355e",
+        "tick": 11,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0011338808108121157,
+        "smooth_delta": 0.00020993627549614757,
+        "native_prefix_delta": 0.0005965759046375751,
+        "proxy_disagreement": false
+      },
+      "80526e57441675b9": {
+        "scenario_id": "80526e57441675b9",
+        "tick": 11,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": -0.00036617455043597147,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "84afacbe498759c5": {
+        "scenario_id": "84afacbe498759c5",
+        "tick": 27,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0010694002266973257,
+        "smooth_delta": 8.528586477041245e-05,
+        "native_prefix_delta": 0.00031099095940589905,
+        "proxy_disagreement": false
+      },
+      "88812c979a461ee1": {
+        "scenario_id": "88812c979a461ee1",
+        "tick": 32,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "90575c94793b1662": {
+        "scenario_id": "90575c94793b1662",
+        "tick": 9,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.01609657861990854,
+        "smooth_delta": 3.9286911487579346e-05,
+        "native_prefix_delta": 0.00020983535796403885,
+        "proxy_disagreement": false
+      },
+      "92808234702f7b64": {
+        "scenario_id": "92808234702f7b64",
+        "tick": 26,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "950ce3a80c3c1d87": {
+        "scenario_id": "950ce3a80c3c1d87",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "9662e4e1b2dbd06a": {
+        "scenario_id": "9662e4e1b2dbd06a",
+        "tick": 7,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -0.0004390373751448351,
+        "smooth_delta": -2.8155482141301036e-06,
+        "native_prefix_delta": -4.785601049661636e-06,
+        "proxy_disagreement": false
+      },
+      "96bbf23212c3f201": {
+        "scenario_id": "96bbf23212c3f201",
+        "tick": 70,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "9caa66e19818ad62": {
+        "scenario_id": "9caa66e19818ad62",
+        "tick": 18,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -8.057348895817995e-05,
+        "smooth_delta": 2.0302832126617432e-07,
+        "native_prefix_delta": -1.1920928955078125e-07,
+        "proxy_disagreement": true
+      },
+      "9f189f3b89de44d": {
+        "scenario_id": "9f189f3b89de44d",
+        "tick": 1,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -1.6761478036642075e-06,
+        "smooth_delta": -9.080395102500916e-09,
+        "native_prefix_delta": -7.078051567077637e-08,
+        "proxy_disagreement": false
+      },
+      "a431137a9fa4a1db": {
+        "scenario_id": "a431137a9fa4a1db",
+        "tick": 32,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -0.021897217695368454,
+        "smooth_delta": 0.0003562397323548794,
+        "native_prefix_delta": -0.021587811526842415,
+        "proxy_disagreement": true
+      },
+      "a97a563b7e5d3007": {
+        "scenario_id": "a97a563b7e5d3007",
+        "tick": 21,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0005858411313965917,
+        "smooth_delta": 1.1495314538478851e-05,
+        "native_prefix_delta": 1.9550323486328125e-05,
+        "proxy_disagreement": false
+      },
+      "aae21a9e33aa01b1": {
+        "scenario_id": "aae21a9e33aa01b1",
+        "tick": 8,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "abc82edcdf892d6a": {
+        "scenario_id": "abc82edcdf892d6a",
+        "tick": 33,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "b054624270844cdc": {
+        "scenario_id": "b054624270844cdc",
+        "tick": 85,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "b0dc32642eac8186": {
+        "scenario_id": "b0dc32642eac8186",
+        "tick": 13,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0019557327032089233,
+        "smooth_delta": -9.374460205435753e-06,
+        "native_prefix_delta": 5.224160850048065e-05,
+        "proxy_disagreement": true
+      },
+      "b2a2bd3ca3b66464": {
+        "scenario_id": "b2a2bd3ca3b66464",
+        "tick": 32,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 2.7939677238464355e-09,
+        "smooth_delta": 1.1641532182693481e-10,
+        "native_prefix_delta": 2.7939677238464355e-09,
+        "proxy_disagreement": false
+      },
+      "b610409eee123617": {
+        "scenario_id": "b610409eee123617",
+        "tick": 15,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.008366691647097468,
+        "smooth_delta": 0.0009120390459429473,
+        "native_prefix_delta": 0.00741437915712595,
+        "proxy_disagreement": false
+      },
+      "b7d2e68bba6a6b8e": {
+        "scenario_id": "b7d2e68bba6a6b8e",
+        "tick": 2,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -4.208757309243083e-05,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "bb1b94bfabb2c59f": {
+        "scenario_id": "bb1b94bfabb2c59f",
+        "tick": 31,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "bec594c0d45543a5": {
+        "scenario_id": "bec594c0d45543a5",
+        "tick": 2,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -0.014929085038602352,
+        "smooth_delta": -5.4215313866734505e-05,
+        "native_prefix_delta": 0.00025346968322992325,
+        "proxy_disagreement": true
+      },
+      "c2c1d83e3d83ea63": {
+        "scenario_id": "c2c1d83e3d83ea63",
+        "tick": 53,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "c4f5468269e82ea6": {
+        "scenario_id": "c4f5468269e82ea6",
+        "tick": 4,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "d2a072c10443125a": {
+        "scenario_id": "d2a072c10443125a",
+        "tick": 66,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "d30e43f50f7d5bd3": {
+        "scenario_id": "d30e43f50f7d5bd3",
+        "tick": 48,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0010221917182207108,
+        "smooth_delta": 1.3366341590881348e-05,
+        "native_prefix_delta": -1.0728836059570312e-06,
+        "proxy_disagreement": true
+      },
+      "d4433ee311cfa61c": {
+        "scenario_id": "d4433ee311cfa61c",
+        "tick": 19,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 3.898305931215873e-05,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "d5435535ed9677c5": {
+        "scenario_id": "d5435535ed9677c5",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -1.2468080967664719e-07,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "dc37ba25a8e3d6d4": {
+        "scenario_id": "dc37ba25a8e3d6d4",
+        "tick": 7,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "dd5b0b9d29fa1dce": {
+        "scenario_id": "dd5b0b9d29fa1dce",
+        "tick": 40,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "ddd7cc439786016a": {
+        "scenario_id": "ddd7cc439786016a",
+        "tick": 54,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "e154c638f3f2b587": {
+        "scenario_id": "e154c638f3f2b587",
+        "tick": 38,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -1.140078529715538e-05,
+        "smooth_delta": -8.055940270423889e-08,
+        "native_prefix_delta": -3.7206336855888367e-07,
+        "proxy_disagreement": false
+      },
+      "e43c16a8c68ae55f": {
+        "scenario_id": "e43c16a8c68ae55f",
+        "tick": 48,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "e5beb72d7888a63f": {
+        "scenario_id": "e5beb72d7888a63f",
+        "tick": 32,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 2.3283064365386963e-10,
+        "smooth_delta": -7.683411240577698e-09,
+        "native_prefix_delta": 9.313225746154785e-10,
+        "proxy_disagreement": true
+      },
+      "e8bb5b5c454418a0": {
+        "scenario_id": "e8bb5b5c454418a0",
+        "tick": 27,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0004088282585144043,
+        "smooth_delta": 0.00010913703590631485,
+        "native_prefix_delta": -0.0001259446144104004,
+        "proxy_disagreement": true
+      },
+      "e8d6b1b09962d619": {
+        "scenario_id": "e8d6b1b09962d619",
+        "tick": 33,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "ef523325691095fc": {
+        "scenario_id": "ef523325691095fc",
+        "tick": 8,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 2.3571192286908627e-07,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "f2424e5740e16fe6": {
+        "scenario_id": "f2424e5740e16fe6",
+        "tick": 40,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.00044718198478221893,
+        "smooth_delta": 1.715775579214096e-05,
+        "native_prefix_delta": -5.960464477539063e-08,
+        "proxy_disagreement": true
+      },
+      "f3b18c54f72d028": {
+        "scenario_id": "f3b18c54f72d028",
+        "tick": 46,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0005503033753484488,
+        "smooth_delta": -2.108141779899597e-05,
+        "native_prefix_delta": 2.8349459171295166e-06,
+        "proxy_disagreement": true
+      },
+      "f42b655502fe5b3e": {
+        "scenario_id": "f42b655502fe5b3e",
+        "tick": 3,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "f96912248e70e82b": {
+        "scenario_id": "f96912248e70e82b",
+        "tick": 10,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0006895509868627414,
+        "smooth_delta": -4.96680149808526e-06,
+        "native_prefix_delta": -1.884670928120613e-05,
+        "proxy_disagreement": false
+      },
+      "fac3f0d79abd94c0": {
+        "scenario_id": "fac3f0d79abd94c0",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "fb4c109bf8f5ae15": {
+        "scenario_id": "fb4c109bf8f5ae15",
+        "tick": 22,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -0.0002038031816482544,
+        "smooth_delta": -0.0002439076779410243,
+        "native_prefix_delta": -0.00018562562763690948,
+        "proxy_disagreement": false
+      },
+      "fcff79597d67538f": {
+        "scenario_id": "fcff79597d67538f",
+        "tick": 37,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0,
+        "smooth_delta": 0.0,
+        "native_prefix_delta": 0.0,
+        "proxy_disagreement": false
+      },
+      "fe77ad61f90a2819": {
+        "scenario_id": "fe77ad61f90a2819",
+        "tick": 5,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": -0.04913473027409054,
+        "smooth_delta": -0.0005418843356892467,
+        "native_prefix_delta": -0.0003495125565677881,
+        "proxy_disagreement": false
+      }
+    },
+    "P1_minus_random/native_ddr": {
+      "115f889cc0f6cab5": {
+        "scenario_id": "115f889cc0f6cab5",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.26343761943280697,
+        "smooth_delta": 0.00013170787133276463,
+        "native_prefix_delta": 0.26343761943280697,
+        "proxy_disagreement": false
+      },
+      "11b7c415740971b0": {
+        "scenario_id": "11b7c415740971b0",
+        "tick": 13,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.012214499991387129,
+        "smooth_delta": 0.001026508747600019,
+        "native_prefix_delta": 0.012214499991387129,
+        "proxy_disagreement": false
+      },
+      "136e90da42a4dcc6": {
+        "scenario_id": "136e90da42a4dcc6",
+        "tick": 17,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 5.336105823516846e-05,
+        "smooth_delta": 1.9106344552710652e-05,
+        "native_prefix_delta": 5.336105823516846e-05,
+        "proxy_disagreement": false
+      },
+      "1d2ac278f0f2bbe3": {
+        "scenario_id": "1d2ac278f0f2bbe3",
+        "tick": 12,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.001025521196424961,
+        "smooth_delta": 0.00029381399508565664,
+        "native_prefix_delta": 0.001025521196424961,
+        "proxy_disagreement": false
+      },
+      "1dcf489331d963e2": {
+        "scenario_id": "1dcf489331d963e2",
+        "tick": 34,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0007879370823502541,
+        "smooth_delta": 0.002522295864764601,
+        "native_prefix_delta": 0.0007879370823502541,
+        "proxy_disagreement": false
+      },
+      "1fddc0fdcc83d2bb": {
+        "scenario_id": "1fddc0fdcc83d2bb",
+        "tick": 0,
+        "stratum": "pre_collision",
+        "no_initial_history": true,
+        "difference": 0.0018137488514184952,
+        "smooth_delta": 0.0006659145001322031,
+        "native_prefix_delta": 0.0018137488514184952,
+        "proxy_disagreement": false
+      },
+      "26012d8de3d7c83b": {
+        "scenario_id": "26012d8de3d7c83b",
+        "tick": 19,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0014715595170855522,
+        "smooth_delta": 0.0006106989458203316,
+        "native_prefix_delta": 0.0014715595170855522,
+        "proxy_disagreement": false
+      },
+      "26e66f8aa6085d1d": {
+        "scenario_id": "26e66f8aa6085d1d",
+        "tick": 42,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0005845790728926659,
+        "smooth_delta": 0.00018453376833349466,
+        "native_prefix_delta": 0.0005845790728926659,
+        "proxy_disagreement": false
+      },
+      "2959dfb2383f191f": {
+        "scenario_id": "2959dfb2383f191f",
+        "tick": 45,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0009730001911520958,
+        "smooth_delta": 0.0002685930812731385,
+        "native_prefix_delta": 0.0009730001911520958,
+        "proxy_disagreement": false
+      },
+      "2c33034761e8c06c": {
+        "scenario_id": "2c33034761e8c06c",
+        "tick": 18,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0005976068787276745,
+        "smooth_delta": 0.00018660386558622122,
+        "native_prefix_delta": 0.0005976068787276745,
+        "proxy_disagreement": false
+      },
+      "2cff15627e18ee96": {
+        "scenario_id": "2cff15627e18ee96",
+        "tick": 4,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": -6.304262205958366e-05,
+        "smooth_delta": 0.00020597479306161404,
+        "native_prefix_delta": -6.304262205958366e-05,
+        "proxy_disagreement": true
+      },
+      "331138b5c8a5bd18": {
+        "scenario_id": "331138b5c8a5bd18",
+        "tick": 62,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.001665768213570118,
+        "smooth_delta": 0.0005356842884793878,
+        "native_prefix_delta": 0.001665768213570118,
+        "proxy_disagreement": false
+      },
+      "380d3800ecfa071b": {
+        "scenario_id": "380d3800ecfa071b",
+        "tick": 21,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.00047286227345466614,
+        "smooth_delta": 0.003773168195039034,
+        "native_prefix_delta": 0.00047286227345466614,
+        "proxy_disagreement": false
+      },
+      "3b83b67060b6e796": {
+        "scenario_id": "3b83b67060b6e796",
+        "tick": 70,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.00030217505991458893,
+        "smooth_delta": 0.00010076910257339478,
+        "native_prefix_delta": 0.00030217505991458893,
+        "proxy_disagreement": false
+      },
+      "3f4ba69807d09547": {
+        "scenario_id": "3f4ba69807d09547",
+        "tick": 4,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0018311757594347,
+        "smooth_delta": 0.0006716360803693533,
+        "native_prefix_delta": 0.0018311757594347,
+        "proxy_disagreement": false
+      },
+      "3faa20bffdab53e": {
+        "scenario_id": "3faa20bffdab53e",
+        "tick": 31,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -3.974977880716324e-05,
+        "smooth_delta": 0.001521689468063414,
+        "native_prefix_delta": -3.974977880716324e-05,
+        "proxy_disagreement": true
+      },
+      "41ba355db6848a2f": {
+        "scenario_id": "41ba355db6848a2f",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0016612326726317406,
+        "smooth_delta": 0.0005268270615488291,
+        "native_prefix_delta": 0.0016612326726317406,
+        "proxy_disagreement": false
+      },
+      "4514e8a87fdc3cb2": {
+        "scenario_id": "4514e8a87fdc3cb2",
+        "tick": 3,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.00028274813666939735,
+        "smooth_delta": 7.138017099350691e-05,
+        "native_prefix_delta": 0.00028274813666939735,
+        "proxy_disagreement": false
+      },
+      "49b615604481c3a6": {
+        "scenario_id": "49b615604481c3a6",
+        "tick": 29,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0008385200053453445,
+        "smooth_delta": 0.0007655340473320393,
+        "native_prefix_delta": 0.0008385200053453445,
+        "proxy_disagreement": false
+      },
+      "4aad0a857ec1117c": {
+        "scenario_id": "4aad0a857ec1117c",
+        "tick": 19,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.001098169945180416,
+        "smooth_delta": 0.0002565199974924326,
+        "native_prefix_delta": 0.001098169945180416,
+        "proxy_disagreement": false
+      },
+      "4c25a14a6736212f": {
+        "scenario_id": "4c25a14a6736212f",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.001043606549501419,
+        "smooth_delta": 0.0002995242830365896,
+        "native_prefix_delta": 0.001043606549501419,
+        "proxy_disagreement": false
+      },
+      "519d8f12e000f139": {
+        "scenario_id": "519d8f12e000f139",
+        "tick": 17,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0004097744822502136,
+        "smooth_delta": 0.0032567394227953628,
+        "native_prefix_delta": -0.0004097744822502136,
+        "proxy_disagreement": true
+      },
+      "57696f633c1a169": {
+        "scenario_id": "57696f633c1a169",
+        "tick": 25,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.00012007355690002441,
+        "smooth_delta": 0.0006801658892072737,
+        "native_prefix_delta": -0.00012007355690002441,
+        "proxy_disagreement": true
+      },
+      "58b46ada7e32dcc8": {
+        "scenario_id": "58b46ada7e32dcc8",
+        "tick": 3,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0029916148632764816,
+        "smooth_delta": 0.00023181340657174587,
+        "native_prefix_delta": 0.0029916148632764816,
+        "proxy_disagreement": false
+      },
+      "5c262d6aa5728250": {
+        "scenario_id": "5c262d6aa5728250",
+        "tick": 14,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0017385585233569145,
+        "smooth_delta": 0.0004953384632244706,
+        "native_prefix_delta": 0.0017385585233569145,
+        "proxy_disagreement": false
+      },
+      "5cbdf80d7a0f93ef": {
+        "scenario_id": "5cbdf80d7a0f93ef",
+        "tick": 19,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0008864756673574448,
+        "smooth_delta": 0.00025011663092300296,
+        "native_prefix_delta": 0.0008864756673574448,
+        "proxy_disagreement": false
+      },
+      "5d89f48c49b0657c": {
+        "scenario_id": "5d89f48c49b0657c",
+        "tick": 71,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.00040127523243427277,
+        "smooth_delta": 7.561035454273224e-05,
+        "native_prefix_delta": 0.00040127523243427277,
+        "proxy_disagreement": false
+      },
+      "62815da7532fc3b8": {
+        "scenario_id": "62815da7532fc3b8",
+        "tick": 7,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0003602511715143919,
+        "smooth_delta": 0.00023158604744821787,
+        "native_prefix_delta": 0.0003602511715143919,
+        "proxy_disagreement": false
+      },
+      "681f5709c8ab07a2": {
+        "scenario_id": "681f5709c8ab07a2",
+        "tick": 53,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0003371741622686386,
+        "smooth_delta": 0.00021865102462470531,
+        "native_prefix_delta": 0.0003371741622686386,
+        "proxy_disagreement": false
+      },
+      "6b9c03aece1de25b": {
+        "scenario_id": "6b9c03aece1de25b",
+        "tick": 12,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0015958994626998901,
+        "smooth_delta": 0.0024749772856011987,
+        "native_prefix_delta": 0.0015958994626998901,
+        "proxy_disagreement": false
+      },
+      "6c4c7a4d6f79ddf8": {
+        "scenario_id": "6c4c7a4d6f79ddf8",
+        "tick": 1,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0009583346545696259,
+        "smooth_delta": 0.00037267315201461315,
+        "native_prefix_delta": 0.0009583346545696259,
+        "proxy_disagreement": false
+      },
+      "6c509dced4d1fb97": {
+        "scenario_id": "6c509dced4d1fb97",
+        "tick": 18,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 6.88629224896431e-05,
+        "smooth_delta": 7.761234883219004e-05,
+        "native_prefix_delta": 6.88629224896431e-05,
+        "proxy_disagreement": false
+      },
+      "7283f322e3444192": {
+        "scenario_id": "7283f322e3444192",
+        "tick": 3,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0008537634275853634,
+        "smooth_delta": 0.000271179829724133,
+        "native_prefix_delta": 0.0008537634275853634,
+        "proxy_disagreement": false
+      },
+      "7af3c558a614eea1": {
+        "scenario_id": "7af3c558a614eea1",
+        "tick": 7,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.00038127601146698,
+        "smooth_delta": 0.0002228347584605217,
+        "native_prefix_delta": 0.00038127601146698,
+        "proxy_disagreement": false
+      },
+      "7f1bd9f32b19355e": {
+        "scenario_id": "7f1bd9f32b19355e",
+        "tick": 11,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0005075582303106785,
+        "smooth_delta": 0.00042347754060756415,
+        "native_prefix_delta": 0.0005075582303106785,
+        "proxy_disagreement": false
+      },
+      "80526e57441675b9": {
+        "scenario_id": "80526e57441675b9",
+        "tick": 11,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.001511403825134039,
+        "smooth_delta": 0.000282929977402091,
+        "native_prefix_delta": 0.001511403825134039,
+        "proxy_disagreement": false
+      },
+      "84afacbe498759c5": {
+        "scenario_id": "84afacbe498759c5",
+        "tick": 27,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0004855059087276459,
+        "smooth_delta": 0.0012990557588636875,
+        "native_prefix_delta": 0.0004855059087276459,
+        "proxy_disagreement": false
+      },
+      "88812c979a461ee1": {
+        "scenario_id": "88812c979a461ee1",
+        "tick": 32,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.00021005701273679733,
+        "smooth_delta": 4.644261207431555e-05,
+        "native_prefix_delta": 0.00021005701273679733,
+        "proxy_disagreement": false
+      },
+      "90575c94793b1662": {
+        "scenario_id": "90575c94793b1662",
+        "tick": 9,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0007327075581997633,
+        "smooth_delta": 0.00023456272901967168,
+        "native_prefix_delta": -0.0007327075581997633,
+        "proxy_disagreement": true
+      },
+      "92808234702f7b64": {
+        "scenario_id": "92808234702f7b64",
+        "tick": 26,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 6.807548925280571e-05,
+        "smooth_delta": 0.00014286136138252914,
+        "native_prefix_delta": 6.807548925280571e-05,
+        "proxy_disagreement": false
+      },
+      "950ce3a80c3c1d87": {
+        "scenario_id": "950ce3a80c3c1d87",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0005943495780229568,
+        "smooth_delta": 0.00036752802407136187,
+        "native_prefix_delta": 0.0005943495780229568,
+        "proxy_disagreement": false
+      },
+      "9662e4e1b2dbd06a": {
+        "scenario_id": "9662e4e1b2dbd06a",
+        "tick": 7,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0003316556103527546,
+        "smooth_delta": 0.00011643570178421214,
+        "native_prefix_delta": 0.0003316556103527546,
+        "proxy_disagreement": false
+      },
+      "96bbf23212c3f201": {
+        "scenario_id": "96bbf23212c3f201",
+        "tick": 70,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0005025044083595276,
+        "smooth_delta": 0.00016985030379146338,
+        "native_prefix_delta": 0.0005025044083595276,
+        "proxy_disagreement": false
+      },
+      "9caa66e19818ad62": {
+        "scenario_id": "9caa66e19818ad62",
+        "tick": 18,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.00029587745666503906,
+        "smooth_delta": 0.006738670635968447,
+        "native_prefix_delta": -0.00029587745666503906,
+        "proxy_disagreement": true
+      },
+      "9f189f3b89de44d": {
+        "scenario_id": "9f189f3b89de44d",
+        "tick": 1,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0011002044193446636,
+        "smooth_delta": 0.0003645145334303379,
+        "native_prefix_delta": 0.0011002044193446636,
+        "proxy_disagreement": false
+      },
+      "a431137a9fa4a1db": {
+        "scenario_id": "a431137a9fa4a1db",
+        "tick": 32,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -0.03335692919790745,
+        "smooth_delta": 0.0013384183403104544,
+        "native_prefix_delta": -0.03335692919790745,
+        "proxy_disagreement": true
+      },
+      "a97a563b7e5d3007": {
+        "scenario_id": "a97a563b7e5d3007",
+        "tick": 21,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0003299713134765625,
+        "smooth_delta": 0.00030527263879776,
+        "native_prefix_delta": 0.0003299713134765625,
+        "proxy_disagreement": false
+      },
+      "aae21a9e33aa01b1": {
+        "scenario_id": "aae21a9e33aa01b1",
+        "tick": 8,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -0.0001144707202911377,
+        "smooth_delta": 0.00010768359788926318,
+        "native_prefix_delta": -0.0001144707202911377,
+        "proxy_disagreement": true
+      },
+      "abc82edcdf892d6a": {
+        "scenario_id": "abc82edcdf892d6a",
+        "tick": 33,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0015882218722254038,
+        "smooth_delta": 0.0003707573632709682,
+        "native_prefix_delta": 0.0015882218722254038,
+        "proxy_disagreement": false
+      },
+      "b054624270844cdc": {
+        "scenario_id": "b054624270844cdc",
+        "tick": 85,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0009004510939121246,
+        "smooth_delta": 0.0002875342033803463,
+        "native_prefix_delta": 0.0009004510939121246,
+        "proxy_disagreement": false
+      },
+      "b0dc32642eac8186": {
+        "scenario_id": "b0dc32642eac8186",
+        "tick": 13,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0014240583404898643,
+        "smooth_delta": 0.00030088366474956274,
+        "native_prefix_delta": 0.0014240583404898643,
+        "proxy_disagreement": false
+      },
+      "b2a2bd3ca3b66464": {
+        "scenario_id": "b2a2bd3ca3b66464",
+        "tick": 32,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.00041846593376249075,
+        "smooth_delta": 0.0001283534656977281,
+        "native_prefix_delta": 0.00041846593376249075,
+        "proxy_disagreement": false
+      },
+      "b610409eee123617": {
+        "scenario_id": "b610409eee123617",
+        "tick": 15,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.006046812981367111,
+        "smooth_delta": 0.0005533971998374909,
+        "native_prefix_delta": 0.006046812981367111,
+        "proxy_disagreement": false
+      },
+      "b7d2e68bba6a6b8e": {
+        "scenario_id": "b7d2e68bba6a6b8e",
+        "tick": 2,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 8.460599929094315e-06,
+        "smooth_delta": 0.00010029139230027795,
+        "native_prefix_delta": 8.460599929094315e-06,
+        "proxy_disagreement": false
+      },
+      "bb1b94bfabb2c59f": {
+        "scenario_id": "bb1b94bfabb2c59f",
+        "tick": 31,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0026192059740424156,
+        "smooth_delta": 0.0008488788153044879,
+        "native_prefix_delta": 0.0026192059740424156,
+        "proxy_disagreement": false
+      },
+      "bec594c0d45543a5": {
+        "scenario_id": "bec594c0d45543a5",
+        "tick": 2,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.002353689866140485,
+        "smooth_delta": 0.0002980727585963905,
+        "native_prefix_delta": 0.002353689866140485,
+        "proxy_disagreement": false
+      },
+      "c2c1d83e3d83ea63": {
+        "scenario_id": "c2c1d83e3d83ea63",
+        "tick": 53,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0003165369853377342,
+        "smooth_delta": 0.00010052160359919071,
+        "native_prefix_delta": 0.0003165369853377342,
+        "proxy_disagreement": false
+      },
+      "c4f5468269e82ea6": {
+        "scenario_id": "c4f5468269e82ea6",
+        "tick": 4,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0002962946891784668,
+        "smooth_delta": 7.497391197830439e-05,
+        "native_prefix_delta": 0.0002962946891784668,
+        "proxy_disagreement": false
+      },
+      "d2a072c10443125a": {
+        "scenario_id": "d2a072c10443125a",
+        "tick": 66,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.002048690803349018,
+        "smooth_delta": 0.0006637498736381531,
+        "native_prefix_delta": 0.002048690803349018,
+        "proxy_disagreement": false
+      },
+      "d30e43f50f7d5bd3": {
+        "scenario_id": "d30e43f50f7d5bd3",
+        "tick": 48,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0003478527069091797,
+        "smooth_delta": 0.00013374537229537964,
+        "native_prefix_delta": 0.0003478527069091797,
+        "proxy_disagreement": false
+      },
+      "d4433ee311cfa61c": {
+        "scenario_id": "d4433ee311cfa61c",
+        "tick": 19,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0006351601332426071,
+        "smooth_delta": 0.000190995866432786,
+        "native_prefix_delta": 0.0006351601332426071,
+        "proxy_disagreement": false
+      },
+      "d5435535ed9677c5": {
+        "scenario_id": "d5435535ed9677c5",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0010309796780347824,
+        "smooth_delta": 0.0002856916980817914,
+        "native_prefix_delta": 0.0010309796780347824,
+        "proxy_disagreement": false
+      },
+      "dc37ba25a8e3d6d4": {
+        "scenario_id": "dc37ba25a8e3d6d4",
+        "tick": 7,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0006968523375689983,
+        "smooth_delta": 0.0002124565071426332,
+        "native_prefix_delta": 0.0006968523375689983,
+        "proxy_disagreement": false
+      },
+      "dd5b0b9d29fa1dce": {
+        "scenario_id": "dd5b0b9d29fa1dce",
+        "tick": 40,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0011740056797862053,
+        "smooth_delta": 0.0002936733653768897,
+        "native_prefix_delta": 0.0011740056797862053,
+        "proxy_disagreement": false
+      },
+      "ddd7cc439786016a": {
+        "scenario_id": "ddd7cc439786016a",
+        "tick": 54,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0010948097333312035,
+        "smooth_delta": 0.0003487890353426337,
+        "native_prefix_delta": 0.0010948097333312035,
+        "proxy_disagreement": false
+      },
+      "e154c638f3f2b587": {
+        "scenario_id": "e154c638f3f2b587",
+        "tick": 38,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.002761819865554571,
+        "smooth_delta": 0.0004498950584093109,
+        "native_prefix_delta": 0.002761819865554571,
+        "proxy_disagreement": false
+      },
+      "e43c16a8c68ae55f": {
+        "scenario_id": "e43c16a8c68ae55f",
+        "tick": 48,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0014996491372585297,
+        "smooth_delta": 0.0005217245779931545,
+        "native_prefix_delta": 0.0014996491372585297,
+        "proxy_disagreement": false
+      },
+      "e5beb72d7888a63f": {
+        "scenario_id": "e5beb72d7888a63f",
+        "tick": 32,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.00016123801469802856,
+        "smooth_delta": 0.0001943252282217145,
+        "native_prefix_delta": 0.00016123801469802856,
+        "proxy_disagreement": false
+      },
+      "e8bb5b5c454418a0": {
+        "scenario_id": "e8bb5b5c454418a0",
+        "tick": 27,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.00011086463928222656,
+        "smooth_delta": 0.0001452295109629631,
+        "native_prefix_delta": 0.00011086463928222656,
+        "proxy_disagreement": false
+      },
+      "e8d6b1b09962d619": {
+        "scenario_id": "e8d6b1b09962d619",
+        "tick": 33,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.00038847699761390686,
+        "smooth_delta": 0.00016314503358216825,
+        "native_prefix_delta": 0.00038847699761390686,
+        "proxy_disagreement": false
+      },
+      "ef523325691095fc": {
+        "scenario_id": "ef523325691095fc",
+        "tick": 8,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0006953198462724686,
+        "smooth_delta": 0.00017031491734087467,
+        "native_prefix_delta": 0.0006953198462724686,
+        "proxy_disagreement": false
+      },
+      "f2424e5740e16fe6": {
+        "scenario_id": "f2424e5740e16fe6",
+        "tick": 40,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 2.397596836090088e-05,
+        "smooth_delta": 0.0007938886992633343,
+        "native_prefix_delta": 2.397596836090088e-05,
+        "proxy_disagreement": false
+      },
+      "f3b18c54f72d028": {
+        "scenario_id": "f3b18c54f72d028",
+        "tick": 46,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -0.00013853516429662704,
+        "smooth_delta": 0.001950233243405819,
+        "native_prefix_delta": -0.00013853516429662704,
+        "proxy_disagreement": true
+      },
+      "f42b655502fe5b3e": {
+        "scenario_id": "f42b655502fe5b3e",
+        "tick": 3,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0008266698569059372,
+        "smooth_delta": 0.00022814027033746243,
+        "native_prefix_delta": 0.0008266698569059372,
+        "proxy_disagreement": false
+      },
+      "f96912248e70e82b": {
+        "scenario_id": "f96912248e70e82b",
+        "tick": 10,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.001998055959120393,
+        "smooth_delta": 0.0002783007366815582,
+        "native_prefix_delta": 0.001998055959120393,
+        "proxy_disagreement": false
+      },
+      "fac3f0d79abd94c0": {
+        "scenario_id": "fac3f0d79abd94c0",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.00017725909128785133,
+        "smooth_delta": 5.1898969104513526e-05,
+        "native_prefix_delta": 0.00017725909128785133,
+        "proxy_disagreement": false
+      },
+      "fb4c109bf8f5ae15": {
+        "scenario_id": "fb4c109bf8f5ae15",
+        "tick": 22,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -0.0001567306462675333,
+        "smooth_delta": 0.00014839987125014886,
+        "native_prefix_delta": -0.0001567306462675333,
+        "proxy_disagreement": true
+      },
+      "fcff79597d67538f": {
+        "scenario_id": "fcff79597d67538f",
+        "tick": 37,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0014534695073962212,
+        "smooth_delta": 0.0004100882215425372,
+        "native_prefix_delta": 0.0014534695073962212,
+        "proxy_disagreement": false
+      },
+      "fe77ad61f90a2819": {
+        "scenario_id": "fe77ad61f90a2819",
+        "tick": 5,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.014882225979818031,
+        "smooth_delta": -4.9602505896473303e-05,
+        "native_prefix_delta": 0.014882225979818031,
+        "proxy_disagreement": true
+      }
+    },
+    "P1_minus_random/smooth_reward": {
+      "115f889cc0f6cab5": {
+        "scenario_id": "115f889cc0f6cab5",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.00013170787133276463,
+        "smooth_delta": 0.00013170787133276463,
+        "native_prefix_delta": 0.26343761943280697,
+        "proxy_disagreement": false
+      },
+      "11b7c415740971b0": {
+        "scenario_id": "11b7c415740971b0",
+        "tick": 13,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.001026508747600019,
+        "smooth_delta": 0.001026508747600019,
+        "native_prefix_delta": 0.012214499991387129,
+        "proxy_disagreement": false
+      },
+      "136e90da42a4dcc6": {
+        "scenario_id": "136e90da42a4dcc6",
+        "tick": 17,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 1.9106344552710652e-05,
+        "smooth_delta": 1.9106344552710652e-05,
+        "native_prefix_delta": 5.336105823516846e-05,
+        "proxy_disagreement": false
+      },
+      "1d2ac278f0f2bbe3": {
+        "scenario_id": "1d2ac278f0f2bbe3",
+        "tick": 12,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.00029381399508565664,
+        "smooth_delta": 0.00029381399508565664,
+        "native_prefix_delta": 0.001025521196424961,
+        "proxy_disagreement": false
+      },
+      "1dcf489331d963e2": {
+        "scenario_id": "1dcf489331d963e2",
+        "tick": 34,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.002522295864764601,
+        "smooth_delta": 0.002522295864764601,
+        "native_prefix_delta": 0.0007879370823502541,
+        "proxy_disagreement": false
+      },
+      "1fddc0fdcc83d2bb": {
+        "scenario_id": "1fddc0fdcc83d2bb",
+        "tick": 0,
+        "stratum": "pre_collision",
+        "no_initial_history": true,
+        "difference": 0.0006659145001322031,
+        "smooth_delta": 0.0006659145001322031,
+        "native_prefix_delta": 0.0018137488514184952,
+        "proxy_disagreement": false
+      },
+      "26012d8de3d7c83b": {
+        "scenario_id": "26012d8de3d7c83b",
+        "tick": 19,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0006106989458203316,
+        "smooth_delta": 0.0006106989458203316,
+        "native_prefix_delta": 0.0014715595170855522,
+        "proxy_disagreement": false
+      },
+      "26e66f8aa6085d1d": {
+        "scenario_id": "26e66f8aa6085d1d",
+        "tick": 42,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.00018453376833349466,
+        "smooth_delta": 0.00018453376833349466,
+        "native_prefix_delta": 0.0005845790728926659,
+        "proxy_disagreement": false
+      },
+      "2959dfb2383f191f": {
+        "scenario_id": "2959dfb2383f191f",
+        "tick": 45,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0002685930812731385,
+        "smooth_delta": 0.0002685930812731385,
+        "native_prefix_delta": 0.0009730001911520958,
+        "proxy_disagreement": false
+      },
+      "2c33034761e8c06c": {
+        "scenario_id": "2c33034761e8c06c",
+        "tick": 18,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.00018660386558622122,
+        "smooth_delta": 0.00018660386558622122,
+        "native_prefix_delta": 0.0005976068787276745,
+        "proxy_disagreement": false
+      },
+      "2cff15627e18ee96": {
+        "scenario_id": "2cff15627e18ee96",
+        "tick": 4,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.00020597479306161404,
+        "smooth_delta": 0.00020597479306161404,
+        "native_prefix_delta": -6.304262205958366e-05,
+        "proxy_disagreement": true
+      },
+      "331138b5c8a5bd18": {
+        "scenario_id": "331138b5c8a5bd18",
+        "tick": 62,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0005356842884793878,
+        "smooth_delta": 0.0005356842884793878,
+        "native_prefix_delta": 0.001665768213570118,
+        "proxy_disagreement": false
+      },
+      "380d3800ecfa071b": {
+        "scenario_id": "380d3800ecfa071b",
+        "tick": 21,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.003773168195039034,
+        "smooth_delta": 0.003773168195039034,
+        "native_prefix_delta": 0.00047286227345466614,
+        "proxy_disagreement": false
+      },
+      "3b83b67060b6e796": {
+        "scenario_id": "3b83b67060b6e796",
+        "tick": 70,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.00010076910257339478,
+        "smooth_delta": 0.00010076910257339478,
+        "native_prefix_delta": 0.00030217505991458893,
+        "proxy_disagreement": false
+      },
+      "3f4ba69807d09547": {
+        "scenario_id": "3f4ba69807d09547",
+        "tick": 4,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0006716360803693533,
+        "smooth_delta": 0.0006716360803693533,
+        "native_prefix_delta": 0.0018311757594347,
+        "proxy_disagreement": false
+      },
+      "3faa20bffdab53e": {
+        "scenario_id": "3faa20bffdab53e",
+        "tick": 31,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.001521689468063414,
+        "smooth_delta": 0.001521689468063414,
+        "native_prefix_delta": -3.974977880716324e-05,
+        "proxy_disagreement": true
+      },
+      "41ba355db6848a2f": {
+        "scenario_id": "41ba355db6848a2f",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0005268270615488291,
+        "smooth_delta": 0.0005268270615488291,
+        "native_prefix_delta": 0.0016612326726317406,
+        "proxy_disagreement": false
+      },
+      "4514e8a87fdc3cb2": {
+        "scenario_id": "4514e8a87fdc3cb2",
+        "tick": 3,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 7.138017099350691e-05,
+        "smooth_delta": 7.138017099350691e-05,
+        "native_prefix_delta": 0.00028274813666939735,
+        "proxy_disagreement": false
+      },
+      "49b615604481c3a6": {
+        "scenario_id": "49b615604481c3a6",
+        "tick": 29,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0007655340473320393,
+        "smooth_delta": 0.0007655340473320393,
+        "native_prefix_delta": 0.0008385200053453445,
+        "proxy_disagreement": false
+      },
+      "4aad0a857ec1117c": {
+        "scenario_id": "4aad0a857ec1117c",
+        "tick": 19,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0002565199974924326,
+        "smooth_delta": 0.0002565199974924326,
+        "native_prefix_delta": 0.001098169945180416,
+        "proxy_disagreement": false
+      },
+      "4c25a14a6736212f": {
+        "scenario_id": "4c25a14a6736212f",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0002995242830365896,
+        "smooth_delta": 0.0002995242830365896,
+        "native_prefix_delta": 0.001043606549501419,
+        "proxy_disagreement": false
+      },
+      "519d8f12e000f139": {
+        "scenario_id": "519d8f12e000f139",
+        "tick": 17,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0032567394227953628,
+        "smooth_delta": 0.0032567394227953628,
+        "native_prefix_delta": -0.0004097744822502136,
+        "proxy_disagreement": true
+      },
+      "57696f633c1a169": {
+        "scenario_id": "57696f633c1a169",
+        "tick": 25,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0006801658892072737,
+        "smooth_delta": 0.0006801658892072737,
+        "native_prefix_delta": -0.00012007355690002441,
+        "proxy_disagreement": true
+      },
+      "58b46ada7e32dcc8": {
+        "scenario_id": "58b46ada7e32dcc8",
+        "tick": 3,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.00023181340657174587,
+        "smooth_delta": 0.00023181340657174587,
+        "native_prefix_delta": 0.0029916148632764816,
+        "proxy_disagreement": false
+      },
+      "5c262d6aa5728250": {
+        "scenario_id": "5c262d6aa5728250",
+        "tick": 14,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0004953384632244706,
+        "smooth_delta": 0.0004953384632244706,
+        "native_prefix_delta": 0.0017385585233569145,
+        "proxy_disagreement": false
+      },
+      "5cbdf80d7a0f93ef": {
+        "scenario_id": "5cbdf80d7a0f93ef",
+        "tick": 19,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.00025011663092300296,
+        "smooth_delta": 0.00025011663092300296,
+        "native_prefix_delta": 0.0008864756673574448,
+        "proxy_disagreement": false
+      },
+      "5d89f48c49b0657c": {
+        "scenario_id": "5d89f48c49b0657c",
+        "tick": 71,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 7.561035454273224e-05,
+        "smooth_delta": 7.561035454273224e-05,
+        "native_prefix_delta": 0.00040127523243427277,
+        "proxy_disagreement": false
+      },
+      "62815da7532fc3b8": {
+        "scenario_id": "62815da7532fc3b8",
+        "tick": 7,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.00023158604744821787,
+        "smooth_delta": 0.00023158604744821787,
+        "native_prefix_delta": 0.0003602511715143919,
+        "proxy_disagreement": false
+      },
+      "681f5709c8ab07a2": {
+        "scenario_id": "681f5709c8ab07a2",
+        "tick": 53,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.00021865102462470531,
+        "smooth_delta": 0.00021865102462470531,
+        "native_prefix_delta": 0.0003371741622686386,
+        "proxy_disagreement": false
+      },
+      "6b9c03aece1de25b": {
+        "scenario_id": "6b9c03aece1de25b",
+        "tick": 12,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0024749772856011987,
+        "smooth_delta": 0.0024749772856011987,
+        "native_prefix_delta": 0.0015958994626998901,
+        "proxy_disagreement": false
+      },
+      "6c4c7a4d6f79ddf8": {
+        "scenario_id": "6c4c7a4d6f79ddf8",
+        "tick": 1,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.00037267315201461315,
+        "smooth_delta": 0.00037267315201461315,
+        "native_prefix_delta": 0.0009583346545696259,
+        "proxy_disagreement": false
+      },
+      "6c509dced4d1fb97": {
+        "scenario_id": "6c509dced4d1fb97",
+        "tick": 18,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 7.761234883219004e-05,
+        "smooth_delta": 7.761234883219004e-05,
+        "native_prefix_delta": 6.88629224896431e-05,
+        "proxy_disagreement": false
+      },
+      "7283f322e3444192": {
+        "scenario_id": "7283f322e3444192",
+        "tick": 3,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.000271179829724133,
+        "smooth_delta": 0.000271179829724133,
+        "native_prefix_delta": 0.0008537634275853634,
+        "proxy_disagreement": false
+      },
+      "7af3c558a614eea1": {
+        "scenario_id": "7af3c558a614eea1",
+        "tick": 7,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0002228347584605217,
+        "smooth_delta": 0.0002228347584605217,
+        "native_prefix_delta": 0.00038127601146698,
+        "proxy_disagreement": false
+      },
+      "7f1bd9f32b19355e": {
+        "scenario_id": "7f1bd9f32b19355e",
+        "tick": 11,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.00042347754060756415,
+        "smooth_delta": 0.00042347754060756415,
+        "native_prefix_delta": 0.0005075582303106785,
+        "proxy_disagreement": false
+      },
+      "80526e57441675b9": {
+        "scenario_id": "80526e57441675b9",
+        "tick": 11,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.000282929977402091,
+        "smooth_delta": 0.000282929977402091,
+        "native_prefix_delta": 0.001511403825134039,
+        "proxy_disagreement": false
+      },
+      "84afacbe498759c5": {
+        "scenario_id": "84afacbe498759c5",
+        "tick": 27,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0012990557588636875,
+        "smooth_delta": 0.0012990557588636875,
+        "native_prefix_delta": 0.0004855059087276459,
+        "proxy_disagreement": false
+      },
+      "88812c979a461ee1": {
+        "scenario_id": "88812c979a461ee1",
+        "tick": 32,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 4.644261207431555e-05,
+        "smooth_delta": 4.644261207431555e-05,
+        "native_prefix_delta": 0.00021005701273679733,
+        "proxy_disagreement": false
+      },
+      "90575c94793b1662": {
+        "scenario_id": "90575c94793b1662",
+        "tick": 9,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.00023456272901967168,
+        "smooth_delta": 0.00023456272901967168,
+        "native_prefix_delta": -0.0007327075581997633,
+        "proxy_disagreement": true
+      },
+      "92808234702f7b64": {
+        "scenario_id": "92808234702f7b64",
+        "tick": 26,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.00014286136138252914,
+        "smooth_delta": 0.00014286136138252914,
+        "native_prefix_delta": 6.807548925280571e-05,
+        "proxy_disagreement": false
+      },
+      "950ce3a80c3c1d87": {
+        "scenario_id": "950ce3a80c3c1d87",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.00036752802407136187,
+        "smooth_delta": 0.00036752802407136187,
+        "native_prefix_delta": 0.0005943495780229568,
+        "proxy_disagreement": false
+      },
+      "9662e4e1b2dbd06a": {
+        "scenario_id": "9662e4e1b2dbd06a",
+        "tick": 7,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.00011643570178421214,
+        "smooth_delta": 0.00011643570178421214,
+        "native_prefix_delta": 0.0003316556103527546,
+        "proxy_disagreement": false
+      },
+      "96bbf23212c3f201": {
+        "scenario_id": "96bbf23212c3f201",
+        "tick": 70,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.00016985030379146338,
+        "smooth_delta": 0.00016985030379146338,
+        "native_prefix_delta": 0.0005025044083595276,
+        "proxy_disagreement": false
+      },
+      "9caa66e19818ad62": {
+        "scenario_id": "9caa66e19818ad62",
+        "tick": 18,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.006738670635968447,
+        "smooth_delta": 0.006738670635968447,
+        "native_prefix_delta": -0.00029587745666503906,
+        "proxy_disagreement": true
+      },
+      "9f189f3b89de44d": {
+        "scenario_id": "9f189f3b89de44d",
+        "tick": 1,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0003645145334303379,
+        "smooth_delta": 0.0003645145334303379,
+        "native_prefix_delta": 0.0011002044193446636,
+        "proxy_disagreement": false
+      },
+      "a431137a9fa4a1db": {
+        "scenario_id": "a431137a9fa4a1db",
+        "tick": 32,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0013384183403104544,
+        "smooth_delta": 0.0013384183403104544,
+        "native_prefix_delta": -0.03335692919790745,
+        "proxy_disagreement": true
+      },
+      "a97a563b7e5d3007": {
+        "scenario_id": "a97a563b7e5d3007",
+        "tick": 21,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.00030527263879776,
+        "smooth_delta": 0.00030527263879776,
+        "native_prefix_delta": 0.0003299713134765625,
+        "proxy_disagreement": false
+      },
+      "aae21a9e33aa01b1": {
+        "scenario_id": "aae21a9e33aa01b1",
+        "tick": 8,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.00010768359788926318,
+        "smooth_delta": 0.00010768359788926318,
+        "native_prefix_delta": -0.0001144707202911377,
+        "proxy_disagreement": true
+      },
+      "abc82edcdf892d6a": {
+        "scenario_id": "abc82edcdf892d6a",
+        "tick": 33,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0003707573632709682,
+        "smooth_delta": 0.0003707573632709682,
+        "native_prefix_delta": 0.0015882218722254038,
+        "proxy_disagreement": false
+      },
+      "b054624270844cdc": {
+        "scenario_id": "b054624270844cdc",
+        "tick": 85,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0002875342033803463,
+        "smooth_delta": 0.0002875342033803463,
+        "native_prefix_delta": 0.0009004510939121246,
+        "proxy_disagreement": false
+      },
+      "b0dc32642eac8186": {
+        "scenario_id": "b0dc32642eac8186",
+        "tick": 13,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.00030088366474956274,
+        "smooth_delta": 0.00030088366474956274,
+        "native_prefix_delta": 0.0014240583404898643,
+        "proxy_disagreement": false
+      },
+      "b2a2bd3ca3b66464": {
+        "scenario_id": "b2a2bd3ca3b66464",
+        "tick": 32,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0001283534656977281,
+        "smooth_delta": 0.0001283534656977281,
+        "native_prefix_delta": 0.00041846593376249075,
+        "proxy_disagreement": false
+      },
+      "b610409eee123617": {
+        "scenario_id": "b610409eee123617",
+        "tick": 15,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0005533971998374909,
+        "smooth_delta": 0.0005533971998374909,
+        "native_prefix_delta": 0.006046812981367111,
+        "proxy_disagreement": false
+      },
+      "b7d2e68bba6a6b8e": {
+        "scenario_id": "b7d2e68bba6a6b8e",
+        "tick": 2,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.00010029139230027795,
+        "smooth_delta": 0.00010029139230027795,
+        "native_prefix_delta": 8.460599929094315e-06,
+        "proxy_disagreement": false
+      },
+      "bb1b94bfabb2c59f": {
+        "scenario_id": "bb1b94bfabb2c59f",
+        "tick": 31,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0008488788153044879,
+        "smooth_delta": 0.0008488788153044879,
+        "native_prefix_delta": 0.0026192059740424156,
+        "proxy_disagreement": false
+      },
+      "bec594c0d45543a5": {
+        "scenario_id": "bec594c0d45543a5",
+        "tick": 2,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0002980727585963905,
+        "smooth_delta": 0.0002980727585963905,
+        "native_prefix_delta": 0.002353689866140485,
+        "proxy_disagreement": false
+      },
+      "c2c1d83e3d83ea63": {
+        "scenario_id": "c2c1d83e3d83ea63",
+        "tick": 53,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.00010052160359919071,
+        "smooth_delta": 0.00010052160359919071,
+        "native_prefix_delta": 0.0003165369853377342,
+        "proxy_disagreement": false
+      },
+      "c4f5468269e82ea6": {
+        "scenario_id": "c4f5468269e82ea6",
+        "tick": 4,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 7.497391197830439e-05,
+        "smooth_delta": 7.497391197830439e-05,
+        "native_prefix_delta": 0.0002962946891784668,
+        "proxy_disagreement": false
+      },
+      "d2a072c10443125a": {
+        "scenario_id": "d2a072c10443125a",
+        "tick": 66,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0006637498736381531,
+        "smooth_delta": 0.0006637498736381531,
+        "native_prefix_delta": 0.002048690803349018,
+        "proxy_disagreement": false
+      },
+      "d30e43f50f7d5bd3": {
+        "scenario_id": "d30e43f50f7d5bd3",
+        "tick": 48,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.00013374537229537964,
+        "smooth_delta": 0.00013374537229537964,
+        "native_prefix_delta": 0.0003478527069091797,
+        "proxy_disagreement": false
+      },
+      "d4433ee311cfa61c": {
+        "scenario_id": "d4433ee311cfa61c",
+        "tick": 19,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.000190995866432786,
+        "smooth_delta": 0.000190995866432786,
+        "native_prefix_delta": 0.0006351601332426071,
+        "proxy_disagreement": false
+      },
+      "d5435535ed9677c5": {
+        "scenario_id": "d5435535ed9677c5",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0002856916980817914,
+        "smooth_delta": 0.0002856916980817914,
+        "native_prefix_delta": 0.0010309796780347824,
+        "proxy_disagreement": false
+      },
+      "dc37ba25a8e3d6d4": {
+        "scenario_id": "dc37ba25a8e3d6d4",
+        "tick": 7,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0002124565071426332,
+        "smooth_delta": 0.0002124565071426332,
+        "native_prefix_delta": 0.0006968523375689983,
+        "proxy_disagreement": false
+      },
+      "dd5b0b9d29fa1dce": {
+        "scenario_id": "dd5b0b9d29fa1dce",
+        "tick": 40,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0002936733653768897,
+        "smooth_delta": 0.0002936733653768897,
+        "native_prefix_delta": 0.0011740056797862053,
+        "proxy_disagreement": false
+      },
+      "ddd7cc439786016a": {
+        "scenario_id": "ddd7cc439786016a",
+        "tick": 54,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0003487890353426337,
+        "smooth_delta": 0.0003487890353426337,
+        "native_prefix_delta": 0.0010948097333312035,
+        "proxy_disagreement": false
+      },
+      "e154c638f3f2b587": {
+        "scenario_id": "e154c638f3f2b587",
+        "tick": 38,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0004498950584093109,
+        "smooth_delta": 0.0004498950584093109,
+        "native_prefix_delta": 0.002761819865554571,
+        "proxy_disagreement": false
+      },
+      "e43c16a8c68ae55f": {
+        "scenario_id": "e43c16a8c68ae55f",
+        "tick": 48,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0005217245779931545,
+        "smooth_delta": 0.0005217245779931545,
+        "native_prefix_delta": 0.0014996491372585297,
+        "proxy_disagreement": false
+      },
+      "e5beb72d7888a63f": {
+        "scenario_id": "e5beb72d7888a63f",
+        "tick": 32,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0001943252282217145,
+        "smooth_delta": 0.0001943252282217145,
+        "native_prefix_delta": 0.00016123801469802856,
+        "proxy_disagreement": false
+      },
+      "e8bb5b5c454418a0": {
+        "scenario_id": "e8bb5b5c454418a0",
+        "tick": 27,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0001452295109629631,
+        "smooth_delta": 0.0001452295109629631,
+        "native_prefix_delta": 0.00011086463928222656,
+        "proxy_disagreement": false
+      },
+      "e8d6b1b09962d619": {
+        "scenario_id": "e8d6b1b09962d619",
+        "tick": 33,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.00016314503358216825,
+        "smooth_delta": 0.00016314503358216825,
+        "native_prefix_delta": 0.00038847699761390686,
+        "proxy_disagreement": false
+      },
+      "ef523325691095fc": {
+        "scenario_id": "ef523325691095fc",
+        "tick": 8,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.00017031491734087467,
+        "smooth_delta": 0.00017031491734087467,
+        "native_prefix_delta": 0.0006953198462724686,
+        "proxy_disagreement": false
+      },
+      "f2424e5740e16fe6": {
+        "scenario_id": "f2424e5740e16fe6",
+        "tick": 40,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0007938886992633343,
+        "smooth_delta": 0.0007938886992633343,
+        "native_prefix_delta": 2.397596836090088e-05,
+        "proxy_disagreement": false
+      },
+      "f3b18c54f72d028": {
+        "scenario_id": "f3b18c54f72d028",
+        "tick": 46,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.001950233243405819,
+        "smooth_delta": 0.001950233243405819,
+        "native_prefix_delta": -0.00013853516429662704,
+        "proxy_disagreement": true
+      },
+      "f42b655502fe5b3e": {
+        "scenario_id": "f42b655502fe5b3e",
+        "tick": 3,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.00022814027033746243,
+        "smooth_delta": 0.00022814027033746243,
+        "native_prefix_delta": 0.0008266698569059372,
+        "proxy_disagreement": false
+      },
+      "f96912248e70e82b": {
+        "scenario_id": "f96912248e70e82b",
+        "tick": 10,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0002783007366815582,
+        "smooth_delta": 0.0002783007366815582,
+        "native_prefix_delta": 0.001998055959120393,
+        "proxy_disagreement": false
+      },
+      "fac3f0d79abd94c0": {
+        "scenario_id": "fac3f0d79abd94c0",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 5.1898969104513526e-05,
+        "smooth_delta": 5.1898969104513526e-05,
+        "native_prefix_delta": 0.00017725909128785133,
+        "proxy_disagreement": false
+      },
+      "fb4c109bf8f5ae15": {
+        "scenario_id": "fb4c109bf8f5ae15",
+        "tick": 22,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.00014839987125014886,
+        "smooth_delta": 0.00014839987125014886,
+        "native_prefix_delta": -0.0001567306462675333,
+        "proxy_disagreement": true
+      },
+      "fcff79597d67538f": {
+        "scenario_id": "fcff79597d67538f",
+        "tick": 37,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0004100882215425372,
+        "smooth_delta": 0.0004100882215425372,
+        "native_prefix_delta": 0.0014534695073962212,
+        "proxy_disagreement": false
+      },
+      "fe77ad61f90a2819": {
+        "scenario_id": "fe77ad61f90a2819",
+        "tick": 5,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": -4.9602505896473303e-05,
+        "smooth_delta": -4.9602505896473303e-05,
+        "native_prefix_delta": 0.014882225979818031,
+        "proxy_disagreement": true
+      }
+    },
+    "P1_minus_random/full_native_ddr": {
+      "115f889cc0f6cab5": {
+        "scenario_id": "115f889cc0f6cab5",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.37720176624134183,
+        "smooth_delta": 0.00013170787133276463,
+        "native_prefix_delta": 0.26343761943280697,
+        "proxy_disagreement": false
+      },
+      "11b7c415740971b0": {
+        "scenario_id": "11b7c415740971b0",
+        "tick": 13,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -0.025556195061653852,
+        "smooth_delta": 0.001026508747600019,
+        "native_prefix_delta": 0.012214499991387129,
+        "proxy_disagreement": false
+      },
+      "136e90da42a4dcc6": {
+        "scenario_id": "136e90da42a4dcc6",
+        "tick": 17,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.00034749507904052734,
+        "smooth_delta": 1.9106344552710652e-05,
+        "native_prefix_delta": 5.336105823516846e-05,
+        "proxy_disagreement": false
+      },
+      "1d2ac278f0f2bbe3": {
+        "scenario_id": "1d2ac278f0f2bbe3",
+        "tick": 12,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": -0.00628176409372827,
+        "smooth_delta": 0.00029381399508565664,
+        "native_prefix_delta": 0.001025521196424961,
+        "proxy_disagreement": false
+      },
+      "1dcf489331d963e2": {
+        "scenario_id": "1dcf489331d963e2",
+        "tick": 34,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -0.022196970297954977,
+        "smooth_delta": 0.002522295864764601,
+        "native_prefix_delta": 0.0007879370823502541,
+        "proxy_disagreement": false
+      },
+      "1fddc0fdcc83d2bb": {
+        "scenario_id": "1fddc0fdcc83d2bb",
+        "tick": 0,
+        "stratum": "pre_collision",
+        "no_initial_history": true,
+        "difference": 0.0032372962909903436,
+        "smooth_delta": 0.0006659145001322031,
+        "native_prefix_delta": 0.0018137488514184952,
+        "proxy_disagreement": false
+      },
+      "26012d8de3d7c83b": {
+        "scenario_id": "26012d8de3d7c83b",
+        "tick": 19,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -0.30684052780270576,
+        "smooth_delta": 0.0006106989458203316,
+        "native_prefix_delta": 0.0014715595170855522,
+        "proxy_disagreement": false
+      },
+      "26e66f8aa6085d1d": {
+        "scenario_id": "26e66f8aa6085d1d",
+        "tick": 42,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.001240075216628611,
+        "smooth_delta": 0.00018453376833349466,
+        "native_prefix_delta": 0.0005845790728926659,
+        "proxy_disagreement": false
+      },
+      "2959dfb2383f191f": {
+        "scenario_id": "2959dfb2383f191f",
+        "tick": 45,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.002751818159595132,
+        "smooth_delta": 0.0002685930812731385,
+        "native_prefix_delta": 0.0009730001911520958,
+        "proxy_disagreement": false
+      },
+      "2c33034761e8c06c": {
+        "scenario_id": "2c33034761e8c06c",
+        "tick": 18,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.5459857241153259,
+        "smooth_delta": 0.00018660386558622122,
+        "native_prefix_delta": 0.0005976068787276745,
+        "proxy_disagreement": false
+      },
+      "2cff15627e18ee96": {
+        "scenario_id": "2cff15627e18ee96",
+        "tick": 4,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": -0.0021136269497219473,
+        "smooth_delta": 0.00020597479306161404,
+        "native_prefix_delta": -6.304262205958366e-05,
+        "proxy_disagreement": true
+      },
+      "331138b5c8a5bd18": {
+        "scenario_id": "331138b5c8a5bd18",
+        "tick": 62,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0015529748052358627,
+        "smooth_delta": 0.0005356842884793878,
+        "native_prefix_delta": 0.001665768213570118,
+        "proxy_disagreement": false
+      },
+      "380d3800ecfa071b": {
+        "scenario_id": "380d3800ecfa071b",
+        "tick": 21,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0018913730127678718,
+        "smooth_delta": 0.003773168195039034,
+        "native_prefix_delta": 0.00047286227345466614,
+        "proxy_disagreement": false
+      },
+      "3b83b67060b6e796": {
+        "scenario_id": "3b83b67060b6e796",
+        "tick": 70,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0030442792922258377,
+        "smooth_delta": 0.00010076910257339478,
+        "native_prefix_delta": 0.00030217505991458893,
+        "proxy_disagreement": false
+      },
+      "3f4ba69807d09547": {
+        "scenario_id": "3f4ba69807d09547",
+        "tick": 4,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.006925181057340524,
+        "smooth_delta": 0.0006716360803693533,
+        "native_prefix_delta": 0.0018311757594347,
+        "proxy_disagreement": false
+      },
+      "3faa20bffdab53e": {
+        "scenario_id": "3faa20bffdab53e",
+        "tick": 31,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -0.004436646122485399,
+        "smooth_delta": 0.001521689468063414,
+        "native_prefix_delta": -3.974977880716324e-05,
+        "proxy_disagreement": true
+      },
+      "41ba355db6848a2f": {
+        "scenario_id": "41ba355db6848a2f",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.002448062179610133,
+        "smooth_delta": 0.0005268270615488291,
+        "native_prefix_delta": 0.0016612326726317406,
+        "proxy_disagreement": false
+      },
+      "4514e8a87fdc3cb2": {
+        "scenario_id": "4514e8a87fdc3cb2",
+        "tick": 3,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -0.011715502352856788,
+        "smooth_delta": 7.138017099350691e-05,
+        "native_prefix_delta": 0.00028274813666939735,
+        "proxy_disagreement": false
+      },
+      "49b615604481c3a6": {
+        "scenario_id": "49b615604481c3a6",
+        "tick": 29,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0004951696182615706,
+        "smooth_delta": 0.0007655340473320393,
+        "native_prefix_delta": 0.0008385200053453445,
+        "proxy_disagreement": false
+      },
+      "4aad0a857ec1117c": {
+        "scenario_id": "4aad0a857ec1117c",
+        "tick": 19,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -0.002191233797930181,
+        "smooth_delta": 0.0002565199974924326,
+        "native_prefix_delta": 0.001098169945180416,
+        "proxy_disagreement": false
+      },
+      "4c25a14a6736212f": {
+        "scenario_id": "4c25a14a6736212f",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.018519689245295012,
+        "smooth_delta": 0.0002995242830365896,
+        "native_prefix_delta": 0.001043606549501419,
+        "proxy_disagreement": false
+      },
+      "519d8f12e000f139": {
+        "scenario_id": "519d8f12e000f139",
+        "tick": 17,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.11378572425587663,
+        "smooth_delta": 0.0032567394227953628,
+        "native_prefix_delta": -0.0004097744822502136,
+        "proxy_disagreement": true
+      },
+      "57696f633c1a169": {
+        "scenario_id": "57696f633c1a169",
+        "tick": 25,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.012146689463406801,
+        "smooth_delta": 0.0006801658892072737,
+        "native_prefix_delta": -0.00012007355690002441,
+        "proxy_disagreement": true
+      },
+      "58b46ada7e32dcc8": {
+        "scenario_id": "58b46ada7e32dcc8",
+        "tick": 3,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.01378384622293538,
+        "smooth_delta": 0.00023181340657174587,
+        "native_prefix_delta": 0.0029916148632764816,
+        "proxy_disagreement": false
+      },
+      "5c262d6aa5728250": {
+        "scenario_id": "5c262d6aa5728250",
+        "tick": 14,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -0.0019398471863496525,
+        "smooth_delta": 0.0004953384632244706,
+        "native_prefix_delta": 0.0017385585233569145,
+        "proxy_disagreement": false
+      },
+      "5cbdf80d7a0f93ef": {
+        "scenario_id": "5cbdf80d7a0f93ef",
+        "tick": 19,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0012161025078967214,
+        "smooth_delta": 0.00025011663092300296,
+        "native_prefix_delta": 0.0008864756673574448,
+        "proxy_disagreement": false
+      },
+      "5d89f48c49b0657c": {
+        "scenario_id": "5d89f48c49b0657c",
+        "tick": 71,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0009316056966781616,
+        "smooth_delta": 7.561035454273224e-05,
+        "native_prefix_delta": 0.00040127523243427277,
+        "proxy_disagreement": false
+      },
+      "62815da7532fc3b8": {
+        "scenario_id": "62815da7532fc3b8",
+        "tick": 7,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.062470015978760784,
+        "smooth_delta": 0.00023158604744821787,
+        "native_prefix_delta": 0.0003602511715143919,
+        "proxy_disagreement": false
+      },
+      "681f5709c8ab07a2": {
+        "scenario_id": "681f5709c8ab07a2",
+        "tick": 53,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0037138042971491814,
+        "smooth_delta": 0.00021865102462470531,
+        "native_prefix_delta": 0.0003371741622686386,
+        "proxy_disagreement": false
+      },
+      "6b9c03aece1de25b": {
+        "scenario_id": "6b9c03aece1de25b",
+        "tick": 12,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0019321800209581852,
+        "smooth_delta": 0.0024749772856011987,
+        "native_prefix_delta": 0.0015958994626998901,
+        "proxy_disagreement": false
+      },
+      "6c4c7a4d6f79ddf8": {
+        "scenario_id": "6c4c7a4d6f79ddf8",
+        "tick": 1,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.004986875734175555,
+        "smooth_delta": 0.00037267315201461315,
+        "native_prefix_delta": 0.0009583346545696259,
+        "proxy_disagreement": false
+      },
+      "6c509dced4d1fb97": {
+        "scenario_id": "6c509dced4d1fb97",
+        "tick": 18,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0017798760090954602,
+        "smooth_delta": 7.761234883219004e-05,
+        "native_prefix_delta": 6.88629224896431e-05,
+        "proxy_disagreement": false
+      },
+      "7283f322e3444192": {
+        "scenario_id": "7283f322e3444192",
+        "tick": 3,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.01070109847933054,
+        "smooth_delta": 0.000271179829724133,
+        "native_prefix_delta": 0.0008537634275853634,
+        "proxy_disagreement": false
+      },
+      "7af3c558a614eea1": {
+        "scenario_id": "7af3c558a614eea1",
+        "tick": 7,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0001684807357378304,
+        "smooth_delta": 0.0002228347584605217,
+        "native_prefix_delta": 0.00038127601146698,
+        "proxy_disagreement": false
+      },
+      "7f1bd9f32b19355e": {
+        "scenario_id": "7f1bd9f32b19355e",
+        "tick": 11,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0005849736044183373,
+        "smooth_delta": 0.00042347754060756415,
+        "native_prefix_delta": 0.0005075582303106785,
+        "proxy_disagreement": false
+      },
+      "80526e57441675b9": {
+        "scenario_id": "80526e57441675b9",
+        "tick": 11,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0007721778838458704,
+        "smooth_delta": 0.000282929977402091,
+        "native_prefix_delta": 0.001511403825134039,
+        "proxy_disagreement": false
+      },
+      "84afacbe498759c5": {
+        "scenario_id": "84afacbe498759c5",
+        "tick": 27,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.21218381732978742,
+        "smooth_delta": 0.0012990557588636875,
+        "native_prefix_delta": 0.0004855059087276459,
+        "proxy_disagreement": false
+      },
+      "88812c979a461ee1": {
+        "scenario_id": "88812c979a461ee1",
+        "tick": 32,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.000150355976074934,
+        "smooth_delta": 4.644261207431555e-05,
+        "native_prefix_delta": 0.00021005701273679733,
+        "proxy_disagreement": false
+      },
+      "90575c94793b1662": {
+        "scenario_id": "90575c94793b1662",
+        "tick": 9,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0008572812657803297,
+        "smooth_delta": 0.00023456272901967168,
+        "native_prefix_delta": -0.0007327075581997633,
+        "proxy_disagreement": true
+      },
+      "92808234702f7b64": {
+        "scenario_id": "92808234702f7b64",
+        "tick": 26,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": -0.013612395734526217,
+        "smooth_delta": 0.00014286136138252914,
+        "native_prefix_delta": 6.807548925280571e-05,
+        "proxy_disagreement": false
+      },
+      "950ce3a80c3c1d87": {
+        "scenario_id": "950ce3a80c3c1d87",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0012963737826794386,
+        "smooth_delta": 0.00036752802407136187,
+        "native_prefix_delta": 0.0005943495780229568,
+        "proxy_disagreement": false
+      },
+      "9662e4e1b2dbd06a": {
+        "scenario_id": "9662e4e1b2dbd06a",
+        "tick": 7,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -0.00040472768887411803,
+        "smooth_delta": 0.00011643570178421214,
+        "native_prefix_delta": 0.0003316556103527546,
+        "proxy_disagreement": false
+      },
+      "96bbf23212c3f201": {
+        "scenario_id": "96bbf23212c3f201",
+        "tick": 70,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0016602431423962116,
+        "smooth_delta": 0.00016985030379146338,
+        "native_prefix_delta": 0.0005025044083595276,
+        "proxy_disagreement": false
+      },
+      "9caa66e19818ad62": {
+        "scenario_id": "9caa66e19818ad62",
+        "tick": 18,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.003820523212198168,
+        "smooth_delta": 0.006738670635968447,
+        "native_prefix_delta": -0.00029587745666503906,
+        "proxy_disagreement": true
+      },
+      "9f189f3b89de44d": {
+        "scenario_id": "9f189f3b89de44d",
+        "tick": 1,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0014248851221054792,
+        "smooth_delta": 0.0003645145334303379,
+        "native_prefix_delta": 0.0011002044193446636,
+        "proxy_disagreement": false
+      },
+      "a431137a9fa4a1db": {
+        "scenario_id": "a431137a9fa4a1db",
+        "tick": 32,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -0.03706470926408656,
+        "smooth_delta": 0.0013384183403104544,
+        "native_prefix_delta": -0.03335692919790745,
+        "proxy_disagreement": true
+      },
+      "a97a563b7e5d3007": {
+        "scenario_id": "a97a563b7e5d3007",
+        "tick": 21,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.00047261390136554837,
+        "smooth_delta": 0.00030527263879776,
+        "native_prefix_delta": 0.0003299713134765625,
+        "proxy_disagreement": false
+      },
+      "aae21a9e33aa01b1": {
+        "scenario_id": "aae21a9e33aa01b1",
+        "tick": 8,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -0.00020109309116378427,
+        "smooth_delta": 0.00010768359788926318,
+        "native_prefix_delta": -0.0001144707202911377,
+        "proxy_disagreement": true
+      },
+      "abc82edcdf892d6a": {
+        "scenario_id": "abc82edcdf892d6a",
+        "tick": 33,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0008843729738146067,
+        "smooth_delta": 0.0003707573632709682,
+        "native_prefix_delta": 0.0015882218722254038,
+        "proxy_disagreement": false
+      },
+      "b054624270844cdc": {
+        "scenario_id": "b054624270844cdc",
+        "tick": 85,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0011241501197218895,
+        "smooth_delta": 0.0002875342033803463,
+        "native_prefix_delta": 0.0009004510939121246,
+        "proxy_disagreement": false
+      },
+      "b0dc32642eac8186": {
+        "scenario_id": "b0dc32642eac8186",
+        "tick": 13,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.02488779806299135,
+        "smooth_delta": 0.00030088366474956274,
+        "native_prefix_delta": 0.0014240583404898643,
+        "proxy_disagreement": false
+      },
+      "b2a2bd3ca3b66464": {
+        "scenario_id": "b2a2bd3ca3b66464",
+        "tick": 32,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0004932883894070983,
+        "smooth_delta": 0.0001283534656977281,
+        "native_prefix_delta": 0.00041846593376249075,
+        "proxy_disagreement": false
+      },
+      "b610409eee123617": {
+        "scenario_id": "b610409eee123617",
+        "tick": 15,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.01484522144892253,
+        "smooth_delta": 0.0005533971998374909,
+        "native_prefix_delta": 0.006046812981367111,
+        "proxy_disagreement": false
+      },
+      "b7d2e68bba6a6b8e": {
+        "scenario_id": "b7d2e68bba6a6b8e",
+        "tick": 2,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -0.0003761079133255407,
+        "smooth_delta": 0.00010029139230027795,
+        "native_prefix_delta": 8.460599929094315e-06,
+        "proxy_disagreement": false
+      },
+      "bb1b94bfabb2c59f": {
+        "scenario_id": "bb1b94bfabb2c59f",
+        "tick": 31,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.005931179388426244,
+        "smooth_delta": 0.0008488788153044879,
+        "native_prefix_delta": 0.0026192059740424156,
+        "proxy_disagreement": false
+      },
+      "bec594c0d45543a5": {
+        "scenario_id": "bec594c0d45543a5",
+        "tick": 2,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 1.0504345083836597,
+        "smooth_delta": 0.0002980727585963905,
+        "native_prefix_delta": 0.002353689866140485,
+        "proxy_disagreement": false
+      },
+      "c2c1d83e3d83ea63": {
+        "scenario_id": "c2c1d83e3d83ea63",
+        "tick": 53,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0002755191526375711,
+        "smooth_delta": 0.00010052160359919071,
+        "native_prefix_delta": 0.0003165369853377342,
+        "proxy_disagreement": false
+      },
+      "c4f5468269e82ea6": {
+        "scenario_id": "c4f5468269e82ea6",
+        "tick": 4,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0005588922649621964,
+        "smooth_delta": 7.497391197830439e-05,
+        "native_prefix_delta": 0.0002962946891784668,
+        "proxy_disagreement": false
+      },
+      "d2a072c10443125a": {
+        "scenario_id": "d2a072c10443125a",
+        "tick": 66,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.002620124025270343,
+        "smooth_delta": 0.0006637498736381531,
+        "native_prefix_delta": 0.002048690803349018,
+        "proxy_disagreement": false
+      },
+      "d30e43f50f7d5bd3": {
+        "scenario_id": "d30e43f50f7d5bd3",
+        "tick": 48,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.0012966059148311615,
+        "smooth_delta": 0.00013374537229537964,
+        "native_prefix_delta": 0.0003478527069091797,
+        "proxy_disagreement": false
+      },
+      "d4433ee311cfa61c": {
+        "scenario_id": "d4433ee311cfa61c",
+        "tick": 19,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0024700889314317465,
+        "smooth_delta": 0.000190995866432786,
+        "native_prefix_delta": 0.0006351601332426071,
+        "proxy_disagreement": false
+      },
+      "d5435535ed9677c5": {
+        "scenario_id": "d5435535ed9677c5",
+        "tick": 9,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.005380242073442787,
+        "smooth_delta": 0.0002856916980817914,
+        "native_prefix_delta": 0.0010309796780347824,
+        "proxy_disagreement": false
+      },
+      "dc37ba25a8e3d6d4": {
+        "scenario_id": "dc37ba25a8e3d6d4",
+        "tick": 7,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0028832622338086367,
+        "smooth_delta": 0.0002124565071426332,
+        "native_prefix_delta": 0.0006968523375689983,
+        "proxy_disagreement": false
+      },
+      "dd5b0b9d29fa1dce": {
+        "scenario_id": "dd5b0b9d29fa1dce",
+        "tick": 40,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.002232405240647495,
+        "smooth_delta": 0.0002936733653768897,
+        "native_prefix_delta": 0.0011740056797862053,
+        "proxy_disagreement": false
+      },
+      "ddd7cc439786016a": {
+        "scenario_id": "ddd7cc439786016a",
+        "tick": 54,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.0008039979729801416,
+        "smooth_delta": 0.0003487890353426337,
+        "native_prefix_delta": 0.0010948097333312035,
+        "proxy_disagreement": false
+      },
+      "e154c638f3f2b587": {
+        "scenario_id": "e154c638f3f2b587",
+        "tick": 38,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.030415439512580633,
+        "smooth_delta": 0.0004498950584093109,
+        "native_prefix_delta": 0.002761819865554571,
+        "proxy_disagreement": false
+      },
+      "e43c16a8c68ae55f": {
+        "scenario_id": "e43c16a8c68ae55f",
+        "tick": 48,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.004166427417658269,
+        "smooth_delta": 0.0005217245779931545,
+        "native_prefix_delta": 0.0014996491372585297,
+        "proxy_disagreement": false
+      },
+      "e5beb72d7888a63f": {
+        "scenario_id": "e5beb72d7888a63f",
+        "tick": 32,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": 0.0001621025730855763,
+        "smooth_delta": 0.0001943252282217145,
+        "native_prefix_delta": 0.00016123801469802856,
+        "proxy_disagreement": false
+      },
+      "e8bb5b5c454418a0": {
+        "scenario_id": "e8bb5b5c454418a0",
+        "tick": 27,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": 0.0005792230367660522,
+        "smooth_delta": 0.0001452295109629631,
+        "native_prefix_delta": 0.00011086463928222656,
+        "proxy_disagreement": false
+      },
+      "e8d6b1b09962d619": {
+        "scenario_id": "e8d6b1b09962d619",
+        "tick": 33,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": 0.0012064078182447702,
+        "smooth_delta": 0.00016314503358216825,
+        "native_prefix_delta": 0.00038847699761390686,
+        "proxy_disagreement": false
+      },
+      "ef523325691095fc": {
+        "scenario_id": "ef523325691095fc",
+        "tick": 8,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.008923281733586919,
+        "smooth_delta": 0.00017031491734087467,
+        "native_prefix_delta": 0.0006953198462724686,
+        "proxy_disagreement": false
+      },
+      "f2424e5740e16fe6": {
+        "scenario_id": "f2424e5740e16fe6",
+        "tick": 40,
+        "stratum": "pre_collision",
+        "no_initial_history": false,
+        "difference": -0.02596543077379465,
+        "smooth_delta": 0.0007938886992633343,
+        "native_prefix_delta": 2.397596836090088e-05,
+        "proxy_disagreement": false
+      },
+      "f3b18c54f72d028": {
+        "scenario_id": "f3b18c54f72d028",
+        "tick": 46,
+        "stratum": "normal",
+        "no_initial_history": false,
+        "difference": -0.0010895368177443743,
+        "smooth_delta": 0.001950233243405819,
+        "native_prefix_delta": -0.00013853516429662704,
+        "proxy_disagreement": true
+      },
+      "f42b655502fe5b3e": {
+        "scenario_id": "f42b655502fe5b3e",
+        "tick": 3,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": 0.0022751183714717627,
+        "smooth_delta": 0.00022814027033746243,
+        "native_prefix_delta": 0.0008266698569059372,
+        "proxy_disagreement": false
+      },
+      "f96912248e70e82b": {
+        "scenario_id": "f96912248e70e82b",
+        "tick": 10,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -0.6178989769978216,
+        "smooth_delta": 0.0002783007366815582,
+        "native_prefix_delta": 0.001998055959120393,
+        "proxy_disagreement": false
+      },
+      "fac3f0d79abd94c0": {
+        "scenario_id": "fac3f0d79abd94c0",
+        "tick": 28,
+        "stratum": "pre_offroad",
+        "no_initial_history": false,
+        "difference": -0.0014999379054643214,
+        "smooth_delta": 5.1898969104513526e-05,
+        "native_prefix_delta": 0.00017725909128785133,
+        "proxy_disagreement": false
+      },
+      "fb4c109bf8f5ae15": {
+        "scenario_id": "fb4c109bf8f5ae15",
+        "tick": 22,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": -8.240086026489735e-05,
+        "smooth_delta": 0.00014839987125014886,
+        "native_prefix_delta": -0.0001567306462675333,
+        "proxy_disagreement": true
+      },
+      "fcff79597d67538f": {
+        "scenario_id": "fcff79597d67538f",
+        "tick": 37,
+        "stratum": "near_lead",
+        "no_initial_history": false,
+        "difference": 0.002932736824732274,
+        "smooth_delta": 0.0004100882215425372,
+        "native_prefix_delta": 0.0014534695073962212,
+        "proxy_disagreement": false
+      },
+      "fe77ad61f90a2819": {
+        "scenario_id": "fe77ad61f90a2819",
+        "tick": 5,
+        "stratum": "near_edge",
+        "no_initial_history": false,
+        "difference": -0.014046541826246539,
+        "smooth_delta": -4.9602505896473303e-05,
+        "native_prefix_delta": 0.014882225979818031,
+        "proxy_disagreement": true
+      }
+    }
+  },
+  "original_random_directions": 2,
+  "sign": "positive reward gain is improvement"
+}

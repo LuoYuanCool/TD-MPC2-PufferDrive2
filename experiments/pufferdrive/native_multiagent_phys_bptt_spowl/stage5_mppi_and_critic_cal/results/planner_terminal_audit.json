@@ -1,0 +1,386 @@
+{
+  "scenes": 48,
+  "prefixes": 576,
+  "ranking_target": "observed full discounted DDR / event cost with deterministic continuation",
+  "return_decomposition": "signed mean errors are additive; MAEs separately reported",
+  "models": {
+    "implicit": {
+      "decomposition": {
+        "reward": {
+          "total_error": {
+            "n": 576,
+            "bias": 0.3491572346418434,
+            "mae": 0.581355192897115,
+            "rmse": 1.0457649657884582,
+            "pearson": 0.5224424619903923,
+            "spearman": 0.5661812096551379
+          },
+          "critic_error": {
+            "n": 576,
+            "bias": 0.2523566060235306,
+            "mae": 0.5535056428796847,
+            "rmse": 0.9213680128077633,
+            "pearson": 0.6601367194516219,
+            "spearman": 0.6470667872303018
+          },
+          "model_added_error": {
+            "n": 576,
+            "bias": 0.09680062861831276,
+            "mae": 0.2619621821289557,
+            "rmse": 0.43950733043514395,
+            "pearson": 0.714774398017918,
+            "spearman": 0.750630321754201
+          },
+          "same_real_action_input_error": {
+            "n": 576,
+            "bias": 0.11066846248505474,
+            "mae": 0.2759518524162243,
+            "rmse": 0.4654698452058393,
+            "pearson": 0.6538137815627288,
+            "spearman": 0.7071222339436869
+          },
+          "actor_action_shift": {
+            "n": 576,
+            "bias": -0.013867833866741976,
+            "mae": 0.06168916004673343,
+            "rmse": 0.18398971984151793,
+            "pearson": 0.9455654700780597,
+            "spearman": 0.9528099490116295
+          },
+          "vs_bootstrapped": {
+            "n": 576,
+            "bias": 0.34728503483413536,
+            "mae": 0.5818255562769907,
+            "rmse": 1.0470282312902128,
+            "pearson": 0.5227321367282244,
+            "spearman": 0.5686773164544244
+          }
+        },
+        "cost": {
+          "total_error": {
+            "n": 576,
+            "bias": -1.2133565404117774,
+            "mae": 2.6561103876742527,
+            "rmse": 5.746173462008301,
+            "pearson": 0.21079579069130408,
+            "spearman": 0.3964193894281206
+          },
+          "critic_error": {
+            "n": 576,
+            "bias": -1.0473311743760312,
+            "mae": 2.6294972047882794,
+            "rmse": 5.781382899468974,
+            "pearson": 0.19518094732357166,
+            "spearman": 0.35599619550597
+          },
+          "model_added_error": {
+            "n": 576,
+            "bias": -0.16602536603574614,
+            "mae": 0.8294266947178307,
+            "rmse": 1.6208622290415018,
+            "pearson": 0.7294353941753193,
+            "spearman": 0.8129452063396378
+          },
+          "same_real_action_input_error": {
+            "n": 576,
+            "bias": -0.21524673552681228,
+            "mae": 0.8362038146843689,
+            "rmse": 1.61073623692788,
+            "pearson": 0.724602893833265,
+            "spearman": 0.8145253434807725
+          },
+          "actor_action_shift": {
+            "n": 576,
+            "bias": 0.049221369491066175,
+            "mae": 0.259945400428238,
+            "rmse": 0.9104410521836925,
+            "pearson": 0.90035754402294,
+            "spearman": 0.9801751312385403
+          },
+          "vs_bootstrapped": {
+            "n": 576,
+            "bias": -1.4066229871214304,
+            "mae": 2.839923243917677,
+            "rmse": 6.635674482928635,
+            "pearson": 0.18092228041445244,
+            "spearman": 0.24438972952115778
+          }
+        }
+      },
+      "ranking": {
+        "reward": {
+          "informative": 48,
+          "spearman": -0.014860139860139851,
+          "kendall_b": 0.0031565656565656582,
+          "top1_regret": 0.15495516572421922
+        },
+        "cost": {
+          "informative": 21,
+          "spearman": 0.07117609188941432,
+          "kendall_b": 0.05386379606631795,
+          "top1_regret": 0.767183499892635
+        }
+      },
+      "live": 576,
+      "safe_confusion": {
+        "predicted_safe_observed_unsafe": 67,
+        "predicted_unsafe_observed_safe": 130,
+        "predicted_safe_observed_safe": 208,
+        "predicted_unsafe_observed_unsafe": 171
+      },
+      "severe_ood": true
+    },
+    "P0": {
+      "decomposition": {
+        "reward": {
+          "total_error": {
+            "n": 576,
+            "bias": 0.30851468248840824,
+            "mae": 0.5750302664962758,
+            "rmse": 1.0210065207773817,
+            "pearson": 0.5383380579328106,
+            "spearman": 0.545121505538392
+          },
+          "critic_error": {
+            "n": 576,
+            "bias": 0.2523566060235306,
+            "mae": 0.5535056428796847,
+            "rmse": 0.9213680128077633,
+            "pearson": 0.6601367194516219,
+            "spearman": 0.6470667872303018
+          },
+          "model_added_error": {
+            "n": 576,
+            "bias": 0.05615807646487762,
+            "mae": 0.1840621808749145,
+            "rmse": 0.36954413372306705,
+            "pearson": 0.8082325624299614,
+            "spearman": 0.8143851254615327
+          },
+          "same_real_action_input_error": {
+            "n": 576,
+            "bias": 0.08525339462976295,
+            "mae": 0.1831222810656783,
+            "rmse": 0.36293725790108644,
+            "pearson": 0.8084783509492661,
+            "spearman": 0.7889588199834227
+          },
+          "actor_action_shift": {
+            "n": 576,
+            "bias": -0.029095318164885323,
+            "mae": 0.04199083657242397,
+            "rmse": 0.14447425442348127,
+            "pearson": 0.9724218863135786,
+            "spearman": 0.991522178685354
+          },
+          "vs_bootstrapped": {
+            "n": 576,
+            "bias": 0.3066424826807002,
+            "mae": 0.5757438453318684,
+            "rmse": 1.0222729282980598,
+            "pearson": 0.5386375988121738,
+            "spearman": 0.5482429734006481
+          }
+        },
+        "cost": {
+          "total_error": {
+            "n": 576,
+            "bias": -1.218744181592156,
+            "mae": 2.8054776034641,
+            "rmse": 5.94676417772135,
+            "pearson": 0.11431724804823024,
+            "spearman": 0.2344491469399692
+          },
+          "critic_error": {
+            "n": 576,
+            "bias": -1.0473311743760312,
+            "mae": 2.6294972047882794,
+            "rmse": 5.781382899468974,
+            "pearson": 0.19518094732357166,
+            "spearman": 0.35599619550597
+          },
+          "model_added_error": {
+            "n": 576,
+            "bias": -0.17141300721612474,
+            "mae": 0.4615233977615516,
+            "rmse": 1.0903450405752442,
+            "pearson": 0.8818238355432251,
+            "spearman": 0.8272586843493331
+          },
+          "same_real_action_input_error": {
+            "n": 576,
+            "bias": -0.133853299023359,
+            "mae": 0.4250024371328386,
+            "rmse": 1.0124791046784702,
+            "pearson": 0.8984667518937249,
+            "spearman": 0.8252992741064477
+          },
+          "actor_action_shift": {
+            "n": 576,
+            "bias": -0.03755970819276576,
+            "mae": 0.12641174750065906,
+            "rmse": 0.33353390194522836,
+            "pearson": 0.9880078092513787,
+            "spearman": 0.994684022806621
+          },
+          "vs_bootstrapped": {
+            "n": 576,
+            "bias": -1.4120106283018088,
+            "mae": 2.988603177771824,
+            "rmse": 6.8210730788898495,
+            "pearson": 0.09174161836147975,
+            "spearman": 0.0798576556572086
+          }
+        }
+      },
+      "ranking": {
+        "reward": {
+          "informative": 48,
+          "spearman": 0.10256410256410259,
+          "kendall_b": 0.09785353535353535,
+          "top1_regret": 0.11190978637118026
+        },
+        "cost": {
+          "informative": 21,
+          "spearman": -0.11778185296424082,
+          "kendall_b": -0.08370272018136789,
+          "top1_regret": 0.9500758597283038
+        }
+      },
+      "live": 576,
+      "safe_confusion": {
+        "predicted_safe_observed_unsafe": 100,
+        "predicted_unsafe_observed_safe": 134,
+        "predicted_safe_observed_safe": 204,
+        "predicted_unsafe_observed_unsafe": 138
+      },
+      "severe_ood": true
+    },
+    "P1": {
+      "decomposition": {
+        "reward": {
+          "total_error": {
+            "n": 576,
+            "bias": 0.28003808114435036,
+            "mae": 0.5716340359063208,
+            "rmse": 0.9791828160213356,
+            "pearson": 0.5873076745256993,
+            "spearman": 0.6190428377665588
+          },
+          "critic_error": {
+            "n": 576,
+            "bias": 0.2523566060235306,
+            "mae": 0.5535056428796847,
+            "rmse": 0.9213680128077633,
+            "pearson": 0.6601367194516219,
+            "spearman": 0.6470667872303018
+          },
+          "model_added_error": {
+            "n": 576,
+            "bias": 0.027681475120819716,
+            "mae": 0.13248494489825033,
+            "rmse": 0.2555730664871716,
+            "pearson": 0.9065527386086759,
+            "spearman": 0.8865948936277095
+          },
+          "same_real_action_input_error": {
+            "n": 576,
+            "bias": 0.03576026955892707,
+            "mae": 0.12752277607998824,
+            "rmse": 0.23931449403273408,
+            "pearson": 0.9151756536345534,
+            "spearman": 0.8768381558787331
+          },
+          "actor_action_shift": {
+            "n": 576,
+            "bias": -0.008078794438107353,
+            "mae": 0.03345538043585192,
+            "rmse": 0.10239000369210023,
+            "pearson": 0.9855715673891366,
+            "spearman": 0.9915757415919424
+          },
+          "vs_bootstrapped": {
+            "n": 576,
+            "bias": 0.2781658813366423,
+            "mae": 0.5724635924353295,
+            "rmse": 0.9806073730818871,
+            "pearson": 0.5874416933528576,
+            "spearman": 0.6221300831386735
+          }
+        },
+        "cost": {
+          "total_error": {
+            "n": 576,
+            "bias": -1.2190512072479485,
+            "mae": 2.685781570638218,
+            "rmse": 5.82089402747745,
+            "pearson": 0.17193440968698945,
+            "spearman": 0.3598826990478682
+          },
+          "critic_error": {
+            "n": 576,
+            "bias": -1.0473311743760312,
+            "mae": 2.6294972047882794,
+            "rmse": 5.781382899468974,
+            "pearson": 0.19518094732357166,
+            "spearman": 0.35599619550597
+          },
+          "model_added_error": {
+            "n": 576,
+            "bias": -0.17172003287191728,
+            "mae": 0.3851928725886309,
+            "rmse": 0.9024992163256386,
+            "pearson": 0.9212169733084961,
+            "spearman": 0.8913813955240751
+          },
+          "same_real_action_input_error": {
+            "n": 576,
+            "bias": -0.153218522361183,
+            "mae": 0.3792284127338361,
+            "rmse": 0.9274521865331813,
+            "pearson": 0.9156579031454319,
+            "spearman": 0.9016850023861553
+          },
+          "actor_action_shift": {
+            "n": 576,
+            "bias": -0.01850151051073428,
+            "mae": 0.14905243200870347,
+            "rmse": 0.3767869942910551,
+            "pearson": 0.9840643908687495,
+            "spearman": 0.9773273805038556
+          },
+          "vs_bootstrapped": {
+            "n": 576,
+            "bias": -1.4123176539576017,
+            "mae": 2.8691740131045744,
+            "rmse": 6.710531478925077,
+            "pearson": 0.14217257978322556,
+            "spearman": 0.19556622905719556
+          }
+        }
+      },
+      "ranking": {
+        "reward": {
+          "informative": 48,
+          "spearman": 0.0874125874125874,
+          "kendall_b": 0.06376262626262627,
+          "top1_regret": 0.1300543714025105
+        },
+        "cost": {
+          "informative": 21,
+          "spearman": -0.10512689294439627,
+          "kendall_b": -0.07565569448395733,
+          "top1_regret": 0.9085390093421197
+        }
+      },
+      "live": 576,
+      "safe_confusion": {
+        "predicted_safe_observed_unsafe": 80,
+        "predicted_unsafe_observed_safe": 132,
+        "predicted_safe_observed_safe": 206,
+        "predicted_unsafe_observed_unsafe": 158
+      },
+      "severe_ood": true
+    }
+  }
+}

@@ -1,0 +1,543 @@
+{
+  "env_steps": 5000000,
+  "seed": 1,
+  "completed_training": {
+    "episodes": 65824,
+    "episode_steps": 4999541,
+    "successes": 11636,
+    "success_rate": 0.17677442877977637,
+    "starts_inside_goal_successes": 8498,
+    "one_step_successes": 8541,
+    "positive_rewards": 11636,
+    "learnable_goals": 3010,
+    "clean_learnable_goals": 2066,
+    "clean_learnable_goal_maps": 810,
+    "clean_goals_from_15m": 190,
+    "collision_episodes": 25350,
+    "offroad_episodes": 19861,
+    "collision_steps": 401654,
+    "offroad_steps": 199905,
+    "mean_episode_speed": 3.1774801063860068,
+    "mean_route_completion": 0.34188131097383617,
+    "clean_episode_fraction": 0.46536217792902285,
+    "start_distance_histogram_of_successes": {
+      "under_2m": 8498,
+      "5_to_15m": 1331,
+      "2_to_5m": 1280,
+      "15m_or_more": 527
+    }
+  },
+  "initial_expert_episodes": 0,
+  "replay": {
+    "transitions": 986977,
+    "positive_rewards": 2342,
+    "penalized_transitions": 100610,
+    "storage_rows": 1000000,
+    "episodes_represented": 13024,
+    "eligible_episodes": 11309,
+    "eligible_successes": 627,
+    "eligible_learnable_goals": 627,
+    "eligible_clean_goals": 444,
+    "eligible_clean_goals_from_15m": 51,
+    "window_learnable_goal_probability": 0.005333960738120938,
+    "window_clean_goal_probability": 0.004853666756248668,
+    "window_clean_goal_from_15m_probability": 8.927121097497472e-05,
+    "collision_steps": 72642,
+    "offroad_steps": 28168
+  },
+  "stages_by_episode_completion": [
+    {
+      "after_step": 0,
+      "through_step": 1000,
+      "episodes": 16,
+      "episode_steps": 752,
+      "successes": 8,
+      "success_rate": 0.5,
+      "starts_inside_goal_successes": 7,
+      "one_step_successes": 7,
+      "positive_rewards": 8,
+      "learnable_goals": 1,
+      "clean_learnable_goals": 1,
+      "clean_learnable_goal_maps": 1,
+      "clean_goals_from_15m": 0,
+      "collision_episodes": 4,
+      "offroad_episodes": 2,
+      "collision_steps": 134,
+      "offroad_steps": 19,
+      "mean_episode_speed": 2.3891015504122093,
+      "mean_route_completion": 0.6424730494618416,
+      "clean_episode_fraction": 0.625,
+      "start_distance_histogram_of_successes": {
+        "under_2m": 7,
+        "5_to_15m": 1
+      },
+      "acceleration": {
+        "count": 0
+      },
+      "steering": {
+        "count": 0
+      },
+      "replay_at_stage_end": {
+        "eligible_episodes": 9,
+        "eligible_successes": 1,
+        "eligible_learnable_goals": 1,
+        "eligible_clean_goals": 1,
+        "eligible_clean_goals_from_15m": 0,
+        "window_learnable_goal_probability": 0.004830917874396135,
+        "window_clean_goal_probability": 0.004830917874396135,
+        "window_clean_goal_from_15m_probability": 0.0
+      }
+    },
+    {
+      "after_step": 1000,
+      "through_step": 100000,
+      "episodes": 1302,
+      "episode_steps": 98617,
+      "successes": 226,
+      "success_rate": 0.17357910906298002,
+      "starts_inside_goal_successes": 162,
+      "one_step_successes": 163,
+      "positive_rewards": 226,
+      "learnable_goals": 62,
+      "clean_learnable_goals": 36,
+      "clean_learnable_goal_maps": 34,
+      "clean_goals_from_15m": 3,
+      "collision_episodes": 608,
+      "offroad_episodes": 916,
+      "collision_steps": 11117,
+      "offroad_steps": 16579,
+      "mean_episode_speed": 6.011101162293275,
+      "mean_route_completion": 0.2684213442644948,
+      "clean_episode_fraction": 0.1881720430107527,
+      "start_distance_histogram_of_successes": {
+        "under_2m": 162,
+        "2_to_5m": 28,
+        "5_to_15m": 28,
+        "15m_or_more": 8
+      },
+      "acceleration": {
+        "count": 0
+      },
+      "steering": {
+        "count": 0
+      },
+      "replay_at_stage_end": {
+        "eligible_episodes": 1147,
+        "eligible_successes": 63,
+        "eligible_learnable_goals": 63,
+        "eligible_clean_goals": 37,
+        "eligible_clean_goals_from_15m": 3,
+        "window_learnable_goal_probability": 0.007012182256327698,
+        "window_clean_goal_probability": 0.005908572458923698,
+        "window_clean_goal_from_15m_probability": 5.7333848274524145e-05
+      }
+    },
+    {
+      "after_step": 100000,
+      "through_step": 500000,
+      "episodes": 5274,
+      "episode_steps": 400016,
+      "successes": 897,
+      "success_rate": 0.17007963594994313,
+      "starts_inside_goal_successes": 703,
+      "one_step_successes": 707,
+      "positive_rewards": 897,
+      "learnable_goals": 184,
+      "clean_learnable_goals": 120,
+      "clean_learnable_goal_maps": 103,
+      "clean_goals_from_15m": 2,
+      "collision_episodes": 2194,
+      "offroad_episodes": 2517,
+      "collision_steps": 43138,
+      "offroad_steps": 31740,
+      "mean_episode_speed": 3.841820246613207,
+      "mean_route_completion": 0.2676286599741861,
+      "clean_episode_fraction": 0.3215775502464922,
+      "start_distance_histogram_of_successes": {
+        "under_2m": 703,
+        "5_to_15m": 70,
+        "2_to_5m": 101,
+        "15m_or_more": 23
+      },
+      "acceleration": {
+        "count": 0
+      },
+      "steering": {
+        "count": 0
+      },
+      "replay_at_stage_end": {
+        "eligible_episodes": 5708,
+        "eligible_successes": 247,
+        "eligible_learnable_goals": 247,
+        "eligible_clean_goals": 157,
+        "eligible_clean_goals_from_15m": 5,
+        "window_learnable_goal_probability": 0.005983625256937873,
+        "window_clean_goal_probability": 0.0053149071941415715,
+        "window_clean_goal_from_15m_probability": 1.718847590245453e-05
+      }
+    },
+    {
+      "after_step": 500000,
+      "through_step": 1000000,
+      "episodes": 6517,
+      "episode_steps": 499744,
+      "successes": 1079,
+      "success_rate": 0.1655669786711677,
+      "starts_inside_goal_successes": 812,
+      "one_step_successes": 815,
+      "positive_rewards": 1079,
+      "learnable_goals": 253,
+      "clean_learnable_goals": 169,
+      "clean_learnable_goal_maps": 140,
+      "clean_goals_from_15m": 8,
+      "collision_episodes": 2663,
+      "offroad_episodes": 2547,
+      "collision_steps": 46809,
+      "offroad_steps": 25022,
+      "mean_episode_speed": 3.4771882224030475,
+      "mean_route_completion": 0.28857801765208047,
+      "clean_episode_fraction": 0.3891361055700476,
+      "start_distance_histogram_of_successes": {
+        "under_2m": 812,
+        "2_to_5m": 126,
+        "5_to_15m": 108,
+        "15m_or_more": 33
+      },
+      "acceleration": {
+        "count": 0
+      },
+      "steering": {
+        "count": 0
+      },
+      "replay_at_stage_end": {
+        "eligible_episodes": 11263,
+        "eligible_successes": 497,
+        "eligible_learnable_goals": 497,
+        "eligible_clean_goals": 323,
+        "eligible_clean_goals_from_15m": 13,
+        "window_learnable_goal_probability": 0.004941404712620357,
+        "window_clean_goal_probability": 0.004343653377046974,
+        "window_clean_goal_from_15m_probability": 2.5060359961384187e-05
+      }
+    },
+    {
+      "after_step": 1000000,
+      "through_step": 2500000,
+      "episodes": 19755,
+      "episode_steps": 1500236,
+      "successes": 3498,
+      "success_rate": 0.1770690964312832,
+      "starts_inside_goal_successes": 2559,
+      "one_step_successes": 2573,
+      "positive_rewards": 3498,
+      "learnable_goals": 894,
+      "clean_learnable_goals": 608,
+      "clean_learnable_goal_maps": 409,
+      "clean_goals_from_15m": 47,
+      "collision_episodes": 7657,
+      "offroad_episodes": 5880,
+      "collision_steps": 117471,
+      "offroad_steps": 51423,
+      "mean_episode_speed": 3.2150921156851537,
+      "mean_route_completion": 0.3364678267405565,
+      "clean_episode_fraction": 0.46813464945583394,
+      "start_distance_histogram_of_successes": {
+        "2_to_5m": 384,
+        "5_to_15m": 417,
+        "under_2m": 2559,
+        "15m_or_more": 138
+      },
+      "acceleration": {
+        "count": 0
+      },
+      "steering": {
+        "count": 0
+      },
+      "replay_at_stage_end": {
+        "eligible_episodes": 11304,
+        "eligible_successes": 620,
+        "eligible_learnable_goals": 620,
+        "eligible_clean_goals": 432,
+        "eligible_clean_goals_from_15m": 35,
+        "window_learnable_goal_probability": 0.005201983210221117,
+        "window_clean_goal_probability": 0.00462701117555533,
+        "window_clean_goal_from_15m_probability": 5.412401698228379e-05
+      }
+    },
+    {
+      "after_step": 2500000,
+      "through_step": 5000000,
+      "episodes": 32960,
+      "episode_steps": 2500176,
+      "successes": 5928,
+      "success_rate": 0.17985436893203882,
+      "starts_inside_goal_successes": 4255,
+      "one_step_successes": 4276,
+      "positive_rewards": 5928,
+      "learnable_goals": 1616,
+      "clean_learnable_goals": 1132,
+      "clean_learnable_goal_maps": 584,
+      "clean_goals_from_15m": 130,
+      "collision_episodes": 12224,
+      "offroad_episodes": 7999,
+      "collision_steps": 182985,
+      "offroad_steps": 75122,
+      "mean_episode_speed": 2.8778225368095005,
+      "mean_route_completion": 0.3703025741357971,
+      "clean_episode_fraction": 0.5126516990291262,
+      "start_distance_histogram_of_successes": {
+        "15m_or_more": 325,
+        "under_2m": 4255,
+        "5_to_15m": 707,
+        "2_to_5m": 641
+      },
+      "acceleration": {
+        "count": 986976,
+        "mean": -0.15518954396247864,
+        "std": 0.695055365562439,
+        "quantiles_05_25_50_75_95": [
+          -1.0,
+          -0.8848377168178558,
+          -0.1903245970606804,
+          0.39484647661447525,
+          1.0
+        ],
+        "saturated_fraction": 0.1856590231170768,
+        "near_zero_fraction": 0.05483618649288331
+      },
+      "steering": {
+        "count": 986976,
+        "mean": 0.01327628456056118,
+        "std": 0.624308705329895,
+        "quantiles_05_25_50_75_95": [
+          -1.0,
+          -0.4510279819369316,
+          0.005113409366458654,
+          0.5096905380487442,
+          1.0
+        ],
+        "saturated_fraction": 0.12431406640080407,
+        "near_zero_fraction": 0.07745173134909056
+      },
+      "replay_at_stage_end": {
+        "eligible_episodes": 11309,
+        "eligible_successes": 627,
+        "eligible_learnable_goals": 627,
+        "eligible_clean_goals": 444,
+        "eligible_clean_goals_from_15m": 51,
+        "window_learnable_goal_probability": 0.005333960738120938,
+        "window_clean_goal_probability": 0.004853666756248668,
+        "window_clean_goal_from_15m_probability": 8.927121097497472e-05
+      }
+    }
+  ],
+  "rewards_by_state_and_action": {
+    "speed_under_2_mps": {
+      "count": 601909,
+      "mean": -0.03607766702771187,
+      "positive_count": 1927,
+      "negative_event_count": 46612,
+      "quantiles_05_50_95": [
+        -0.5006361722946167,
+        -0.0005054325447417796,
+        -5.216333229327576e-05
+      ]
+    },
+    "speed_2_to_5_mps": {
+      "count": 158212,
+      "mean": -0.07111187279224396,
+      "positive_count": 320,
+      "negative_event_count": 22484,
+      "quantiles_05_50_95": [
+        -0.5022102624177933,
+        -0.0015052363160066307,
+        -0.0004439123775227929
+      ]
+    },
+    "speed_5_to_10_mps": {
+      "count": 120572,
+      "mean": -0.08164582401514053,
+      "positive_count": 83,
+      "negative_event_count": 18912,
+      "quantiles_05_50_95": [
+        -0.5053051114082336,
+        -0.0030767916468903422,
+        -0.0007745198585325852
+      ]
+    },
+    "speed_10_mps_or_more": {
+      "count": 106283,
+      "mean": -0.06509944796562195,
+      "positive_count": 12,
+      "negative_event_count": 12602,
+      "quantiles_05_50_95": [
+        -0.5104603886604309,
+        -0.0037404224276542664,
+        -0.0007797207159455869
+      ]
+    },
+    "goal_within_2m": {
+      "count": 1694,
+      "mean": 1.0,
+      "positive_count": 1694,
+      "negative_event_count": 0,
+      "quantiles_05_50_95": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "goal_2_to_10m": {
+      "count": 118426,
+      "mean": -0.04552314057946205,
+      "positive_count": 648,
+      "negative_event_count": 11848,
+      "quantiles_05_50_95": [
+        -0.5008517205715179,
+        -0.0006656797486357391,
+        -6.099841448303778e-05
+      ]
+    },
+    "goal_10m_or_more": {
+      "count": 866856,
+      "mean": -0.053102560341358185,
+      "positive_count": 0,
+      "negative_event_count": 88762,
+      "quantiles_05_50_95": [
+        -0.5011535286903381,
+        -0.0008083430875558406,
+        -7.951888073876034e-05
+      ]
+    },
+    "braking": {
+      "count": 466642,
+      "mean": -0.0382205955684185,
+      "positive_count": 647,
+      "negative_event_count": 35009,
+      "quantiles_05_50_95": [
+        -0.5007913112640381,
+        -0.0009123592462856323,
+        -0.00028725977317662965
+      ]
+    },
+    "acceleration_near_zero": {
+      "count": 236342,
+      "mean": -0.02279243990778923,
+      "positive_count": 298,
+      "negative_event_count": 11043,
+      "quantiles_05_50_95": [
+        -0.015947019029408694,
+        -0.00015860156418057159,
+        -2.8511807886388866e-05
+      ]
+    },
+    "accelerating": {
+      "count": 283992,
+      "mean": -0.09333798289299011,
+      "positive_count": 1397,
+      "negative_event_count": 54558,
+      "quantiles_05_50_95": [
+        -0.50348961353302,
+        -0.0009190132259391248,
+        -0.0002761709038168192
+      ]
+    },
+    "steering_near_zero": {
+      "count": 148309,
+      "mean": -0.02186955139040947,
+      "positive_count": 223,
+      "negative_event_count": 6627,
+      "quantiles_05_50_95": [
+        -0.007632067054510116,
+        -0.0007905081147328019,
+        -6.477820861618961e-05
+      ]
+    },
+    "turning": {
+      "count": 838667,
+      "mean": -0.05542837083339691,
+      "positive_count": 2119,
+      "negative_event_count": 93983,
+      "quantiles_05_50_95": [
+        -0.5013161718845367,
+        -0.0008011480676941574,
+        -7.720995708950807e-05
+      ]
+    },
+    "hard_turn_at_5_mps_or_more": {
+      "count": 83245,
+      "mean": -0.14279600977897644,
+      "positive_count": 51,
+      "negative_event_count": 22477,
+      "quantiles_05_50_95": [
+        -0.5147689342498779,
+        -0.010651257820427418,
+        -0.0012142765335738657
+      ]
+    }
+  },
+  "replay_actions": {
+    "acceleration": {
+      "count": 986976,
+      "mean": -0.15518954396247864,
+      "std": 0.695055365562439,
+      "quantiles_05_25_50_75_95": [
+        -1.0,
+        -0.8848377168178558,
+        -0.1903245970606804,
+        0.39484647661447525,
+        1.0
+      ],
+      "saturated_fraction": 0.1856590231170768,
+      "near_zero_fraction": 0.05483618649288331
+    },
+    "steering": {
+      "count": 986976,
+      "mean": 0.01327628456056118,
+      "std": 0.624308705329895,
+      "quantiles_05_25_50_75_95": [
+        -1.0,
+        -0.4510279819369316,
+        0.005113409366458654,
+        0.5096905380487442,
+        1.0
+      ],
+      "saturated_fraction": 0.12431406640080407,
+      "near_zero_fraction": 0.07745173134909056
+    }
+  },
+  "model_on_replay": {
+    "positive_trivial": {
+      "count": 1024,
+      "actual_reward": 1.0,
+      "predicted_reward": -0.049686186015605927,
+      "positive_prediction_fraction": 0.0009765625,
+      "mean_online_q": -1.3803749084472656,
+      "mean_absolute_reward_error": 1.0496861934661865
+    },
+    "positive_learnable": {
+      "count": 627,
+      "actual_reward": 1.0,
+      "predicted_reward": -0.04794253036379814,
+      "positive_prediction_fraction": 0.02551834098994732,
+      "mean_online_q": -1.1728360652923584,
+      "mean_absolute_reward_error": 1.0479425191879272
+    },
+    "collision_or_offroad_penalty": {
+      "count": 1024,
+      "actual_reward": -0.5032429695129395,
+      "predicted_reward": -0.49369925260543823,
+      "positive_prediction_fraction": 0.0,
+      "mean_online_q": -4.874890327453613,
+      "mean_absolute_reward_error": 0.011292512528598309
+    },
+    "smooth_step_without_goal_or_penalty": {
+      "count": 1024,
+      "actual_reward": -0.0015528774820268154,
+      "predicted_reward": -0.002321315463632345,
+      "positive_prediction_fraction": 0.0,
+      "mean_online_q": -0.6580480337142944,
+      "mean_absolute_reward_error": 0.00148847047239542
+    }
+  }
+}

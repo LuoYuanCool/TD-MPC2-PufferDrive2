@@ -1,0 +1,10 @@
+{
+  "maps": 450,
+  "source_steps": {
+    "det": 24991,
+    "random": 24943,
+    "P0": 25005,
+    "P1": 24946
+  },
+  "seconds_this_invocation": 93.46950883000045
+}

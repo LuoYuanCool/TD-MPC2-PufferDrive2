@@ -1,0 +1,9 @@
+{
+  "source_run": "../sdc_ppo",
+  "source_checkpoint": "checkpoints/latest.pt",
+  "source_steps": 10000000,
+  "steps": 50000000,
+  "milestones": [20000000, 30000000, 40000000, 50000000],
+  "lr_schedule": "linear_over_total_steps",
+  "lr_formula": "source_learning_rate * (1 - total_steps_before_rollout / steps)"
+}

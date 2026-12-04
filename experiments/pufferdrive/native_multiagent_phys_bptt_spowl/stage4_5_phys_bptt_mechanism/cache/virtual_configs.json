@@ -1,0 +1,642 @@
+[
+  {
+    "direction": "A_phys/GeoRisk",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.0009999999998897167,
+    "replay_kl": 111.55979196237813,
+    "replay_action_rms": 0.5768654132136323,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys/GeoRisk",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.0030000001094413636,
+    "replay_kl": 887.3768692981943,
+    "replay_action_rms": 0.7396272114070188,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys/GeoRisk",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.0020222334521914727,
+    "relative_change": 2.9135412035041093e-06,
+    "replay_kl": 0.0009998460057309352,
+    "replay_action_rms": 0.0037531948232122224,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys/GeoRisk",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.004522389180154547,
+    "relative_change": 6.515554464590529e-06,
+    "replay_kl": 0.004999681034061022,
+    "replay_action_rms": 0.008383582614340036,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys/smooth_reward",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.0010000000167169534,
+    "replay_kl": 50.47530315568039,
+    "replay_action_rms": 0.4498940366652498,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys/smooth_reward",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.0030000000737679523,
+    "replay_kl": 611.9188660777612,
+    "replay_action_rms": 0.7257168173871651,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys/smooth_reward",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.002914095393231433,
+    "relative_change": 4.198434687441238e-06,
+    "replay_kl": 0.0010005880796134007,
+    "replay_action_rms": 0.0035636995486797982,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys/smooth_reward",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.006565060098086252,
+    "relative_change": 9.45846585890633e-06,
+    "replay_kl": 0.0050009418956178595,
+    "replay_action_rms": 0.007894621444095046,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys/joint_phys",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.001000000031842605,
+    "replay_kl": 39.93608662830255,
+    "replay_action_rms": 0.4749421198518009,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys/joint_phys",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.0030000000086140392,
+    "replay_kl": 365.56793281682553,
+    "replay_action_rms": 0.7064441169296535,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys/joint_phys",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.00313297248092381,
+    "relative_change": 4.5138162217272466e-06,
+    "replay_kl": 0.0010001752661207039,
+    "replay_action_rms": 0.004298488334736139,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys/joint_phys",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.00704836065431581,
+    "relative_change": 1.0154768400387011e-05,
+    "replay_kl": 0.004999290372173334,
+    "replay_action_rms": 0.009585059181069914,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys_detached/GeoRisk",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.0010000000117909322,
+    "replay_kl": 149.84376115491762,
+    "replay_action_rms": 0.6053165852100137,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys_detached/GeoRisk",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.003000000057546483,
+    "replay_kl": 1270.0941775907127,
+    "replay_action_rms": 0.7405511975691174,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys_detached/GeoRisk",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.001748189377164543,
+    "relative_change": 2.5187851276303453e-06,
+    "replay_kl": 0.001000119686062799,
+    "replay_action_rms": 0.0034345527814398707,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys_detached/GeoRisk",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.00390678292465927,
+    "relative_change": 5.628634836977821e-06,
+    "replay_kl": 0.00499942749456203,
+    "replay_action_rms": 0.007669999705426263,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys_detached/smooth_reward",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.001000000013626394,
+    "replay_kl": 32.08477563437563,
+    "replay_action_rms": 0.45355518334309136,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys_detached/smooth_reward",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.0030000000691335848,
+    "replay_kl": 272.1699080068066,
+    "replay_action_rms": 0.721792687051634,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys_detached/smooth_reward",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.003457448278091112,
+    "relative_change": 4.981263373173399e-06,
+    "replay_kl": 0.000999979385623772,
+    "replay_action_rms": 0.004371732545491776,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys_detached/smooth_reward",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.007630869799300588,
+    "relative_change": 1.0994055507273011e-05,
+    "replay_kl": 0.0050004519219141695,
+    "replay_action_rms": 0.009649924788653548,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys_detached/joint_phys",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.0010000000106819762,
+    "replay_kl": 60.366456536868725,
+    "replay_action_rms": 0.4982615575903881,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys_detached/joint_phys",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.0030000000403297765,
+    "replay_kl": 544.4542473384058,
+    "replay_action_rms": 0.7223653430548095,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys_detached/joint_phys",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.002630889314479544,
+    "relative_change": 3.790452083898981e-06,
+    "replay_kl": 0.0009999892373992883,
+    "replay_action_rms": 0.003462724078243913,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "A_phys_detached/joint_phys",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.005873413231193104,
+    "relative_change": 8.461964479960916e-06,
+    "replay_kl": 0.005000434619310304,
+    "replay_action_rms": 0.007720392931709445,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys/GeoRisk",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.001000000044034024,
+    "replay_kl": 223.27077701228205,
+    "replay_action_rms": 0.7127068581223887,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys/GeoRisk",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.003000000083525517,
+    "replay_kl": 3705.996135637924,
+    "replay_action_rms": 0.9393689457684036,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys/GeoRisk",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.001594287813290724,
+    "relative_change": 2.2970675948353807e-06,
+    "replay_kl": 0.000999863671418755,
+    "replay_action_rms": 0.003775135770900813,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys/GeoRisk",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.0035586013220888233,
+    "relative_change": 5.126964735153352e-06,
+    "replay_kl": 0.005000559109707259,
+    "replay_action_rms": 0.008446123267461601,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys/smooth_reward",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.001000000054553049,
+    "replay_kl": 34.07285021912759,
+    "replay_action_rms": 0.4730146281665621,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys/smooth_reward",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.0029999999790828588,
+    "replay_kl": 566.3799360655496,
+    "replay_action_rms": 0.8479671498216717,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys/smooth_reward",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.0038829530050917115,
+    "relative_change": 5.5942948129001175e-06,
+    "replay_kl": 0.0010000172166031115,
+    "replay_action_rms": 0.006131403592312899,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys/smooth_reward",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.008686005682375288,
+    "relative_change": 1.2514145650417309e-05,
+    "replay_kl": 0.004999971912936068,
+    "replay_action_rms": 0.013292977116043225,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys/joint_phys",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.0010000000340202933,
+    "replay_kl": 97.74734666756504,
+    "replay_action_rms": 0.6665074251484637,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys/joint_phys",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.0030000000694694762,
+    "replay_kl": 2527.072604799856,
+    "replay_action_rms": 0.9956719873991325,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys/joint_phys",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.002484931057128245,
+    "relative_change": 3.5801429984626987e-06,
+    "replay_kl": 0.001000035181871193,
+    "replay_action_rms": 0.005002963319118446,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys/joint_phys",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.005533836877355387,
+    "relative_change": 7.972733465661072e-06,
+    "replay_kl": 0.005000203477170452,
+    "replay_action_rms": 0.011020860377141584,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys_detached/GeoRisk",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.0010000000079675826,
+    "replay_kl": 207.00484732577695,
+    "replay_action_rms": 0.6476818405568825,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys_detached/GeoRisk",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.0030000000392741786,
+    "replay_kl": 2632.440273732669,
+    "replay_action_rms": 0.828008370094679,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys_detached/GeoRisk",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.0015519235118372854,
+    "relative_change": 2.235986096926151e-06,
+    "replay_kl": 0.0010000132955638164,
+    "replay_action_rms": 0.00324659720004801,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys_detached/GeoRisk",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.0034765204880227865,
+    "relative_change": 5.008768246657452e-06,
+    "replay_kl": 0.00500088523191689,
+    "replay_action_rms": 0.007289874136360123,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys_detached/smooth_reward",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.001000000057218094,
+    "replay_kl": 77.10958392950025,
+    "replay_action_rms": 0.5335013157576548,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys_detached/smooth_reward",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.0029999999725993662,
+    "replay_kl": 1006.8425966095624,
+    "replay_action_rms": 0.8604863781238636,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys_detached/smooth_reward",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.0025014796123834938,
+    "relative_change": 3.6040427852529565e-06,
+    "replay_kl": 0.0010002346877268507,
+    "replay_action_rms": 0.003284463267026346,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys_detached/smooth_reward",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.0055987072139559654,
+    "relative_change": 8.066219351505154e-06,
+    "replay_kl": 0.004999327406300351,
+    "replay_action_rms": 0.007285545699428425,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys_detached/joint_phys",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.000999999997416139,
+    "replay_kl": 148.29593614500806,
+    "replay_action_rms": 0.614863821295411,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys_detached/joint_phys",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.0030000000091614377,
+    "replay_kl": 2048.907252128372,
+    "replay_action_rms": 0.8437752918455945,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys_detached/joint_phys",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.001826629529074425,
+    "relative_change": 2.6317555941063556e-06,
+    "replay_kl": 0.0009999314811196649,
+    "replay_action_rms": 0.003160384470478533,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "B_phys_detached/joint_phys",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.004093450627938483,
+    "relative_change": 5.897560888090892e-06,
+    "replay_kl": 0.004999605752075308,
+    "replay_action_rms": 0.007057109636590378,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_1",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.0010000000566063381,
+    "replay_kl": 0.03497767413320971,
+    "replay_action_rms": 0.019213831620082892,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_1",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.0030000000653857234,
+    "replay_kl": 0.35613325345651614,
+    "replay_action_rms": 0.05509109682129751,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_1",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.12021498785069157,
+    "relative_change": 0.00017319629642730523,
+    "replay_kl": 0.0010004860708268486,
+    "replay_action_rms": 0.0031884844102412807,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_1",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.26494634128980354,
+    "relative_change": 0.00038171381310228987,
+    "replay_kl": 0.004999050468566155,
+    "replay_action_rms": 0.007128355952626051,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_2",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.0010000000301735672,
+    "replay_kl": 0.007362184587828023,
+    "replay_action_rms": 0.017274063442890137,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_2",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.0030000000613106333,
+    "replay_kl": 0.0739683178346995,
+    "replay_action_rms": 0.049397742463579405,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_2",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.25990594866915506,
+    "relative_change": 0.0003744521163468259,
+    "replay_kl": 0.0009995546672977175,
+    "replay_action_rms": 0.006591094461254092,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_2",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.5744619135352551,
+    "relative_change": 0.0008276395894892808,
+    "replay_kl": 0.00499938122624771,
+    "replay_action_rms": 0.014341144224407907,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_3",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.0010000000797921172,
+    "replay_kl": 0.09646968588268401,
+    "replay_action_rms": 0.022703829821528593,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_3",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.0030000000107620454,
+    "replay_kl": 0.8578098372184011,
+    "replay_action_rms": 0.06059711151556965,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_3",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.07042926570790356,
+    "relative_change": 0.00010146896182483443,
+    "replay_kl": 0.0009999634927028898,
+    "replay_action_rms": 0.002220260532264306,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_3",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.16122529248758227,
+    "relative_change": 0.00023228067229264456,
+    "replay_kl": 0.004999009919573607,
+    "replay_action_rms": 0.00513440770412103,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_4",
+    "step_family": "param",
+    "step_target": 0.001,
+    "alpha": 0.6940967150131343,
+    "relative_change": 0.0010000000627563186,
+    "replay_kl": 0.01372542272944014,
+    "replay_action_rms": 0.01696069933744437,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_4",
+    "step_family": "param",
+    "step_target": 0.003,
+    "alpha": 2.0822901450394027,
+    "relative_change": 0.0030000000545691236,
+    "replay_kl": 0.12862259431040185,
+    "replay_action_rms": 0.045812230131121866,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_4",
+    "step_family": "kl",
+    "step_target": 0.001,
+    "alpha": 0.18626524241540518,
+    "relative_change": 0.00026835629548457645,
+    "replay_kl": 0.000999814808012014,
+    "replay_action_rms": 0.004817593336248208,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  },
+  {
+    "direction": "random_4",
+    "step_family": "kl",
+    "step_target": 0.005,
+    "alpha": 0.4229529079882653,
+    "relative_change": 0.0006093573095407824,
+    "replay_kl": 0.004999854875686939,
+    "replay_action_rms": 0.010631585449728302,
+    "actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0"
+  }
+]

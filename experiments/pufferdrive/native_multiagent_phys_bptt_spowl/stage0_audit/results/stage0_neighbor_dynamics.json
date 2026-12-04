@@ -1,0 +1,1499 @@
+{
+  "status": "PASS",
+  "probe_scenes": 96,
+  "probe_seconds": 6.220299102016725,
+  "valid_nonterminal_frames": 3247,
+  "dt": 0.1,
+  "groups": {
+    "all": {
+      "near_zero_speed_displacement_m": {
+        "n": 28036,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.008490740763143139,
+        "p99": 0.6167937223460501,
+        "max": 1.7113742161768026
+      },
+      "near_zero_speed_position_residual_m": {
+        "n": 28036,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.005886007033224116,
+        "p99": 0.6167937223460501,
+        "max": 1.7113742161768026
+      },
+      "near_zero_speed_movement_gt_1cm": {
+        "numerator": 1369,
+        "denominator": 28036,
+        "rate": 0.048830075617063776
+      },
+      "visible_slots": 38136,
+      "visible_share": {
+        "numerator": 38136,
+        "denominator": 38136,
+        "rate": 1.0
+      },
+      "visible_per_frame": 11.744995380351094,
+      "continuously_visible_pairs": 37551,
+      "speed_clipped_pairs": 0,
+      "quantiles": {
+        "abs_dv_mps": {
+          "n": 37551,
+          "p50": 0.0,
+          "p90": 0.301016633504128,
+          "p95": 0.3374335382110991,
+          "p99": 0.37441007977201046,
+          "max": 0.3941331882065562
+        },
+        "abs_yaw_rad": {
+          "n": 37551,
+          "p50": 0.0,
+          "p90": 0.03417861461639404,
+          "p95": 0.07894281297922134,
+          "p99": 0.1673109531402588,
+          "max": 3.1380265951156616
+        },
+        "abs_parallel_m": {
+          "n": 37551,
+          "p50": 0.0,
+          "p90": 1.4081291250322465,
+          "p95": 1.8802109334238395,
+          "p99": 2.544338199896524,
+          "max": 3.6481475709994626
+        },
+        "abs_perpendicular_m": {
+          "n": 37551,
+          "p50": 0.0,
+          "p90": 0.055321246766538934,
+          "p95": 0.15120462876281948,
+          "p99": 0.3639515583205082,
+          "max": 0.7982032003053519
+        },
+        "abs_equivalent_acceleration": {
+          "n": 37551,
+          "p50": 0.0,
+          "p90": 0.75254158376032,
+          "p95": 0.8435838455277478,
+          "p99": 0.9360251994300262,
+          "max": 0.9853329705163905
+        },
+        "abs_equivalent_steer_rad": {
+          "n": 9515,
+          "p50": 0.07013889593453133,
+          "p90": 0.8452536713578438,
+          "p95": 0.8916418090939625,
+          "p99": 0.9521948310440445,
+          "max": 0.9874147906787111
+        },
+        "position_residual_m": {
+          "n": 9515,
+          "p50": 6.065246914851374e-07,
+          "p90": 1.7483996446705103e-06,
+          "p95": 2.2603899355460305e-06,
+          "p99": 5.552009014491585e-06,
+          "max": 7.692984247267546e-06
+        },
+        "heading_residual_rad": {
+          "n": 9515,
+          "p50": 8.673617379884035e-19,
+          "p90": 1.3877787807814457e-17,
+          "p95": 2.7755575615628914e-17,
+          "p99": 5.551115123125783e-17,
+          "max": 1.1102230246251565e-16
+        },
+        "longitudinal_residual_m": {
+          "n": 9515,
+          "p50": 3.683312139735051e-07,
+          "p90": 1.4993519773298657e-06,
+          "p95": 1.986464496900314e-06,
+          "p99": 5.4819559630115415e-06,
+          "max": 7.676789997912437e-06
+        },
+        "lateral_residual_m": {
+          "n": 9515,
+          "p50": 2.7432120425219253e-07,
+          "p90": 9.437608483403582e-07,
+          "p95": 1.2719378095438215e-06,
+          "p99": 1.8243565465311894e-06,
+          "max": 7.532699867347651e-06
+        },
+        "dv_mps": {
+          "n": 37551,
+          "p50": 0.0,
+          "p90": 0.30097015671269034,
+          "p95": 0.3374335382110991,
+          "p99": 0.37441007977201046,
+          "max": 0.3941331882065562
+        },
+        "yaw_rad": {
+          "n": 37551,
+          "p50": 0.0,
+          "p90": 0.010895490646362305,
+          "p95": 0.04405444860458374,
+          "p99": 0.14748594909906387,
+          "max": 3.1263548135757446
+        },
+        "parallel_m": {
+          "n": 37551,
+          "p50": 0.0,
+          "p90": 1.4081291250322465,
+          "p95": 1.8802109334238395,
+          "p99": 2.544338199896524,
+          "max": 3.6481475709994626
+        },
+        "perpendicular_m": {
+          "n": 37551,
+          "p50": 0.0,
+          "p90": 0.022303089497484052,
+          "p95": 0.06895320758994927,
+          "p99": 0.31490442016718134,
+          "max": 0.7982032003053519
+        },
+        "abs_speed_mps": {
+          "n": 38136,
+          "p50": 0.0,
+          "p90": 13.768805981721798,
+          "p95": 18.709253903612755,
+          "p99": 25.341736520493114,
+          "max": 36.481753725941644
+        },
+        "signed_speed_mps": {
+          "n": 38136,
+          "p50": 0.0,
+          "p90": 13.768805981721798,
+          "p95": 18.709253903612755,
+          "p99": 25.341736520493114,
+          "max": 36.481753725941644
+        }
+      },
+      "full_speed_acceleration_in_domain": {
+        "numerator": 37551,
+        "denominator": 37551,
+        "rate": 1.0
+      },
+      "threshold_sensitivity": {
+        "0.1": {
+          "identifiable": 9617,
+          "nonidentifiable": 27934,
+          "acceleration_in_domain": {
+            "numerator": 9617,
+            "denominator": 9617,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 9617,
+            "denominator": 9617,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 9617,
+            "denominator": 9617,
+            "rate": 1.0
+          }
+        },
+        "0.25": {
+          "identifiable": 9515,
+          "nonidentifiable": 28036,
+          "acceleration_in_domain": {
+            "numerator": 9515,
+            "denominator": 9515,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 9515,
+            "denominator": 9515,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 9515,
+            "denominator": 9515,
+            "rate": 1.0
+          }
+        },
+        "0.5": {
+          "identifiable": 9373,
+          "nonidentifiable": 28178,
+          "acceleration_in_domain": {
+            "numerator": 9373,
+            "denominator": 9373,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 9373,
+            "denominator": 9373,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 9373,
+            "denominator": 9373,
+            "rate": 1.0
+          }
+        },
+        "1.0": {
+          "identifiable": 9193,
+          "nonidentifiable": 28358,
+          "acceleration_in_domain": {
+            "numerator": 9193,
+            "denominator": 9193,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 9193,
+            "denominator": 9193,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 9193,
+            "denominator": 9193,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    "vehicle": {
+      "near_zero_speed_displacement_m": {
+        "n": 196,
+        "p50": 0.010240054449348425,
+        "p90": 0.02164281961538181,
+        "p95": 0.02365426679806183,
+        "p99": 0.024892278928392117,
+        "max": 0.024990570083848623
+      },
+      "near_zero_speed_position_residual_m": {
+        "n": 196,
+        "p50": 0.005143767767931101,
+        "p90": 0.01110486089084328,
+        "p95": 0.011774342225138408,
+        "p99": 0.012539533103851601,
+        "max": 0.013008311038098755
+      },
+      "near_zero_speed_movement_gt_1cm": {
+        "numerator": 101,
+        "denominator": 196,
+        "rate": 0.5153061224489796
+      },
+      "visible_slots": 8945,
+      "visible_share": {
+        "numerator": 8945,
+        "denominator": 38136,
+        "rate": 0.23455527585483532
+      },
+      "visible_per_frame": 2.754850631352017,
+      "continuously_visible_pairs": 8753,
+      "speed_clipped_pairs": 0,
+      "quantiles": {
+        "abs_dv_mps": {
+          "n": 8753,
+          "p50": 0.2691563974081639,
+          "p90": 0.34658392650378095,
+          "p95": 0.3625484422623864,
+          "p99": 0.3780121199181373,
+          "max": 0.3941331882065562
+        },
+        "abs_yaw_rad": {
+          "n": 8753,
+          "p50": 0.015879154205322266,
+          "p90": 0.11737614870071411,
+          "p95": 0.15040248632431025,
+          "p99": 0.20711851119995084,
+          "max": 0.33340907096862793
+        },
+        "abs_parallel_m": {
+          "n": 8753,
+          "p50": 1.244378481525601,
+          "p90": 2.2766545682542927,
+          "p95": 2.5006301874359678,
+          "p99": 2.929876809299345,
+          "max": 3.6481475709994626
+        },
+        "abs_perpendicular_m": {
+          "n": 8753,
+          "p50": 0.03758300646872925,
+          "p90": 0.2729744230577069,
+          "p95": 0.3486836258567905,
+          "p99": 0.4749749890497328,
+          "max": 0.7982032003053519
+        },
+        "abs_equivalent_acceleration": {
+          "n": 8753,
+          "p50": 0.6728909935204097,
+          "p90": 0.8664598162594523,
+          "p95": 0.9063711056559661,
+          "p99": 0.9450302997953433,
+          "max": 0.9853329705163905
+        },
+        "abs_equivalent_steer_rad": {
+          "n": 8557,
+          "p50": 0.06308939166550076,
+          "p90": 0.8538062985875184,
+          "p95": 0.896664335951768,
+          "p99": 0.9542877809126037,
+          "max": 0.9874147906787111
+        },
+        "position_residual_m": {
+          "n": 8557,
+          "p50": 6.293706704891988e-07,
+          "p90": 1.7759007758863723e-06,
+          "p95": 2.3746508284469944e-06,
+          "p99": 5.751004505186984e-06,
+          "max": 7.692984247267546e-06
+        },
+        "heading_residual_rad": {
+          "n": 8557,
+          "p50": 8.673617379884035e-19,
+          "p90": 1.3877787807814457e-17,
+          "p95": 2.7755575615628914e-17,
+          "p99": 5.551115123125783e-17,
+          "max": 1.1102230246251565e-16
+        },
+        "longitudinal_residual_m": {
+          "n": 8557,
+          "p50": 3.833972661571039e-07,
+          "p90": 1.547760428666223e-06,
+          "p95": 2.1163356779041447e-06,
+          "p99": 5.721883192979507e-06,
+          "max": 7.676789997912437e-06
+        },
+        "lateral_residual_m": {
+          "n": 8557,
+          "p50": 2.7838001415146673e-07,
+          "p90": 9.601851331596074e-07,
+          "p95": 1.2839897705674285e-06,
+          "p99": 1.8235722193563587e-06,
+          "max": 7.532699867347651e-06
+        },
+        "dv_mps": {
+          "n": 8753,
+          "p50": 0.2686514915294147,
+          "p90": 0.34658392650378095,
+          "p95": 0.3625484422623864,
+          "p99": 0.3780121199181373,
+          "max": 0.3941331882065562
+        },
+        "yaw_rad": {
+          "n": 8753,
+          "p50": 0.002612471580505371,
+          "p90": 0.08780326843261722,
+          "p95": 0.12995209693908685,
+          "p99": 0.1927718925476072,
+          "max": 0.33340907096862793
+        },
+        "parallel_m": {
+          "n": 8753,
+          "p50": 1.244378481525601,
+          "p90": 2.2766545682542927,
+          "p95": 2.5006301874359678,
+          "p99": 2.929876809299345,
+          "max": 3.6481475709994626
+        },
+        "perpendicular_m": {
+          "n": 8753,
+          "p50": 0.006372077277075228,
+          "p90": 0.20364322924764344,
+          "p95": 0.295278057875373,
+          "p99": 0.44356578902538846,
+          "max": 0.7982032003053519
+        },
+        "abs_speed_mps": {
+          "n": 8945,
+          "p50": 12.29736044598054,
+          "p90": 22.69143167101902,
+          "p95": 24.910745675160303,
+          "p99": 29.327819983065112,
+          "max": 36.481753725941644
+        },
+        "signed_speed_mps": {
+          "n": 8945,
+          "p50": 12.29736044598054,
+          "p90": 22.69143167101902,
+          "p95": 24.910745675160303,
+          "p99": 29.327819983065112,
+          "max": 36.481753725941644
+        }
+      },
+      "full_speed_acceleration_in_domain": {
+        "numerator": 8753,
+        "denominator": 8753,
+        "rate": 1.0
+      },
+      "threshold_sensitivity": {
+        "0.1": {
+          "identifiable": 8658,
+          "nonidentifiable": 95,
+          "acceleration_in_domain": {
+            "numerator": 8658,
+            "denominator": 8658,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 8658,
+            "denominator": 8658,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 8658,
+            "denominator": 8658,
+            "rate": 1.0
+          }
+        },
+        "0.25": {
+          "identifiable": 8557,
+          "nonidentifiable": 196,
+          "acceleration_in_domain": {
+            "numerator": 8557,
+            "denominator": 8557,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 8557,
+            "denominator": 8557,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 8557,
+            "denominator": 8557,
+            "rate": 1.0
+          }
+        },
+        "0.5": {
+          "identifiable": 8418,
+          "nonidentifiable": 335,
+          "acceleration_in_domain": {
+            "numerator": 8418,
+            "denominator": 8418,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 8418,
+            "denominator": 8418,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 8418,
+            "denominator": 8418,
+            "rate": 1.0
+          }
+        },
+        "1.0": {
+          "identifiable": 8246,
+          "nonidentifiable": 507,
+          "acceleration_in_domain": {
+            "numerator": 8246,
+            "denominator": 8246,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 8246,
+            "denominator": 8246,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 8246,
+            "denominator": 8246,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    "pedestrian": {
+      "near_zero_speed_displacement_m": {
+        "n": 0,
+        "p50": null,
+        "p90": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "near_zero_speed_position_residual_m": {
+        "n": 0,
+        "p50": null,
+        "p90": null,
+        "p95": null,
+        "p99": null,
+        "max": null
+      },
+      "near_zero_speed_movement_gt_1cm": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null
+      },
+      "visible_slots": 727,
+      "visible_share": {
+        "numerator": 727,
+        "denominator": 38136,
+        "rate": 0.01906335221313195
+      },
+      "visible_per_frame": 0.22389898367724054,
+      "continuously_visible_pairs": 688,
+      "speed_clipped_pairs": 0,
+      "quantiles": {
+        "abs_dv_mps": {
+          "n": 688,
+          "p50": 0.3679369517350404,
+          "p90": 0.37841238081598844,
+          "p95": 0.37929217507108215,
+          "p99": 0.38154959937275285,
+          "max": 0.3830353019793833
+        },
+        "abs_yaw_rad": {
+          "n": 688,
+          "p50": 0.05438458174467087,
+          "p90": 0.10965020060539246,
+          "p95": 0.15295770764350886,
+          "p99": 0.5012807130813598,
+          "max": 0.8064494132995605
+        },
+        "abs_parallel_m": {
+          "n": 688,
+          "p50": 0.42867620535089657,
+          "p90": 0.7105758882169654,
+          "p95": 0.7706949692636073,
+          "p99": 0.8878282879634372,
+          "max": 0.9846418156404297
+        },
+        "abs_perpendicular_m": {
+          "n": 688,
+          "p50": 0.026035786436018782,
+          "p90": 0.049908633565313436,
+          "p95": 0.07080420193432768,
+          "p99": 0.2563319445248459,
+          "max": 0.355710519173158
+        },
+        "abs_equivalent_acceleration": {
+          "n": 688,
+          "p50": 0.9198423793376009,
+          "p90": 0.9460309520399711,
+          "p95": 0.9482304376777053,
+          "p99": 0.9538739984318821,
+          "max": 0.9575882549484582
+        },
+        "abs_equivalent_steer_rad": {
+          "n": 688,
+          "p50": 0.11721191610489952,
+          "p90": 0.2767433698183402,
+          "p95": 0.37758603394472495,
+          "p99": 0.8362840071851876,
+          "max": 0.9082014144718288
+        },
+        "position_residual_m": {
+          "n": 688,
+          "p50": 4.6124615387066765e-07,
+          "p90": 1.2362962585934077e-06,
+          "p95": 1.6483023002762126e-06,
+          "p99": 3.2098224903496546e-06,
+          "max": 3.956329844456421e-06
+        },
+        "heading_residual_rad": {
+          "n": 688,
+          "p50": 3.469446951953614e-18,
+          "p90": 1.3877787807814457e-17,
+          "p95": 2.7755575615628914e-17,
+          "p99": 1.1102230246251565e-16,
+          "max": 1.1102230246251565e-16
+        },
+        "longitudinal_residual_m": {
+          "n": 688,
+          "p50": 2.538682497832401e-07,
+          "p90": 8.904956332655987e-07,
+          "p95": 1.302564819355422e-06,
+          "p99": 1.8808517023705117e-06,
+          "max": 3.4961462602733917e-06
+        },
+        "lateral_residual_m": {
+          "n": 688,
+          "p50": 2.3584090910223898e-07,
+          "p90": 8.568882813798223e-07,
+          "p95": 1.2299247917939982e-06,
+          "p99": 1.981757431921346e-06,
+          "max": 3.840509625964439e-06
+        },
+        "dv_mps": {
+          "n": 688,
+          "p50": 0.3679369517350404,
+          "p90": 0.37841238081598844,
+          "p95": 0.37929217507108215,
+          "p99": 0.38154959937275285,
+          "max": 0.3830353019793833
+        },
+        "yaw_rad": {
+          "n": 688,
+          "p50": 0.02645820379257202,
+          "p90": 0.09972696900367738,
+          "p95": 0.15261628627777094,
+          "p99": 0.5012807130813598,
+          "max": 0.8064494132995605
+        },
+        "parallel_m": {
+          "n": 688,
+          "p50": 0.42867620535089657,
+          "p90": 0.7105758882169654,
+          "p95": 0.7706949692636073,
+          "p99": 0.8878282879634372,
+          "max": 0.9846418156404297
+        },
+        "perpendicular_m": {
+          "n": 688,
+          "p50": 0.012345095911559412,
+          "p90": 0.047063327879983796,
+          "p95": 0.07066101964280792,
+          "p99": 0.2563319445248459,
+          "max": 0.355710519173158
+        },
+        "abs_speed_mps": {
+          "n": 727,
+          "p50": 4.03036450607733,
+          "p90": 7.0479919023273405,
+          "p95": 7.68700003988833,
+          "p99": 8.87737098120962,
+          "max": 9.850613322595578
+        },
+        "signed_speed_mps": {
+          "n": 727,
+          "p50": 4.03036450607733,
+          "p90": 7.0479919023273405,
+          "p95": 7.68700003988833,
+          "p99": 8.87737098120962,
+          "max": 9.850613322595578
+        }
+      },
+      "full_speed_acceleration_in_domain": {
+        "numerator": 688,
+        "denominator": 688,
+        "rate": 1.0
+      },
+      "threshold_sensitivity": {
+        "0.1": {
+          "identifiable": 688,
+          "nonidentifiable": 0,
+          "acceleration_in_domain": {
+            "numerator": 688,
+            "denominator": 688,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 688,
+            "denominator": 688,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 688,
+            "denominator": 688,
+            "rate": 1.0
+          }
+        },
+        "0.25": {
+          "identifiable": 688,
+          "nonidentifiable": 0,
+          "acceleration_in_domain": {
+            "numerator": 688,
+            "denominator": 688,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 688,
+            "denominator": 688,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 688,
+            "denominator": 688,
+            "rate": 1.0
+          }
+        },
+        "0.5": {
+          "identifiable": 686,
+          "nonidentifiable": 2,
+          "acceleration_in_domain": {
+            "numerator": 686,
+            "denominator": 686,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 686,
+            "denominator": 686,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 686,
+            "denominator": 686,
+            "rate": 1.0
+          }
+        },
+        "1.0": {
+          "identifiable": 681,
+          "nonidentifiable": 7,
+          "acceleration_in_domain": {
+            "numerator": 681,
+            "denominator": 681,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 681,
+            "denominator": 681,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 681,
+            "denominator": 681,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    "cyclist": {
+      "near_zero_speed_displacement_m": {
+        "n": 1,
+        "p50": 0.012704723665614422,
+        "p90": 0.012704723665614422,
+        "p95": 0.012704723665614422,
+        "p99": 0.012704723665614422,
+        "max": 0.012704723665614422
+      },
+      "near_zero_speed_position_residual_m": {
+        "n": 1,
+        "p50": 0.0007941205852090114,
+        "p90": 0.0007941205852090114,
+        "p95": 0.0007941205852090114,
+        "p99": 0.0007941205852090114,
+        "max": 0.0007941205852090114
+      },
+      "near_zero_speed_movement_gt_1cm": {
+        "numerator": 1,
+        "denominator": 1,
+        "rate": 1.0
+      },
+      "visible_slots": 277,
+      "visible_share": {
+        "numerator": 277,
+        "denominator": 38136,
+        "rate": 0.007263478078456052
+      },
+      "visible_per_frame": 0.08530951647674777,
+      "continuously_visible_pairs": 271,
+      "speed_clipped_pairs": 0,
+      "quantiles": {
+        "abs_dv_mps": {
+          "n": 271,
+          "p50": 0.30321668067722385,
+          "p90": 0.3614794858924313,
+          "p95": 0.3729272874834493,
+          "p99": 0.39332482363156746,
+          "max": 0.39390546318513997
+        },
+        "abs_yaw_rad": {
+          "n": 271,
+          "p50": 0.03368997573852539,
+          "p90": 0.13664686679840088,
+          "p95": 0.17712874710559845,
+          "p99": 0.2437746047973634,
+          "max": 0.28328371047973633
+        },
+        "abs_parallel_m": {
+          "n": 271,
+          "p50": 0.8531292997266746,
+          "p90": 1.3090392377096123,
+          "p95": 1.4012518953279525,
+          "p99": 1.5245504056192136,
+          "max": 1.5859554688892104
+        },
+        "abs_perpendicular_m": {
+          "n": 271,
+          "p50": 0.03158103235227827,
+          "p90": 0.12794140754931504,
+          "p95": 0.1671081449169094,
+          "p99": 0.2288749880983784,
+          "max": 0.26378750149251573
+        },
+        "abs_equivalent_acceleration": {
+          "n": 271,
+          "p50": 0.7580417016930596,
+          "p90": 0.9036987147310782,
+          "p95": 0.9323182187086232,
+          "p99": 0.9833120590789186,
+          "max": 0.9847636579628499
+        },
+        "abs_equivalent_steer_rad": {
+          "n": 270,
+          "p50": 0.07918696412473872,
+          "p90": 0.3821837896583257,
+          "p95": 0.4804290346181706,
+          "p99": 0.6702440462232105,
+          "max": 0.7329926316648182
+        },
+        "position_residual_m": {
+          "n": 270,
+          "p50": 4.848011842314461e-07,
+          "p90": 1.0696182025728268e-06,
+          "p95": 1.3508177778082092e-06,
+          "p99": 1.803247052114049e-06,
+          "max": 1.9176761633744406e-06
+        },
+        "heading_residual_rad": {
+          "n": 270,
+          "p50": 1.734723475976807e-18,
+          "p90": 1.3877787807814457e-17,
+          "p95": 2.7755575615628914e-17,
+          "p99": 4.5935477643865883e-17,
+          "max": 5.551115123125783e-17
+        },
+        "longitudinal_residual_m": {
+          "n": 270,
+          "p50": 2.7215523085155624e-07,
+          "p90": 9.200093737574131e-07,
+          "p95": 1.1051631713776536e-06,
+          "p99": 1.7571743351663118e-06,
+          "max": 1.9123452356106796e-06
+        },
+        "lateral_residual_m": {
+          "n": 270,
+          "p50": 2.3889472833965586e-07,
+          "p90": 7.927598507071614e-07,
+          "p95": 8.881651404292996e-07,
+          "p99": 1.0101424096442546e-06,
+          "max": 1.1026565203409167e-06
+        },
+        "dv_mps": {
+          "n": 271,
+          "p50": 0.30321668067722385,
+          "p90": 0.3614794858924313,
+          "p95": 0.3729272874834493,
+          "p99": 0.39332482363156746,
+          "max": 0.39390546318513997
+        },
+        "yaw_rad": {
+          "n": 271,
+          "p50": 0.006064176559448242,
+          "p90": 0.09720277786254883,
+          "p95": 0.1462748646736145,
+          "p99": 0.21118903160095218,
+          "max": 0.2404932975769043
+        },
+        "parallel_m": {
+          "n": 271,
+          "p50": 0.8531292997266746,
+          "p90": 1.3090392377096123,
+          "p95": 1.4012518953279525,
+          "p99": 1.5245504056192136,
+          "max": 1.5859554688892104
+        },
+        "perpendicular_m": {
+          "n": 271,
+          "p50": 0.005648421820728444,
+          "p90": 0.09377497939340174,
+          "p95": 0.1421198361870779,
+          "p99": 0.19669683088911827,
+          "max": 0.22661190096430417
+        },
+        "abs_speed_mps": {
+          "n": 277,
+          "p50": 8.324124448064019,
+          "p90": 12.94580112342499,
+          "p95": 13.905729354763864,
+          "p99": 15.32581332330332,
+          "max": 15.860713751334464
+        },
+        "signed_speed_mps": {
+          "n": 277,
+          "p50": 8.324124448064019,
+          "p90": 12.94580112342499,
+          "p95": 13.905729354763864,
+          "p99": 15.32581332330332,
+          "max": 15.860713751334464
+        }
+      },
+      "full_speed_acceleration_in_domain": {
+        "numerator": 271,
+        "denominator": 271,
+        "rate": 1.0
+      },
+      "threshold_sensitivity": {
+        "0.1": {
+          "identifiable": 271,
+          "nonidentifiable": 0,
+          "acceleration_in_domain": {
+            "numerator": 271,
+            "denominator": 271,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 271,
+            "denominator": 271,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 271,
+            "denominator": 271,
+            "rate": 1.0
+          }
+        },
+        "0.25": {
+          "identifiable": 270,
+          "nonidentifiable": 1,
+          "acceleration_in_domain": {
+            "numerator": 270,
+            "denominator": 270,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 270,
+            "denominator": 270,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 270,
+            "denominator": 270,
+            "rate": 1.0
+          }
+        },
+        "0.5": {
+          "identifiable": 269,
+          "nonidentifiable": 2,
+          "acceleration_in_domain": {
+            "numerator": 269,
+            "denominator": 269,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 269,
+            "denominator": 269,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 269,
+            "denominator": 269,
+            "rate": 1.0
+          }
+        },
+        "1.0": {
+          "identifiable": 266,
+          "nonidentifiable": 5,
+          "acceleration_in_domain": {
+            "numerator": 266,
+            "denominator": 266,
+            "rate": 1.0
+          },
+          "steering_in_domain": {
+            "numerator": 266,
+            "denominator": 266,
+            "rate": 1.0
+          },
+          "joint_in_domain": {
+            "numerator": 266,
+            "denominator": 266,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    "expert_static": {
+      "near_zero_speed_displacement_m": {
+        "n": 17860,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.1240779616156235,
+        "p99": 0.8166900798062966,
+        "max": 1.7113742161768026
+      },
+      "near_zero_speed_position_residual_m": {
+        "n": 17860,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.1240779616156235,
+        "p99": 0.8166900798062966,
+        "max": 1.7113742161768026
+      },
+      "near_zero_speed_movement_gt_1cm": {
+        "numerator": 1267,
+        "denominator": 17860,
+        "rate": 0.07094064949608063
+      },
+      "visible_slots": 18130,
+      "visible_share": {
+        "numerator": 18130,
+        "denominator": 38136,
+        "rate": 0.4754038179148311
+      },
+      "visible_per_frame": 5.583615645210964,
+      "continuously_visible_pairs": 17860,
+      "speed_clipped_pairs": 0,
+      "quantiles": {
+        "abs_dv_mps": {
+          "n": 17860,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "abs_yaw_rad": {
+          "n": 17860,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0024627447128295708,
+          "p99": 0.048070502914488306,
+          "max": 3.1380265951156616
+        },
+        "abs_parallel_m": {
+          "n": 17860,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.12341835643019271,
+          "p99": 0.8166649970127035,
+          "max": 1.7113613344263285
+        },
+        "abs_perpendicular_m": {
+          "n": 17860,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.004106349491121358,
+          "p99": 0.04656658609597797,
+          "max": 0.11942196523887105
+        },
+        "abs_equivalent_acceleration": {
+          "n": 17860,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "abs_equivalent_steer_rad": {
+          "n": 0,
+          "p50": null,
+          "p90": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "position_residual_m": {
+          "n": 0,
+          "p50": null,
+          "p90": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "heading_residual_rad": {
+          "n": 0,
+          "p50": null,
+          "p90": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "longitudinal_residual_m": {
+          "n": 0,
+          "p50": null,
+          "p90": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "lateral_residual_m": {
+          "n": 0,
+          "p50": null,
+          "p90": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "dv_mps": {
+          "n": 17860,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "yaw_rad": {
+          "n": 17860,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.02499222517013546,
+          "max": 3.1263548135757446
+        },
+        "parallel_m": {
+          "n": 17860,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.12017082026231918,
+          "p99": 0.8166649970127035,
+          "max": 1.7113613344263285
+        },
+        "perpendicular_m": {
+          "n": 17860,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.018538429424443163,
+          "max": 0.09785089160868665
+        },
+        "abs_speed_mps": {
+          "n": 18130,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "signed_speed_mps": {
+          "n": 18130,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        }
+      },
+      "full_speed_acceleration_in_domain": {
+        "numerator": 17860,
+        "denominator": 17860,
+        "rate": 1.0
+      },
+      "threshold_sensitivity": {
+        "0.1": {
+          "identifiable": 0,
+          "nonidentifiable": 17860,
+          "acceleration_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "steering_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "joint_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        },
+        "0.25": {
+          "identifiable": 0,
+          "nonidentifiable": 17860,
+          "acceleration_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "steering_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "joint_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        },
+        "0.5": {
+          "identifiable": 0,
+          "nonidentifiable": 17860,
+          "acceleration_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "steering_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "joint_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        },
+        "1.0": {
+          "identifiable": 0,
+          "nonidentifiable": 17860,
+          "acceleration_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "steering_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "joint_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      }
+    },
+    "static": {
+      "near_zero_speed_displacement_m": {
+        "n": 9979,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      },
+      "near_zero_speed_position_residual_m": {
+        "n": 9979,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      },
+      "near_zero_speed_movement_gt_1cm": {
+        "numerator": 0,
+        "denominator": 9979,
+        "rate": 0.0
+      },
+      "visible_slots": 10057,
+      "visible_share": {
+        "numerator": 10057,
+        "denominator": 38136,
+        "rate": 0.2637140759387455
+      },
+      "visible_per_frame": 3.097320603634124,
+      "continuously_visible_pairs": 9979,
+      "speed_clipped_pairs": 0,
+      "quantiles": {
+        "abs_dv_mps": {
+          "n": 9979,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "abs_yaw_rad": {
+          "n": 9979,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "abs_parallel_m": {
+          "n": 9979,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "abs_perpendicular_m": {
+          "n": 9979,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "abs_equivalent_acceleration": {
+          "n": 9979,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "abs_equivalent_steer_rad": {
+          "n": 0,
+          "p50": null,
+          "p90": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "position_residual_m": {
+          "n": 0,
+          "p50": null,
+          "p90": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "heading_residual_rad": {
+          "n": 0,
+          "p50": null,
+          "p90": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "longitudinal_residual_m": {
+          "n": 0,
+          "p50": null,
+          "p90": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "lateral_residual_m": {
+          "n": 0,
+          "p50": null,
+          "p90": null,
+          "p95": null,
+          "p99": null,
+          "max": null
+        },
+        "dv_mps": {
+          "n": 9979,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "yaw_rad": {
+          "n": 9979,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "parallel_m": {
+          "n": 9979,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "perpendicular_m": {
+          "n": 9979,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "abs_speed_mps": {
+          "n": 10057,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "signed_speed_mps": {
+          "n": 10057,
+          "p50": 0.0,
+          "p90": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        }
+      },
+      "full_speed_acceleration_in_domain": {
+        "numerator": 9979,
+        "denominator": 9979,
+        "rate": 1.0
+      },
+      "threshold_sensitivity": {
+        "0.1": {
+          "identifiable": 0,
+          "nonidentifiable": 9979,
+          "acceleration_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "steering_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "joint_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        },
+        "0.25": {
+          "identifiable": 0,
+          "nonidentifiable": 9979,
+          "acceleration_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "steering_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "joint_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        },
+        "0.5": {
+          "identifiable": 0,
+          "nonidentifiable": 9979,
+          "acceleration_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "steering_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "joint_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        },
+        "1.0": {
+          "identifiable": 0,
+          "nonidentifiable": 9979,
+          "acceleration_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "steering_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          },
+          "joint_in_domain": {
+            "numerator": 0,
+            "denominator": 0,
+            "rate": null
+          }
+        }
+      }
+    }
+  },
+  "c_observed_feature_max_absolute_difference": 1.4443736862101986e-07,
+  "native_expert_marker_membership_discrepancies": 0,
+  "primary_min_speed_mps": 0.25,
+  "domain_tolerance": 1e-05,
+  "conventions": "Principal steering branch uses observed signed end-speed and pre-step heading. At 0.25 m/s a step is 2.5 cm; below this scale near-zero yaw inverse is fragile. Sensitivity at 0.1, 0.5 and 1 m/s.",
+  "observable_inputs": [
+    "physical width",
+    "physical length",
+    "relative pose and heading",
+    "signed speed",
+    "history only where matched"
+  ],
+  "diagnostic_only_inputs": [
+    "C entity id",
+    "type",
+    "active_agent",
+    "mark_as_expert",
+    "expert_static membership",
+    "native validity"
+  ]
+}

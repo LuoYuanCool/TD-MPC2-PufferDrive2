@@ -1,0 +1,401 @@
+{
+  "status": "FAIL",
+  "models": {
+    "P0": {
+      "action_input": {
+        "reward": {
+          "gradient": {
+            "n": 4,
+            "mean": 0.039762210100889206,
+            "p5": 0.015523695992305875,
+            "p50": 0.02501372154802084,
+            "p75": 0.04540532827377319,
+            "p95": 0.08464860841631887,
+            "p99": 0.09249726518988607,
+            "max": 0.0944594293832779
+          },
+          "terminal_path": {
+            "n": 4,
+            "mean": 0.034481558948755264,
+            "p5": 0.002980577712878585,
+            "p50": 0.014493731781840324,
+            "p75": 0.0426922719925642,
+            "p95": 0.09396549388766286,
+            "p99": 0.10422013863921163,
+            "max": 0.10678379982709885
+          },
+          "fd": [
+            {
+              "epsilon": 0.001,
+              "worst_relative_error": 0.019918764010071754,
+              "smallest_direction_cosine": 0.9998518824577332,
+              "tolerance": 0.08,
+              "passed": true
+            },
+            {
+              "epsilon": 0.0001,
+              "worst_relative_error": 0.27677813172340393,
+              "smallest_direction_cosine": 0.9755322933197021,
+              "tolerance": 0.18,
+              "passed": false
+            }
+          ]
+        },
+        "cost": {
+          "gradient": {
+            "n": 4,
+            "mean": 0.253328800201416,
+            "p5": 0.003484036773443222,
+            "p50": 0.010885176248848438,
+            "p75": 0.25796590838581324,
+            "p95": 0.8425946474075314,
+            "p99": 0.9595203924179074,
+            "max": 0.9887518286705017
+          },
+          "terminal_path": {
+            "n": 4,
+            "mean": 0.008731856942176819,
+            "p5": 0.003484036633744836,
+            "p50": 0.008879923960193992,
+            "p75": 0.011363714234903455,
+            "p95": 0.013772383192554114,
+            "p99": 0.014254116984084247,
+            "max": 0.014374550431966782
+          },
+          "fd": [
+            {
+              "epsilon": 0.001,
+              "worst_relative_error": 0.06512425094842911,
+              "smallest_direction_cosine": 0.9995635747909546,
+              "tolerance": 0.08,
+              "passed": true
+            },
+            {
+              "epsilon": 0.0001,
+              "worst_relative_error": 0.43459585309028625,
+              "smallest_direction_cosine": 0.9207897782325745,
+              "tolerance": 0.18,
+              "passed": false
+            }
+          ]
+        }
+      },
+      "actor_parameters": {
+        "reward": {
+          "parameter_gradient_norm": 0.4056338965892792,
+          "terminal_only_parameter_norm": 0.11691243201494217,
+          "fd": [
+            {
+              "epsilon": 0.001,
+              "analytic_slope": 0.04056338593363762,
+              "finite_slope": 0.04000961408019066,
+              "relative_error": 0.013652012540396418,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": true
+            },
+            {
+              "epsilon": 0.0001,
+              "analytic_slope": 0.04056338593363762,
+              "finite_slope": 0.03784894943237305,
+              "relative_error": 0.0669183905334095,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": true
+            }
+          ],
+          "actor_fd_coordinate": "frozen layer RMS multiplied by unit Actor gradient direction",
+          "raw_parameter_radius_stress": [
+            {
+              "epsilon": 0.001,
+              "analytic_slope": 0.4056338965892792,
+              "finite_slope": 0.4068910777568817,
+              "relative_error": 0.0030993000786506907,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": true
+            },
+            {
+              "epsilon": 0.0001,
+              "analytic_slope": 0.4056338965892792,
+              "finite_slope": 0.40009617805480957,
+              "relative_error": 0.013652011286612888,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": true
+            }
+          ]
+        },
+        "cost": {
+          "parameter_gradient_norm": 6.736817836761475,
+          "terminal_only_parameter_norm": 0.06526423990726471,
+          "fd": [
+            {
+              "epsilon": 0.001,
+              "analytic_slope": 0.6736817359924316,
+              "finite_slope": 0.6612538695335388,
+              "relative_error": 0.018447682035768357,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": true
+            },
+            {
+              "epsilon": 0.0001,
+              "analytic_slope": 0.6736817359924316,
+              "finite_slope": 0.6684660911560059,
+              "relative_error": 0.007742001241494805,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": true
+            }
+          ],
+          "actor_fd_coordinate": "frozen layer RMS multiplied by unit Actor gradient direction",
+          "raw_parameter_radius_stress": [
+            {
+              "epsilon": 0.001,
+              "analytic_slope": 6.736817836761475,
+              "finite_slope": 2.7662513256073,
+              "relative_error": 0.5893830896669914,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": false
+            },
+            {
+              "epsilon": 0.0001,
+              "analytic_slope": 6.736817836761475,
+              "finite_slope": 6.612539291381836,
+              "relative_error": 0.018447663034834545,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": true
+            }
+          ]
+        }
+      },
+      "d_terminal_d_latent": {
+        "reward": {
+          "n": 4,
+          "mean": 0.7711330056190491,
+          "p5": 0.25737464427948,
+          "p50": 0.7667084038257599,
+          "p75": 0.9468079805374146,
+          "p95": 1.2910857439041137,
+          "p99": 1.3599412965774536,
+          "max": 1.3771551847457886
+        },
+        "cost": {
+          "n": 4,
+          "mean": 0.23723050951957703,
+          "p5": 0.12104155719280243,
+          "p50": 0.27299369871616364,
+          "p75": 0.2828702926635742,
+          "p95": 0.3033509969711304,
+          "p99": 0.3074471378326416,
+          "max": 0.3084711730480194
+        }
+      },
+      "learned_interaction_path": null
+    },
+    "P1": {
+      "action_input": {
+        "reward": {
+          "gradient": {
+            "n": 4,
+            "mean": 0.03890340030193329,
+            "p5": 0.011666536657139659,
+            "p50": 0.030117502436041832,
+            "p75": 0.05505435634404421,
+            "p95": 0.07844052109867333,
+            "p99": 0.08311775404959916,
+            "max": 0.08428706228733063
+          },
+          "terminal_path": {
+            "n": 4,
+            "mean": 0.04277005046606064,
+            "p5": 0.006135616963729263,
+            "p50": 0.036204325966537,
+            "p75": 0.05732160713523626,
+            "p95": 0.08859649281948803,
+            "p99": 0.09485146995633839,
+            "max": 0.096415214240551
+          },
+          "fd": [
+            {
+              "epsilon": 0.001,
+              "worst_relative_error": 0.03943590819835663,
+              "smallest_direction_cosine": 0.9996371865272522,
+              "tolerance": 0.08,
+              "passed": true
+            },
+            {
+              "epsilon": 0.0001,
+              "worst_relative_error": 0.41220325231552124,
+              "smallest_direction_cosine": 0.9160285592079163,
+              "tolerance": 0.18,
+              "passed": false
+            }
+          ]
+        },
+        "cost": {
+          "gradient": {
+            "n": 4,
+            "mean": 0.2485969364643097,
+            "p5": 0.001971856236923486,
+            "p50": 0.011889065615832806,
+            "p75": 0.25806067511439323,
+            "p95": 0.8266130357980724,
+            "p99": 0.9403235131502149,
+            "max": 0.9687511324882507
+          },
+          "terminal_path": {
+            "n": 4,
+            "mean": 0.014726296067237854,
+            "p5": 0.001971855544252321,
+            "p50": 0.011896532028913498,
+            "p75": 0.02419749414548278,
+            "p95": 0.03144240779802203,
+            "p99": 0.03289139052852988,
+            "max": 0.033253636211156845
+          },
+          "fd": [
+            {
+              "epsilon": 0.001,
+              "worst_relative_error": 0.08688925951719284,
+              "smallest_direction_cosine": 0.9964511394500732,
+              "tolerance": 0.08,
+              "passed": false
+            },
+            {
+              "epsilon": 0.0001,
+              "worst_relative_error": 0.9188424348831177,
+              "smallest_direction_cosine": 0.6475840210914612,
+              "tolerance": 0.18,
+              "passed": false
+            }
+          ]
+        }
+      },
+      "actor_parameters": {
+        "reward": {
+          "parameter_gradient_norm": 0.4038732349872589,
+          "terminal_only_parameter_norm": 0.08459708839654922,
+          "fd": [
+            {
+              "epsilon": 0.001,
+              "analytic_slope": 0.040387317538261414,
+              "finite_slope": 0.04082917794585228,
+              "relative_error": 0.010940573291906903,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": true
+            },
+            {
+              "epsilon": 0.0001,
+              "analytic_slope": 0.040387317538261414,
+              "finite_slope": 0.03263354301452637,
+              "relative_error": 0.1919853804697332,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": false
+            }
+          ],
+          "actor_fd_coordinate": "frozen layer RMS multiplied by unit Actor gradient direction",
+          "raw_parameter_radius_stress": [
+            {
+              "epsilon": 0.001,
+              "analytic_slope": 0.4038732349872589,
+              "finite_slope": 0.4061013162136078,
+              "relative_error": 0.005516783568040023,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": true
+            },
+            {
+              "epsilon": 0.0001,
+              "analytic_slope": 0.4038732349872589,
+              "finite_slope": 0.4082918167114258,
+              "relative_error": 0.010940516333810197,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": true
+            }
+          ]
+        },
+        "cost": {
+          "parameter_gradient_norm": 1.8878549337387085,
+          "terminal_only_parameter_norm": 0.05301305279135704,
+          "fd": [
+            {
+              "epsilon": 0.001,
+              "analytic_slope": 0.18878550827503204,
+              "finite_slope": 0.18821655213832855,
+              "relative_error": 0.003013770187670379,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": true
+            },
+            {
+              "epsilon": 0.0001,
+              "analytic_slope": 0.18878550827503204,
+              "finite_slope": 0.17657876014709473,
+              "relative_error": 0.06465934932968437,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": true
+            }
+          ],
+          "actor_fd_coordinate": "frozen layer RMS multiplied by unit Actor gradient direction",
+          "raw_parameter_radius_stress": [
+            {
+              "epsilon": 0.001,
+              "analytic_slope": 1.8878549337387085,
+              "finite_slope": 2.1152195930480957,
+              "relative_error": 0.12043545043957067,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": false
+            },
+            {
+              "epsilon": 0.0001,
+              "analytic_slope": 1.8878549337387085,
+              "finite_slope": 1.8821656703948975,
+              "relative_error": 0.003013612562138986,
+              "unchanged_termination_masks": true,
+              "same_direction": true,
+              "passed": true
+            }
+          ]
+        }
+      },
+      "d_terminal_d_latent": {
+        "reward": {
+          "n": 4,
+          "mean": 0.822077751159668,
+          "p5": 0.2407029211521149,
+          "p50": 0.8160748183727264,
+          "p75": 1.0931750237941742,
+          "p95": 1.4118568599224088,
+          "p99": 1.4755932271480559,
+          "max": 1.4915273189544678
+        },
+        "cost": {
+          "n": 4,
+          "mean": 0.24019375443458557,
+          "p5": 0.11727609932422639,
+          "p50": 0.2767767012119293,
+          "p75": 0.30509336292743683,
+          "p95": 0.3118952661752701,
+          "p99": 0.31325564682483675,
+          "max": 0.3135957419872284
+        }
+      },
+      "learned_interaction_path": {
+        "previous_action": 2.465204306645319e-05,
+        "actor_parameters": 5.148658965481445e-05
+      }
+    }
+  },
+  "critic_frozen_aliases_unchanged": true,
+  "encoder_isolated_parameters": 24,
+  "forbidden_parameter_grads_none": true
+}

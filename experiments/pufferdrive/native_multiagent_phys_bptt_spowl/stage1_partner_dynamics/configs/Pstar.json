@@ -1,0 +1,85 @@
+{
+  "frontier": [
+    "P1_h1_drop0",
+    "P1_h1_drop10",
+    "P1_h1_drop15"
+  ],
+  "dominates": {
+    "P0": [],
+    "P1_nohist": [
+      "P0"
+    ],
+    "P1_h1_drop0": [
+      "P0"
+    ],
+    "P1_h1_drop10": [
+      "P0"
+    ],
+    "P1_h1_drop15": [
+      "P0",
+      "P1_nohist"
+    ]
+  },
+  "objectives": [
+    "Replay H1 partner position mean",
+    "Replay H3 actor P95",
+    "Replay H3 actor P95 without ego anchor past",
+    "Probe H3 moving replay position mean",
+    "Probe H3 predicted vs true winner ID disagreement"
+  ],
+  "objective_vectors": {
+    "P0": [
+      0.026090718805789948,
+      1.5181959390640245,
+      0.3742911100387567,
+      1.7055846452713013,
+      0.08189796587926512
+    ],
+    "P1_nohist": [
+      0.021916799247264862,
+      1.0929351687431292,
+      0.28740989118814436,
+      1.7016875743865967,
+      0.07364118547681542
+    ],
+    "P1_h1_drop0": [
+      0.00914248451590538,
+      0.9551651954650827,
+      0.30587037801742506,
+      0.22396543622016907,
+      0.05971128608923881
+    ],
+    "P1_h1_drop10": [
+      0.009031979367136955,
+      0.805867779254911,
+      0.30907103568315447,
+      0.23078396916389465,
+      0.05916447944006997
+    ],
+    "P1_h1_drop15": [
+      0.009131827391684055,
+      0.8728659510612475,
+      0.28740989118814436,
+      0.22412988543510437,
+      0.05928751093613294
+    ]
+  },
+  "normalized_mean_scores": {
+    "P0": 1.0,
+    "P1_nohist": 0.8449377426695392,
+    "P1_h1_drop0": 0.5314324077260244,
+    "P1_h1_drop10": 0.5120920514317686,
+    "P1_h1_drop15": 0.5096291569868292
+  },
+  "candidates": [
+    "P1_h1_drop15"
+  ],
+  "reasons": {
+    "P1_h1_drop15": "lowest mean P0-normalized error among nondominated history models"
+  },
+  "selection_sources": [
+    "disjoint Replay holdout",
+    "36 independent probe maps"
+  ],
+  "fixed_validation_used_for_selection": false
+}

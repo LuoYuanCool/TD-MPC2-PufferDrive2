@@ -1,0 +1,2438 @@
+{
+  "status": "PASS",
+  "seed": 20261201,
+  "calibration_scenarios": [
+    "b7427f6537eb1c5e",
+    "f1959b48c8ea551d",
+    "25caf6c332505f59",
+    "165a721188377663",
+    "7606747895cfa36e",
+    "98299c3faf7b600e",
+    "515da30ab3afb0fb",
+    "3bbe6c44f9ac67d1",
+    "d7813a9eb8f14f1e",
+    "6cc70c34dd89e390",
+    "fd6ee5031005d50",
+    "ae3df8ac1d9a59ac",
+    "1f0b7bb07aa0ada2",
+    "cac6a53e793ba856",
+    "1cd6b401008545d0",
+    "991efec51247c9c",
+    "9360c35e139da0bc",
+    "cd81c0e2d5c3c3db",
+    "db9908ed6c102237",
+    "5adcfcd541639680",
+    "7ce6a951bc68a71c",
+    "1676e2a7039ec715",
+    "b026975f7f40c0d",
+    "db4e3c8dace05b02",
+    "79e436195bc7c135",
+    "d6944157931efd66",
+    "f772f2a45f5fc0a2",
+    "a4e41b9399680250",
+    "2817ce29197b6888",
+    "6ea4b453a82044cc",
+    "57dd07dbb43fa6ac",
+    "dfee2eda05913f26",
+    "e8f1cde048a26233",
+    "73471bb67e76bb",
+    "ba8414aeb4cd154c",
+    "8750f8349362ff76",
+    "62f6ee9fdbd9bfad",
+    "655ab46b9606879e",
+    "a90f90fd4f9ed4d1",
+    "b411adb3216f836b",
+    "5678191e695af121",
+    "7343417888e479ca",
+    "8f623e0390a15477",
+    "8347c019b3a90bf9",
+    "2d19848d9e40f9de",
+    "1162751c615692cb",
+    "3784db3b18143883",
+    "84c2b9115e182690",
+    "9cc4ae034f5a6b12",
+    "10601b6e5b970c7d",
+    "b30d67fc78d21bb2",
+    "e223f9e96c1b9829",
+    "e4c4a244f0a4380",
+    "51beba1dcf74070e",
+    "10bf09c8e2728a6",
+    "b2679d868d53b752",
+    "f5740660b3b1cd24",
+    "77313e0dd50e7202",
+    "eceaed57543e5237",
+    "6d96cad7cc253cce"
+  ],
+  "holdout_scenarios": [
+    "dc0fa86e63a90a91",
+    "ca5dc24d61527401",
+    "7303ec858f0d85cf",
+    "32c0dcff78453697",
+    "42b939915ace28ae",
+    "ca65171a996e6187",
+    "df247e4e4d2e0bd1",
+    "e06eb533d1e03c2c",
+    "c99023210514c550",
+    "74138969bcdfedae",
+    "d02b614122dd63eb",
+    "28afdcb86dbd2034",
+    "e9108e7062c18edb",
+    "43122f4f892a1920",
+    "c3f3d32978ee6b40",
+    "569f06383d926121",
+    "b740246b2023ebbe",
+    "cf1888efbddb0811",
+    "ee26a807914d49ee",
+    "23d7036208395fc",
+    "c931e905a9c0323e",
+    "1166038a4654d152",
+    "1b41e6cadfc522b5",
+    "ce6d4408e1df0ab6",
+    "9c81b9b59455cfb3",
+    "cf4dc935f95d5b2f",
+    "d9f3d2653e1117de",
+    "8d6ea4433c2c0405",
+    "ab1425ab16205b1e",
+    "5b7e69e914a5360f",
+    "28ded3236f839427",
+    "226a6009feebbe3d",
+    "4e18c0c0926da6ca",
+    "4bb71871c3def012",
+    "96125682c03a3077",
+    "6aa2cab0a2b4dd03"
+  ],
+  "scenario_overlap": 0,
+  "criteria": {
+    "false_match_rate_lt": 0.001,
+    "recall_ge": 0.98
+  },
+  "synthetic": {
+    "own_dummy": true,
+    "stable_real_edge": true,
+    "row_competition": true,
+    "leave_edge_global_gap": true
+  },
+  "features": {
+    "native_order": [
+      "relative_x/50",
+      "relative_y/50",
+      "width/15",
+      "length/30",
+      "cos_relative_heading",
+      "sin_relative_heading",
+      "signed_speed/100"
+    ],
+    "gate": {
+      "calibration_true_pairs": 24473,
+      "gate_m": [
+        3.202676310820607e-06,
+        1.025613983074436e-05
+      ],
+      "width_delta_m": {
+        "n": 24473,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      },
+      "length_delta_m": {
+        "n": 24473,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      },
+      "calibration_max_dims_m": [
+        3.3582495152950287,
+        10.754342079162598
+      ]
+    },
+    "cost": "position residual + heading_weight*unit-vector residual + speed_weight*speed residual"
+  },
+  "calibration_grid": [
+    {
+      "params": {
+        "heading_weight": 0.25,
+        "speed_weight": 0.06,
+        "position_gate_m": 0.75,
+        "dummy_cost": 0.7,
+        "row_margin": 0.015,
+        "global_margin": 0.015
+      },
+      "counts": {
+        "persistent_rejected_ambiguous": 5,
+        "persistent": 24473,
+        "dummy": 547,
+        "windows": 2040,
+        "correct": 24310,
+        "candidates": 24862,
+        "persistent_rejected_dummy": 158,
+        "ambiguous": 5,
+        "accepted": 24310
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24310,
+          "denominator": 24310,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24310,
+          "denominator": 24473,
+          "rate": 0.9933395987414702
+        },
+        "coverage": {
+          "numerator": 24310,
+          "denominator": 24473,
+          "rate": 0.9933395987414702
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24310,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 5,
+          "denominator": 24862,
+          "rate": 0.00020111012790604134
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 0.25,
+        "speed_weight": 0.06,
+        "position_gate_m": 0.75,
+        "dummy_cost": 0.7,
+        "row_margin": 0.07,
+        "global_margin": 0.07
+      },
+      "counts": {
+        "persistent_rejected_ambiguous": 29,
+        "persistent": 24473,
+        "dummy": 547,
+        "windows": 2040,
+        "correct": 24286,
+        "candidates": 24862,
+        "persistent_rejected_dummy": 158,
+        "ambiguous": 29,
+        "accepted": 24286
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24286,
+          "denominator": 24286,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24286,
+          "denominator": 24473,
+          "rate": 0.9923589261635272
+        },
+        "coverage": {
+          "numerator": 24286,
+          "denominator": 24473,
+          "rate": 0.9923589261635272
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24286,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 29,
+          "denominator": 24862,
+          "rate": 0.0011664387418550397
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 0.25,
+        "speed_weight": 0.06,
+        "position_gate_m": 1.5,
+        "dummy_cost": 1.35,
+        "row_margin": 0.015,
+        "global_margin": 0.015
+      },
+      "counts": {
+        "persistent": 24473,
+        "dummy": 442,
+        "windows": 2040,
+        "correct": 24420,
+        "candidates": 24862,
+        "persistent_rejected_dummy": 53,
+        "accepted": 24420
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24420,
+          "denominator": 24420,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24420,
+          "denominator": 24473,
+          "rate": 0.9978343480570424
+        },
+        "coverage": {
+          "numerator": 24420,
+          "denominator": 24473,
+          "rate": 0.9978343480570424
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24420,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 0,
+          "denominator": 24862,
+          "rate": 0.0
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 0.25,
+        "speed_weight": 0.06,
+        "position_gate_m": 1.5,
+        "dummy_cost": 1.35,
+        "row_margin": 0.07,
+        "global_margin": 0.07
+      },
+      "counts": {
+        "persistent_rejected_ambiguous": 3,
+        "persistent": 24473,
+        "dummy": 442,
+        "windows": 2040,
+        "correct": 24417,
+        "candidates": 24862,
+        "persistent_rejected_dummy": 53,
+        "ambiguous": 3,
+        "accepted": 24417
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24417,
+          "denominator": 24417,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24417,
+          "denominator": 24473,
+          "rate": 0.9977117639847995
+        },
+        "coverage": {
+          "numerator": 24417,
+          "denominator": 24473,
+          "rate": 0.9977117639847995
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24417,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 3,
+          "denominator": 24862,
+          "rate": 0.00012066607674362481
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 0.25,
+        "speed_weight": 0.06,
+        "position_gate_m": 3.0,
+        "dummy_cost": 2.7,
+        "row_margin": 0.015,
+        "global_margin": 0.015
+      },
+      "counts": {
+        "persistent": 24473,
+        "dummy": 389,
+        "windows": 2040,
+        "correct": 24473,
+        "candidates": 24862,
+        "accepted": 24473
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24473,
+          "denominator": 24473,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24473,
+          "denominator": 24473,
+          "rate": 1.0
+        },
+        "coverage": {
+          "numerator": 24473,
+          "denominator": 24473,
+          "rate": 1.0
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24473,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 0,
+          "denominator": 24862,
+          "rate": 0.0
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 0.25,
+        "speed_weight": 0.06,
+        "position_gate_m": 3.0,
+        "dummy_cost": 2.7,
+        "row_margin": 0.07,
+        "global_margin": 0.07
+      },
+      "counts": {
+        "persistent": 24473,
+        "dummy": 389,
+        "windows": 2040,
+        "correct": 24473,
+        "candidates": 24862,
+        "accepted": 24473
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24473,
+          "denominator": 24473,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24473,
+          "denominator": 24473,
+          "rate": 1.0
+        },
+        "coverage": {
+          "numerator": 24473,
+          "denominator": 24473,
+          "rate": 1.0
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24473,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 0,
+          "denominator": 24862,
+          "rate": 0.0
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 1.5,
+        "speed_weight": 0.16,
+        "position_gate_m": 0.75,
+        "dummy_cost": 0.7,
+        "row_margin": 0.015,
+        "global_margin": 0.015
+      },
+      "counts": {
+        "persistent_rejected_ambiguous": 30,
+        "persistent": 24473,
+        "dummy": 724,
+        "windows": 2040,
+        "correct": 24108,
+        "candidates": 24862,
+        "persistent_rejected_dummy": 335,
+        "ambiguous": 30,
+        "accepted": 24108
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24108,
+          "denominator": 24108,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24108,
+          "denominator": 24473,
+          "rate": 0.9850856045437829
+        },
+        "coverage": {
+          "numerator": 24108,
+          "denominator": 24473,
+          "rate": 0.9850856045437829
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24108,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 30,
+          "denominator": 24862,
+          "rate": 0.001206660767436248
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 1.5,
+        "speed_weight": 0.16,
+        "position_gate_m": 0.75,
+        "dummy_cost": 0.7,
+        "row_margin": 0.07,
+        "global_margin": 0.07
+      },
+      "counts": {
+        "persistent_rejected_ambiguous": 134,
+        "persistent": 24473,
+        "dummy": 724,
+        "windows": 2040,
+        "correct": 24004,
+        "candidates": 24862,
+        "persistent_rejected_dummy": 335,
+        "ambiguous": 134,
+        "accepted": 24004
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24004,
+          "denominator": 24004,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24004,
+          "denominator": 24473,
+          "rate": 0.9808360233726965
+        },
+        "coverage": {
+          "numerator": 24004,
+          "denominator": 24473,
+          "rate": 0.9808360233726965
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24004,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 134,
+          "denominator": 24862,
+          "rate": 0.005389751427881908
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 1.5,
+        "speed_weight": 0.16,
+        "position_gate_m": 1.5,
+        "dummy_cost": 1.35,
+        "row_margin": 0.015,
+        "global_margin": 0.015
+      },
+      "counts": {
+        "persistent": 24473,
+        "dummy": 457,
+        "windows": 2040,
+        "correct": 24405,
+        "candidates": 24862,
+        "persistent_rejected_dummy": 68,
+        "accepted": 24405
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24405,
+          "denominator": 24405,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24405,
+          "denominator": 24473,
+          "rate": 0.997221427695828
+        },
+        "coverage": {
+          "numerator": 24405,
+          "denominator": 24473,
+          "rate": 0.997221427695828
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24405,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 0,
+          "denominator": 24862,
+          "rate": 0.0
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 1.5,
+        "speed_weight": 0.16,
+        "position_gate_m": 1.5,
+        "dummy_cost": 1.35,
+        "row_margin": 0.07,
+        "global_margin": 0.07
+      },
+      "counts": {
+        "persistent_rejected_ambiguous": 5,
+        "persistent": 24473,
+        "dummy": 457,
+        "windows": 2040,
+        "correct": 24400,
+        "candidates": 24862,
+        "persistent_rejected_dummy": 68,
+        "ambiguous": 5,
+        "accepted": 24400
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24400,
+          "denominator": 24400,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24400,
+          "denominator": 24473,
+          "rate": 0.9970171209087566
+        },
+        "coverage": {
+          "numerator": 24400,
+          "denominator": 24473,
+          "rate": 0.9970171209087566
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24400,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 5,
+          "denominator": 24862,
+          "rate": 0.00020111012790604134
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 1.5,
+        "speed_weight": 0.16,
+        "position_gate_m": 3.0,
+        "dummy_cost": 2.7,
+        "row_margin": 0.015,
+        "global_margin": 0.015
+      },
+      "counts": {
+        "persistent": 24473,
+        "dummy": 397,
+        "windows": 2040,
+        "correct": 24465,
+        "candidates": 24862,
+        "persistent_rejected_dummy": 8,
+        "accepted": 24465
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24465,
+          "denominator": 24465,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24465,
+          "denominator": 24473,
+          "rate": 0.9996731091406856
+        },
+        "coverage": {
+          "numerator": 24465,
+          "denominator": 24473,
+          "rate": 0.9996731091406856
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24465,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 0,
+          "denominator": 24862,
+          "rate": 0.0
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 1.5,
+        "speed_weight": 0.16,
+        "position_gate_m": 3.0,
+        "dummy_cost": 2.7,
+        "row_margin": 0.07,
+        "global_margin": 0.07
+      },
+      "counts": {
+        "persistent_rejected_ambiguous": 1,
+        "persistent": 24473,
+        "dummy": 397,
+        "windows": 2040,
+        "correct": 24464,
+        "candidates": 24862,
+        "persistent_rejected_dummy": 8,
+        "ambiguous": 1,
+        "accepted": 24464
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24464,
+          "denominator": 24464,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24464,
+          "denominator": 24473,
+          "rate": 0.9996322477832713
+        },
+        "coverage": {
+          "numerator": 24464,
+          "denominator": 24473,
+          "rate": 0.9996322477832713
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24464,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 1,
+          "denominator": 24862,
+          "rate": 4.022202558120827e-05
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 3.0,
+        "speed_weight": 0.32,
+        "position_gate_m": 0.75,
+        "dummy_cost": 0.7,
+        "row_margin": 0.015,
+        "global_margin": 0.015
+      },
+      "counts": {
+        "persistent_rejected_ambiguous": 45,
+        "persistent": 24473,
+        "dummy": 1204,
+        "windows": 2040,
+        "correct": 23613,
+        "candidates": 24862,
+        "persistent_rejected_dummy": 815,
+        "ambiguous": 45,
+        "accepted": 23613
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 23613,
+          "denominator": 23613,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 23613,
+          "denominator": 24473,
+          "rate": 0.9648592326237078
+        },
+        "coverage": {
+          "numerator": 23613,
+          "denominator": 24473,
+          "rate": 0.9648592326237078
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 23613,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 45,
+          "denominator": 24862,
+          "rate": 0.0018099911511543722
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 3.0,
+        "speed_weight": 0.32,
+        "position_gate_m": 0.75,
+        "dummy_cost": 0.7,
+        "row_margin": 0.07,
+        "global_margin": 0.07
+      },
+      "counts": {
+        "persistent_rejected_ambiguous": 173,
+        "persistent": 24473,
+        "dummy": 1204,
+        "windows": 2040,
+        "correct": 23485,
+        "candidates": 24862,
+        "persistent_rejected_dummy": 815,
+        "ambiguous": 173,
+        "accepted": 23485
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 23485,
+          "denominator": 23485,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 23485,
+          "denominator": 24473,
+          "rate": 0.9596289788746782
+        },
+        "coverage": {
+          "numerator": 23485,
+          "denominator": 24473,
+          "rate": 0.9596289788746782
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 23485,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 173,
+          "denominator": 24862,
+          "rate": 0.006958410425549031
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 3.0,
+        "speed_weight": 0.32,
+        "position_gate_m": 1.5,
+        "dummy_cost": 1.35,
+        "row_margin": 0.015,
+        "global_margin": 0.015
+      },
+      "counts": {
+        "persistent_rejected_ambiguous": 4,
+        "persistent": 24473,
+        "dummy": 487,
+        "windows": 2040,
+        "correct": 24371,
+        "candidates": 24862,
+        "persistent_rejected_dummy": 98,
+        "ambiguous": 4,
+        "accepted": 24371
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24371,
+          "denominator": 24371,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24371,
+          "denominator": 24473,
+          "rate": 0.9958321415437421
+        },
+        "coverage": {
+          "numerator": 24371,
+          "denominator": 24473,
+          "rate": 0.9958321415437421
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24371,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 4,
+          "denominator": 24862,
+          "rate": 0.00016088810232483308
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 3.0,
+        "speed_weight": 0.32,
+        "position_gate_m": 1.5,
+        "dummy_cost": 1.35,
+        "row_margin": 0.07,
+        "global_margin": 0.07
+      },
+      "counts": {
+        "persistent_rejected_ambiguous": 12,
+        "persistent": 24473,
+        "dummy": 487,
+        "windows": 2040,
+        "correct": 24363,
+        "candidates": 24862,
+        "persistent_rejected_dummy": 98,
+        "ambiguous": 12,
+        "accepted": 24363
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24363,
+          "denominator": 24363,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24363,
+          "denominator": 24473,
+          "rate": 0.9955052506844277
+        },
+        "coverage": {
+          "numerator": 24363,
+          "denominator": 24473,
+          "rate": 0.9955052506844277
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24363,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 12,
+          "denominator": 24862,
+          "rate": 0.00048266430697449926
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 3.0,
+        "speed_weight": 0.32,
+        "position_gate_m": 3.0,
+        "dummy_cost": 2.7,
+        "row_margin": 0.015,
+        "global_margin": 0.015
+      },
+      "counts": {
+        "persistent_rejected_ambiguous": 1,
+        "persistent": 24473,
+        "dummy": 401,
+        "windows": 2040,
+        "correct": 24460,
+        "candidates": 24862,
+        "ambiguous": 1,
+        "persistent_rejected_dummy": 12,
+        "accepted": 24460
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24460,
+          "denominator": 24460,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24460,
+          "denominator": 24473,
+          "rate": 0.9994688023536142
+        },
+        "coverage": {
+          "numerator": 24460,
+          "denominator": 24473,
+          "rate": 0.9994688023536142
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24460,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 1,
+          "denominator": 24862,
+          "rate": 4.022202558120827e-05
+        }
+      }
+    },
+    {
+      "params": {
+        "heading_weight": 3.0,
+        "speed_weight": 0.32,
+        "position_gate_m": 3.0,
+        "dummy_cost": 2.7,
+        "row_margin": 0.07,
+        "global_margin": 0.07
+      },
+      "counts": {
+        "persistent_rejected_ambiguous": 1,
+        "persistent": 24473,
+        "dummy": 401,
+        "windows": 2040,
+        "correct": 24460,
+        "candidates": 24862,
+        "ambiguous": 1,
+        "persistent_rejected_dummy": 12,
+        "accepted": 24460
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 24460,
+          "denominator": 24460,
+          "rate": 1.0
+        },
+        "recall": {
+          "numerator": 24460,
+          "denominator": 24473,
+          "rate": 0.9994688023536142
+        },
+        "coverage": {
+          "numerator": 24460,
+          "denominator": 24473,
+          "rate": 0.9994688023536142
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 24460,
+          "rate": 0.0
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 1,
+          "denominator": 24862,
+          "rate": 4.022202558120827e-05
+        }
+      }
+    }
+  ],
+  "frozen_parameters": {
+    "heading_weight": 0.25,
+    "speed_weight": 0.06,
+    "position_gate_m": 3.0,
+    "dummy_cost": 2.7,
+    "row_margin": 0.015,
+    "global_margin": 0.015
+  },
+  "bootstrap": "20000 whole-scenario resamples",
+  "holdout": {
+    "1": {
+      "status": "PASS",
+      "counts": {
+        "persistent": 13078,
+        "dummy": 196,
+        "windows": 1207,
+        "correct": 13078,
+        "candidates": 13274,
+        "accepted": 13078
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 13078,
+          "denominator": 13078,
+          "rate": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "recall": {
+          "numerator": 13078,
+          "denominator": 13078,
+          "rate": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "coverage": {
+          "numerator": 13078,
+          "denominator": 13078,
+          "rate": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 13078,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 0,
+          "denominator": 13274,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "per_scene": [
+        {
+          "scenario_id": "dc0fa86e63a90a91",
+          "counters": {
+            "windows": 42,
+            "candidates": 694,
+            "persistent": 688,
+            "accepted": 688,
+            "correct": 688,
+            "dummy": 6
+          }
+        },
+        {
+          "scenario_id": "ca5dc24d61527401",
+          "counters": {}
+        },
+        {
+          "scenario_id": "7303ec858f0d85cf",
+          "counters": {
+            "windows": 42,
+            "candidates": 88,
+            "persistent": 86,
+            "accepted": 86,
+            "correct": 86,
+            "dummy": 2
+          }
+        },
+        {
+          "scenario_id": "32c0dcff78453697",
+          "counters": {
+            "windows": 42,
+            "candidates": 634,
+            "persistent": 621,
+            "accepted": 621,
+            "correct": 621,
+            "dummy": 13
+          }
+        },
+        {
+          "scenario_id": "42b939915ace28ae",
+          "counters": {}
+        },
+        {
+          "scenario_id": "ca65171a996e6187",
+          "counters": {
+            "windows": 42,
+            "candidates": 212,
+            "persistent": 208,
+            "accepted": 208,
+            "correct": 208,
+            "dummy": 4
+          }
+        },
+        {
+          "scenario_id": "df247e4e4d2e0bd1",
+          "counters": {
+            "windows": 42,
+            "candidates": 301,
+            "persistent": 294,
+            "accepted": 294,
+            "correct": 294,
+            "dummy": 7
+          }
+        },
+        {
+          "scenario_id": "e06eb533d1e03c2c",
+          "counters": {
+            "windows": 42,
+            "candidates": 64,
+            "persistent": 62,
+            "accepted": 62,
+            "correct": 62,
+            "dummy": 2
+          }
+        },
+        {
+          "scenario_id": "c99023210514c550",
+          "counters": {
+            "windows": 42,
+            "candidates": 512,
+            "persistent": 505,
+            "accepted": 505,
+            "correct": 505,
+            "dummy": 7
+          }
+        },
+        {
+          "scenario_id": "74138969bcdfedae",
+          "counters": {}
+        },
+        {
+          "scenario_id": "d02b614122dd63eb",
+          "counters": {
+            "windows": 42,
+            "candidates": 228,
+            "persistent": 220,
+            "accepted": 220,
+            "correct": 220,
+            "dummy": 8
+          }
+        },
+        {
+          "scenario_id": "28afdcb86dbd2034",
+          "counters": {
+            "windows": 42,
+            "candidates": 218,
+            "persistent": 212,
+            "accepted": 212,
+            "correct": 212,
+            "dummy": 6
+          }
+        },
+        {
+          "scenario_id": "e9108e7062c18edb",
+          "counters": {
+            "windows": 42,
+            "candidates": 260,
+            "persistent": 258,
+            "accepted": 258,
+            "correct": 258,
+            "dummy": 2
+          }
+        },
+        {
+          "scenario_id": "43122f4f892a1920",
+          "counters": {
+            "windows": 42,
+            "candidates": 534,
+            "persistent": 524,
+            "accepted": 524,
+            "correct": 524,
+            "dummy": 10
+          }
+        },
+        {
+          "scenario_id": "c3f3d32978ee6b40",
+          "counters": {
+            "windows": 42,
+            "candidates": 1029,
+            "persistent": 1024,
+            "accepted": 1024,
+            "correct": 1024,
+            "dummy": 5
+          }
+        },
+        {
+          "scenario_id": "569f06383d926121",
+          "counters": {
+            "windows": 42,
+            "candidates": 743,
+            "persistent": 730,
+            "accepted": 730,
+            "correct": 730,
+            "dummy": 13
+          }
+        },
+        {
+          "scenario_id": "b740246b2023ebbe",
+          "counters": {
+            "windows": 42,
+            "candidates": 705,
+            "persistent": 697,
+            "accepted": 697,
+            "correct": 697,
+            "dummy": 8
+          }
+        },
+        {
+          "scenario_id": "cf1888efbddb0811",
+          "counters": {
+            "windows": 42,
+            "candidates": 465,
+            "persistent": 454,
+            "accepted": 454,
+            "correct": 454,
+            "dummy": 11
+          }
+        },
+        {
+          "scenario_id": "ee26a807914d49ee",
+          "counters": {
+            "windows": 42,
+            "candidates": 852,
+            "persistent": 847,
+            "accepted": 847,
+            "correct": 847,
+            "dummy": 5
+          }
+        },
+        {
+          "scenario_id": "23d7036208395fc",
+          "counters": {
+            "windows": 42,
+            "candidates": 44,
+            "persistent": 41,
+            "accepted": 41,
+            "correct": 41,
+            "dummy": 3
+          }
+        },
+        {
+          "scenario_id": "c931e905a9c0323e",
+          "counters": {
+            "windows": 42,
+            "candidates": 144,
+            "persistent": 143,
+            "accepted": 143,
+            "correct": 143,
+            "dummy": 1
+          }
+        },
+        {
+          "scenario_id": "1166038a4654d152",
+          "counters": {}
+        },
+        {
+          "scenario_id": "1b41e6cadfc522b5",
+          "counters": {
+            "windows": 42,
+            "candidates": 626,
+            "persistent": 613,
+            "accepted": 613,
+            "correct": 613,
+            "dummy": 13
+          }
+        },
+        {
+          "scenario_id": "ce6d4408e1df0ab6",
+          "counters": {
+            "windows": 42,
+            "candidates": 204,
+            "persistent": 202,
+            "accepted": 202,
+            "correct": 202,
+            "dummy": 2
+          }
+        },
+        {
+          "scenario_id": "9c81b9b59455cfb3",
+          "counters": {
+            "windows": 26,
+            "candidates": 546,
+            "persistent": 543,
+            "accepted": 543,
+            "correct": 543,
+            "dummy": 3
+          }
+        },
+        {
+          "scenario_id": "cf4dc935f95d5b2f",
+          "counters": {
+            "windows": 30,
+            "candidates": 567,
+            "persistent": 563,
+            "accepted": 563,
+            "correct": 563,
+            "dummy": 4
+          }
+        },
+        {
+          "scenario_id": "d9f3d2653e1117de",
+          "counters": {
+            "windows": 42,
+            "candidates": 185,
+            "persistent": 176,
+            "accepted": 176,
+            "correct": 176,
+            "dummy": 9
+          }
+        },
+        {
+          "scenario_id": "8d6ea4433c2c0405",
+          "counters": {
+            "windows": 25,
+            "candidates": 475,
+            "persistent": 470,
+            "accepted": 470,
+            "correct": 470,
+            "dummy": 5
+          }
+        },
+        {
+          "scenario_id": "ab1425ab16205b1e",
+          "counters": {
+            "windows": 42,
+            "candidates": 483,
+            "persistent": 472,
+            "accepted": 472,
+            "correct": 472,
+            "dummy": 11
+          }
+        },
+        {
+          "scenario_id": "5b7e69e914a5360f",
+          "counters": {
+            "windows": 42,
+            "candidates": 860,
+            "persistent": 850,
+            "accepted": 850,
+            "correct": 850,
+            "dummy": 10
+          }
+        },
+        {
+          "scenario_id": "28ded3236f839427",
+          "counters": {
+            "windows": 8,
+            "candidates": 195,
+            "persistent": 195,
+            "accepted": 195,
+            "correct": 195
+          }
+        },
+        {
+          "scenario_id": "226a6009feebbe3d",
+          "counters": {
+            "windows": 13,
+            "candidates": 217,
+            "persistent": 214,
+            "accepted": 214,
+            "correct": 214,
+            "dummy": 3
+          }
+        },
+        {
+          "scenario_id": "4e18c0c0926da6ca",
+          "counters": {
+            "windows": 42,
+            "candidates": 533,
+            "persistent": 522,
+            "accepted": 522,
+            "correct": 522,
+            "dummy": 11
+          }
+        },
+        {
+          "scenario_id": "4bb71871c3def012",
+          "counters": {
+            "windows": 42,
+            "candidates": 282,
+            "persistent": 273,
+            "accepted": 273,
+            "correct": 273,
+            "dummy": 9
+          }
+        },
+        {
+          "scenario_id": "96125682c03a3077",
+          "counters": {
+            "windows": 42,
+            "candidates": 47,
+            "persistent": 45,
+            "accepted": 45,
+            "correct": 45,
+            "dummy": 2
+          }
+        },
+        {
+          "scenario_id": "6aa2cab0a2b4dd03",
+          "counters": {
+            "windows": 13,
+            "candidates": 327,
+            "persistent": 326,
+            "accepted": 326,
+            "correct": 326,
+            "dummy": 1
+          }
+        }
+      ],
+      "errors": []
+    },
+    "3": {
+      "status": "PASS",
+      "counts": {
+        "persistent": 12097,
+        "dummy": 560,
+        "windows": 1143,
+        "correct": 12097,
+        "candidates": 12657,
+        "accepted": 12097
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 12097,
+          "denominator": 12097,
+          "rate": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "recall": {
+          "numerator": 12097,
+          "denominator": 12097,
+          "rate": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "coverage": {
+          "numerator": 12097,
+          "denominator": 12097,
+          "rate": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 12097,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 0,
+          "denominator": 12657,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "per_scene": [
+        {
+          "scenario_id": "dc0fa86e63a90a91",
+          "counters": {
+            "windows": 40,
+            "candidates": 666,
+            "persistent": 648,
+            "accepted": 648,
+            "correct": 648,
+            "dummy": 18
+          }
+        },
+        {
+          "scenario_id": "ca5dc24d61527401",
+          "counters": {}
+        },
+        {
+          "scenario_id": "7303ec858f0d85cf",
+          "counters": {
+            "windows": 40,
+            "candidates": 86,
+            "persistent": 80,
+            "accepted": 80,
+            "correct": 80,
+            "dummy": 6
+          }
+        },
+        {
+          "scenario_id": "32c0dcff78453697",
+          "counters": {
+            "windows": 40,
+            "candidates": 618,
+            "persistent": 579,
+            "accepted": 579,
+            "correct": 579,
+            "dummy": 39
+          }
+        },
+        {
+          "scenario_id": "42b939915ace28ae",
+          "counters": {}
+        },
+        {
+          "scenario_id": "ca65171a996e6187",
+          "counters": {
+            "windows": 40,
+            "candidates": 208,
+            "persistent": 196,
+            "accepted": 196,
+            "correct": 196,
+            "dummy": 12
+          }
+        },
+        {
+          "scenario_id": "df247e4e4d2e0bd1",
+          "counters": {
+            "windows": 40,
+            "candidates": 293,
+            "persistent": 272,
+            "accepted": 272,
+            "correct": 272,
+            "dummy": 21
+          }
+        },
+        {
+          "scenario_id": "e06eb533d1e03c2c",
+          "counters": {
+            "windows": 40,
+            "candidates": 62,
+            "persistent": 56,
+            "accepted": 56,
+            "correct": 56,
+            "dummy": 6
+          }
+        },
+        {
+          "scenario_id": "c99023210514c550",
+          "counters": {
+            "windows": 40,
+            "candidates": 494,
+            "persistent": 475,
+            "accepted": 475,
+            "correct": 475,
+            "dummy": 19
+          }
+        },
+        {
+          "scenario_id": "74138969bcdfedae",
+          "counters": {}
+        },
+        {
+          "scenario_id": "d02b614122dd63eb",
+          "counters": {
+            "windows": 40,
+            "candidates": 224,
+            "persistent": 200,
+            "accepted": 200,
+            "correct": 200,
+            "dummy": 24
+          }
+        },
+        {
+          "scenario_id": "28afdcb86dbd2034",
+          "counters": {
+            "windows": 40,
+            "candidates": 214,
+            "persistent": 196,
+            "accepted": 196,
+            "correct": 196,
+            "dummy": 18
+          }
+        },
+        {
+          "scenario_id": "e9108e7062c18edb",
+          "counters": {
+            "windows": 40,
+            "candidates": 248,
+            "persistent": 242,
+            "accepted": 242,
+            "correct": 242,
+            "dummy": 6
+          }
+        },
+        {
+          "scenario_id": "43122f4f892a1920",
+          "counters": {
+            "windows": 40,
+            "candidates": 512,
+            "persistent": 485,
+            "accepted": 485,
+            "correct": 485,
+            "dummy": 27
+          }
+        },
+        {
+          "scenario_id": "c3f3d32978ee6b40",
+          "counters": {
+            "windows": 40,
+            "candidates": 987,
+            "persistent": 972,
+            "accepted": 972,
+            "correct": 972,
+            "dummy": 15
+          }
+        },
+        {
+          "scenario_id": "569f06383d926121",
+          "counters": {
+            "windows": 40,
+            "candidates": 716,
+            "persistent": 678,
+            "accepted": 678,
+            "correct": 678,
+            "dummy": 38
+          }
+        },
+        {
+          "scenario_id": "b740246b2023ebbe",
+          "counters": {
+            "windows": 40,
+            "candidates": 679,
+            "persistent": 657,
+            "accepted": 657,
+            "correct": 657,
+            "dummy": 22
+          }
+        },
+        {
+          "scenario_id": "cf1888efbddb0811",
+          "counters": {
+            "windows": 40,
+            "candidates": 449,
+            "persistent": 420,
+            "accepted": 420,
+            "correct": 420,
+            "dummy": 29
+          }
+        },
+        {
+          "scenario_id": "ee26a807914d49ee",
+          "counters": {
+            "windows": 40,
+            "candidates": 816,
+            "persistent": 801,
+            "accepted": 801,
+            "correct": 801,
+            "dummy": 15
+          }
+        },
+        {
+          "scenario_id": "23d7036208395fc",
+          "counters": {
+            "windows": 40,
+            "candidates": 44,
+            "persistent": 35,
+            "accepted": 35,
+            "correct": 35,
+            "dummy": 9
+          }
+        },
+        {
+          "scenario_id": "c931e905a9c0323e",
+          "counters": {
+            "windows": 40,
+            "candidates": 138,
+            "persistent": 135,
+            "accepted": 135,
+            "correct": 135,
+            "dummy": 3
+          }
+        },
+        {
+          "scenario_id": "1166038a4654d152",
+          "counters": {}
+        },
+        {
+          "scenario_id": "1b41e6cadfc522b5",
+          "counters": {
+            "windows": 40,
+            "candidates": 602,
+            "persistent": 565,
+            "accepted": 565,
+            "correct": 565,
+            "dummy": 37
+          }
+        },
+        {
+          "scenario_id": "ce6d4408e1df0ab6",
+          "counters": {
+            "windows": 40,
+            "candidates": 196,
+            "persistent": 190,
+            "accepted": 190,
+            "correct": 190,
+            "dummy": 6
+          }
+        },
+        {
+          "scenario_id": "9c81b9b59455cfb3",
+          "counters": {
+            "windows": 24,
+            "candidates": 502,
+            "persistent": 495,
+            "accepted": 495,
+            "correct": 495,
+            "dummy": 7
+          }
+        },
+        {
+          "scenario_id": "cf4dc935f95d5b2f",
+          "counters": {
+            "windows": 28,
+            "candidates": 533,
+            "persistent": 522,
+            "accepted": 522,
+            "correct": 522,
+            "dummy": 11
+          }
+        },
+        {
+          "scenario_id": "d9f3d2653e1117de",
+          "counters": {
+            "windows": 40,
+            "candidates": 185,
+            "persistent": 159,
+            "accepted": 159,
+            "correct": 159,
+            "dummy": 26
+          }
+        },
+        {
+          "scenario_id": "8d6ea4433c2c0405",
+          "counters": {
+            "windows": 23,
+            "candidates": 441,
+            "persistent": 428,
+            "accepted": 428,
+            "correct": 428,
+            "dummy": 13
+          }
+        },
+        {
+          "scenario_id": "ab1425ab16205b1e",
+          "counters": {
+            "windows": 40,
+            "candidates": 471,
+            "persistent": 438,
+            "accepted": 438,
+            "correct": 438,
+            "dummy": 33
+          }
+        },
+        {
+          "scenario_id": "5b7e69e914a5360f",
+          "counters": {
+            "windows": 40,
+            "candidates": 827,
+            "persistent": 798,
+            "accepted": 798,
+            "correct": 798,
+            "dummy": 29
+          }
+        },
+        {
+          "scenario_id": "28ded3236f839427",
+          "counters": {
+            "windows": 6,
+            "candidates": 145,
+            "persistent": 145,
+            "accepted": 145,
+            "correct": 145
+          }
+        },
+        {
+          "scenario_id": "226a6009feebbe3d",
+          "counters": {
+            "windows": 11,
+            "candidates": 185,
+            "persistent": 178,
+            "accepted": 178,
+            "correct": 178,
+            "dummy": 7
+          }
+        },
+        {
+          "scenario_id": "4e18c0c0926da6ca",
+          "counters": {
+            "windows": 40,
+            "candidates": 516,
+            "persistent": 484,
+            "accepted": 484,
+            "correct": 484,
+            "dummy": 32
+          }
+        },
+        {
+          "scenario_id": "4bb71871c3def012",
+          "counters": {
+            "windows": 40,
+            "candidates": 276,
+            "persistent": 252,
+            "accepted": 252,
+            "correct": 252,
+            "dummy": 24
+          }
+        },
+        {
+          "scenario_id": "96125682c03a3077",
+          "counters": {
+            "windows": 40,
+            "candidates": 47,
+            "persistent": 41,
+            "accepted": 41,
+            "correct": 41,
+            "dummy": 6
+          }
+        },
+        {
+          "scenario_id": "6aa2cab0a2b4dd03",
+          "counters": {
+            "windows": 11,
+            "candidates": 277,
+            "persistent": 275,
+            "accepted": 275,
+            "correct": 275,
+            "dummy": 2
+          }
+        }
+      ],
+      "errors": []
+    },
+    "5": {
+      "status": "PASS",
+      "counts": {
+        "persistent": 11141,
+        "dummy": 880,
+        "windows": 1079,
+        "correct": 11141,
+        "candidates": 12021,
+        "accepted": 11141
+      },
+      "metrics": {
+        "precision": {
+          "numerator": 11141,
+          "denominator": 11141,
+          "rate": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "recall": {
+          "numerator": 11141,
+          "denominator": 11141,
+          "rate": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "coverage": {
+          "numerator": 11141,
+          "denominator": 11141,
+          "rate": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "false_match_rate": {
+          "numerator": 0,
+          "denominator": 11141,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "ambiguous_rejection_rate": {
+          "numerator": 0,
+          "denominator": 12021,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "per_scene": [
+        {
+          "scenario_id": "dc0fa86e63a90a91",
+          "counters": {
+            "windows": 38,
+            "candidates": 637,
+            "persistent": 610,
+            "accepted": 610,
+            "correct": 610,
+            "dummy": 27
+          }
+        },
+        {
+          "scenario_id": "ca5dc24d61527401",
+          "counters": {}
+        },
+        {
+          "scenario_id": "7303ec858f0d85cf",
+          "counters": {
+            "windows": 38,
+            "candidates": 84,
+            "persistent": 74,
+            "accepted": 74,
+            "correct": 74,
+            "dummy": 10
+          }
+        },
+        {
+          "scenario_id": "32c0dcff78453697",
+          "counters": {
+            "windows": 38,
+            "candidates": 602,
+            "persistent": 537,
+            "accepted": 537,
+            "correct": 537,
+            "dummy": 65
+          }
+        },
+        {
+          "scenario_id": "42b939915ace28ae",
+          "counters": {}
+        },
+        {
+          "scenario_id": "ca65171a996e6187",
+          "counters": {
+            "windows": 38,
+            "candidates": 204,
+            "persistent": 184,
+            "accepted": 184,
+            "correct": 184,
+            "dummy": 20
+          }
+        },
+        {
+          "scenario_id": "df247e4e4d2e0bd1",
+          "counters": {
+            "windows": 38,
+            "candidates": 285,
+            "persistent": 250,
+            "accepted": 250,
+            "correct": 250,
+            "dummy": 35
+          }
+        },
+        {
+          "scenario_id": "e06eb533d1e03c2c",
+          "counters": {
+            "windows": 38,
+            "candidates": 60,
+            "persistent": 50,
+            "accepted": 50,
+            "correct": 50,
+            "dummy": 10
+          }
+        },
+        {
+          "scenario_id": "c99023210514c550",
+          "counters": {
+            "windows": 38,
+            "candidates": 476,
+            "persistent": 445,
+            "accepted": 445,
+            "correct": 445,
+            "dummy": 31
+          }
+        },
+        {
+          "scenario_id": "74138969bcdfedae",
+          "counters": {}
+        },
+        {
+          "scenario_id": "d02b614122dd63eb",
+          "counters": {
+            "windows": 38,
+            "candidates": 220,
+            "persistent": 182,
+            "accepted": 182,
+            "correct": 182,
+            "dummy": 38
+          }
+        },
+        {
+          "scenario_id": "28afdcb86dbd2034",
+          "counters": {
+            "windows": 38,
+            "candidates": 208,
+            "persistent": 180,
+            "accepted": 180,
+            "correct": 180,
+            "dummy": 28
+          }
+        },
+        {
+          "scenario_id": "e9108e7062c18edb",
+          "counters": {
+            "windows": 38,
+            "candidates": 236,
+            "persistent": 228,
+            "accepted": 228,
+            "correct": 228,
+            "dummy": 8
+          }
+        },
+        {
+          "scenario_id": "43122f4f892a1920",
+          "counters": {
+            "windows": 38,
+            "candidates": 488,
+            "persistent": 447,
+            "accepted": 447,
+            "correct": 447,
+            "dummy": 41
+          }
+        },
+        {
+          "scenario_id": "c3f3d32978ee6b40",
+          "counters": {
+            "windows": 38,
+            "candidates": 944,
+            "persistent": 920,
+            "accepted": 920,
+            "correct": 920,
+            "dummy": 24
+          }
+        },
+        {
+          "scenario_id": "569f06383d926121",
+          "counters": {
+            "windows": 38,
+            "candidates": 686,
+            "persistent": 628,
+            "accepted": 628,
+            "correct": 628,
+            "dummy": 58
+          }
+        },
+        {
+          "scenario_id": "b740246b2023ebbe",
+          "counters": {
+            "windows": 38,
+            "candidates": 653,
+            "persistent": 617,
+            "accepted": 617,
+            "correct": 617,
+            "dummy": 36
+          }
+        },
+        {
+          "scenario_id": "cf1888efbddb0811",
+          "counters": {
+            "windows": 38,
+            "candidates": 433,
+            "persistent": 388,
+            "accepted": 388,
+            "correct": 388,
+            "dummy": 45
+          }
+        },
+        {
+          "scenario_id": "ee26a807914d49ee",
+          "counters": {
+            "windows": 38,
+            "candidates": 780,
+            "persistent": 755,
+            "accepted": 755,
+            "correct": 755,
+            "dummy": 25
+          }
+        },
+        {
+          "scenario_id": "23d7036208395fc",
+          "counters": {
+            "windows": 38,
+            "candidates": 44,
+            "persistent": 30,
+            "accepted": 30,
+            "correct": 30,
+            "dummy": 14
+          }
+        },
+        {
+          "scenario_id": "c931e905a9c0323e",
+          "counters": {
+            "windows": 38,
+            "candidates": 132,
+            "persistent": 127,
+            "accepted": 127,
+            "correct": 127,
+            "dummy": 5
+          }
+        },
+        {
+          "scenario_id": "1166038a4654d152",
+          "counters": {}
+        },
+        {
+          "scenario_id": "1b41e6cadfc522b5",
+          "counters": {
+            "windows": 38,
+            "candidates": 578,
+            "persistent": 517,
+            "accepted": 517,
+            "correct": 517,
+            "dummy": 61
+          }
+        },
+        {
+          "scenario_id": "ce6d4408e1df0ab6",
+          "counters": {
+            "windows": 38,
+            "candidates": 188,
+            "persistent": 178,
+            "accepted": 178,
+            "correct": 178,
+            "dummy": 10
+          }
+        },
+        {
+          "scenario_id": "9c81b9b59455cfb3",
+          "counters": {
+            "windows": 22,
+            "candidates": 458,
+            "persistent": 447,
+            "accepted": 447,
+            "correct": 447,
+            "dummy": 11
+          }
+        },
+        {
+          "scenario_id": "cf4dc935f95d5b2f",
+          "counters": {
+            "windows": 26,
+            "candidates": 497,
+            "persistent": 482,
+            "accepted": 482,
+            "correct": 482,
+            "dummy": 15
+          }
+        },
+        {
+          "scenario_id": "d9f3d2653e1117de",
+          "counters": {
+            "windows": 38,
+            "candidates": 184,
+            "persistent": 143,
+            "accepted": 143,
+            "correct": 143,
+            "dummy": 41
+          }
+        },
+        {
+          "scenario_id": "8d6ea4433c2c0405",
+          "counters": {
+            "windows": 21,
+            "candidates": 406,
+            "persistent": 387,
+            "accepted": 387,
+            "correct": 387,
+            "dummy": 19
+          }
+        },
+        {
+          "scenario_id": "ab1425ab16205b1e",
+          "counters": {
+            "windows": 38,
+            "candidates": 459,
+            "persistent": 405,
+            "accepted": 405,
+            "correct": 405,
+            "dummy": 54
+          }
+        },
+        {
+          "scenario_id": "5b7e69e914a5360f",
+          "counters": {
+            "windows": 38,
+            "candidates": 790,
+            "persistent": 748,
+            "accepted": 748,
+            "correct": 748,
+            "dummy": 42
+          }
+        },
+        {
+          "scenario_id": "28ded3236f839427",
+          "counters": {
+            "windows": 4,
+            "candidates": 96,
+            "persistent": 96,
+            "accepted": 96,
+            "correct": 96
+          }
+        },
+        {
+          "scenario_id": "226a6009feebbe3d",
+          "counters": {
+            "windows": 9,
+            "candidates": 153,
+            "persistent": 144,
+            "accepted": 144,
+            "correct": 144,
+            "dummy": 9
+          }
+        },
+        {
+          "scenario_id": "4e18c0c0926da6ca",
+          "counters": {
+            "windows": 38,
+            "candidates": 496,
+            "persistent": 446,
+            "accepted": 446,
+            "correct": 446,
+            "dummy": 50
+          }
+        },
+        {
+          "scenario_id": "4bb71871c3def012",
+          "counters": {
+            "windows": 38,
+            "candidates": 270,
+            "persistent": 234,
+            "accepted": 234,
+            "correct": 234,
+            "dummy": 36
+          }
+        },
+        {
+          "scenario_id": "96125682c03a3077",
+          "counters": {
+            "windows": 38,
+            "candidates": 47,
+            "persistent": 37,
+            "accepted": 37,
+            "correct": 37,
+            "dummy": 10
+          }
+        },
+        {
+          "scenario_id": "6aa2cab0a2b4dd03",
+          "counters": {
+            "windows": 9,
+            "candidates": 227,
+            "persistent": 225,
+            "accepted": 225,
+            "correct": 225,
+            "dummy": 2
+          }
+        }
+      ],
+      "errors": []
+    }
+  },
+  "holdout_step_residuals": {
+    "position_m": {
+      "n": 13078,
+      "p50": 2.8691703871447857e-06,
+      "p90": 0.11815874413724016,
+      "p95": 0.2887963514410673,
+      "p99": 0.6069291985700089,
+      "max": 1.7113740967191253
+    },
+    "speed_mps": {
+      "n": 13078,
+      "p50": 0.0,
+      "p90": 0.30736580491065985,
+      "p95": 0.34564277157187456,
+      "p99": 0.37543396651744837,
+      "max": 0.3939054789952934
+    },
+    "heading_unit_vector_difference": {
+      "n": 13078,
+      "p50": 6.108548897380653e-08,
+      "p90": 0.03926809890237938,
+      "p95": 0.08338026888865875,
+      "p99": 0.17066065111614656,
+      "max": 1.999996829530693
+    }
+  },
+  "replay": {
+    "windows": 5349,
+    "before_duplicate_removal": 5400,
+    "unique_scenarios": 983,
+    "alignment": "Replay lacks true ego world pose and entity IDs. Exact Classic ego motion estimated from current ego speed, length and recorded action. Frozen association is unchanged.",
+    "residuals": {
+      "position_m": {
+        "n": 188401,
+        "p50": 2.9137040027800323e-06,
+        "p90": 0.06747064233392543,
+        "p95": 0.18775908193815527,
+        "p99": 0.5046619053665196,
+        "max": 2.6514644392846876
+      },
+      "speed_mps": {
+        "n": 188401,
+        "p50": 0.0,
+        "p90": 0.3161922097206116,
+        "p95": 0.35940855741500854,
+        "p99": 0.3784617409110069,
+        "max": 13.978736102581024
+      },
+      "heading_unit_vector_difference": {
+        "n": 188401,
+        "p50": 7.222825190229441e-08,
+        "p90": 0.04214165922968794,
+        "p95": 0.08453369382928959,
+        "p99": 0.15918775929128381,
+        "max": 1.9999980685059098
+      }
+    },
+    "horizons": {
+      "1": {
+        "counts": {
+          "windows": 5349,
+          "candidates": 39093,
+          "persistent": 0,
+          "accepted": 38544,
+          "dummy": 549,
+          "ambiguous": 0
+        },
+        "coverage_observable": {
+          "numerator": 38544,
+          "denominator": 39093,
+          "rate": 0.985956565113959
+        },
+        "dummy_rate": {
+          "numerator": 549,
+          "denominator": 39093,
+          "rate": 0.014043434886040979
+        },
+        "ambiguous_rate": {
+          "numerator": 0,
+          "denominator": 39093,
+          "rate": 0.0
+        }
+      },
+      "3": {
+        "counts": {
+          "windows": 5349,
+          "candidates": 39093,
+          "persistent": 0,
+          "accepted": 37433,
+          "dummy": 1660,
+          "ambiguous": 0
+        },
+        "coverage_observable": {
+          "numerator": 37433,
+          "denominator": 39093,
+          "rate": 0.9575371549893843
+        },
+        "dummy_rate": {
+          "numerator": 1660,
+          "denominator": 39093,
+          "rate": 0.04246284501061571
+        },
+        "ambiguous_rate": {
+          "numerator": 0,
+          "denominator": 39093,
+          "rate": 0.0
+        }
+      },
+      "5": {
+        "counts": {
+          "windows": 5349,
+          "candidates": 39093,
+          "persistent": 0,
+          "accepted": 36346,
+          "dummy": 2747,
+          "ambiguous": 0
+        },
+        "coverage_observable": {
+          "numerator": 36346,
+          "denominator": 39093,
+          "rate": 0.9297316655155654
+        },
+        "dummy_rate": {
+          "numerator": 2747,
+          "denominator": 39093,
+          "rate": 0.07026833448443455
+        },
+        "ambiguous_rate": {
+          "numerator": 0,
+          "denominator": 39093,
+          "rate": 0.0
+        }
+      }
+    }
+  }
+}

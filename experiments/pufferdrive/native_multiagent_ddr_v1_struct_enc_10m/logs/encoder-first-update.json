@@ -1,0 +1,22 @@
+{
+  "ego_encoder": {
+    "parameters": 4864,
+    "max_exp_avg_sq": 0.00017983029829338193
+  },
+  "road_encoder": {
+    "parameters": 5184,
+    "max_exp_avg_sq": 3.891793676302768e-05
+  },
+  "partner_encoder": {
+    "parameters": 4800,
+    "max_exp_avg_sq": 0.0006022118614055216
+  },
+  "shared_embedding": {
+    "parameters": 49408,
+    "max_exp_avg_sq": 9.061356104211882e-05
+  },
+  "projection": {
+    "parameters": 132608,
+    "max_exp_avg_sq": 0.0012802932178601623
+  }
+}

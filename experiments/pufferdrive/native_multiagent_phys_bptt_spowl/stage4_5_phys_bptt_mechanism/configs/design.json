@@ -1,0 +1,80 @@
+{
+  "horizon": 3,
+  "physical_discount": 0.95,
+  "native_reward_discount": 0.95,
+  "native_cost_discount": 0.997,
+  "seed": 20261202,
+  "evaluation_seed": 20261119,
+  "bootstrap_draws": 20000,
+  "direction_threshold": 1e-10,
+  "radius_l2_6": [
+    0.025,
+    0.05,
+    0.1
+  ],
+  "parameter_and_kl": [
+    [
+      "param",
+      0.001
+    ],
+    [
+      "param",
+      0.003
+    ],
+    [
+      "kl",
+      0.001
+    ],
+    [
+      "kl",
+      0.005
+    ]
+  ],
+  "kl_relative_tolerance": 0.001,
+  "forward_max_abs": 1e-06,
+  "fd_eps": [
+    0.001,
+    0.0001
+  ],
+  "fd_relative_floor": 0.0005,
+  "fd_relative_tolerances": [
+    0.08,
+    0.18
+  ],
+  "fd_min_cos": 0.98,
+  "actor_fd_layer_rms": [
+    0.01,
+    0.1
+  ],
+  "default_inference_precision": "native eval high; analytical gradient/behavior KL highest; FD float64",
+  "targets": [
+    "GeoRisk",
+    "smooth_reward",
+    "joint_phys"
+  ],
+  "methods": [
+    "A_phys",
+    "A_phys_detached",
+    "B_phys",
+    "B_phys_detached"
+  ],
+  "primary_open_radius": 0.05,
+  "primary_closed_kl": 0.001,
+  "native_cost_lower_better": true,
+  "clipping": "per objective, scene, sign; match min attained sign radius among two-sided feasible methods plus eight random directions, then scale towards base. Zero gradient or blocked sign uses baseline on both sides.",
+  "random": "common random numbers across targets/radii; each anchor has 8 independent action vectors; 4 fixed independent Actor directions reused across all targets; average random outcomes within scene before inference",
+  "noninferiority_not_claimed": true,
+  "meaningful_reward": [
+    0.015,
+    0.03,
+    0.06
+  ],
+  "meaningful_cost": [
+    0.025,
+    0.05,
+    0.1
+  ],
+  "primary_family": "9 planned contrasts, separately by cohort/target/radius or step size/outcome/estimator. All 9 included in one family, no search over settings.",
+  "p_method": "paired sign randomization under the exchangeable sign null, exact for n<=15; above 15 use 20000 common random signs with plus-one p. Right tail for improvement, two-sided absolute; Holm separately for each tail. CIs paired percentile means, unadjusted.",
+  "promotion": "Prioritize joint_phys at delta .05 and common KL .001; require positive corrected evidence on real DDR or discounted cost for P1+BPTT vs random and vs relevant factorial alternatives, same-direction A/B and both smaller radius and unclipped subset supportive, no material opposite-endpoint deterioration. No post-hoc best-setting promotion."
+}

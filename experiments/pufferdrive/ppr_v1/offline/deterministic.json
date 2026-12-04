@@ -1,0 +1,163 @@
+{
+  "mode": "deterministic",
+  "transitions": 250000,
+  "complete_episodes": 10447,
+  "simulated_target_steps": 250400,
+  "boundary_surplus": 400,
+  "unused_completed_tail_steps": 136,
+  "shards": [
+    {
+      "file": "deterministic/part-000.pt",
+      "rows": 12490,
+      "transitions": 12029,
+      "episodes": 461,
+      "plus_one": 231
+    },
+    {
+      "file": "deterministic/part-001.pt",
+      "rows": 12412,
+      "transitions": 12027,
+      "episodes": 385,
+      "plus_one": 174
+    },
+    {
+      "file": "deterministic/part-002.pt",
+      "rows": 12432,
+      "transitions": 12017,
+      "episodes": 415,
+      "plus_one": 190
+    },
+    {
+      "file": "deterministic/part-003.pt",
+      "rows": 12428,
+      "transitions": 12009,
+      "episodes": 419,
+      "plus_one": 205
+    },
+    {
+      "file": "deterministic/part-004.pt",
+      "rows": 12359,
+      "transitions": 12000,
+      "episodes": 359,
+      "plus_one": 181
+    },
+    {
+      "file": "deterministic/part-005.pt",
+      "rows": 12415,
+      "transitions": 12000,
+      "episodes": 415,
+      "plus_one": 223
+    },
+    {
+      "file": "deterministic/part-006.pt",
+      "rows": 12476,
+      "transitions": 12074,
+      "episodes": 402,
+      "plus_one": 196
+    },
+    {
+      "file": "deterministic/part-007.pt",
+      "rows": 12610,
+      "transitions": 12011,
+      "episodes": 599,
+      "plus_one": 252
+    },
+    {
+      "file": "deterministic/part-008.pt",
+      "rows": 12586,
+      "transitions": 12003,
+      "episodes": 583,
+      "plus_one": 243
+    },
+    {
+      "file": "deterministic/part-009.pt",
+      "rows": 12526,
+      "transitions": 12010,
+      "episodes": 516,
+      "plus_one": 229
+    },
+    {
+      "file": "deterministic/part-010.pt",
+      "rows": 12527,
+      "transitions": 12038,
+      "episodes": 489,
+      "plus_one": 219
+    },
+    {
+      "file": "deterministic/part-011.pt",
+      "rows": 12414,
+      "transitions": 12014,
+      "episodes": 400,
+      "plus_one": 206
+    },
+    {
+      "file": "deterministic/part-012.pt",
+      "rows": 12535,
+      "transitions": 12024,
+      "episodes": 511,
+      "plus_one": 263
+    },
+    {
+      "file": "deterministic/part-013.pt",
+      "rows": 12562,
+      "transitions": 12015,
+      "episodes": 547,
+      "plus_one": 262
+    },
+    {
+      "file": "deterministic/part-014.pt",
+      "rows": 12514,
+      "transitions": 12011,
+      "episodes": 503,
+      "plus_one": 245
+    },
+    {
+      "file": "deterministic/part-015.pt",
+      "rows": 12474,
+      "transitions": 12004,
+      "episodes": 470,
+      "plus_one": 233
+    },
+    {
+      "file": "deterministic/part-016.pt",
+      "rows": 12563,
+      "transitions": 12011,
+      "episodes": 552,
+      "plus_one": 274
+    },
+    {
+      "file": "deterministic/part-017.pt",
+      "rows": 13120,
+      "transitions": 12020,
+      "episodes": 1100,
+      "plus_one": 947
+    },
+    {
+      "file": "deterministic/part-018.pt",
+      "rows": 12539,
+      "transitions": 12020,
+      "episodes": 519,
+      "plus_one": 311
+    },
+    {
+      "file": "deterministic/part-019.pt",
+      "rows": 12456,
+      "transitions": 12020,
+      "episodes": 436,
+      "plus_one": 204
+    },
+    {
+      "file": "deterministic/part-020.pt",
+      "rows": 10009,
+      "transitions": 9643,
+      "episodes": 366,
+      "plus_one": 165
+    }
+  ],
+  "native_plus_one": 5453,
+  "goals": 6905,
+  "collisions": 425,
+  "offroads": 143,
+  "timeouts": 754,
+  "maps": 286
+}

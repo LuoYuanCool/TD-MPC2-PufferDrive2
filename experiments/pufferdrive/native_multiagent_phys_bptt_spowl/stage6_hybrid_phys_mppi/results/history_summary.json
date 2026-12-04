@@ -1,0 +1,5032 @@
+{
+  "models": {
+    "actor_A_h3": {
+      "all": {
+        "success": 0.65625,
+        "safe_success": 0.46875,
+        "collision_rate": 0.19921875,
+        "offroad_rate": 0.1328125,
+        "episode_cost": 3.44921875,
+        "initial_discounted_cost": 3.106685086271959,
+        "ddr_episode_return": -0.6033517892137235,
+        "average_speed": 5.522528761286843,
+        "route_completion": 0.8815438063627397,
+        "slow_frac": 0.14672623202568755,
+        "stopped_frac": 0.03860114477174368,
+        "actor_l2": 0.0,
+        "slow_frac_scene_mean": 0.26209361105769674,
+        "stopped_frac_scene_mean": 0.1581409739839171,
+        "actor_l2_scene_mean": 0.0,
+        "goal_count": 168,
+        "safe_count": 120,
+        "n": 256
+      },
+      "outside": {
+        "success": 0.6071428571428571,
+        "safe_success": 0.4017857142857143,
+        "collision_rate": 0.22767857142857142,
+        "offroad_rate": 0.14285714285714285,
+        "episode_cost": 3.9330357142857144,
+        "initial_discounted_cost": 3.5415686700250957,
+        "ddr_episode_return": -0.684974928901744,
+        "average_speed": 6.311461441470677,
+        "route_completion": 0.864621492985988,
+        "slow_frac": 0.14481600671610467,
+        "stopped_frac": 0.03644885966139639,
+        "actor_l2": 0.0,
+        "slow_frac_scene_mean": 0.1566784126373677,
+        "stopped_frac_scene_mean": 0.03787539883876241,
+        "actor_l2_scene_mean": 0.0,
+        "goal_count": 136,
+        "safe_count": 90,
+        "n": 224
+      }
+    },
+    "implicit_A_h3": {
+      "all": {
+        "success": 0.71875,
+        "safe_success": 0.48046875,
+        "collision_rate": 0.234375,
+        "offroad_rate": 0.1171875,
+        "episode_cost": 2.984375,
+        "initial_discounted_cost": 2.707580828629549,
+        "ddr_episode_return": -0.3616877221487016,
+        "average_speed": 5.80484407433247,
+        "route_completion": 0.895023384039812,
+        "slow_frac": 0.10957281409639447,
+        "stopped_frac": 0.030576737987710077,
+        "actor_l2": 0.6181189214027514,
+        "slow_frac_scene_mean": 0.2305746495708932,
+        "stopped_frac_scene_mean": 0.15356191321724907,
+        "actor_l2_scene_mean": 0.6703108237162071,
+        "goal_count": 184,
+        "safe_count": 123,
+        "n": 256
+      },
+      "outside": {
+        "success": 0.6785714285714286,
+        "safe_success": 0.41964285714285715,
+        "collision_rate": 0.26785714285714285,
+        "offroad_rate": 0.12053571428571429,
+        "episode_cost": 3.3973214285714284,
+        "initial_discounted_cost": 3.0809852327194847,
+        "ddr_episode_return": -0.40651504369563035,
+        "average_speed": 6.634107513522823,
+        "route_completion": 0.880026724616928,
+        "slow_frac": 0.1074582560296846,
+        "stopped_frac": 0.028274582560296847,
+        "actor_l2": 0.6170574534373057,
+        "slow_frac_scene_mean": 0.12065674236673506,
+        "stopped_frac_scene_mean": 0.03264218653399895,
+        "actor_l2_scene_mean": 0.6139128774646485,
+        "goal_count": 152,
+        "safe_count": 94,
+        "n": 224
+      }
+    },
+    "P0_A_h3": {
+      "all": {
+        "success": 0.71484375,
+        "safe_success": 0.57421875,
+        "collision_rate": 0.16796875,
+        "offroad_rate": 0.0546875,
+        "episode_cost": 1.265625,
+        "initial_discounted_cost": 1.1509145806631653,
+        "ddr_episode_return": 0.6912270403740663,
+        "average_speed": 5.755576993372112,
+        "route_completion": 0.9016524388753351,
+        "slow_frac": 0.10508720930232558,
+        "stopped_frac": 0.03299418604651163,
+        "actor_l2": 0.6129615307150186,
+        "slow_frac_scene_mean": 0.22542691838469658,
+        "stopped_frac_scene_mean": 0.15469491490381798,
+        "actor_l2_scene_mean": 0.6549593626428373,
+        "goal_count": 183,
+        "safe_count": 147,
+        "n": 256
+      },
+      "outside": {
+        "success": 0.6741071428571429,
+        "safe_success": 0.5267857142857143,
+        "collision_rate": 0.19196428571428573,
+        "offroad_rate": 0.049107142857142856,
+        "episode_cost": 1.4330357142857142,
+        "initial_discounted_cost": 1.301938092186475,
+        "ddr_episode_return": 0.7969072061342055,
+        "average_speed": 6.577802278139556,
+        "route_completion": 0.8876027872860972,
+        "slow_frac": 0.1030011655011655,
+        "stopped_frac": 0.03074009324009324,
+        "actor_l2": 0.611927039375654,
+        "slow_frac_scene_mean": 0.11477362101108182,
+        "stopped_frac_scene_mean": 0.033937045604363426,
+        "actor_l2_scene_mean": 0.5975595122628954,
+        "goal_count": 151,
+        "safe_count": 118,
+        "n": 224
+      }
+    },
+    "P0_D_h3": {
+      "all": {
+        "success": 0.71484375,
+        "safe_success": 0.56640625,
+        "collision_rate": 0.15625,
+        "offroad_rate": 0.0625,
+        "episode_cost": 1.21484375,
+        "initial_discounted_cost": 1.1088287488404553,
+        "ddr_episode_return": 0.7185975980551476,
+        "average_speed": 5.789666501725767,
+        "route_completion": 0.902655128597138,
+        "slow_frac": 0.09879605983217804,
+        "stopped_frac": 0.03028091937249179,
+        "actor_l2": 0.6034961888486975,
+        "slow_frac_scene_mean": 0.22165340298357306,
+        "stopped_frac_scene_mean": 0.1534104320743221,
+        "actor_l2_scene_mean": 0.5979156527528995,
+        "goal_count": 183,
+        "safe_count": 145,
+        "n": 256
+      },
+      "outside": {
+        "success": 0.6741071428571429,
+        "safe_success": 0.5133928571428571,
+        "collision_rate": 0.17857142857142858,
+        "offroad_rate": 0.0625,
+        "episode_cost": 1.3794642857142858,
+        "initial_discounted_cost": 1.258304284389092,
+        "ddr_episode_return": 0.825914334815585,
+        "average_speed": 6.6167617162580195,
+        "route_completion": 0.8887487183967292,
+        "slow_frac": 0.09668690119213047,
+        "stopped_frac": 0.028011409346888026,
+        "actor_l2": 0.6033429113190478,
+        "slow_frac_scene_mean": 0.11046103198122635,
+        "stopped_frac_scene_mean": 0.03246906522779669,
+        "actor_l2_scene_mean": 0.5877623455298454,
+        "goal_count": 151,
+        "safe_count": 115,
+        "n": 224
+      }
+    },
+    "P1_A_h3": {
+      "all": {
+        "success": 0.70703125,
+        "safe_success": 0.5625,
+        "collision_rate": 0.1640625,
+        "offroad_rate": 0.06640625,
+        "episode_cost": 1.37109375,
+        "initial_discounted_cost": 1.2473194953645508,
+        "ddr_episode_return": 0.6145989718162248,
+        "average_speed": 5.775067615639542,
+        "route_completion": 0.8993845925900951,
+        "slow_frac": 0.1040555352575813,
+        "stopped_frac": 0.03310193642674461,
+        "actor_l2": 0.6145032828782054,
+        "slow_frac_scene_mean": 0.22646324897391748,
+        "stopped_frac_scene_mean": 0.15447827693437677,
+        "actor_l2_scene_mean": 0.6574442568090786,
+        "goal_count": 181,
+        "safe_count": 144,
+        "n": 256
+      },
+      "outside": {
+        "success": 0.6651785714285714,
+        "safe_success": 0.5133928571428571,
+        "collision_rate": 0.1875,
+        "offroad_rate": 0.0625,
+        "episode_cost": 1.5535714285714286,
+        "initial_discounted_cost": 1.4121151375594867,
+        "ddr_episode_return": 0.7093337967056357,
+        "average_speed": 6.600077275016618,
+        "route_completion": 0.8850109629601086,
+        "slow_frac": 0.1019556141507361,
+        "stopped_frac": 0.03083571376254303,
+        "actor_l2": 0.6135226623287299,
+        "slow_frac_scene_mean": 0.11595799882733429,
+        "stopped_frac_scene_mean": 0.03368945935357346,
+        "actor_l2_scene_mean": 0.603808983611746,
+        "goal_count": 149,
+        "safe_count": 115,
+        "n": 224
+      }
+    },
+    "P1_D_h3": {
+      "all": {
+        "success": 0.71875,
+        "safe_success": 0.5703125,
+        "collision_rate": 0.1640625,
+        "offroad_rate": 0.0625,
+        "episode_cost": 1.1328125,
+        "initial_discounted_cost": 1.041389289267912,
+        "ddr_episode_return": 0.7659474788768961,
+        "average_speed": 5.792643539676267,
+        "route_completion": 0.9058263215438804,
+        "slow_frac": 0.10288637194008038,
+        "stopped_frac": 0.031567409572524664,
+        "actor_l2": 0.6003121123247755,
+        "slow_frac_scene_mean": 0.22443745121793768,
+        "stopped_frac_scene_mean": 0.15356554378432824,
+        "actor_l2_scene_mean": 0.6011406294973021,
+        "goal_count": 184,
+        "safe_count": 146,
+        "n": 256
+      },
+      "outside": {
+        "success": 0.6785714285714286,
+        "safe_success": 0.5178571428571429,
+        "collision_rate": 0.1875,
+        "offroad_rate": 0.0625,
+        "episode_cost": 1.2857142857142858,
+        "initial_discounted_cost": 1.1812306163061848,
+        "ddr_episode_return": 0.8800261851556408,
+        "average_speed": 6.620164045344305,
+        "route_completion": 0.892372938907292,
+        "slow_frac": 0.1007837105398081,
+        "stopped_frac": 0.02929759027320003,
+        "actor_l2": 0.6001299744258699,
+        "slow_frac_scene_mean": 0.1136428013919288,
+        "stopped_frac_scene_mean": 0.03264633575351798,
+        "actor_l2_scene_mean": 0.5901575215319544,
+        "goal_count": 152,
+        "safe_count": 116,
+        "n": 224
+      }
+    },
+    "implicit_A_h5": {
+      "all": {
+        "success": 0.71484375,
+        "safe_success": 0.5078125,
+        "collision_rate": 0.20703125,
+        "offroad_rate": 0.11328125,
+        "episode_cost": 2.8828125,
+        "initial_discounted_cost": 2.6189546876607244,
+        "ddr_episode_return": -0.2734710284658739,
+        "average_speed": 5.800867756751274,
+        "route_completion": 0.8909896335818918,
+        "slow_frac": 0.10265682656826568,
+        "stopped_frac": 0.031955719557195575,
+        "actor_l2": 0.5754285588852951,
+        "slow_frac_scene_mean": 0.22447076114433984,
+        "stopped_frac_scene_mean": 0.15392563644917467,
+        "actor_l2_scene_mean": 0.6239538070034935,
+        "goal_count": 183,
+        "safe_count": 130,
+        "n": 256
+      },
+      "outside": {
+        "success": 0.6741071428571429,
+        "safe_success": 0.45089285714285715,
+        "collision_rate": 0.23660714285714285,
+        "offroad_rate": 0.11607142857142858,
+        "episode_cost": 3.28125,
+        "initial_discounted_cost": 2.979698214469399,
+        "ddr_episode_return": -0.30567798116780004,
+        "average_speed": 6.629563150572886,
+        "route_completion": 0.8754167240935906,
+        "slow_frac": 0.10053262316910785,
+        "stopped_frac": 0.029664151501701434,
+        "actor_l2": 0.5744332175560346,
+        "slow_frac_scene_mean": 0.1136808698792455,
+        "stopped_frac_scene_mean": 0.033057870227628225,
+        "actor_l2_scene_mean": 0.5708189134804532,
+        "goal_count": 151,
+        "safe_count": 101,
+        "n": 224
+      }
+    },
+    "P0_A_h5": {
+      "all": {
+        "success": 0.71484375,
+        "safe_success": 0.5703125,
+        "collision_rate": 0.15625,
+        "offroad_rate": 0.05859375,
+        "episode_cost": 1.2109375,
+        "initial_discounted_cost": 1.098251235635329,
+        "ddr_episode_return": 0.7334240250188344,
+        "average_speed": 5.756068963186285,
+        "route_completion": 0.9045107205971681,
+        "slow_frac": 0.09970053319699072,
+        "stopped_frac": 0.030677087137535607,
+        "actor_l2": 0.5662010163050809,
+        "slow_frac_scene_mean": 0.22465803299724363,
+        "stopped_frac_scene_mean": 0.1532987837940799,
+        "actor_l2_scene_mean": 0.6109555791889576,
+        "goal_count": 183,
+        "safe_count": 146,
+        "n": 256
+      },
+      "outside": {
+        "success": 0.6741071428571429,
+        "safe_success": 0.5223214285714286,
+        "collision_rate": 0.17857142857142858,
+        "offroad_rate": 0.05357142857142857,
+        "episode_cost": 1.3705357142857142,
+        "initial_discounted_cost": 1.2417514121546616,
+        "ddr_episode_return": 0.8451356433752478,
+        "average_speed": 6.578364529355755,
+        "route_completion": 0.8908693949681921,
+        "slow_frac": 0.09759133172267369,
+        "stopped_frac": 0.028406179076067063,
+        "actor_l2": 0.5652543612199792,
+        "slow_frac_scene_mean": 0.11389489485399273,
+        "stopped_frac_scene_mean": 0.032341467193234184,
+        "actor_l2_scene_mean": 0.5596242586750301,
+        "goal_count": 151,
+        "safe_count": 117,
+        "n": 224
+      }
+    },
+    "P0_D_h5": {
+      "all": {
+        "success": 0.71484375,
+        "safe_success": 0.57421875,
+        "collision_rate": 0.16015625,
+        "offroad_rate": 0.0546875,
+        "episode_cost": 1.3515625,
+        "initial_discounted_cost": 1.220542851402382,
+        "ddr_episode_return": 0.6639212407390005,
+        "average_speed": 5.788560767577588,
+        "route_completion": 0.9058459737515447,
+        "slow_frac": 0.09588140791587557,
+        "stopped_frac": 0.02942894698408062,
+        "actor_l2": 0.5584047894652021,
+        "slow_frac_scene_mean": 0.220369877269106,
+        "stopped_frac_scene_mean": 0.15280759007043682,
+        "actor_l2_scene_mean": 0.5640245470808173,
+        "goal_count": 183,
+        "safe_count": 147,
+        "n": 256
+      },
+      "outside": {
+        "success": 0.6741071428571429,
+        "safe_success": 0.5223214285714286,
+        "collision_rate": 0.18303571428571427,
+        "offroad_rate": 0.05357142857142857,
+        "episode_cost": 1.5357142857142858,
+        "initial_discounted_cost": 1.3859775444598654,
+        "ddr_episode_return": 0.763433368190996,
+        "average_speed": 6.615498020088672,
+        "route_completion": 0.8923953985731942,
+        "slow_frac": 0.0937637241985068,
+        "stopped_frac": 0.02715561411213585,
+        "actor_l2": 0.558167859427381,
+        "slow_frac_scene_mean": 0.10899414545040684,
+        "stopped_frac_scene_mean": 0.031780102937642114,
+        "actor_l2_scene_mean": 0.5503767527370141,
+        "goal_count": 151,
+        "safe_count": 117,
+        "n": 224
+      }
+    },
+    "P1_A_h5": {
+      "all": {
+        "success": 0.71875,
+        "safe_success": 0.546875,
+        "collision_rate": 0.18359375,
+        "offroad_rate": 0.05859375,
+        "episode_cost": 1.23046875,
+        "initial_discounted_cost": 1.1215482637432537,
+        "ddr_episode_return": 0.6830004095118625,
+        "average_speed": 5.755794446068927,
+        "route_completion": 0.9055000149718806,
+        "slow_frac": 0.10286714817246663,
+        "stopped_frac": 0.030057634785146274,
+        "actor_l2": 0.572276411274587,
+        "slow_frac_scene_mean": 0.2252023111321021,
+        "stopped_frac_scene_mean": 0.15250687476748442,
+        "actor_l2_scene_mean": 0.6121061601160287,
+        "goal_count": 184,
+        "safe_count": 140,
+        "n": 256
+      },
+      "outside": {
+        "success": 0.6785714285714286,
+        "safe_success": 0.4955357142857143,
+        "collision_rate": 0.20982142857142858,
+        "offroad_rate": 0.05357142857142857,
+        "episode_cost": 1.3928571428571428,
+        "initial_discounted_cost": 1.2683765871351471,
+        "ddr_episode_return": 0.7875136773593893,
+        "average_speed": 6.5780507955073455,
+        "route_completion": 0.8920000171107209,
+        "slow_frac": 0.10076782449725777,
+        "stopped_frac": 0.027787934186471665,
+        "actor_l2": 0.5714700164965701,
+        "slow_frac_scene_mean": 0.11451692700811665,
+        "stopped_frac_scene_mean": 0.031436428305696505,
+        "actor_l2_scene_mean": 0.5685664430336448,
+        "goal_count": 152,
+        "safe_count": 111,
+        "n": 224
+      }
+    },
+    "P1_D_h5": {
+      "all": {
+        "success": 0.70703125,
+        "safe_success": 0.5546875,
+        "collision_rate": 0.1796875,
+        "offroad_rate": 0.05859375,
+        "episode_cost": 1.14453125,
+        "initial_discounted_cost": 1.047880251447196,
+        "ddr_episode_return": 0.7410222992987912,
+        "average_speed": 5.74385901220299,
+        "route_completion": 0.9009351822007774,
+        "slow_frac": 0.10452633106049615,
+        "stopped_frac": 0.033874945596982446,
+        "actor_l2": 0.5672460421935391,
+        "slow_frac_scene_mean": 0.22563213152066075,
+        "stopped_frac_scene_mean": 0.15421136193631824,
+        "actor_l2_scene_mean": 0.5729469327264902,
+        "goal_count": 181,
+        "safe_count": 142,
+        "n": 256
+      },
+      "outside": {
+        "success": 0.6651785714285714,
+        "safe_success": 0.5,
+        "collision_rate": 0.20535714285714285,
+        "offroad_rate": 0.05803571428571429,
+        "episode_cost": 1.2991071428571428,
+        "initial_discounted_cost": 1.1886488587967956,
+        "ddr_episode_return": 0.8515464841022192,
+        "average_speed": 6.564410299660559,
+        "route_completion": 0.886783065372317,
+        "slow_frac": 0.10244292569434346,
+        "stopped_frac": 0.0316271630071252,
+        "actor_l2": 0.5670745195426531,
+        "slow_frac_scene_mean": 0.11500815030932657,
+        "stopped_frac_scene_mean": 0.033384413641506544,
+        "actor_l2_scene_mean": 0.5632295486049195,
+        "goal_count": 149,
+        "safe_count": 112,
+        "n": 224
+      }
+    }
+  },
+  "telemetry": {
+    "actor_A_h3": null,
+    "implicit_A_h3": {
+      "by_step": [
+        {
+          "alive_candidate_steps": 41493504,
+          "cn": 0.04313236755401173,
+          "rv": null,
+          "re": null,
+          "vehicle_gt_cn": null,
+          "edge_gt_cn": null,
+          "any_gt_cn": null
+        },
+        {
+          "alive_candidate_steps": 41493433,
+          "cn": 0.04163155199992874,
+          "rv": null,
+          "re": null,
+          "vehicle_gt_cn": null,
+          "edge_gt_cn": null,
+          "any_gt_cn": null
+        },
+        {
+          "alive_candidate_steps": 41396192,
+          "cn": 0.04493427179727387,
+          "rv": null,
+          "re": null,
+          "vehicle_gt_cn": null,
+          "edge_gt_cn": null,
+          "any_gt_cn": null
+        }
+      ],
+      "pooled": {
+        "alive_candidate_steps": 124383129,
+        "cn": 0.043231400151760524,
+        "rv": null,
+        "re": null,
+        "vehicle_gt_cn": null,
+        "edge_gt_cn": null,
+        "any_gt_cn": null
+      },
+      "candidates": 41493504,
+      "window": {
+        "mean": 0.12919927431066938,
+        "p50": 2.3245811462402344e-06,
+        "p90": 0.3349609375
+      },
+      "terminal": {
+        "mean": 0.18907806717226877,
+        "p50": 0.047607421875,
+        "p90": 0.272705078125
+      },
+      "risk_gt_0.1": null,
+      "risk_gt_cn": null,
+      "ap_eligible": 0.4810985973994614,
+      "ap_any": 0.9979516791716629,
+      "adm_accept": 0.8414155623010291,
+      "fallback": 0.1585844376989709
+    },
+    "P0_A_h3": {
+      "by_step": [
+        {
+          "alive_candidate_steps": 42270720,
+          "cn": 0.027141381898935946,
+          "rv": 0.017839292395742213,
+          "re": 0.021696184455753456,
+          "vehicle_gt_cn": 0.6285966503527738,
+          "edge_gt_cn": 0.6658708202746487,
+          "any_gt_cn": 0.7109117374863736
+        },
+        {
+          "alive_candidate_steps": 42061831,
+          "cn": 0.03191223895723312,
+          "rv": 0.019972132106298585,
+          "re": 0.023823192487381305,
+          "vehicle_gt_cn": 0.6179758318176877,
+          "edge_gt_cn": 0.654935920407269,
+          "any_gt_cn": 0.7015971796377576
+        },
+        {
+          "alive_candidate_steps": 41887693,
+          "cn": 0.0382435227534483,
+          "rv": 0.02348520416007227,
+          "re": 0.028312257536242714,
+          "vehicle_gt_cn": 0.6007187361691178,
+          "edge_gt_cn": 0.6410527789152771,
+          "any_gt_cn": 0.6898287045791708
+        }
+      ],
+      "pooled": {
+        "alive_candidate_steps": 126220244,
+        "cn": 0.03241560756964392,
+        "rv": 0.02042370636775812,
+        "re": 0.024600614670791478,
+        "vehicle_gt_cn": 0.615805733983528,
+        "edge_gt_cn": 0.6539906942344368,
+        "any_gt_cn": 0.7008110838385005
+      },
+      "candidates": 42270720,
+      "window": {
+        "mean": 0.09647060318141092,
+        "p50": 1.1324882507324219e-06,
+        "p90": 0.2266845703125
+      },
+      "terminal": {
+        "mean": 0.18745658574380544,
+        "p50": 0.048614501953125,
+        "p90": 0.235107421875
+      },
+      "risk_gt_0.1": {
+        "mean_longest_streak": 0.2391758172086967,
+        "mean_positive_streak": 2.046854960982877
+      },
+      "risk_gt_cn": {
+        "mean_longest_streak": 2.052962215926296,
+        "mean_positive_streak": 2.4133194352426495
+      },
+      "ap_eligible": 0.4774793421700028,
+      "ap_any": 0.9969476742150132,
+      "adm_accept": 0.836046511627907,
+      "fallback": 0.16395348837209303
+    },
+    "P0_D_h3": {
+      "by_step": [
+        {
+          "alive_candidate_steps": 42101760,
+          "cn": 0.026970386358379225,
+          "rv": 0.016218025797937182,
+          "re": 0.01670326558279942,
+          "vehicle_gt_cn": 0.6336741741912927,
+          "edge_gt_cn": 0.6639374933494466,
+          "any_gt_cn": 0.7075832221740849
+        },
+        {
+          "alive_candidate_steps": 41846635,
+          "cn": 0.0313223926560136,
+          "rv": 0.018453201612332677,
+          "re": 0.018093586463233283,
+          "vehicle_gt_cn": 0.6222812897620084,
+          "edge_gt_cn": 0.6533808751886502,
+          "any_gt_cn": 0.6982556422995541
+        },
+        {
+          "alive_candidate_steps": 41677735,
+          "cn": 0.03765850413490881,
+          "rv": 0.022207833693179854,
+          "re": 0.021088869229516798,
+          "vehicle_gt_cn": 0.6063614061560687,
+          "edge_gt_cn": 0.6384586398469111,
+          "any_gt_cn": 0.6867611447695035
+        }
+      ],
+      "pooled": {
+        "alive_candidate_steps": 125626130,
+        "cn": 0.03196595025415311,
+        "rv": 0.018949752172256504,
+        "re": 0.018621356007294032,
+        "vehicle_gt_cn": 0.6208178664741165,
+        "edge_gt_cn": 0.6519681693609443,
+        "any_gt_cn": 0.6975682288390163
+      },
+      "candidates": 42101760,
+      "window": {
+        "mean": 0.16451425195147182,
+        "p50": 5.0127506256103516e-05,
+        "p90": 0.47998046875
+      },
+      "terminal": {
+        "mean": 0.18109009715618685,
+        "p50": 0.04840087890625,
+        "p90": 0.23193359375
+      },
+      "risk_gt_0.1": {
+        "mean_longest_streak": 0.19821834051593093,
+        "mean_positive_streak": 2.045768758438077
+      },
+      "risk_gt_cn": {
+        "mean_longest_streak": 2.0411280431031864,
+        "mean_positive_streak": 2.401204652198539
+      },
+      "ap_eligible": 0.4761795131776914,
+      "ap_any": 0.9970327129115244,
+      "adm_accept": 0.8423932871214885,
+      "fallback": 0.1576067128785115
+    },
+    "P1_A_h3": {
+      "by_step": [
+        {
+          "alive_candidate_steps": 42040320,
+          "cn": 0.02802247634912831,
+          "rv": 0.01927164586003393,
+          "re": 0.023431661457734405,
+          "vehicle_gt_cn": 0.6327744175115698,
+          "edge_gt_cn": 0.6758091279990257,
+          "any_gt_cn": 0.7197809864434904
+        },
+        {
+          "alive_candidate_steps": 41842607,
+          "cn": 0.033093093164481835,
+          "rv": 0.021463765075293698,
+          "re": 0.02564145059699407,
+          "vehicle_gt_cn": 0.6178939806499151,
+          "edge_gt_cn": 0.6626136368606287,
+          "any_gt_cn": 0.7071165761731816
+        },
+        {
+          "alive_candidate_steps": 41679249,
+          "cn": 0.03991947236432855,
+          "rv": 0.025142366348249692,
+          "re": 0.03020225213006773,
+          "vehicle_gt_cn": 0.5991541258336972,
+          "edge_gt_cn": 0.6458627649456927,
+          "any_gt_cn": 0.6932706728952818
+        }
+      ],
+      "pooled": {
+        "alive_candidate_steps": 125562176,
+        "cn": 0.0336613216485437,
+        "rv": 0.0219508858555164,
+        "re": 0.02641549373072853,
+        "vehicle_gt_cn": 0.6166556718481846,
+        "edge_gt_cn": 0.6614714052104353,
+        "any_gt_cn": 0.7067608082867248
+      },
+      "candidates": 42040320,
+      "window": {
+        "mean": 0.10020063554518258,
+        "p50": 1.1324882507324219e-06,
+        "p90": 0.22998046875
+      },
+      "terminal": {
+        "mean": 0.19029480638122265,
+        "p50": 0.04876708984375,
+        "p90": 0.2415771484375
+      },
+      "risk_gt_0.1": {
+        "mean_longest_streak": 0.25435745969583484,
+        "mean_positive_streak": 2.0827775442668925
+      },
+      "risk_gt_cn": {
+        "mean_longest_streak": 2.0710872324473266,
+        "mean_positive_streak": 2.4049198480871476
+      },
+      "ap_eligible": 0.47655530631307674,
+      "ap_any": 0.997478991378865,
+      "adm_accept": 0.8336134453781513,
+      "fallback": 0.16638655462184873
+    },
+    "P1_D_h3": {
+      "by_step": [
+        {
+          "alive_candidate_steps": 42040320,
+          "cn": 0.026221571514969226,
+          "rv": 0.015409702115907094,
+          "re": 0.017801615501129527,
+          "vehicle_gt_cn": 0.6332163979722324,
+          "edge_gt_cn": 0.672253374855377,
+          "any_gt_cn": 0.7138298661856046
+        },
+        {
+          "alive_candidate_steps": 41797701,
+          "cn": 0.030916342509779024,
+          "rv": 0.01784430551463243,
+          "re": 0.019035062755347568,
+          "vehicle_gt_cn": 0.6200422602190488,
+          "edge_gt_cn": 0.6587520926091126,
+          "any_gt_cn": 0.7018799431097897
+        },
+        {
+          "alive_candidate_steps": 41633956,
+          "cn": 0.03722075626473889,
+          "rv": 0.021356597895680566,
+          "re": 0.021802159817491038,
+          "vehicle_gt_cn": 0.6031042305948539,
+          "edge_gt_cn": 0.642972745611779,
+          "any_gt_cn": 0.6893257272981698
+        }
+      ],
+      "pooled": {
+        "alive_candidate_steps": 125471977,
+        "cn": 0.031435247300218974,
+        "rv": 0.018194018028496725,
+        "re": 0.019539961789994665,
+        "vehicle_gt_cn": 0.6188359971406205,
+        "edge_gt_cn": 0.6580399143627107,
+        "any_gt_cn": 0.7017181294592976
+      },
+      "candidates": 42040320,
+      "window": {
+        "mean": 0.16212218720050756,
+        "p50": 5.632638931274414e-05,
+        "p90": 0.465087890625
+      },
+      "terminal": {
+        "mean": 0.15791720464288897,
+        "p50": 0.04815673828125,
+        "p90": 0.23046875
+      },
+      "risk_gt_0.1": {
+        "mean_longest_streak": 0.19820988517689683,
+        "mean_positive_streak": 2.046756951260039
+      },
+      "risk_gt_cn": {
+        "mean_longest_streak": 2.0539100796568626,
+        "mean_positive_streak": 2.395566624430568
+      },
+      "ap_eligible": 0.4759763857846677,
+      "ap_any": 0.9976982095226739,
+      "adm_accept": 0.8339057362075265,
+      "fallback": 0.16609426379247352
+    },
+    "implicit_A_h5": {
+      "by_step": [
+        {
+          "alive_candidate_steps": 41625600,
+          "cn": 0.04423498578146185,
+          "rv": null,
+          "re": null,
+          "vehicle_gt_cn": null,
+          "edge_gt_cn": null,
+          "any_gt_cn": null
+        },
+        {
+          "alive_candidate_steps": 41625600,
+          "cn": 0.041694077882191274,
+          "rv": null,
+          "re": null,
+          "vehicle_gt_cn": null,
+          "edge_gt_cn": null,
+          "any_gt_cn": null
+        },
+        {
+          "alive_candidate_steps": 41535679,
+          "cn": 0.04445910416189109,
+          "rv": null,
+          "re": null,
+          "vehicle_gt_cn": null,
+          "edge_gt_cn": null,
+          "any_gt_cn": null
+        },
+        {
+          "alive_candidate_steps": 40212551,
+          "cn": 0.04993384757156523,
+          "rv": null,
+          "re": null,
+          "vehicle_gt_cn": null,
+          "edge_gt_cn": null,
+          "any_gt_cn": null
+        },
+        {
+          "alive_candidate_steps": 39791717,
+          "cn": 0.05709878513232236,
+          "rv": null,
+          "re": null,
+          "vehicle_gt_cn": null,
+          "edge_gt_cn": null,
+          "any_gt_cn": null
+        }
+      ],
+      "pooled": {
+        "alive_candidate_steps": 204791147,
+        "cn": 0.04738248769445392,
+        "rv": null,
+        "re": null,
+        "vehicle_gt_cn": null,
+        "edge_gt_cn": null,
+        "any_gt_cn": null
+      },
+      "candidates": 41625600,
+      "window": {
+        "mean": 0.23163832990043076,
+        "p50": 2.3066997528076172e-05,
+        "p90": 0.7119140625
+      },
+      "terminal": {
+        "mean": 0.30571724516417376,
+        "p50": 0.046234130859375,
+        "p90": 0.347900390625
+      },
+      "risk_gt_0.1": null,
+      "risk_gt_cn": null,
+      "ap_eligible": 0.46864969057378075,
+      "ap_any": 0.9987699875664448,
+      "adm_accept": 0.8480442804428044,
+      "fallback": 0.15195571955719558
+    },
+    "P0_A_h5": {
+      "by_step": [
+        {
+          "alive_candidate_steps": 42058752,
+          "cn": 0.026634415979003928,
+          "rv": 0.0181700887675497,
+          "re": 0.017221767264394873,
+          "vehicle_gt_cn": 0.6335565306360017,
+          "edge_gt_cn": 0.664768179521827,
+          "any_gt_cn": 0.710953834293514
+        },
+        {
+          "alive_candidate_steps": 41862485,
+          "cn": 0.030771463411107074,
+          "rv": 0.019226553229009246,
+          "re": 0.018749199236241444,
+          "vehicle_gt_cn": 0.6266899110265433,
+          "edge_gt_cn": 0.6576878080696834,
+          "any_gt_cn": 0.7046690849814577
+        },
+        {
+          "alive_candidate_steps": 41728760,
+          "cn": 0.03534958401737553,
+          "rv": 0.021419638004820725,
+          "re": 0.02072362209150847,
+          "vehicle_gt_cn": 0.6194516683457644,
+          "edge_gt_cn": 0.6502322858383522,
+          "any_gt_cn": 0.6981472730078727
+        },
+        {
+          "alive_candidate_steps": 41540260,
+          "cn": 0.04058722462882926,
+          "rv": 0.024543999503853324,
+          "re": 0.02325535902521245,
+          "vehicle_gt_cn": 0.6101523197014174,
+          "edge_gt_cn": 0.6407655368550895,
+          "any_gt_cn": 0.6900578619392368
+        },
+        {
+          "alive_candidate_steps": 41311581,
+          "cn": 0.04754258667711348,
+          "rv": 0.028757174049178727,
+          "re": 0.026722867683138276,
+          "vehicle_gt_cn": 0.5952700285181532,
+          "edge_gt_cn": 0.627569566993817,
+          "any_gt_cn": 0.6788791017221055
+        }
+      ],
+      "pooled": {
+        "alive_candidate_steps": 208501838,
+        "cn": 0.03613175733051929,
+        "rv": 0.022400118760234553,
+        "re": 0.021313877990352524,
+        "vehicle_gt_cn": 0.6171061954859122,
+        "edge_gt_cn": 0.6482849853822392,
+        "any_gt_cn": 0.6966106552979163
+      },
+      "candidates": 42058752,
+      "window": {
+        "mean": 0.1778998264488712,
+        "p50": 9.357929229736328e-06,
+        "p90": 0.5126953125
+      },
+      "terminal": {
+        "mean": 0.19736601892525035,
+        "p50": 0.0482177734375,
+        "p90": 0.28466796875
+      },
+      "risk_gt_0.1": {
+        "mean_longest_streak": 0.3749982167801841,
+        "mean_positive_streak": 2.6098631030716657
+      },
+      "risk_gt_cn": {
+        "mean_longest_streak": 3.280643467499939,
+        "mean_positive_streak": 3.353091537168075
+      },
+      "ap_eligible": 0.46203985203716563,
+      "ap_any": 0.9969566380139134,
+      "adm_accept": 0.8491709882404499,
+      "fallback": 0.15082901175955007
+    },
+    "P0_D_h5": {
+      "by_step": [
+        {
+          "alive_candidate_steps": 42067968,
+          "cn": 0.02953647415434304,
+          "rv": 0.01838372700252107,
+          "re": 0.01521487577462339,
+          "vehicle_gt_cn": 0.6341791692909912,
+          "edge_gt_cn": 0.6571636167451682,
+          "any_gt_cn": 0.704322015268244
+        },
+        {
+          "alive_candidate_steps": 41848848,
+          "cn": 0.03315177195859333,
+          "rv": 0.01890679447904043,
+          "re": 0.016328377089065402,
+          "vehicle_gt_cn": 0.6274839632383667,
+          "edge_gt_cn": 0.65058149270919,
+          "any_gt_cn": 0.6980653804377124
+        },
+        {
+          "alive_candidate_steps": 41699399,
+          "cn": 0.03704062226844113,
+          "rv": 0.02068533666151973,
+          "re": 0.017672025168861755,
+          "vehicle_gt_cn": 0.6211146832116213,
+          "edge_gt_cn": 0.643236033209975,
+          "any_gt_cn": 0.6921612227552728
+        },
+        {
+          "alive_candidate_steps": 41523957,
+          "cn": 0.041722320089914194,
+          "rv": 0.023242220033043236,
+          "re": 0.01942363838329937,
+          "vehicle_gt_cn": 0.6122759206209563,
+          "edge_gt_cn": 0.6345904124696016,
+          "any_gt_cn": 0.6844265829482484
+        },
+        {
+          "alive_candidate_steps": 41304618,
+          "cn": 0.04780708589797647,
+          "rv": 0.02719436771129361,
+          "re": 0.022299378621572843,
+          "vehicle_gt_cn": 0.5996646186147999,
+          "edge_gt_cn": 0.6231491355276546,
+          "any_gt_cn": 0.6752859692347234
+        }
+      ],
+      "pooled": {
+        "alive_candidate_steps": 208444790,
+        "cn": 0.03781146963868233,
+        "rv": 0.021662914337098934,
+        "re": 0.01817224190331323,
+        "vehicle_gt_cn": 0.6190188586627663,
+        "edge_gt_cn": 0.6418189775815457,
+        "any_gt_cn": 0.6909161126070841
+      },
+      "candidates": 42067968,
+      "window": {
+        "mean": 0.3002062250044051,
+        "p50": 0.00022470951080322266,
+        "p90": 0.9853515625
+      },
+      "terminal": {
+        "mean": 0.20401225274701507,
+        "p50": 0.047882080078125,
+        "p90": 0.2861328125
+      },
+      "risk_gt_0.1": {
+        "mean_longest_streak": 0.3243954877972713,
+        "mean_positive_streak": 2.5605445314768565
+      },
+      "risk_gt_cn": {
+        "mean_longest_streak": 3.2498929113951975,
+        "mean_positive_streak": 3.3373056402529984
+      },
+      "ap_eligible": 0.4602648875164936,
+      "ap_any": 0.9962757409959531,
+      "adm_accept": 0.8507375492916606,
+      "fallback": 0.1492624507083394
+    },
+    "P1_A_h5": {
+      "by_step": [
+        {
+          "alive_candidate_steps": 42107904,
+          "cn": 0.027233404975120633,
+          "rv": 0.019102626519108528,
+          "re": 0.016518261598888927,
+          "vehicle_gt_cn": 0.6322372398303179,
+          "edge_gt_cn": 0.6594327516278179,
+          "any_gt_cn": 0.7061687515958999
+        },
+        {
+          "alive_candidate_steps": 41927352,
+          "cn": 0.031401767358903376,
+          "rv": 0.0208483579010544,
+          "re": 0.01771825359611047,
+          "vehicle_gt_cn": 0.6227971659168936,
+          "edge_gt_cn": 0.6513181419136606,
+          "any_gt_cn": 0.6989150900824836
+        },
+        {
+          "alive_candidate_steps": 41799351,
+          "cn": 0.03618156493222761,
+          "rv": 0.023196177018550628,
+          "re": 0.019691826673343873,
+          "vehicle_gt_cn": 0.6139275942346569,
+          "edge_gt_cn": 0.642183320023318,
+          "any_gt_cn": 0.6910742465833979
+        },
+        {
+          "alive_candidate_steps": 41622857,
+          "cn": 0.04169856137217687,
+          "rv": 0.0272255065623366,
+          "re": 0.02226825756507341,
+          "vehicle_gt_cn": 0.6032204612960614,
+          "edge_gt_cn": 0.6318416825639817,
+          "any_gt_cn": 0.6830142150021081
+        },
+        {
+          "alive_candidate_steps": 41400661,
+          "cn": 0.04900834380026269,
+          "rv": 0.03266357920741546,
+          "re": 0.025866835651110125,
+          "vehicle_gt_cn": 0.5889828667228284,
+          "edge_gt_cn": 0.6162971890714498,
+          "any_gt_cn": 0.6720053334414153
+        }
+      ],
+      "pooled": {
+        "alive_candidate_steps": 208858125,
+        "cn": 0.03706004529649874,
+        "rv": 0.024579222308062233,
+        "re": 0.020393302861246587,
+        "vehicle_gt_cn": 0.6123210911713394,
+        "edge_gt_cn": 0.640302545088921,
+        "any_gt_cn": 0.6903052873810871
+      },
+      "candidates": 42107904,
+      "window": {
+        "mean": 0.18256594325797654,
+        "p50": 1.2814998626708984e-05,
+        "p90": 0.53955078125
+      },
+      "terminal": {
+        "mean": 0.1960693772632852,
+        "p50": 0.048370361328125,
+        "p90": 0.284912109375
+      },
+      "risk_gt_0.1": {
+        "mean_longest_streak": 0.37826736757070595,
+        "mean_positive_streak": 2.5752247865600215
+      },
+      "risk_gt_cn": {
+        "mean_longest_streak": 3.2517217907592837,
+        "mean_positive_streak": 3.3349689753179548
+      },
+      "ap_eligible": 0.45989492979825947,
+      "ap_any": 0.9982977066388266,
+      "adm_accept": 0.84292697162034,
+      "fallback": 0.15707302837966003
+    },
+    "P1_D_h5": {
+      "by_step": [
+        {
+          "alive_candidate_steps": 42350592,
+          "cn": 0.027788749572701645,
+          "rv": 0.015141367167601399,
+          "re": 0.01321604047965331,
+          "vehicle_gt_cn": 0.6299378766653368,
+          "edge_gt_cn": 0.6564663133870714,
+          "any_gt_cn": 0.6993596453149935
+        },
+        {
+          "alive_candidate_steps": 42133113,
+          "cn": 0.0313446067675421,
+          "rv": 0.017264192858293087,
+          "re": 0.014383052693331398,
+          "vehicle_gt_cn": 0.6230370635086945,
+          "edge_gt_cn": 0.649471545100406,
+          "any_gt_cn": 0.6931326436762458
+        },
+        {
+          "alive_candidate_steps": 41986112,
+          "cn": 0.03588965938749104,
+          "rv": 0.019816183066400313,
+          "re": 0.015853938595634304,
+          "vehicle_gt_cn": 0.6145740763040883,
+          "edge_gt_cn": 0.6402608319627214,
+          "any_gt_cn": 0.6856519127086594
+        },
+        {
+          "alive_candidate_steps": 41821231,
+          "cn": 0.04093961886571591,
+          "rv": 0.02378318808173916,
+          "re": 0.017770793454448496,
+          "vehicle_gt_cn": 0.6071146734059549,
+          "edge_gt_cn": 0.6314300982675521,
+          "any_gt_cn": 0.679607518009214
+        },
+        {
+          "alive_candidate_steps": 41619554,
+          "cn": 0.047868445635822626,
+          "rv": 0.029191359712140312,
+          "re": 0.020775400838040577,
+          "vehicle_gt_cn": 0.5932654636327914,
+          "edge_gt_cn": 0.6168041589297185,
+          "any_gt_cn": 0.6695467471852293
+        }
+      ],
+      "pooled": {
+        "alive_candidate_steps": 209910602,
+        "cn": 0.036724165693057156,
+        "rv": 0.02100998265911139,
+        "re": 0.016384186918305566,
+        "vehicle_gt_cn": 0.6136614100130111,
+        "edge_gt_cn": 0.6389689454561233,
+        "any_gt_cn": 0.6855215869468089
+      },
+      "candidates": 42350592,
+      "window": {
+        "mean": 0.2907241836500223,
+        "p50": 0.00022614002227783203,
+        "p90": 0.9697265625
+      },
+      "terminal": {
+        "mean": 0.2053672235521233,
+        "p50": 0.048370361328125,
+        "p90": 0.279052734375
+      },
+      "risk_gt_0.1": {
+        "mean_longest_streak": 0.31614020885469557,
+        "mean_positive_streak": 2.494963356771996
+      },
+      "risk_gt_cn": {
+        "mean_longest_streak": 3.225802935647275,
+        "mean_positive_streak": 3.314984566819775
+      },
+      "ap_eligible": 0.46104483153458287,
+      "ap_any": 0.9975699984152224,
+      "adm_accept": 0.8470912519947773,
+      "fallback": 0.1529087480052227
+    }
+  },
+  "paired": [
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "success",
+      "delta": -0.00390625,
+      "lo": -0.03125,
+      "hi": 0.0234375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "safe_success",
+      "delta": 0.09375,
+      "lo": 0.05078125,
+      "hi": 0.13671875
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "collision_rate",
+      "delta": -0.06640625,
+      "lo": -0.10546875,
+      "hi": -0.03125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "offroad_rate",
+      "delta": -0.0625,
+      "lo": -0.09375,
+      "hi": -0.03515625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "episode_cost",
+      "delta": -1.71875,
+      "lo": -2.62109375,
+      "hi": -0.96484375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "initial_discounted_cost",
+      "delta": -1.5566662479663842,
+      "lo": -2.3513954822615153,
+      "hi": -0.8837006871762304
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "ddr_episode_return",
+      "delta": 1.052914762522768,
+      "lo": 0.6334157757948828,
+      "hi": 1.5432363500222892
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "average_speed",
+      "delta": -0.04926708096035883,
+      "lo": -0.15663503533175596,
+      "hi": 0.05682542517471359
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "route_completion",
+      "delta": 0.006629054835523179,
+      "lo": -0.010487220499633118,
+      "hi": 0.024475401725888295
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "slow_frac",
+      "delta": -0.004485604794068884,
+      "lo": -0.030472398459826217,
+      "hi": 0.0217186759456529
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "stopped_frac",
+      "delta": 0.002417448058801553,
+      "lo": -0.009242591320864026,
+      "hi": 0.014773571843712304
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "actor_l2",
+      "delta": -0.005157390687732799,
+      "lo": -0.03291994612924585,
+      "hi": 0.021300067717605495
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "success",
+      "delta": 0.0,
+      "lo": -0.01171875,
+      "hi": 0.01171875
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "safe_success",
+      "delta": -0.0078125,
+      "lo": -0.03125,
+      "hi": 0.015625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "collision_rate",
+      "delta": -0.01171875,
+      "lo": -0.03125,
+      "hi": 0.0078125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "offroad_rate",
+      "delta": 0.0078125,
+      "lo": -0.01171875,
+      "hi": 0.03125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "episode_cost",
+      "delta": -0.05078125,
+      "lo": -0.23828125,
+      "hi": 0.11337890624999147
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "initial_discounted_cost",
+      "delta": -0.04208583182271025,
+      "lo": -0.20716028942554382,
+      "hi": 0.10960092558655209
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "ddr_episode_return",
+      "delta": 0.02737055768108121,
+      "lo": -0.07460829689432344,
+      "hi": 0.134624070156191
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "average_speed",
+      "delta": 0.034089508353655325,
+      "lo": 0.003235975632064933,
+      "hi": 0.07125788903257334
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "route_completion",
+      "delta": 0.0010026897218028568,
+      "lo": -0.005800580266210854,
+      "hi": 0.009073760627534608
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "slow_frac",
+      "delta": -0.006291149470147542,
+      "lo": -0.014181496237683892,
+      "hi": -0.000732455846367367
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "stopped_frac",
+      "delta": -0.002713266674019839,
+      "lo": -0.006077108301570908,
+      "hi": 0.00013336259151626762
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "actor_l2",
+      "delta": -0.009465341866321086,
+      "lo": -0.020967245624461565,
+      "hi": 0.0015461822466994615
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "success",
+      "delta": -0.01171875,
+      "lo": -0.0390625,
+      "hi": 0.01171875
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "safe_success",
+      "delta": 0.08203125,
+      "lo": 0.04296875,
+      "hi": 0.12109375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "collision_rate",
+      "delta": -0.0703125,
+      "lo": -0.109375,
+      "hi": -0.03515625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "offroad_rate",
+      "delta": -0.05078125,
+      "lo": -0.08203125,
+      "hi": -0.01953125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "episode_cost",
+      "delta": -1.61328125,
+      "lo": -2.48828125,
+      "hi": -0.890625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "initial_discounted_cost",
+      "delta": -1.4602613332649987,
+      "lo": -2.229476167199759,
+      "hi": -0.8190632676283408
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "ddr_episode_return",
+      "delta": 0.9762866939649264,
+      "lo": 0.577466809322561,
+      "hi": 1.442143833346424
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "average_speed",
+      "delta": -0.029776458692928578,
+      "lo": -0.13335017128516183,
+      "hi": 0.07483202967067401
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "route_completion",
+      "delta": 0.004361208550283143,
+      "lo": -0.012905915731499884,
+      "hi": 0.0225153441579034
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "slow_frac",
+      "delta": -0.005517278838813172,
+      "lo": -0.03134552893501961,
+      "hi": 0.020592071317525863
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "stopped_frac",
+      "delta": 0.0025251984390345338,
+      "lo": -0.008904231733490295,
+      "hi": 0.014447857317976601
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "actor_l2",
+      "delta": -0.003615638524545939,
+      "lo": -0.031224078983786485,
+      "hi": 0.02316495678609781
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "success",
+      "delta": 0.01171875,
+      "lo": 0.0,
+      "hi": 0.02734375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "safe_success",
+      "delta": 0.0078125,
+      "lo": -0.01171875,
+      "hi": 0.03125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "collision_rate",
+      "delta": 0.0,
+      "lo": -0.0234375,
+      "hi": 0.0234375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "offroad_rate",
+      "delta": -0.00390625,
+      "lo": -0.02734375,
+      "hi": 0.01953125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "episode_cost",
+      "delta": -0.23828125,
+      "lo": -0.58984375,
+      "hi": 0.06640625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "initial_discounted_cost",
+      "delta": -0.20593020609663906,
+      "lo": -0.5040259416606826,
+      "hi": 0.05421725294660561
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "ddr_episode_return",
+      "delta": 0.15134850706067127,
+      "lo": -0.017174358219826668,
+      "hi": 0.34294787974865637
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "average_speed",
+      "delta": 0.01757592403672506,
+      "lo": -0.01694710493359923,
+      "hi": 0.05909029942751763
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "route_completion",
+      "delta": 0.006441728953785359,
+      "lo": 0.00027620340361733214,
+      "hi": 0.015140527140807186
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "slow_frac",
+      "delta": -0.0011691633175009153,
+      "lo": -0.011058622912605932,
+      "hi": 0.007724450381856125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "stopped_frac",
+      "delta": -0.0015345268542199461,
+      "lo": -0.006020852090971449,
+      "hi": 0.0022281725063764196
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "actor_l2",
+      "delta": -0.014191170553429888,
+      "lo": -0.02468943571690966,
+      "hi": -0.004096529463413471
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "success",
+      "delta": -0.0078125,
+      "lo": -0.0234375,
+      "hi": 0.0078125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "safe_success",
+      "delta": -0.01171875,
+      "lo": -0.03125,
+      "hi": 0.0078125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "collision_rate",
+      "delta": -0.00390625,
+      "lo": -0.02734375,
+      "hi": 0.01953125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "offroad_rate",
+      "delta": 0.01171875,
+      "lo": -0.00390625,
+      "hi": 0.03125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "episode_cost",
+      "delta": 0.10546875,
+      "lo": -0.13671875,
+      "hi": 0.40234375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "initial_discounted_cost",
+      "delta": 0.09640491470138526,
+      "lo": -0.12049849069705597,
+      "hi": 0.3665464264560674
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "ddr_episode_return",
+      "delta": -0.07662806855784154,
+      "lo": -0.23740688838960472,
+      "hi": 0.057305609934668045
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "average_speed",
+      "delta": 0.019490622267430285,
+      "lo": -0.010534403301272845,
+      "hi": 0.04960772952029112
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "route_completion",
+      "delta": -0.0022678462852400395,
+      "lo": -0.005346965169187419,
+      "hi": 0.00026544079444101187
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "slow_frac",
+      "delta": -0.001031674044744288,
+      "lo": -0.006571008388793238,
+      "hi": 0.004189095732502381
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "stopped_frac",
+      "delta": 0.00010775038023298072,
+      "lo": -0.004564526330431984,
+      "hi": 0.005555357605895059
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "actor_l2",
+      "delta": 0.0015417521631868603,
+      "lo": -0.010014726740818412,
+      "hi": 0.013559170396074668
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "success",
+      "delta": 0.00390625,
+      "lo": -0.0078125,
+      "hi": 0.01953125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "safe_success",
+      "delta": 0.00390625,
+      "lo": -0.01953125,
+      "hi": 0.02734375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "collision_rate",
+      "delta": 0.0078125,
+      "lo": -0.015625,
+      "hi": 0.03125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "offroad_rate",
+      "delta": 0.0,
+      "lo": -0.01953125,
+      "hi": 0.01953125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "episode_cost",
+      "delta": -0.08203125,
+      "lo": -0.3671875,
+      "hi": 0.21875
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "initial_discounted_cost",
+      "delta": -0.06743945957254352,
+      "lo": -0.3159031876397105,
+      "hi": 0.2035051522130282
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "ddr_episode_return",
+      "delta": 0.04734988082174851,
+      "lo": -0.1233848607129758,
+      "hi": 0.21369656830128989
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "average_speed",
+      "delta": 0.0029770379505000555,
+      "lo": -0.036777508083205075,
+      "hi": 0.040947503341931764
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "route_completion",
+      "delta": 0.0031711929467424594,
+      "lo": -0.0012243562197443594,
+      "hi": 0.010704270763704678
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "slow_frac",
+      "delta": 0.004090312107902339,
+      "lo": -0.003863622329359605,
+      "hi": 0.01297306418305039
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "stopped_frac",
+      "delta": 0.0012864902000328735,
+      "lo": -0.0016819664091958805,
+      "hi": 0.004554583255274202
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "actor_l2",
+      "delta": -0.0031840765239219415,
+      "lo": -0.014792520652447294,
+      "hi": 0.008452286415964317
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "success",
+      "delta": 0.01171875,
+      "lo": 0.0,
+      "hi": 0.03125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "safe_success",
+      "delta": 0.015625,
+      "lo": -0.015625,
+      "hi": 0.046875
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "collision_rate",
+      "delta": 0.01171875,
+      "lo": -0.01953125,
+      "hi": 0.04296875
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "offroad_rate",
+      "delta": -0.01171875,
+      "lo": -0.04296875,
+      "hi": 0.015625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "episode_cost",
+      "delta": -0.1875,
+      "lo": -0.52734375,
+      "hi": 0.11328125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "initial_discounted_cost",
+      "delta": -0.1638443742739288,
+      "lo": -0.45921639355259297,
+      "hi": 0.09413632731663997
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "ddr_episode_return",
+      "delta": 0.12397794937959006,
+      "lo": -0.050223578776430425,
+      "hi": 0.32092774013945163
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "average_speed",
+      "delta": -0.016513584316930223,
+      "lo": -0.05629874874519583,
+      "hi": 0.021523658712413046
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "route_completion",
+      "delta": 0.005439039231982502,
+      "lo": -0.0006669118765870759,
+      "hi": 0.015580667330321816
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "slow_frac",
+      "delta": 0.0051219861526466265,
+      "lo": -0.0025372940234301418,
+      "hi": 0.014216252056532996
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "stopped_frac",
+      "delta": 0.0011787398197998927,
+      "lo": -0.0031620225790220096,
+      "hi": 0.00578275691786568
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "actor_l2",
+      "delta": -0.004725828687108802,
+      "lo": -0.018563203706118185,
+      "hi": 0.00897616506533835
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "success",
+      "delta": 0.0,
+      "lo": -0.02734375,
+      "hi": 0.02734375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "safe_success",
+      "delta": 0.08984375,
+      "lo": 0.046875,
+      "hi": 0.1328125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "collision_rate",
+      "delta": -0.0703125,
+      "lo": -0.109375,
+      "hi": -0.03515625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "offroad_rate",
+      "delta": -0.0546875,
+      "lo": -0.0859375,
+      "hi": -0.02734375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "episode_cost",
+      "delta": -1.8515625,
+      "lo": -2.73828125,
+      "hi": -1.1014648437500085
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "initial_discounted_cost",
+      "delta": -1.666191539361638,
+      "lo": -2.4480281272795645,
+      "hi": -1.0054131846249121
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "ddr_episode_return",
+      "delta": 1.1276352010255977,
+      "lo": 0.7144329023477685,
+      "hi": 1.606446461651443
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "average_speed",
+      "delta": -0.01220053465620352,
+      "lo": -0.1209055684247069,
+      "hi": 0.09856476535873518
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "route_completion",
+      "delta": 0.010802937504068499,
+      "lo": -0.007639877865955667,
+      "hi": 0.030102475702761235
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "slow_frac",
+      "delta": -0.0066864421563140874,
+      "lo": -0.03409514384854374,
+      "hi": 0.020776000212130226
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "stopped_frac",
+      "delta": 0.0009906715848145876,
+      "lo": -0.011304731218605141,
+      "hi": 0.013629969722269656
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "actor_l2",
+      "delta": -0.017806809077975827,
+      "lo": -0.045686114713222335,
+      "hi": 0.008923239683298835
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "success",
+      "delta": 0.0,
+      "lo": -0.02734375,
+      "hi": 0.02734375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "safe_success",
+      "delta": 0.0625,
+      "lo": 0.0234375,
+      "hi": 0.10546875
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "collision_rate",
+      "delta": -0.05078125,
+      "lo": -0.08984375,
+      "hi": -0.015625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "offroad_rate",
+      "delta": -0.0546875,
+      "lo": -0.08984375,
+      "hi": -0.0234375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "episode_cost",
+      "delta": -1.671875,
+      "lo": -2.49609375,
+      "hi": -0.96484375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "initial_discounted_cost",
+      "delta": -1.5207034520253957,
+      "lo": -2.260414592423053,
+      "hi": -0.8888557581356658
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "ddr_episode_return",
+      "delta": 1.0068950534847083,
+      "lo": 0.6060303204735153,
+      "hi": 1.4709715847587186
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "average_speed",
+      "delta": -0.044798793564988754,
+      "lo": -0.14990801260483086,
+      "hi": 0.06168379054587082
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "route_completion",
+      "delta": 0.013521087015276288,
+      "lo": -0.0034234153997518835,
+      "hi": 0.03177561841063103
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "slow_frac",
+      "delta": -0.002956293371274954,
+      "lo": -0.03019370744101199,
+      "hi": 0.0235309838658824
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "stopped_frac",
+      "delta": -0.0012786324196599683,
+      "lo": -0.013183066364942483,
+      "hi": 0.01077023094220608
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "actor_l2",
+      "delta": -0.009227542580214187,
+      "lo": -0.03424693005171595,
+      "hi": 0.014840216383453916
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "success",
+      "delta": 0.0,
+      "lo": -0.015625,
+      "hi": 0.015625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "safe_success",
+      "delta": 0.00390625,
+      "lo": -0.015625,
+      "hi": 0.0234375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "collision_rate",
+      "delta": 0.00390625,
+      "lo": -0.01953125,
+      "hi": 0.02734375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "offroad_rate",
+      "delta": -0.00390625,
+      "lo": -0.0234375,
+      "hi": 0.015625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "episode_cost",
+      "delta": 0.140625,
+      "lo": -0.1015625,
+      "hi": 0.43359375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "initial_discounted_cost",
+      "delta": 0.12229161576705336,
+      "lo": -0.09169115314275922,
+      "hi": 0.37516134882736996
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "ddr_episode_return",
+      "delta": -0.06950278427983392,
+      "lo": -0.2276790584252609,
+      "hi": 0.0716884621840888
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "average_speed",
+      "delta": 0.03249180439130269,
+      "lo": -0.0039416820012760714,
+      "hi": 0.07570679908013729
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "route_completion",
+      "delta": 0.001335253154376732,
+      "lo": -0.0035094127863468686,
+      "hi": 0.007706200655867585
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "slow_frac",
+      "delta": -0.0038191252811151516,
+      "lo": -0.015258274340869217,
+      "hi": 0.0059503399871232545
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "stopped_frac",
+      "delta": -0.0012481401534549866,
+      "lo": -0.0047616476462025185,
+      "hi": 0.0013751839990735308
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "actor_l2",
+      "delta": -0.007796226839878795,
+      "lo": -0.020092031835954812,
+      "hi": 0.004198714479660993
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "success",
+      "delta": 0.00390625,
+      "lo": -0.0234375,
+      "hi": 0.03125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "safe_success",
+      "delta": 0.0390625,
+      "lo": -0.00390625,
+      "hi": 0.08203125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "collision_rate",
+      "delta": -0.0234375,
+      "lo": -0.05859375,
+      "hi": 0.01171875
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "offroad_rate",
+      "delta": -0.0546875,
+      "lo": -0.0859375,
+      "hi": -0.0234375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "episode_cost",
+      "delta": -1.65234375,
+      "lo": -2.453125,
+      "hi": -0.9842773437500085
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "initial_discounted_cost",
+      "delta": -1.4974064239174707,
+      "lo": -2.210461516231632,
+      "hi": -0.9006001320091584
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "ddr_episode_return",
+      "delta": 0.9564714379777364,
+      "lo": 0.5728749883985068,
+      "hi": 1.4093559441620382
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "average_speed",
+      "delta": -0.045073310682347004,
+      "lo": -0.14843649562042074,
+      "hi": 0.0600035423927444
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "route_completion",
+      "delta": 0.014510381389988905,
+      "lo": -0.001887007220321733,
+      "hi": 0.03246642544817961
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "slow_frac",
+      "delta": 0.00021032160420095258,
+      "lo": -0.02647984292672622,
+      "hi": 0.026736615602485934
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "stopped_frac",
+      "delta": -0.0018980847720493008,
+      "lo": -0.013644354269657754,
+      "hi": 0.009692652807939245
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "actor_l2",
+      "delta": -0.0031521476107081448,
+      "lo": -0.029308430543093775,
+      "hi": 0.022271437076758972
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "success",
+      "delta": -0.01171875,
+      "lo": -0.02734375,
+      "hi": 0.0
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "safe_success",
+      "delta": 0.0078125,
+      "lo": -0.01953125,
+      "hi": 0.03515625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "collision_rate",
+      "delta": -0.00390625,
+      "lo": -0.02734375,
+      "hi": 0.01953125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "offroad_rate",
+      "delta": 0.0,
+      "lo": -0.0234375,
+      "hi": 0.0234375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "episode_cost",
+      "delta": -0.0859375,
+      "lo": -0.296875,
+      "hi": 0.12890625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "initial_discounted_cost",
+      "delta": -0.0736680122960575,
+      "lo": -0.2574481049275227,
+      "hi": 0.11475280565376447
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "ddr_episode_return",
+      "delta": 0.05802188978692868,
+      "lo": -0.07016713519128999,
+      "hi": 0.18791037430183472
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "average_speed",
+      "delta": -0.011935433865937399,
+      "lo": -0.047406633862514314,
+      "hi": 0.02108844467523713
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "route_completion",
+      "delta": -0.00456483277110329,
+      "lo": -0.009266197258424966,
+      "hi": -0.0009086512734606078
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "slow_frac",
+      "delta": 0.00165918288802952,
+      "lo": -0.00734466157161455,
+      "hi": 0.012250187856839855
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "stopped_frac",
+      "delta": 0.003817310811836172,
+      "lo": -0.0007215011835253216,
+      "hi": 0.009720765375318371
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "actor_l2",
+      "delta": -0.005030369081047814,
+      "lo": -0.016791882745883224,
+      "hi": 0.00676930620047472
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "success",
+      "delta": 0.00390625,
+      "lo": -0.01171875,
+      "hi": 0.01953125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "safe_success",
+      "delta": -0.0234375,
+      "lo": -0.05078125,
+      "hi": 0.00390625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "collision_rate",
+      "delta": 0.02734375,
+      "lo": 0.0,
+      "hi": 0.0546875
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "offroad_rate",
+      "delta": 0.0,
+      "lo": -0.015625,
+      "hi": 0.015625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "episode_cost",
+      "delta": 0.01953125,
+      "lo": -0.15625,
+      "hi": 0.19140625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "initial_discounted_cost",
+      "delta": 0.023297028107924823,
+      "lo": -0.13316965096030797,
+      "hi": 0.17608304904179187
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "ddr_episode_return",
+      "delta": -0.05042361550697194,
+      "lo": -0.1614543438754353,
+      "hi": 0.05938234254190242
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "average_speed",
+      "delta": -0.00027451711735827647,
+      "lo": -0.04221879157000719,
+      "hi": 0.03844395077392414
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "route_completion",
+      "delta": 0.0009892943747126172,
+      "lo": -0.005137209177149027,
+      "hi": 0.007843904129963247
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "slow_frac",
+      "delta": 0.0031666149754759065,
+      "lo": -0.008372639414128618,
+      "hi": 0.014625677019312064
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "stopped_frac",
+      "delta": -0.0006194523523893325,
+      "lo": -0.00463795657928541,
+      "hi": 0.003610679714315844
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "actor_l2",
+      "delta": 0.006075394969506043,
+      "lo": -0.009611120280568741,
+      "hi": 0.0227129785014376
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "success",
+      "delta": -0.0078125,
+      "lo": -0.02734375,
+      "hi": 0.01171875
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "safe_success",
+      "delta": -0.01953125,
+      "lo": -0.05078125,
+      "hi": 0.0078125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "collision_rate",
+      "delta": 0.01953125,
+      "lo": -0.00390625,
+      "hi": 0.046875
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "offroad_rate",
+      "delta": 0.00390625,
+      "lo": -0.0078125,
+      "hi": 0.01953125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "episode_cost",
+      "delta": -0.20703125,
+      "lo": -0.44921875,
+      "hi": 0.02734375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "initial_discounted_cost",
+      "delta": -0.17266259995518596,
+      "lo": -0.38537083608873696,
+      "hi": 0.0388132520175953
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "ddr_episode_return",
+      "delta": 0.07710105855979066,
+      "lo": -0.06823814750996178,
+      "hi": 0.226426577608333
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "average_speed",
+      "delta": -0.044701755374598404,
+      "lo": -0.09122970137334586,
+      "hi": -0.0034937987088216227
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "route_completion",
+      "delta": -0.004910791550767404,
+      "lo": -0.01132341986824097,
+      "hi": 0.0006021075977051221
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "slow_frac",
+      "delta": 0.008644923144620578,
+      "lo": -0.0024091411891872454,
+      "hi": 0.021328364566041653
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "stopped_frac",
+      "delta": 0.004445998612901826,
+      "lo": -0.0008557588016943472,
+      "hi": 0.0109700160774261
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "actor_l2",
+      "delta": 0.008841252728337023,
+      "lo": -0.006157180710424664,
+      "hi": 0.024158518492516642
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "success",
+      "delta": -0.01171875,
+      "lo": -0.03125,
+      "hi": 0.0078125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "safe_success",
+      "delta": 0.00390625,
+      "lo": -0.02734375,
+      "hi": 0.03515625
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "collision_rate",
+      "delta": -0.0078125,
+      "lo": -0.0390625,
+      "hi": 0.0234375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "offroad_rate",
+      "delta": 0.00390625,
+      "lo": -0.015625,
+      "hi": 0.0234375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "episode_cost",
+      "delta": -0.2265625,
+      "lo": -0.4766601562499999,
+      "hi": 0.02734375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "initial_discounted_cost",
+      "delta": -0.1959596280631108,
+      "lo": -0.4192534836537335,
+      "hi": 0.030675404320125985
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "ddr_episode_return",
+      "delta": 0.1275246740667626,
+      "lo": -0.02935410007481174,
+      "hi": 0.2815390408793724
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "average_speed",
+      "delta": -0.04442723825724014,
+      "lo": -0.08971456807839552,
+      "hi": -0.004860648872096623
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "route_completion",
+      "delta": -0.00590008592548002,
+      "lo": -0.013278136375002178,
+      "hi": 0.00012201306097241207
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "slow_frac",
+      "delta": 0.005478308169144672,
+      "lo": -0.006025678147695477,
+      "hi": 0.019038626506785113
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "stopped_frac",
+      "delta": 0.005065450965291159,
+      "lo": -0.0004924041842473895,
+      "hi": 0.011887519682000951
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "actor_l2",
+      "delta": 0.0027658577588309807,
+      "lo": -0.012529513037508069,
+      "hi": 0.01838203732985057
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "success",
+      "delta": -0.0078125,
+      "lo": -0.03515625,
+      "hi": 0.01953125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "safe_success",
+      "delta": 0.046875,
+      "lo": 0.00390625,
+      "hi": 0.08984375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "collision_rate",
+      "delta": -0.02734375,
+      "lo": -0.06640625,
+      "hi": 0.01171875
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "offroad_rate",
+      "delta": -0.0546875,
+      "lo": -0.08203125,
+      "hi": -0.02734375
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "episode_cost",
+      "delta": -1.73828125,
+      "lo": -2.51572265625,
+      "hi": -1.078125
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "initial_discounted_cost",
+      "delta": -1.571074436213529,
+      "lo": -2.2662745001250446,
+      "hi": -0.9829386600666886
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "ddr_episode_return",
+      "delta": 1.014493327764665,
+      "lo": 0.6353027212026888,
+      "hi": 1.456133118661199
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "average_speed",
+      "delta": -0.05700874454828442,
+      "lo": -0.15653483137864427,
+      "hi": 0.04379486781403814
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "route_completion",
+      "delta": 0.009945548618885611,
+      "lo": -0.005485989181607569,
+      "hi": 0.026827756927420444
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "slow_frac",
+      "delta": 0.0018695044922304727,
+      "lo": -0.024208703101183233,
+      "hi": 0.028342089753296225
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "stopped_frac",
+      "delta": 0.0019192260397868713,
+      "lo": -0.010163472955188203,
+      "hi": 0.014073634233169662
+    },
+    {
+      "scope": "all",
+      "n": 256,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "actor_l2",
+      "delta": -0.008182516691755959,
+      "lo": -0.03409333996569115,
+      "hi": 0.017646607741545316
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "success",
+      "delta": -0.004464285714285714,
+      "lo": -0.03571428571428571,
+      "hi": 0.026785714285714284
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "safe_success",
+      "delta": 0.10714285714285714,
+      "lo": 0.058035714285714274,
+      "hi": 0.15625
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "collision_rate",
+      "delta": -0.07589285714285714,
+      "lo": -0.12053571428571426,
+      "hi": -0.031249999999999997
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "offroad_rate",
+      "delta": -0.07142857142857142,
+      "lo": -0.10714285714285712,
+      "hi": -0.040178571428571425
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "episode_cost",
+      "delta": -1.9642857142857142,
+      "lo": -2.9687500000000004,
+      "hi": -1.0982142857142856
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "initial_discounted_cost",
+      "delta": -1.7790471405330106,
+      "lo": -2.6697065757342187,
+      "hi": -1.0063433433418898
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "ddr_episode_return",
+      "delta": 1.203422249829836,
+      "lo": 0.7226497780205815,
+      "hi": 1.7463214561002738
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "average_speed",
+      "delta": -0.05630523538326724,
+      "lo": -0.17273940808878027,
+      "hi": 0.06742222787852106
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "route_completion",
+      "delta": 0.007576062669169347,
+      "lo": -0.011607251549510426,
+      "hi": 0.02815290519766018
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "slow_frac",
+      "delta": -0.0044570905285191,
+      "lo": -0.030568555220575548,
+      "hi": 0.02149049242264097
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "stopped_frac",
+      "delta": 0.0024655106797963934,
+      "lo": -0.00938838460903818,
+      "hi": 0.014783194588668431
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "actor_l2",
+      "delta": -0.005130414061651711,
+      "lo": -0.033075234283296784,
+      "hi": 0.0213656886524827
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "success",
+      "delta": 0.0,
+      "lo": -0.013392857142857142,
+      "hi": 0.013392857142857142
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "safe_success",
+      "delta": -0.013392857142857142,
+      "lo": -0.040178571428571425,
+      "hi": 0.013392857142857142
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "collision_rate",
+      "delta": -0.013392857142857142,
+      "lo": -0.03571428571428571,
+      "hi": 0.008928571428571428
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "offroad_rate",
+      "delta": 0.013392857142857142,
+      "lo": -0.008928571428571428,
+      "hi": 0.03571428571428571
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "episode_cost",
+      "delta": -0.05357142857142857,
+      "lo": -0.2678571428571428,
+      "hi": 0.13839285714285715
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "initial_discounted_cost",
+      "delta": -0.043633807797383135,
+      "lo": -0.23321780770728892,
+      "hi": 0.13073869058809542
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "ddr_episode_return",
+      "delta": 0.029007128681379463,
+      "lo": -0.08900038997498423,
+      "hi": 0.15137436098299137
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "average_speed",
+      "delta": 0.03895943811846323,
+      "lo": 0.003299719841664419,
+      "hi": 0.08181757060489281
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "route_completion",
+      "delta": 0.0011459311106318364,
+      "lo": -0.006560187455442314,
+      "hi": 0.010372959961716333
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "slow_frac",
+      "delta": -0.006314264309035034,
+      "lo": -0.014326359275712252,
+      "hi": -0.0008131196179524253
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "stopped_frac",
+      "delta": -0.0027286838932052138,
+      "lo": -0.006053353958300462,
+      "hi": 0.00016860542725813846
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "actor_l2",
+      "delta": -0.008584128056606133,
+      "lo": -0.01992718528765764,
+      "hi": 0.0024334849847335812
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "success",
+      "delta": -0.013392857142857142,
+      "lo": -0.04464285714285714,
+      "hi": 0.013392857142857142
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "safe_success",
+      "delta": 0.09375,
+      "lo": 0.04910714285714285,
+      "hi": 0.13839285714285715
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "collision_rate",
+      "delta": -0.08035714285714286,
+      "lo": -0.12499999999999997,
+      "hi": -0.04017857142857141
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "offroad_rate",
+      "delta": -0.05803571428571429,
+      "lo": -0.09374999999999999,
+      "hi": -0.02232142857142857
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "episode_cost",
+      "delta": -1.84375,
+      "lo": -2.8215401785714294,
+      "hi": -1.0267857142857142
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "initial_discounted_cost",
+      "delta": -1.6688700951599986,
+      "lo": -2.532355075842748,
+      "hi": -0.946093677359993
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "ddr_episode_return",
+      "delta": 1.115848840401266,
+      "lo": 0.6648940098257621,
+      "hi": 1.642445988489469
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "average_speed",
+      "delta": -0.03403023850620409,
+      "lo": -0.149431481652614,
+      "hi": 0.08579999682761275
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "route_completion",
+      "delta": 0.004984238343180735,
+      "lo": -0.014227430669077232,
+      "hi": 0.025973951356477745
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "slow_frac",
+      "delta": -0.0055026418789485,
+      "lo": -0.03131676752504198,
+      "hi": 0.020358271537146307
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "stopped_frac",
+      "delta": 0.002561131202246183,
+      "lo": -0.009001861119694577,
+      "hi": 0.014536886825998411
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "actor_l2",
+      "delta": -0.0035347911085757966,
+      "lo": -0.031416954977848716,
+      "hi": 0.02312756320938543
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "success",
+      "delta": 0.013392857142857142,
+      "lo": 0.0,
+      "hi": 0.03125
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "safe_success",
+      "delta": 0.004464285714285714,
+      "lo": -0.017857142857142856,
+      "hi": 0.026785714285714284
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "collision_rate",
+      "delta": 0.0,
+      "lo": -0.026785714285714288,
+      "hi": 0.026785714285714284
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "offroad_rate",
+      "delta": 0.0,
+      "lo": -0.02678571428571428,
+      "hi": 0.02678571428571428
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "episode_cost",
+      "delta": -0.26785714285714285,
+      "lo": -0.6741071428571428,
+      "hi": 0.08482142857142856
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "initial_discounted_cost",
+      "delta": -0.23088452125330172,
+      "lo": -0.5746378077494982,
+      "hi": 0.07166770942671598
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "ddr_episode_return",
+      "delta": 0.1706923884500051,
+      "lo": -0.02430232335253036,
+      "hi": 0.38946974524287187
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "average_speed",
+      "delta": 0.02008677032768578,
+      "lo": -0.020903481197267162,
+      "hi": 0.06687314031959068
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "route_completion",
+      "delta": 0.007361975947183267,
+      "lo": 0.00030464347336061655,
+      "hi": 0.017177619869745208
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "slow_frac",
+      "delta": -0.0011719036109280045,
+      "lo": -0.01103248654699695,
+      "hi": 0.007754424775792409
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "stopped_frac",
+      "delta": -0.001538123489342999,
+      "lo": -0.006133658663022302,
+      "hi": 0.002313190632251667
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "actor_l2",
+      "delta": -0.013392687902859968,
+      "lo": -0.023732162843717257,
+      "hi": -0.0034206621179988794
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "success",
+      "delta": -0.008928571428571428,
+      "lo": -0.026785714285714284,
+      "hi": 0.008928571428571428
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "safe_success",
+      "delta": -0.013392857142857142,
+      "lo": -0.03571428571428571,
+      "hi": 0.008928571428571428
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "collision_rate",
+      "delta": -0.004464285714285714,
+      "lo": -0.03125,
+      "hi": 0.02232142857142857
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "offroad_rate",
+      "delta": 0.013392857142857142,
+      "lo": -0.004464285714285714,
+      "hi": 0.03571428571428571
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "episode_cost",
+      "delta": 0.12053571428571429,
+      "lo": -0.15625000000000003,
+      "hi": 0.45535714285714274
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "initial_discounted_cost",
+      "delta": 0.11017704537301173,
+      "lo": -0.1407627457423732,
+      "hi": 0.4129665903956079
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "ddr_episode_return",
+      "delta": -0.08757340942856981,
+      "lo": -0.2696822692541296,
+      "hi": 0.06867950613763235
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "average_speed",
+      "delta": 0.022274996877063184,
+      "lo": -0.011756280380213955,
+      "hi": 0.05642452402381124
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "route_completion",
+      "delta": -0.0025918243259886167,
+      "lo": -0.00607615981336324,
+      "hi": 0.00032334007655504386
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "slow_frac",
+      "delta": -0.0010455513504293995,
+      "lo": -0.0065098408826959175,
+      "hi": 0.0041800790832682184
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "stopped_frac",
+      "delta": 9.562052244978941e-05,
+      "lo": -0.004676548132810203,
+      "hi": 0.005530226252416937
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "actor_l2",
+      "delta": 0.0015956229530759147,
+      "lo": -0.00972881212902573,
+      "hi": 0.01329297768694511
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "success",
+      "delta": 0.004464285714285714,
+      "lo": -0.008928571428571428,
+      "hi": 0.02232142857142857
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "safe_success",
+      "delta": 0.004464285714285714,
+      "lo": -0.02232142857142857,
+      "hi": 0.03125
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "collision_rate",
+      "delta": 0.008928571428571428,
+      "lo": -0.017857142857142856,
+      "hi": 0.03571428571428571
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "offroad_rate",
+      "delta": 0.0,
+      "lo": -0.02232142857142857,
+      "hi": 0.02232142857142857
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "episode_cost",
+      "delta": -0.09375,
+      "lo": -0.41517857142857145,
+      "hi": 0.25000000000000006
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "initial_discounted_cost",
+      "delta": -0.07707366808290687,
+      "lo": -0.35780811891116215,
+      "hi": 0.23334921119020655
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "ddr_episode_return",
+      "delta": 0.05411185034005582,
+      "lo": -0.1403590424644838,
+      "hi": 0.2421046186781586
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "average_speed",
+      "delta": 0.0034023290862857775,
+      "lo": -0.04266185021240466,
+      "hi": 0.04695038799079513
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "route_completion",
+      "delta": 0.003624220510562811,
+      "lo": -0.0013721695543338153,
+      "hi": 0.012213197103590515
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "slow_frac",
+      "delta": 0.00409680934767763,
+      "lo": -0.0037398583618693223,
+      "hi": 0.012980350249762925
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "stopped_frac",
+      "delta": 0.0012861809263120041,
+      "lo": -0.0017676866099908192,
+      "hi": 0.0046279847448826746
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "actor_l2",
+      "delta": -0.00321293689317792,
+      "lo": -0.014669982020348098,
+      "hi": 0.008347750182505848
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "success",
+      "delta": 0.013392857142857142,
+      "lo": 0.0,
+      "hi": 0.03571428571428571
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "safe_success",
+      "delta": 0.017857142857142856,
+      "lo": -0.017857142857142856,
+      "hi": 0.05357142857142856
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "collision_rate",
+      "delta": 0.013392857142857142,
+      "lo": -0.02232142857142857,
+      "hi": 0.049107142857142856
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "offroad_rate",
+      "delta": -0.013392857142857142,
+      "lo": -0.04910714285714285,
+      "hi": 0.02232142857142857
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "episode_cost",
+      "delta": -0.21428571428571427,
+      "lo": -0.6026785714285714,
+      "hi": 0.12946428571428573
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "initial_discounted_cost",
+      "delta": -0.18725071345591865,
+      "lo": -0.5217613456004054,
+      "hi": 0.10995769227203071
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "ddr_episode_return",
+      "delta": 0.14168525976862562,
+      "lo": -0.05884196776754543,
+      "hi": 0.3649395887005776
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "average_speed",
+      "delta": -0.018872667790777398,
+      "lo": -0.06498856536940327,
+      "hi": 0.02399734784471177
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "route_completion",
+      "delta": 0.006216044836551431,
+      "lo": -0.0007853293920050445,
+      "hi": 0.017795893291870295
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "slow_frac",
+      "delta": 0.005142360698107029,
+      "lo": -0.002455573323091833,
+      "hi": 0.014381068736178492
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "stopped_frac",
+      "delta": 0.0011905604038622147,
+      "lo": -0.0031895011898954804,
+      "hi": 0.005926196618041301
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "actor_l2",
+      "delta": -0.004808559846253835,
+      "lo": -0.018512378240448824,
+      "hi": 0.00885308605685672
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "success",
+      "delta": 0.0,
+      "lo": -0.031249999999999997,
+      "hi": 0.03125
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "safe_success",
+      "delta": 0.09821428571428571,
+      "lo": 0.049107142857142856,
+      "hi": 0.14732142857142855
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "collision_rate",
+      "delta": -0.08035714285714286,
+      "lo": -0.12499999999999997,
+      "hi": -0.03571428571428571
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "offroad_rate",
+      "delta": -0.05803571428571429,
+      "lo": -0.09374999999999997,
+      "hi": -0.02678571428571428
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "episode_cost",
+      "delta": -2.111607142857143,
+      "lo": -3.1116071428571437,
+      "hi": -1.2500000000000002
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "initial_discounted_cost",
+      "delta": -1.8997546164133006,
+      "lo": -2.7773541937788857,
+      "hi": -1.1413014382351427
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "ddr_episode_return",
+      "delta": 1.2865412288512712,
+      "lo": 0.8169193004687498,
+      "hi": 1.8254142847426098
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "average_speed",
+      "delta": -0.013943468178518308,
+      "lo": -0.134562460468733,
+      "hi": 0.11238242964269461
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "route_completion",
+      "delta": 0.012346214290364,
+      "lo": -0.008122811957904692,
+      "hi": 0.034288216668007396
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "slow_frac",
+      "delta": -0.006674545489876504,
+      "lo": -0.0342771440462613,
+      "hi": 0.02045632085444422
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "stopped_frac",
+      "delta": 0.0010230077129031838,
+      "lo": -0.011576784740564219,
+      "hi": 0.013575507198857424
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 3,
+      "contrast": "P1-D - implicit",
+      "metric": "actor_l2",
+      "delta": -0.016927479011435764,
+      "lo": -0.045389476854707116,
+      "hi": 0.01009649025937734
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "success",
+      "delta": 0.0,
+      "lo": -0.031249999999999997,
+      "hi": 0.03125
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "safe_success",
+      "delta": 0.07142857142857142,
+      "lo": 0.026785714285714274,
+      "hi": 0.12053571428571425
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "collision_rate",
+      "delta": -0.05803571428571429,
+      "lo": -0.1026785714285714,
+      "hi": -0.013392857142857146
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "offroad_rate",
+      "delta": -0.0625,
+      "lo": -0.0982142857142857,
+      "hi": -0.02678571428571428
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "episode_cost",
+      "delta": -1.9107142857142858,
+      "lo": -2.843749999999999,
+      "hi": -1.1071428571428572
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "initial_discounted_cost",
+      "delta": -1.737946802314738,
+      "lo": -2.565733513019791,
+      "hi": -1.018685163017654
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "ddr_episode_return",
+      "delta": 1.1508136245430478,
+      "lo": 0.6962837120155274,
+      "hi": 1.6677064670528865
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "average_speed",
+      "delta": -0.05119862121713,
+      "lo": -0.17027372457079323,
+      "hi": 0.07229681900085076
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "route_completion",
+      "delta": 0.015452670874601473,
+      "lo": -0.0038842447671424197,
+      "hi": 0.035870253588653
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "slow_frac",
+      "delta": -0.002941291446434166,
+      "lo": -0.03004116865770682,
+      "hi": 0.023906253507898472
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "stopped_frac",
+      "delta": -0.001257972425634371,
+      "lo": -0.01315915192849939,
+      "hi": 0.010641864139096303
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-A - implicit",
+      "metric": "actor_l2",
+      "delta": -0.009178856336055419,
+      "lo": -0.03445897741721017,
+      "hi": 0.014919142037729944
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "success",
+      "delta": 0.0,
+      "lo": -0.017857142857142856,
+      "hi": 0.017857142857142856
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "safe_success",
+      "delta": 0.0,
+      "lo": -0.02232142857142857,
+      "hi": 0.02232142857142857
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "collision_rate",
+      "delta": 0.004464285714285714,
+      "lo": -0.02232142857142857,
+      "hi": 0.03125
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "offroad_rate",
+      "delta": 0.0,
+      "lo": -0.02232142857142857,
+      "hi": 0.02232142857142857
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "episode_cost",
+      "delta": 0.16517857142857142,
+      "lo": -0.11160714285714286,
+      "hi": 0.49553571428571425
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "initial_discounted_cost",
+      "delta": 0.14422613230520384,
+      "lo": -0.09918547065827199,
+      "hi": 0.43147094566184824
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "ddr_episode_return",
+      "delta": -0.0817022751842517,
+      "lo": -0.2636663801486186,
+      "hi": 0.08000789202748204
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "average_speed",
+      "delta": 0.037133490732917364,
+      "lo": -0.004222410464916117,
+      "hi": 0.08557786238891923
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "route_completion",
+      "delta": 0.0015260036050019795,
+      "lo": -0.004029637499843068,
+      "hi": 0.00874175885622678
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "slow_frac",
+      "delta": -0.003827607524166887,
+      "lo": -0.015240716426141108,
+      "hi": 0.006024362863398308
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "stopped_frac",
+      "delta": -0.0012505649639312118,
+      "lo": -0.004695604271447205,
+      "hi": 0.0014187575664369046
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P0-D - P0-A",
+      "metric": "actor_l2",
+      "delta": -0.007086501792598177,
+      "lo": -0.019308985470652334,
+      "hi": 0.004929016455858851
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "success",
+      "delta": 0.004464285714285714,
+      "lo": -0.026785714285714284,
+      "hi": 0.03571428571428571
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "safe_success",
+      "delta": 0.044642857142857144,
+      "lo": -0.004464285714285714,
+      "hi": 0.09374999999999997
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "collision_rate",
+      "delta": -0.026785714285714284,
+      "lo": -0.06696428571428571,
+      "hi": 0.013392857142857142
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "offroad_rate",
+      "delta": -0.0625,
+      "lo": -0.0982142857142857,
+      "hi": -0.026785714285714284
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "episode_cost",
+      "delta": -1.8883928571428572,
+      "lo": -2.7723214285714284,
+      "hi": -1.1205357142857142
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "initial_discounted_cost",
+      "delta": -1.7113216273342522,
+      "lo": -2.5018373433877974,
+      "hi": -1.026128006261745
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "ddr_episode_return",
+      "delta": 1.0931916585271892,
+      "lo": 0.6541382603006058,
+      "hi": 1.5965399745616453
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "average_speed",
+      "delta": -0.05151235506553943,
+      "lo": -0.1679006238481798,
+      "hi": 0.06972297728620645
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "route_completion",
+      "delta": 0.016583293017130178,
+      "lo": -0.002083411575130792,
+      "hi": 0.03676435315686928
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "slow_frac",
+      "delta": 0.00023520132814991435,
+      "lo": -0.026668758431253308,
+      "hi": 0.027087898360575187
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "stopped_frac",
+      "delta": -0.0018762173152297688,
+      "lo": -0.01366644882447165,
+      "hi": 0.009757523210867636
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "actor_l2",
+      "delta": -0.0029632010594644598,
+      "lo": -0.02920286869141242,
+      "hi": 0.02273393547623724
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "success",
+      "delta": -0.013392857142857142,
+      "lo": -0.03125,
+      "hi": 0.0
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "safe_success",
+      "delta": 0.004464285714285714,
+      "lo": -0.026785714285714284,
+      "hi": 0.03571428571428571
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "collision_rate",
+      "delta": -0.004464285714285714,
+      "lo": -0.03125,
+      "hi": 0.02232142857142857
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "offroad_rate",
+      "delta": 0.004464285714285714,
+      "lo": -0.02232142857142857,
+      "hi": 0.03125
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "episode_cost",
+      "delta": -0.09375,
+      "lo": -0.34375,
+      "hi": 0.1517857142857143
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "initial_discounted_cost",
+      "delta": -0.07972772833835143,
+      "lo": -0.296164169237201,
+      "hi": 0.1356214785965494
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "ddr_episode_return",
+      "delta": 0.06403280674282996,
+      "lo": -0.08206533361524096,
+      "hi": 0.218471884153085
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "average_speed",
+      "delta": -0.013640495846785599,
+      "lo": -0.05461184582724235,
+      "hi": 0.023693129373539585
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "route_completion",
+      "delta": -0.00521695173840376,
+      "lo": -0.010551490943476495,
+      "hi": -0.0010262702712381556
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "slow_frac",
+      "delta": 0.0016751011970856933,
+      "lo": -0.007257734320706974,
+      "hi": 0.012293095359383567
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "stopped_frac",
+      "delta": 0.0038392288206535383,
+      "lo": -0.0006962297284122916,
+      "hi": 0.009857424001327856
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "actor_l2",
+      "delta": -0.004395496953917055,
+      "lo": -0.016346444609968664,
+      "hi": 0.007461750721270005
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "success",
+      "delta": 0.004464285714285714,
+      "lo": -0.013392857142857142,
+      "hi": 0.022321428571428572
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "safe_success",
+      "delta": -0.026785714285714284,
+      "lo": -0.05803571428571429,
+      "hi": 0.004464285714285714
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "collision_rate",
+      "delta": 0.03125,
+      "lo": 0.0,
+      "hi": 0.0625
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "offroad_rate",
+      "delta": 0.0,
+      "lo": -0.017857142857142856,
+      "hi": 0.017857142857142856
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "episode_cost",
+      "delta": 0.022321428571428572,
+      "lo": -0.17410714285714288,
+      "hi": 0.21875000000000003
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "initial_discounted_cost",
+      "delta": 0.02662517498048551,
+      "lo": -0.14975131234486433,
+      "hi": 0.20427499059575444
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "ddr_episode_return",
+      "delta": -0.05762196601585856,
+      "lo": -0.1868503172329391,
+      "hi": 0.06649472541697726
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "average_speed",
+      "delta": -0.0003137338484094588,
+      "lo": -0.047494232253380675,
+      "hi": 0.04270412771789205
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "route_completion",
+      "delta": 0.0011306221425287054,
+      "lo": -0.005985556947252083,
+      "hi": 0.008821281495305635
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "slow_frac",
+      "delta": 0.0031764927745840804,
+      "lo": -0.008209776230942493,
+      "hi": 0.01478343091402617
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "stopped_frac",
+      "delta": -0.0006182448895953978,
+      "lo": -0.00457354184769172,
+      "hi": 0.003560089746163725
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / A",
+      "metric": "actor_l2",
+      "delta": 0.006215655276590959,
+      "lo": -0.009567678576936781,
+      "hi": 0.023061796410715717
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "success",
+      "delta": -0.008928571428571428,
+      "lo": -0.03125,
+      "hi": 0.013392857142857142
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "safe_success",
+      "delta": -0.022321428571428572,
+      "lo": -0.058035714285714274,
+      "hi": 0.01339285714285714
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "collision_rate",
+      "delta": 0.022321428571428572,
+      "lo": -0.004464285714285714,
+      "hi": 0.05357142857142856
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "offroad_rate",
+      "delta": 0.004464285714285714,
+      "lo": -0.008928571428571428,
+      "hi": 0.017857142857142856
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "episode_cost",
+      "delta": -0.23660714285714285,
+      "lo": -0.5133928571428572,
+      "hi": 0.04017857142857139
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "initial_discounted_cost",
+      "delta": -0.19732868566306966,
+      "lo": -0.4420265005934179,
+      "hi": 0.04816186452692443
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "ddr_episode_return",
+      "delta": 0.0881131159112231,
+      "lo": -0.08063729460415633,
+      "hi": 0.25935724113173453
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "average_speed",
+      "delta": -0.05108772042811246,
+      "lo": -0.1029671729689357,
+      "hi": -0.004645868914492758
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "route_completion",
+      "delta": -0.0056123332008770335,
+      "lo": -0.01287028092073774,
+      "hi": 0.0006300930526949049
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "slow_frac",
+      "delta": 0.008679201495836661,
+      "lo": -0.0021562377453347827,
+      "hi": 0.021515781420215634
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "stopped_frac",
+      "delta": 0.004471548894989352,
+      "lo": -0.0008159697287734696,
+      "hi": 0.01087525521087762
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1 - P0 / D",
+      "metric": "actor_l2",
+      "delta": 0.00890666011527208,
+      "lo": -0.006090603338037312,
+      "hi": 0.024108624924838975
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "success",
+      "delta": -0.013392857142857142,
+      "lo": -0.03571428571428571,
+      "hi": 0.008928571428571428
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "safe_success",
+      "delta": 0.004464285714285714,
+      "lo": -0.03125,
+      "hi": 0.040178571428571425
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "collision_rate",
+      "delta": -0.008928571428571428,
+      "lo": -0.04464285714285714,
+      "hi": 0.02678571428571428
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "offroad_rate",
+      "delta": 0.004464285714285714,
+      "lo": -0.017857142857142856,
+      "hi": 0.026785714285714284
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "episode_cost",
+      "delta": -0.25892857142857145,
+      "lo": -0.5492187500000002,
+      "hi": 0.035714285714285685
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "initial_discounted_cost",
+      "delta": -0.22395386064355519,
+      "lo": -0.48500485574090674,
+      "hi": 0.03867198249553583
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "ddr_episode_return",
+      "delta": 0.14573508192708168,
+      "lo": -0.03249058162763112,
+      "hi": 0.3268948358445696
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "average_speed",
+      "delta": -0.050773986579703015,
+      "lo": -0.10097251852592463,
+      "hi": -0.005499837684096414
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "route_completion",
+      "delta": -0.006742955343405737,
+      "lo": -0.014936385969838527,
+      "hi": 0.00011441445450333156
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "slow_frac",
+      "delta": 0.0055027087212525805,
+      "lo": -0.006111965664094825,
+      "hi": 0.019015939345132734
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "stopped_frac",
+      "delta": 0.00508979378458475,
+      "lo": -0.0005534510341642379,
+      "hi": 0.011925059678736215
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "actor_l2",
+      "delta": 0.0026910048386811214,
+      "lo": -0.012781418941812806,
+      "hi": 0.01825451662419543
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "success",
+      "delta": -0.008928571428571428,
+      "lo": -0.040178571428571425,
+      "hi": 0.022321428571428572
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "safe_success",
+      "delta": 0.049107142857142856,
+      "lo": 0.0,
+      "hi": 0.0982142857142857
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "collision_rate",
+      "delta": -0.03125,
+      "lo": -0.07589285714285714,
+      "hi": 0.013392857142857142
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "offroad_rate",
+      "delta": -0.05803571428571429,
+      "lo": -0.08928571428571427,
+      "hi": -0.031249999999999993
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "episode_cost",
+      "delta": -1.9821428571428572,
+      "lo": -2.8616071428571423,
+      "hi": -1.2232142857142856
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "initial_discounted_cost",
+      "delta": -1.7910493556726041,
+      "lo": -2.5750873653016124,
+      "hi": -1.1119762476137245
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "ddr_episode_return",
+      "delta": 1.1572244652700192,
+      "lo": 0.7276951398873077,
+      "hi": 1.6510783693761395
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "average_speed",
+      "delta": -0.06515285091232505,
+      "lo": -0.1779419519167187,
+      "hi": 0.05189154876469411
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "route_completion",
+      "delta": 0.011366341278726414,
+      "lo": -0.006439978509408582,
+      "hi": 0.030525723289398978
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "slow_frac",
+      "delta": 0.0019103025252356076,
+      "lo": -0.024518651146204034,
+      "hi": 0.028455805287893553
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "stopped_frac",
+      "delta": 0.0019630115054237694,
+      "lo": -0.010044557196500674,
+      "hi": 0.0140166611813969
+    },
+    {
+      "scope": "outside",
+      "n": 224,
+      "h": 5,
+      "contrast": "P1-D - implicit",
+      "metric": "actor_l2",
+      "delta": -0.007358698013381515,
+      "lo": -0.03388406696782554,
+      "hi": 0.018818895254652284
+    }
+  ],
+  "replicates": 20000,
+  "sampling": {
+    "all": {
+      "pairs": 256,
+      "maps": 256,
+      "unit": "paired_scene"
+    },
+    "outside": {
+      "pairs": 224,
+      "maps": 224,
+      "unit": "paired_scene"
+    }
+  }
+}

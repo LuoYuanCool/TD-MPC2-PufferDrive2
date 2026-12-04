@@ -1,0 +1,153 @@
+{
+  "unit": {
+    "pairs": 512,
+    "maps": 512,
+    "unit": "paired_scene"
+  },
+  "family": {
+    "dataset": "512 only",
+    "horizons": [
+      3,
+      5
+    ],
+    "hypotheses": [
+      {
+        "contrast": "P1-Best - P1-A",
+        "metric": "collision_rate",
+        "improvement": "decrease"
+      },
+      {
+        "contrast": "P1-Best - P1-A",
+        "metric": "safe_success",
+        "improvement": "increase"
+      },
+      {
+        "contrast": "interaction Best",
+        "metric": "safe_success",
+        "improvement": "increase"
+      },
+      {
+        "contrast": "P1-A - implicit",
+        "metric": "safe_success",
+        "improvement": "increase"
+      }
+    ],
+    "n_tests": 8,
+    "alpha": 0.05,
+    "h0": "signed mean benefit <= 0; positive indicates benefit. Under boundary mean zero center the paired difference; p=(1+count(centered bootstrap mean >= observed mean))/(20000+1). Step-down Holm over all 8 one-sided hypotheses. Two-sided percentile CIs unadjusted. Other effects and H8 exploratory."
+  },
+  "tests": [
+    {
+      "scope": "all",
+      "n": 512,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "collision_rate",
+      "delta": -0.009765625,
+      "lo": -0.029296875,
+      "hi": 0.0078125,
+      "positive_direction": "decrease",
+      "one_sided_p": 0.17164141792910353,
+      "holm_p": 0.6704664766761661,
+      "holm_reject": false
+    },
+    {
+      "scope": "all",
+      "n": 512,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "safe_success",
+      "delta": 0.01171875,
+      "lo": -0.0078125,
+      "hi": 0.03125,
+      "positive_direction": "increase",
+      "one_sided_p": 0.14534273286335683,
+      "holm_p": 0.6704664766761661,
+      "holm_reject": false
+    },
+    {
+      "scope": "all",
+      "n": 512,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "safe_success",
+      "delta": 0.01953125,
+      "lo": -0.00390625,
+      "hi": 0.04296875,
+      "positive_direction": "increase",
+      "one_sided_p": 0.06294685265736713,
+      "holm_p": 0.3776811159442028,
+      "holm_reject": false
+    },
+    {
+      "scope": "all",
+      "n": 512,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "safe_success",
+      "delta": 0.0390625,
+      "lo": 0.01171875,
+      "hi": 0.06640625,
+      "positive_direction": "increase",
+      "one_sided_p": 0.003749812509374531,
+      "holm_p": 0.02624868756562172,
+      "holm_reject": true
+    },
+    {
+      "scope": "all",
+      "n": 512,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "collision_rate",
+      "delta": 0.00390625,
+      "lo": -0.015625,
+      "hi": 0.0234375,
+      "positive_direction": "decrease",
+      "one_sided_p": 0.6942652867356632,
+      "holm_p": 0.6942652867356632,
+      "holm_reject": false
+    },
+    {
+      "scope": "all",
+      "n": 512,
+      "h": 5,
+      "contrast": "P1-D - P1-A",
+      "metric": "safe_success",
+      "delta": 0.009765625,
+      "lo": -0.005859375,
+      "hi": 0.025390625,
+      "positive_direction": "increase",
+      "one_sided_p": 0.13409329533523323,
+      "holm_p": 0.6704664766761661,
+      "holm_reject": false
+    },
+    {
+      "scope": "all",
+      "n": 512,
+      "h": 5,
+      "contrast": "interaction D",
+      "metric": "safe_success",
+      "delta": 0.0078125,
+      "lo": -0.015625,
+      "hi": 0.033203125,
+      "positive_direction": "increase",
+      "one_sided_p": 0.2848857557122144,
+      "holm_p": 0.6704664766761661,
+      "holm_reject": false
+    },
+    {
+      "scope": "all",
+      "n": 512,
+      "h": 5,
+      "contrast": "P1-A - implicit",
+      "metric": "safe_success",
+      "delta": 0.0625,
+      "lo": 0.037109375,
+      "hi": 0.08984375,
+      "positive_direction": "increase",
+      "one_sided_p": 4.999750012499375e-05,
+      "holm_p": 0.00039998000099995,
+      "holm_reject": true
+    }
+  ]
+}

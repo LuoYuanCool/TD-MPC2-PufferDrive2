@@ -1,0 +1,13 @@
+{
+  "checkpoints": {
+    "P1_h1_drop15": "P1_h1_drop15.pt"
+  },
+  "offline_selection": "../configs/Pstar.json",
+  "native_passing_channels": {
+    "P1_h1_drop15": [
+      "cost"
+    ]
+  },
+  "step4_eligible": true,
+  "joint_reward_and_cost_eligible": false
+}

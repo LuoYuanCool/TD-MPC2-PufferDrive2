@@ -1,0 +1,41 @@
+{
+  "step": 1649376,
+  "updates": 1649376,
+  "replay_episodes": 38459,
+  "physical_rows": 1000000,
+  "model_entries": 88,
+  "size_bytes": 4618079495,
+  "live_scenes": 16,
+  "milestones": [
+    "step-00100000.pt",
+    "step-00250000.pt",
+    "step-00500000.pt",
+    "step-01000000.pt"
+  ],
+  "resume": "/home/liangshuang/tdmpc2/experiments/pufferdrive/ppr_v1/checkpoints/resume.pt",
+  "state_fields": [
+    "version",
+    "step",
+    "updates",
+    "elapsed",
+    "model",
+    "optimizer",
+    "policy_optimizer",
+    "scale",
+    "episodes",
+    "episode_boundaries",
+    "total_replay_rows",
+    "buffer",
+    "window_totals",
+    "offline_manifest",
+    "offline_transitions",
+    "simulator",
+    "collector",
+    "plan_mean",
+    "python_rng",
+    "numpy_rng",
+    "torch_rng",
+    "cuda_rng",
+    "log_offsets"
+  ]
+}

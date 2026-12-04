@@ -1,0 +1,354 @@
+{
+  "source_csv": {
+    "P0": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_10m/per_scene_10m.csv",
+    "P1": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_nolstm_10m/per_scene_10m.csv",
+    "P2": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_flatmlp_10m/per_scene_10m.csv",
+    "TD_MPPI": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1/per_scene_10m_mppi.csv",
+    "TD_Actor": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1/per_scene_10m_actor.csv",
+    "PPO_Native": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_10m/per_scene_10m.csv"
+  },
+  "performance": {
+    "P0": {
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 145,
+      "success": 0.56640625,
+      "outside_successes": 113,
+      "outside_success_rate": 0.5044642857142857,
+      "collision_rate": 0.171875,
+      "offroad_rate": 0.15625,
+      "episode_reward": -0.595644021491254,
+      "timeout_rate": 0.43359375,
+      "route_completion": 0.7452424301359966,
+      "average_speed": 5.76429670842517,
+      "clean_successes": 128,
+      "outside_clean_successes": 99
+    },
+    "P1": {
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 147,
+      "success": 0.57421875,
+      "outside_successes": 115,
+      "outside_success_rate": 0.5133928571428571,
+      "collision_rate": 0.17578125,
+      "offroad_rate": 0.15625,
+      "episode_reward": -1.1980949426695617,
+      "timeout_rate": 0.42578125,
+      "route_completion": 0.7943337900047945,
+      "average_speed": 5.755842921223475,
+      "clean_successes": 114,
+      "outside_clean_successes": 85
+    },
+    "P2": {
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 88,
+      "success": 0.34375,
+      "outside_successes": 56,
+      "outside_success_rate": 0.25,
+      "collision_rate": 0.33203125,
+      "offroad_rate": 0.38671875,
+      "episode_reward": -3.1990783193223997,
+      "timeout_rate": 0.65625,
+      "route_completion": 0.5184302733126454,
+      "average_speed": 8.564450965787058,
+      "clean_successes": 61,
+      "outside_clean_successes": 32
+    },
+    "TD_MPPI": {
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 115,
+      "success": 0.44921875,
+      "outside_successes": 83,
+      "outside_success_rate": 0.3705357142857143,
+      "collision_rate": 0.3046875,
+      "offroad_rate": 0.25390625,
+      "episode_reward": -2.356165549808492,
+      "timeout_rate": 0.55078125,
+      "route_completion": 0.8161763150816566,
+      "average_speed": 5.1470402737554375,
+      "clean_successes": 77,
+      "outside_clean_successes": 47
+    },
+    "TD_Actor": {
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 107,
+      "success": 0.41796875,
+      "outside_successes": 75,
+      "outside_success_rate": 0.33482142857142855,
+      "collision_rate": 0.26171875,
+      "offroad_rate": 0.203125,
+      "episode_reward": -2.2302336822625044,
+      "timeout_rate": 0.58203125,
+      "route_completion": 0.8009580686873156,
+      "average_speed": 4.866962008343556,
+      "clean_successes": 75,
+      "outside_clean_successes": 45
+    },
+    "PPO_Native": {
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 148,
+      "success": 0.578125,
+      "outside_successes": 116,
+      "outside_success_rate": 0.5178571428571429,
+      "collision_rate": 0.1796875,
+      "offroad_rate": 0.11328125,
+      "episode_reward": -0.2692170682670949,
+      "timeout_rate": 0.421875,
+      "route_completion": 0.6768130100584965,
+      "average_speed": 5.755026689596712,
+      "clean_successes": 127,
+      "outside_clean_successes": 97
+    }
+  },
+  "comparisons": {
+    "p0_minus_p1": {
+      "first": "P0",
+      "second": "P1",
+      "estimates": {
+        "success_256": {
+          "n": 256,
+          "difference": -0.78125,
+          "ci95": [
+            -4.6875,
+            3.125
+          ],
+          "unit": "percentage_points"
+        },
+        "collision_256": {
+          "n": 256,
+          "difference": -0.390625,
+          "ci95": [
+            -5.078125,
+            4.296875
+          ],
+          "unit": "percentage_points"
+        },
+        "offroad_256": {
+          "n": 256,
+          "difference": 0.0,
+          "ci95": [
+            -4.296875,
+            4.296875
+          ],
+          "unit": "percentage_points"
+        },
+        "native_return_256": {
+          "n": 256,
+          "difference": 0.6024509211783078,
+          "ci95": [
+            0.09373556997858395,
+            1.1406839917587837
+          ],
+          "unit": "native_episode_return"
+        },
+        "success_224": {
+          "n": 224,
+          "difference": -0.8928571428571429,
+          "ci95": [
+            -5.357142857142857,
+            3.5714285714285716
+          ],
+          "unit": "percentage_points"
+        },
+        "clean_arrival_224": {
+          "n": 224,
+          "difference": 6.25,
+          "ci95": [
+            1.7857142857142858,
+            11.160714285714286
+          ],
+          "unit": "percentage_points"
+        }
+      }
+    },
+    "p1_minus_p2": {
+      "first": "P1",
+      "second": "P2",
+      "estimates": {
+        "success_256": {
+          "n": 256,
+          "difference": 23.046875,
+          "ci95": [
+            16.40625,
+            29.6875
+          ],
+          "unit": "percentage_points"
+        },
+        "collision_256": {
+          "n": 256,
+          "difference": -15.625,
+          "ci95": [
+            -21.484375,
+            -9.765625
+          ],
+          "unit": "percentage_points"
+        },
+        "offroad_256": {
+          "n": 256,
+          "difference": -23.046875,
+          "ci95": [
+            -29.296875,
+            -17.1875
+          ],
+          "unit": "percentage_points"
+        },
+        "native_return_256": {
+          "n": 256,
+          "difference": 2.000983376652838,
+          "ci95": [
+            1.3009843938502195,
+            2.6973180099199343
+          ],
+          "unit": "native_episode_return"
+        },
+        "success_224": {
+          "n": 224,
+          "difference": 26.339285714285715,
+          "ci95": [
+            19.196428571428573,
+            33.92857142857143
+          ],
+          "unit": "percentage_points"
+        },
+        "clean_arrival_224": {
+          "n": 224,
+          "difference": 23.660714285714285,
+          "ci95": [
+            16.964285714285715,
+            30.357142857142858
+          ],
+          "unit": "percentage_points"
+        }
+      }
+    },
+    "p2_minus_td_mppi": {
+      "first": "P2",
+      "second": "TD_MPPI",
+      "estimates": {
+        "success_256": {
+          "n": 256,
+          "difference": -10.546875,
+          "ci95": [
+            -17.578125,
+            -3.515625
+          ],
+          "unit": "percentage_points"
+        },
+        "collision_256": {
+          "n": 256,
+          "difference": 2.734375,
+          "ci95": [
+            -3.125,
+            8.59375
+          ],
+          "unit": "percentage_points"
+        },
+        "offroad_256": {
+          "n": 256,
+          "difference": 13.28125,
+          "ci95": [
+            6.25,
+            19.921875
+          ],
+          "unit": "percentage_points"
+        },
+        "native_return_256": {
+          "n": 256,
+          "difference": -0.8429127695139078,
+          "ci95": [
+            -1.6052460224684801,
+            -0.058421408561324745
+          ],
+          "unit": "native_episode_return"
+        },
+        "success_224": {
+          "n": 224,
+          "difference": -12.053571428571429,
+          "ci95": [
+            -20.089285714285715,
+            -4.017857142857143
+          ],
+          "unit": "percentage_points"
+        },
+        "clean_arrival_224": {
+          "n": 224,
+          "difference": -6.696428571428571,
+          "ci95": [
+            -12.946428571428571,
+            -0.8928571428571429
+          ],
+          "unit": "percentage_points"
+        }
+      }
+    },
+    "p2_minus_td_actor": {
+      "first": "P2",
+      "second": "TD_Actor",
+      "estimates": {
+        "success_256": {
+          "n": 256,
+          "difference": -7.421875,
+          "ci95": [
+            -14.453125,
+            -0.78125
+          ],
+          "unit": "percentage_points"
+        },
+        "collision_256": {
+          "n": 256,
+          "difference": 7.03125,
+          "ci95": [
+            0.78125,
+            13.28125
+          ],
+          "unit": "percentage_points"
+        },
+        "offroad_256": {
+          "n": 256,
+          "difference": 18.359375,
+          "ci95": [
+            11.328125,
+            25.390625
+          ],
+          "unit": "percentage_points"
+        },
+        "native_return_256": {
+          "n": 256,
+          "difference": -0.9688446370598953,
+          "ci95": [
+            -1.7290997285553613,
+            -0.2024638981091141
+          ],
+          "unit": "native_episode_return"
+        },
+        "success_224": {
+          "n": 224,
+          "difference": -8.482142857142858,
+          "ci95": [
+            -16.517857142857142,
+            -0.8928571428571429
+          ],
+          "unit": "percentage_points"
+        },
+        "clean_arrival_224": {
+          "n": 224,
+          "difference": -5.803571428571429,
+          "ci95": [
+            -12.053571428571429,
+            0.011160714284739828
+          ],
+          "unit": "percentage_points"
+        }
+      }
+    }
+  },
+  "replicates": 20000,
+  "seed": 20261125,
+  "design": "Seed 1. Paired percentile bootstrap within the 256 fixed scene/target pairs and separately the 224 outside-goal pairs. Rate differences in percentage points, native episode return in raw units.",
+  "architecture_note": "P2 uses the actual TD-MPC2 raw state encoder, including its final 512-dim SimNorm(8). P2 PPO heads are the same functional heads on 512 inputs. P1-P2 includes representation width and activations; PPO vs TD-MPC2 also includes optimizer/loss/planning/discount settings."
+}

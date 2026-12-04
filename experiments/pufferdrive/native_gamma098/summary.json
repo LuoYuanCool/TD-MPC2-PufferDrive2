@@ -1,0 +1,934 @@
+{
+  "env_steps": 10000000,
+  "updates": 10000000,
+  "seconds": 52447.13636684697,
+  "sps": 190.66817928921716,
+  "actual_gamma": 0.98,
+  "unclipped_gamma": 0.9444444444444444,
+  "changed_training_config": {
+    "discount_min": [
+      0.95,
+      0.98
+    ]
+  },
+  "replay": {
+    "replay_transitions": 986951,
+    "replay_positive_rewards": 2338,
+    "replay_positive_fraction": 0.0023689119317980324,
+    "replay_eligible_episodes": 11339,
+    "replay_eligible_successes": 627,
+    "replay_eligible_clean_goals": 452,
+    "replay_window_goal_probability": 0.005062743555754423,
+    "replay_window_clean_goal_probability": 0.004514441359788179,
+    "eligible_clean_goals_from_15m": 52,
+    "window_clean_goal_from_15m_probability": 0.00014515070127126835,
+    "expected_clean_goals_from_15m_per_batch": 0.0371585795254447
+  },
+  "seed": 1,
+  "evaluation_seed": 20261119,
+  "milestones": {
+    "500000": {
+      "success_rate": {
+        "mean": 0.15234375,
+        "n": 256,
+        "count": 39
+      },
+      "collision_rate": {
+        "mean": 0.38671875,
+        "n": 256,
+        "count": 99
+      },
+      "offroad_rate": {
+        "mean": 0.6328125,
+        "n": 256,
+        "count": 162
+      },
+      "native_episode_return": {
+        "mean": -5.653977577101614,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.84765625,
+        "n": 256,
+        "count": 217
+      },
+      "route_completion": {
+        "mean": 0.2066908087581396,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 3.9507046701430246,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.03125,
+        "n": 224,
+        "count": 7
+      }
+    },
+    "1000000": {
+      "success_rate": {
+        "mean": 0.171875,
+        "n": 256,
+        "count": 44
+      },
+      "collision_rate": {
+        "mean": 0.37109375,
+        "n": 256,
+        "count": 95
+      },
+      "offroad_rate": {
+        "mean": 0.61328125,
+        "n": 256,
+        "count": 157
+      },
+      "native_episode_return": {
+        "mean": -4.880419023465947,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.828125,
+        "n": 256,
+        "count": 212
+      },
+      "route_completion": {
+        "mean": 0.2396536443848163,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 3.712397112556835,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.05357142857142857,
+        "n": 224,
+        "count": 12
+      }
+    },
+    "2000000": {
+      "success_rate": {
+        "mean": 0.171875,
+        "n": 256,
+        "count": 44
+      },
+      "collision_rate": {
+        "mean": 0.33203125,
+        "n": 256,
+        "count": 85
+      },
+      "offroad_rate": {
+        "mean": 0.53515625,
+        "n": 256,
+        "count": 137
+      },
+      "native_episode_return": {
+        "mean": -4.423876082524657,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.828125,
+        "n": 256,
+        "count": 212
+      },
+      "route_completion": {
+        "mean": 0.24934284901246428,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 3.241399555464944,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.05357142857142857,
+        "n": 224,
+        "count": 12
+      }
+    },
+    "5000000": {
+      "success_rate": {
+        "mean": 0.171875,
+        "n": 256,
+        "count": 44
+      },
+      "collision_rate": {
+        "mean": 0.3203125,
+        "n": 256,
+        "count": 82
+      },
+      "offroad_rate": {
+        "mean": 0.55078125,
+        "n": 256,
+        "count": 141
+      },
+      "native_episode_return": {
+        "mean": -4.125470826336823,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.828125,
+        "n": 256,
+        "count": 212
+      },
+      "route_completion": {
+        "mean": 0.2515994841232896,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 3.3260642944007213,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.05357142857142857,
+        "n": 224,
+        "count": 12
+      }
+    },
+    "10000000": {
+      "success_rate": {
+        "mean": 0.171875,
+        "n": 256,
+        "count": 44
+      },
+      "collision_rate": {
+        "mean": 0.3671875,
+        "n": 256,
+        "count": 94
+      },
+      "offroad_rate": {
+        "mean": 0.5,
+        "n": 256,
+        "count": 128
+      },
+      "native_episode_return": {
+        "mean": -4.884132998107816,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.828125,
+        "n": 256,
+        "count": 212
+      },
+      "route_completion": {
+        "mean": 0.2556605855934322,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 3.9035230995348096,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.05357142857142857,
+        "n": 224,
+        "count": 12
+      }
+    }
+  },
+  "best_step": 1000000,
+  "tied_best_steps": [
+    1000000,
+    2000000,
+    5000000,
+    10000000
+  ],
+  "best_checkpoint": "checkpoints/tdmpc2-seed-1/step-01000000.pt",
+  "final_checkpoint": "checkpoints/tdmpc2-seed-1/final.pt",
+  "full_resume": "checkpoints/tdmpc2-seed-1/resume.pt",
+  "matched_budgets": {
+    "500000": {
+      "source_gamma095": "ddr_v1/evaluations/native-step-00500000.json",
+      "gamma095": {
+        "success_rate": {
+          "mean": 0.140625,
+          "n": 256,
+          "count": 36
+        },
+        "collision_rate": {
+          "mean": 0.40234375,
+          "n": 256,
+          "count": 103
+        },
+        "offroad_rate": {
+          "mean": 0.46875,
+          "n": 256,
+          "count": 120
+        },
+        "native_episode_return": {
+          "mean": -6.838855767273344,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.859375,
+          "n": 256,
+          "count": 220
+        },
+        "route_completion": {
+          "mean": 0.23786732251755893,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 3.3901614884252,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.017857142857142856,
+          "n": 224,
+          "count": 4
+        }
+      },
+      "gamma098": {
+        "success_rate": {
+          "mean": 0.15234375,
+          "n": 256,
+          "count": 39
+        },
+        "collision_rate": {
+          "mean": 0.38671875,
+          "n": 256,
+          "count": 99
+        },
+        "offroad_rate": {
+          "mean": 0.6328125,
+          "n": 256,
+          "count": 162
+        },
+        "native_episode_return": {
+          "mean": -5.653977577101614,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.84765625,
+          "n": 256,
+          "count": 217
+        },
+        "route_completion": {
+          "mean": 0.2066908087581396,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 3.9507046701430246,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.03125,
+          "n": 224,
+          "count": 7
+        }
+      }
+    },
+    "1000000": {
+      "source_gamma095": "ddr_v1/evaluations/native-step-01000000.json",
+      "gamma095": {
+        "success_rate": {
+          "mean": 0.15625,
+          "n": 256,
+          "count": 40
+        },
+        "collision_rate": {
+          "mean": 0.42578125,
+          "n": 256,
+          "count": 109
+        },
+        "offroad_rate": {
+          "mean": 0.359375,
+          "n": 256,
+          "count": 92
+        },
+        "native_episode_return": {
+          "mean": -5.728781569247076,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.84375,
+          "n": 256,
+          "count": 216
+        },
+        "route_completion": {
+          "mean": 0.2999000111594796,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 3.336363728831461,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.03571428571428571,
+          "n": 224,
+          "count": 8
+        }
+      },
+      "gamma098": {
+        "success_rate": {
+          "mean": 0.171875,
+          "n": 256,
+          "count": 44
+        },
+        "collision_rate": {
+          "mean": 0.37109375,
+          "n": 256,
+          "count": 95
+        },
+        "offroad_rate": {
+          "mean": 0.61328125,
+          "n": 256,
+          "count": 157
+        },
+        "native_episode_return": {
+          "mean": -4.880419023465947,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.828125,
+          "n": 256,
+          "count": 212
+        },
+        "route_completion": {
+          "mean": 0.2396536443848163,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 3.712397112556835,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.05357142857142857,
+          "n": 224,
+          "count": 12
+        }
+      }
+    },
+    "2000000": {
+      "source_gamma095": "ddr_v1/evaluations/native-step-02000000.json",
+      "gamma095": {
+        "success_rate": {
+          "mean": 0.16796875,
+          "n": 256,
+          "count": 43
+        },
+        "collision_rate": {
+          "mean": 0.44140625,
+          "n": 256,
+          "count": 113
+        },
+        "offroad_rate": {
+          "mean": 0.34375,
+          "n": 256,
+          "count": 88
+        },
+        "native_episode_return": {
+          "mean": -5.735285023893084,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.83203125,
+          "n": 256,
+          "count": 213
+        },
+        "route_completion": {
+          "mean": 0.33865598938427866,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 3.446605949317884,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.049107142857142856,
+          "n": 224,
+          "count": 11
+        }
+      },
+      "gamma098": {
+        "success_rate": {
+          "mean": 0.171875,
+          "n": 256,
+          "count": 44
+        },
+        "collision_rate": {
+          "mean": 0.33203125,
+          "n": 256,
+          "count": 85
+        },
+        "offroad_rate": {
+          "mean": 0.53515625,
+          "n": 256,
+          "count": 137
+        },
+        "native_episode_return": {
+          "mean": -4.423876082524657,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.828125,
+          "n": 256,
+          "count": 212
+        },
+        "route_completion": {
+          "mean": 0.24934284901246428,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 3.241399555464944,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.05357142857142857,
+          "n": 224,
+          "count": 12
+        }
+      }
+    },
+    "5000000": {
+      "source_gamma095": "ddr_v1/evaluations/native-step-05000000.json",
+      "gamma095": {
+        "success_rate": {
+          "mean": 0.1953125,
+          "n": 256,
+          "count": 50
+        },
+        "collision_rate": {
+          "mean": 0.4140625,
+          "n": 256,
+          "count": 106
+        },
+        "offroad_rate": {
+          "mean": 0.23828125,
+          "n": 256,
+          "count": 61
+        },
+        "native_episode_return": {
+          "mean": -4.772774634653615,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.8046875,
+          "n": 256,
+          "count": 206
+        },
+        "route_completion": {
+          "mean": 0.40533952391706407,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 2.767296394714313,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.08035714285714286,
+          "n": 224,
+          "count": 18
+        }
+      },
+      "gamma098": {
+        "success_rate": {
+          "mean": 0.171875,
+          "n": 256,
+          "count": 44
+        },
+        "collision_rate": {
+          "mean": 0.3203125,
+          "n": 256,
+          "count": 82
+        },
+        "offroad_rate": {
+          "mean": 0.55078125,
+          "n": 256,
+          "count": 141
+        },
+        "native_episode_return": {
+          "mean": -4.125470826336823,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.828125,
+          "n": 256,
+          "count": 212
+        },
+        "route_completion": {
+          "mean": 0.2515994841232896,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 3.3260642944007213,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.05357142857142857,
+          "n": 224,
+          "count": 12
+        }
+      }
+    },
+    "10000000": {
+      "source_gamma095": "migration_fixed/h3-10000000-steps/evaluations/tdmpc2-seed-1.json",
+      "gamma095": {
+        "success_rate": {
+          "mean": 0.1796875,
+          "n": 256,
+          "count": 46
+        },
+        "collision_rate": {
+          "mean": 0.41796875,
+          "n": 256,
+          "count": 107
+        },
+        "offroad_rate": {
+          "mean": 0.19921875,
+          "n": 256,
+          "count": 51
+        },
+        "native_episode_return": {
+          "mean": -5.1648292654936085,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.8203125,
+          "n": 256,
+          "count": 210
+        },
+        "route_completion": {
+          "mean": 0.39940239442512393,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 2.8665292744713518,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.0625,
+          "n": 224,
+          "count": 14
+        }
+      },
+      "gamma098": {
+        "success_rate": {
+          "mean": 0.171875,
+          "n": 256,
+          "count": 44
+        },
+        "collision_rate": {
+          "mean": 0.3671875,
+          "n": 256,
+          "count": 94
+        },
+        "offroad_rate": {
+          "mean": 0.5,
+          "n": 256,
+          "count": 128
+        },
+        "native_episode_return": {
+          "mean": -4.884132998107816,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.828125,
+          "n": 256,
+          "count": 212
+        },
+        "route_completion": {
+          "mean": 0.2556605855934322,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 3.9035230995348096,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.05357142857142857,
+          "n": 224,
+          "count": 12
+        }
+      }
+    }
+  },
+  "paired_gamma_effect": {
+    "success_rate": {
+      "n": 256,
+      "gamma098_minus_gamma095": -0.0078125,
+      "ci95": [
+        -0.0390625,
+        0.0234375
+      ]
+    },
+    "collision_rate": {
+      "n": 256,
+      "gamma098_minus_gamma095": -0.05078125,
+      "ci95": [
+        -0.1171875,
+        0.015625
+      ]
+    },
+    "offroad_rate": {
+      "n": 256,
+      "gamma098_minus_gamma095": 0.30078125,
+      "ci95": [
+        0.23046875,
+        0.3671875
+      ]
+    },
+    "native_episode_return": {
+      "n": 256,
+      "gamma098_minus_gamma095": 0.28069626738579245,
+      "ci95": [
+        -0.72126502632118,
+        1.287812068278798
+      ]
+    },
+    "timeout_rate": {
+      "n": 256,
+      "gamma098_minus_gamma095": 0.0078125,
+      "ci95": [
+        -0.0234375,
+        0.0390625
+      ]
+    },
+    "route_completion": {
+      "n": 256,
+      "gamma098_minus_gamma095": -0.14374180883169174,
+      "ci95": [
+        -0.1858377412543632,
+        -0.100647157401545
+      ]
+    },
+    "average_speed_mps": {
+      "n": 256,
+      "gamma098_minus_gamma095": 1.036993825063458,
+      "ci95": [
+        0.7035053059238536,
+        1.3792667594893433
+      ]
+    },
+    "outside_success_rate": {
+      "n": 224,
+      "gamma098_minus_gamma095": -0.008928571428571428,
+      "ci95": [
+        -0.044642857142857144,
+        0.026785714285714284
+      ]
+    }
+  },
+  "five_models": {
+    "原始 SDC-PPO 10M": {
+      "success_rate": {
+        "mean": 0.32421875,
+        "n": 256,
+        "count": 83
+      },
+      "collision_rate": {
+        "mean": 0.421875,
+        "n": 256,
+        "count": 108
+      },
+      "offroad_rate": {
+        "mean": 0.5390625,
+        "n": 256,
+        "count": 138
+      },
+      "native_episode_return": {
+        "mean": -3.492794978323218,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.67578125,
+        "n": 256,
+        "count": 173
+      },
+      "route_completion": {
+        "mean": 0.415479923132807,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 9.801030239520673,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.22767857142857142,
+        "n": 224,
+        "count": 51
+      }
+    },
+    "从零 SDC-PPO 最佳（20M）": {
+      "success_rate": {
+        "mean": 0.31640625,
+        "n": 256,
+        "count": 81
+      },
+      "collision_rate": {
+        "mean": 0.5,
+        "n": 256,
+        "count": 128
+      },
+      "offroad_rate": {
+        "mean": 0.6953125,
+        "n": 256,
+        "count": 178
+      },
+      "native_episode_return": {
+        "mean": -6.150058047031052,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.68359375,
+        "n": 256,
+        "count": 175
+      },
+      "route_completion": {
+        "mean": 0.39390615769661963,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 17.183675204304496,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.21875,
+        "n": 224,
+        "count": 49
+      }
+    },
+    "TD-MPC2 原生 γ=0.95 10M": {
+      "success_rate": {
+        "mean": 0.1796875,
+        "n": 256,
+        "count": 46
+      },
+      "collision_rate": {
+        "mean": 0.41796875,
+        "n": 256,
+        "count": 107
+      },
+      "offroad_rate": {
+        "mean": 0.19921875,
+        "n": 256,
+        "count": 51
+      },
+      "native_episode_return": {
+        "mean": -5.1648292654936085,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.8203125,
+        "n": 256,
+        "count": 210
+      },
+      "route_completion": {
+        "mean": 0.39940239442512393,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 2.8665292744713518,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.0625,
+        "n": 224,
+        "count": 14
+      }
+    },
+    "TD-MPC2 原生 γ=0.98 10M": {
+      "success_rate": {
+        "mean": 0.171875,
+        "n": 256,
+        "count": 44
+      },
+      "collision_rate": {
+        "mean": 0.3671875,
+        "n": 256,
+        "count": 94
+      },
+      "offroad_rate": {
+        "mean": 0.5,
+        "n": 256,
+        "count": 128
+      },
+      "native_episode_return": {
+        "mean": -4.884132998107816,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.828125,
+        "n": 256,
+        "count": 212
+      },
+      "route_completion": {
+        "mean": 0.2556605855934322,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 3.9035230995348096,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.05357142857142857,
+        "n": 224,
+        "count": 12
+      }
+    },
+    "TD-MPC2 DDR-v1 γ=0.95 10M": {
+      "success_rate": {
+        "mean": 0.23828125,
+        "n": 256,
+        "count": 61
+      },
+      "collision_rate": {
+        "mean": 0.37109375,
+        "n": 256,
+        "count": 95
+      },
+      "offroad_rate": {
+        "mean": 0.2421875,
+        "n": 256,
+        "count": 62
+      },
+      "native_episode_return": {
+        "mean": -4.87568531933357,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.76171875,
+        "n": 256,
+        "count": 195
+      },
+      "route_completion": {
+        "mean": 0.5635634555947036,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 3.89854136197531,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.12946428571428573,
+        "n": 224,
+        "count": 29
+      }
+    }
+  },
+  "sources": {
+    "原始 SDC-PPO 10M": "sdc_ppo/evaluations/step-10000000.json",
+    "从零 SDC-PPO 最佳（20M）": "sdc_ppo_50m_scratch/evaluations/step-20000000.json",
+    "TD-MPC2 原生 γ=0.95 10M": "migration_fixed/h3-10000000-steps/evaluations/tdmpc2-seed-1.json",
+    "TD-MPC2 原生 γ=0.98 10M": "native_gamma098/evaluations/step-10000000.json",
+    "TD-MPC2 DDR-v1 γ=0.95 10M": "ddr_v1/evaluations/step-10000000.json"
+  },
+  "prior_diagnostics": {
+    "gamma095_state_spearman": 0.06453320214083381,
+    "gamma095_latent_rmse_ratios": [
+      1.1221866607666016,
+      1.1473710536956787,
+      1.1636520624160767
+    ],
+    "gamma095_expected_far_clean_goals_per_batch": 0.04486554684066475
+  },
+  "interpretation": "目标外到达率差值的配对区间包含零，这次训练尚未证实 γ=0.98 能稳定改善目标外到达。总到达率变化 -0.78 个百分点，原生回报变化 +0.281。平均车速变化 +1.037 m/s，路线完成度变化 -14.37 个百分点。碰撞和出界分别变化 -5.08、+30.08 个百分点。",
+  "next_topic": "优先研究 Replay 中成功样本的暴露。下一次对照可固定 γ、损失和原生奖励，只改变目标外成功窗口进入小批量的概率，跟踪真实分支动作排序与同批地图的驾驶结果。",
+  "ppo_best_execution": {
+    "env_steps": 20000000,
+    "optimizer_updates": 160000,
+    "seconds": 2316.651390991872
+  },
+  "ppo_original_execution": {
+    "env_steps": 10000000,
+    "optimizer_updates": 80000,
+    "seconds": 1124.9204386959318
+  }
+}

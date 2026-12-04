@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "models": {
+    "P0": {
+      "status": "PASS",
+      "captured": true,
+      "zero_host_sync_in_captured_callback": true,
+      "dynamic_input_replay_verified": true,
+      "horizon": 3,
+      "batch_size": 32,
+      "checks": [
+        {
+          "maximum_absolute_difference": 0.0,
+          "relative_gradient_l2": 0.0,
+          "atol_rtol_passed": true,
+          "finite": true
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "relative_gradient_l2": 0.0,
+          "atol_rtol_passed": true,
+          "finite": true
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "relative_gradient_l2": 0.0,
+          "atol_rtol_passed": true,
+          "finite": true
+        }
+      ]
+    },
+    "P1": {
+      "status": "PASS",
+      "captured": true,
+      "zero_host_sync_in_captured_callback": true,
+      "dynamic_input_replay_verified": true,
+      "horizon": 3,
+      "batch_size": 32,
+      "checks": [
+        {
+          "maximum_absolute_difference": 0.0,
+          "relative_gradient_l2": 0.0,
+          "atol_rtol_passed": true,
+          "finite": true
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "relative_gradient_l2": 0.0,
+          "atol_rtol_passed": true,
+          "finite": true
+        },
+        {
+          "maximum_absolute_difference": 0.0,
+          "relative_gradient_l2": 0.0,
+          "atol_rtol_passed": true,
+          "finite": true
+        }
+      ]
+    }
+  },
+  "thresholds": {
+    "cuda_graph_atol": 2e-06,
+    "cuda_graph_rtol": 5e-05,
+    "cuda_graph_relative_gradient_l2_max": 5e-05
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "weights": "/home/liangshuang/tdmpc2/experiments/pufferdrive/vanilla_offline_a/checkpoints/final.pt",
+  "reward": {
+    "n": 201,
+    "mean": -0.003962814807891846,
+    "maximum": -0.0001068115234375,
+    "over_half": 0,
+    "fraction_over_half": 0.0
+  },
+  "critic": {
+    "n": 500,
+    "q_ppo": -0.04305613040924072,
+    "q_brake": -0.047331031411886215,
+    "delta_mean": 0.0042748949490487576,
+    "delta_median": 0.0003789067268371582,
+    "delta_positive": 291,
+    "delta_positive_fraction": 0.5820000171661377
+  },
+  "actor": {
+    "long_mean": -0.03222629800438881,
+    "long_below_zero": 0.5120000243186951,
+    "long_below_minus_half": 0.49400001764297485,
+    "mse_ppo": 0.9419456720352173,
+    "q_actor": -0.03245272487401962
+  }
+}

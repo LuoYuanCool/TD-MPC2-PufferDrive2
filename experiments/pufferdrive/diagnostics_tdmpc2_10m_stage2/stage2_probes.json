@@ -1,0 +1,1141 @@
+{
+  "latent": {
+    "split": "raw/scene_split.json",
+    "split_seed": 20261119,
+    "scenes": [
+      204,
+      52
+    ],
+    "events": [
+      "collision",
+      "offroad",
+      "goal"
+    ],
+    "feature_alignment": "Pre-action features use the same actual action and outgoing event at target time s. At depth k, start from real z_(s-k) and apply the k recorded preceding actions; no reset crossing.",
+    "termination_alignment": "Real post-state and executed-action imagined depth k predict the event of a_(t+k-1). Selected plans have factual labels when the full action prefix matches; associations with subsequent observed outcomes are also reported separately.",
+    "metrics": "PR-AUC is average precision, ties grouped; trapezoidal PR area also stored. Recall is at best held-out F1, ties favor higher recall. AP uses both classes; conditional probability/call rates reported separately.",
+    "fitting": {
+      "epochs": 35,
+      "batch": 512,
+      "adam_lr": 0.001,
+      "train_only_standardization": true,
+      "loss": "BCEWithLogitsLoss training negatives/positives per event",
+      "history_used": "frozen checkpoint only"
+    },
+    "frozen_examples": 16773,
+    "probe": {
+      "real": {
+        "train_n": 13308,
+        "test_n": 3465,
+        "train_positives": [
+          467,
+          665,
+          96
+        ],
+        "test_positives": [
+          159,
+          106,
+          23
+        ],
+        "linear": {
+          "collision": {
+            "n": 3465,
+            "positives": 159,
+            "prevalence": 0.04588744588744589,
+            "pr_auc": 0.1858110471266262,
+            "roc_auc": 0.8012723198149352,
+            "pr_trapezoid": 0.18226594912554667,
+            "max_f1": 0.37662337662337664,
+            "recall_at_max_f1": 0.5471698113207547,
+            "threshold_at_max_f1": 1.0149688720703125
+          },
+          "offroad": {
+            "n": 3465,
+            "positives": 106,
+            "prevalence": 0.030591630591630593,
+            "pr_auc": 0.4518637866867896,
+            "roc_auc": 0.8859667353828352,
+            "pr_trapezoid": 0.4456062198882237,
+            "max_f1": 0.5074626865671642,
+            "recall_at_max_f1": 0.4811320754716981,
+            "threshold_at_max_f1": 2.131856918334961
+          },
+          "goal": {
+            "n": 3465,
+            "positives": 23,
+            "prevalence": 0.006637806637806638,
+            "pr_auc": 0.023521180060160952,
+            "roc_auc": 0.8298764621175758,
+            "pr_trapezoid": 0.021521692529925262,
+            "max_f1": 0.05646359583952452,
+            "recall_at_max_f1": 0.8260869565217391,
+            "threshold_at_max_f1": 0.5059817433357239
+          }
+        },
+        "mlp": {
+          "collision": {
+            "n": 3465,
+            "positives": 159,
+            "prevalence": 0.04588744588744589,
+            "pr_auc": 0.0720723399698302,
+            "roc_auc": 0.661391333462696,
+            "pr_trapezoid": 0.07126711500003796,
+            "max_f1": 0.17307692307692307,
+            "recall_at_max_f1": 0.4528301886792453,
+            "threshold_at_max_f1": -5.6515913009643555
+          },
+          "offroad": {
+            "n": 3465,
+            "positives": 106,
+            "prevalence": 0.030591630591630593,
+            "pr_auc": 0.15184581595494276,
+            "roc_auc": 0.7497879535126694,
+            "pr_trapezoid": 0.14778593652570074,
+            "max_f1": 0.24271844660194175,
+            "recall_at_max_f1": 0.2358490566037736,
+            "threshold_at_max_f1": 0.333473801612854
+          },
+          "goal": {
+            "n": 3465,
+            "positives": 23,
+            "prevalence": 0.006637806637806638,
+            "pr_auc": 0.019584560959112287,
+            "roc_auc": 0.7609579870146275,
+            "pr_trapezoid": 0.016833497318720952,
+            "max_f1": 0.05405405405405406,
+            "recall_at_max_f1": 0.043478260869565216,
+            "threshold_at_max_f1": 7.330439567565918
+          }
+        }
+      },
+      "imagined_1": {
+        "train_n": 13104,
+        "test_n": 3413,
+        "train_positives": [
+          466,
+          663,
+          70
+        ],
+        "test_positives": [
+          159,
+          105,
+          17
+        ],
+        "linear": {
+          "collision": {
+            "n": 3413,
+            "positives": 159,
+            "prevalence": 0.04658658072077351,
+            "pr_auc": 0.07814869278536056,
+            "roc_auc": 0.6753912939275512,
+            "pr_trapezoid": 0.07709542067747917,
+            "max_f1": 0.18110236220472442,
+            "recall_at_max_f1": 0.5786163522012578,
+            "threshold_at_max_f1": -0.019966542720794678
+          },
+          "offroad": {
+            "n": 3413,
+            "positives": 105,
+            "prevalence": 0.030764723117491944,
+            "pr_auc": 0.3210210772648312,
+            "roc_auc": 0.8247308113088041,
+            "pr_trapezoid": 0.31398489584214034,
+            "max_f1": 0.3917525773195876,
+            "recall_at_max_f1": 0.3619047619047619,
+            "threshold_at_max_f1": 1.9834561347961426
+          },
+          "goal": {
+            "n": 3413,
+            "positives": 17,
+            "prevalence": 0.004980955171403457,
+            "pr_auc": 0.027681786710857848,
+            "roc_auc": 0.8117681701655927,
+            "pr_trapezoid": 0.023005319441343035,
+            "max_f1": 0.08823529411764706,
+            "recall_at_max_f1": 0.17647058823529413,
+            "threshold_at_max_f1": 2.656031608581543
+          }
+        },
+        "mlp": {
+          "collision": {
+            "n": 3413,
+            "positives": 159,
+            "prevalence": 0.04658658072077351,
+            "pr_auc": 0.039267199278079395,
+            "roc_auc": 0.4511119357694255,
+            "pr_trapezoid": 0.03880898313257555,
+            "max_f1": 0.09555895865237365,
+            "recall_at_max_f1": 0.9811320754716981,
+            "threshold_at_max_f1": -18.28202247619629
+          },
+          "offroad": {
+            "n": 3413,
+            "positives": 105,
+            "prevalence": 0.030764723117491944,
+            "pr_auc": 0.0795194767547183,
+            "roc_auc": 0.7210197501007658,
+            "pr_trapezoid": 0.07736152470815105,
+            "max_f1": 0.1746031746031746,
+            "recall_at_max_f1": 0.20952380952380953,
+            "threshold_at_max_f1": -1.7514444589614868
+          },
+          "goal": {
+            "n": 3413,
+            "positives": 17,
+            "prevalence": 0.004980955171403457,
+            "pr_auc": 0.020932915903453808,
+            "roc_auc": 0.7460333956904317,
+            "pr_trapezoid": 0.01721919198200006,
+            "max_f1": 0.10256410256410256,
+            "recall_at_max_f1": 0.11764705882352941,
+            "threshold_at_max_f1": 3.2396962642669678
+          }
+        }
+      },
+      "imagined_2": {
+        "train_n": 12926,
+        "test_n": 3367,
+        "train_positives": [
+          465,
+          661,
+          70
+        ],
+        "test_positives": [
+          159,
+          104,
+          17
+        ],
+        "linear": {
+          "collision": {
+            "n": 3367,
+            "positives": 159,
+            "prevalence": 0.047223047223047224,
+            "pr_auc": 0.052113547976434055,
+            "roc_auc": 0.5415215891089886,
+            "pr_trapezoid": 0.05112688002672808,
+            "max_f1": 0.10369774919614148,
+            "recall_at_max_f1": 0.8113207547169812,
+            "threshold_at_max_f1": -1.3870277404785156
+          },
+          "offroad": {
+            "n": 3367,
+            "positives": 104,
+            "prevalence": 0.03088803088803089,
+            "pr_auc": 0.1979989433765212,
+            "roc_auc": 0.7933620547396214,
+            "pr_trapezoid": 0.19145838518160305,
+            "max_f1": 0.29427792915531337,
+            "recall_at_max_f1": 0.5192307692307693,
+            "threshold_at_max_f1": 1.3060704469680786
+          },
+          "goal": {
+            "n": 3367,
+            "positives": 17,
+            "prevalence": 0.005049005049005049,
+            "pr_auc": 0.025235092086090316,
+            "roc_auc": 0.8093415276558384,
+            "pr_trapezoid": 0.022071777995765443,
+            "max_f1": 0.1,
+            "recall_at_max_f1": 0.23529411764705882,
+            "threshold_at_max_f1": 2.320277214050293
+          }
+        },
+        "mlp": {
+          "collision": {
+            "n": 3367,
+            "positives": 159,
+            "prevalence": 0.047223047223047224,
+            "pr_auc": 0.03765577800898183,
+            "roc_auc": 0.37687424520459856,
+            "pr_trapezoid": 0.03624494245847336,
+            "max_f1": 0.09432261940522679,
+            "recall_at_max_f1": 0.9874213836477987,
+            "threshold_at_max_f1": -17.777999877929688
+          },
+          "offroad": {
+            "n": 3367,
+            "positives": 104,
+            "prevalence": 0.03088803088803089,
+            "pr_auc": 0.04501889809007148,
+            "roc_auc": 0.6503925127890803,
+            "pr_trapezoid": 0.04376104665416251,
+            "max_f1": 0.09474367293964958,
+            "recall_at_max_f1": 0.7019230769230769,
+            "threshold_at_max_f1": -9.133084297180176
+          },
+          "goal": {
+            "n": 3367,
+            "positives": 17,
+            "prevalence": 0.005049005049005049,
+            "pr_auc": 0.022766123789708197,
+            "roc_auc": 0.7416505706760317,
+            "pr_trapezoid": 0.01989082829428213,
+            "max_f1": 0.06944444444444445,
+            "recall_at_max_f1": 0.29411764705882354,
+            "threshold_at_max_f1": 0.11957164108753204
+          }
+        }
+      },
+      "imagined_3": {
+        "train_n": 12748,
+        "test_n": 3321,
+        "train_positives": [
+          462,
+          659,
+          70
+        ],
+        "test_positives": [
+          159,
+          102,
+          17
+        ],
+        "linear": {
+          "collision": {
+            "n": 3321,
+            "positives": 159,
+            "prevalence": 0.04787714543812105,
+            "pr_auc": 0.044345012263727585,
+            "roc_auc": 0.4714474956141921,
+            "pr_trapezoid": 0.04359675504213955,
+            "max_f1": 0.09948320413436693,
+            "recall_at_max_f1": 0.9685534591194969,
+            "threshold_at_max_f1": -2.262158155441284
+          },
+          "offroad": {
+            "n": 3321,
+            "positives": 102,
+            "prevalence": 0.03071364046973803,
+            "pr_auc": 0.13354313176637556,
+            "roc_auc": 0.7537903014576444,
+            "pr_trapezoid": 0.1300505053733562,
+            "max_f1": 0.24703087885985747,
+            "recall_at_max_f1": 0.5098039215686274,
+            "threshold_at_max_f1": 1.1492762565612793
+          },
+          "goal": {
+            "n": 3321,
+            "positives": 17,
+            "prevalence": 0.005118940078289671,
+            "pr_auc": 0.024269890830790602,
+            "roc_auc": 0.7804443811422874,
+            "pr_trapezoid": 0.021322128763304388,
+            "max_f1": 0.07894736842105263,
+            "recall_at_max_f1": 0.35294117647058826,
+            "threshold_at_max_f1": 1.679923176765442
+          }
+        },
+        "mlp": {
+          "collision": {
+            "n": 3321,
+            "positives": 159,
+            "prevalence": 0.04787714543812105,
+            "pr_auc": 0.04010857839560899,
+            "roc_auc": 0.3604815835849454,
+            "pr_trapezoid": 0.0385195658620513,
+            "max_f1": 0.09450222882615156,
+            "recall_at_max_f1": 1.0,
+            "threshold_at_max_f1": -20.75591468811035
+          },
+          "offroad": {
+            "n": 3321,
+            "positives": 102,
+            "prevalence": 0.03071364046973803,
+            "pr_auc": 0.03944126212773673,
+            "roc_auc": 0.5886555927123879,
+            "pr_trapezoid": 0.038237239092208115,
+            "max_f1": 0.09,
+            "recall_at_max_f1": 0.08823529411764706,
+            "threshold_at_max_f1": 0.6715379953384399
+          },
+          "goal": {
+            "n": 3321,
+            "positives": 17,
+            "prevalence": 0.005118940078289671,
+            "pr_auc": 0.02203901339965854,
+            "roc_auc": 0.7255376726961972,
+            "pr_trapezoid": 0.019618000243088015,
+            "max_f1": 0.07179487179487179,
+            "recall_at_max_f1": 0.4117647058823529,
+            "threshold_at_max_f1": -2.0782876014709473
+          }
+        }
+      }
+    },
+    "termination": {
+      "real_pre_unlabelled": {
+        "n": 16773,
+        "mean": 0.0008343853827824542,
+        "p95": 2.496083943697156e-05,
+        "p99": 0.0013172411778941432,
+        "max": 0.9553526639938354,
+        "calls": 5,
+        "trigger_rate": 0.00029809813390568174
+      },
+      "real_post": {
+        "distribution": {
+          "n": 16773,
+          "mean": 0.0008305890363377868,
+          "p95": 2.618907819851301e-05,
+          "p99": 0.0013398079387843488,
+          "max": 0.9553526639938354,
+          "calls": 5,
+          "trigger_rate": 0.00029809813390568174
+        },
+        "given_goal": {
+          "n": 119,
+          "mean": 0.0003012485910688731,
+          "p95": 0.00011087385428254493,
+          "p99": 0.007850156445056156,
+          "max": 0.023013005033135414,
+          "calls": 0,
+          "trigger_rate": 0.0
+        },
+        "given_non_goal": {
+          "n": 16654,
+          "mean": 0.0008343714017146931,
+          "p95": 2.531349155105993e-05,
+          "p99": 0.001286888465983843,
+          "max": 0.9553526639938354,
+          "calls": 5,
+          "trigger_rate": 0.00030022817341179294
+        },
+        "goal_pr_auc": 0.015576250517457783,
+        "non_goal_pr_auc": 0.9979513822329552,
+        "recall": 0.0,
+        "non_goal_fpr": 0.00030022817341179294,
+        "non_goal_recall": 0.9996997718265882
+      },
+      "executed": {
+        "1": {
+          "distribution": {
+            "n": 16773,
+            "mean": 6.740567813152258e-05,
+            "p95": 3.2492192985955612e-06,
+            "p99": 4.033311153761999e-05,
+            "max": 0.18920740485191345,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "given_goal": {
+            "n": 119,
+            "mean": 1.022137057140716e-05,
+            "p95": 4.4860428897663845e-05,
+            "p99": 0.00010306377094821054,
+            "max": 0.0004041639040224254,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "given_non_goal": {
+            "n": 16654,
+            "mean": 6.781428462843945e-05,
+            "p95": 3.0500782713715932e-06,
+            "p99": 3.870123302476762e-05,
+            "max": 0.18920740485191345,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "goal_pr_auc": 0.029992127030596345,
+          "non_goal_pr_auc": 0.9986943485730496,
+          "recall": 0.0,
+          "non_goal_fpr": 0.0,
+          "non_goal_recall": 1.0
+        },
+        "2": {
+          "distribution": {
+            "n": 16517,
+            "mean": 0.00025727622577183625,
+            "p95": 7.870477020333042e-06,
+            "p99": 8.988709741970527e-05,
+            "max": 0.9993793964385986,
+            "calls": 4,
+            "trigger_rate": 0.00024217472906702184
+          },
+          "given_goal": {
+            "n": 87,
+            "mean": 2.6795228996951305e-05,
+            "p95": 9.848123663687148e-05,
+            "p99": 0.0003314905706793071,
+            "max": 0.0005696806474588811,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "given_non_goal": {
+            "n": 16430,
+            "mean": 0.00025849666683814274,
+            "p95": 7.418617633447862e-06,
+            "p99": 8.768399609834866e-05,
+            "max": 0.9993793964385986,
+            "calls": 4,
+            "trigger_rate": 0.00024345709068776628
+          },
+          "goal_pr_auc": 0.0343327333097363,
+          "non_goal_pr_auc": 0.9993745579563102,
+          "recall": 0.0,
+          "non_goal_fpr": 0.00024345709068776628,
+          "non_goal_recall": 0.9997565429093123
+        },
+        "3": {
+          "distribution": {
+            "n": 16293,
+            "mean": 0.009346401309803801,
+            "p95": 0.00016666570445522587,
+            "p99": 0.343136122226715,
+            "max": 0.9998512268066406,
+            "calls": 146,
+            "trigger_rate": 0.008960903455471675
+          },
+          "given_goal": {
+            "n": 87,
+            "mean": 0.11694186737990347,
+            "p95": 0.9981506764888763,
+            "p99": 0.9995495283603668,
+            "max": 0.9997202754020691,
+            "calls": 11,
+            "trigger_rate": 0.12643678160919541
+          },
+          "given_non_goal": {
+            "n": 16206,
+            "mean": 0.008768787737787347,
+            "p95": 0.00013948449486633763,
+            "p99": 0.251777827739717,
+            "max": 0.9998512268066406,
+            "calls": 135,
+            "trigger_rate": 0.008330248056275453
+          },
+          "goal_pr_auc": 0.05181562472665331,
+          "non_goal_pr_auc": 0.999400931999938,
+          "recall": 0.12643678160919541,
+          "non_goal_fpr": 0.008330248056275453,
+          "non_goal_recall": 0.9916697519437245
+        }
+      },
+      "selected": {
+        "1": {
+          "n": 16773,
+          "mean": 6.744293180162518e-05,
+          "p95": 3.250876079619046e-06,
+          "p99": 4.03674789413339e-05,
+          "max": 0.18899503350257874,
+          "calls": 0,
+          "trigger_rate": 0.0
+        },
+        "2": {
+          "n": 16773,
+          "mean": 0.0004090184221215698,
+          "p95": 1.022226570057681e-05,
+          "p99": 8.717598771909228e-05,
+          "max": 0.9995588660240173,
+          "calls": 7,
+          "trigger_rate": 0.00041733738746795447
+        },
+        "3": {
+          "n": 16773,
+          "mean": 0.025265139731273013,
+          "p95": 0.0004400829784572089,
+          "p99": 0.9950009107589719,
+          "max": 0.9999104738235474,
+          "calls": 438,
+          "trigger_rate": 0.026113396530137722
+        }
+      },
+      "selected_valid_factual_action": {
+        "1": {
+          "distribution": {
+            "n": 16773,
+            "mean": 6.744293180162518e-05,
+            "p95": 3.250876079619046e-06,
+            "p99": 4.03674789413339e-05,
+            "max": 0.18899503350257874,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "given_goal": {
+            "n": 119,
+            "mean": 1.0237259843101993e-05,
+            "p95": 4.488272279559159e-05,
+            "p99": 0.00010311273304978367,
+            "max": 0.00040535887819714844,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "given_non_goal": {
+            "n": 16654,
+            "mean": 6.785169095636665e-05,
+            "p95": 3.0487675076073966e-06,
+            "p99": 3.865183967718653e-05,
+            "max": 0.18899503350257874,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "goal_pr_auc": 0.03000393098542977,
+          "non_goal_pr_auc": 0.9986944785131165,
+          "recall": 0.0,
+          "non_goal_fpr": 0.0,
+          "non_goal_recall": 1.0
+        },
+        "2": {
+          "distribution": {
+            "n": 30,
+            "mean": 1.3616493694690312e-06,
+            "p95": 7.83565924393768e-06,
+            "p99": 1.3131402338331102e-05,
+            "max": 1.4177458069752902e-05,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "given_goal": {
+            "n": 0
+          },
+          "given_non_goal": {
+            "n": 30,
+            "mean": 1.3616493694690312e-06,
+            "p95": 7.83565924393768e-06,
+            "p99": 1.3131402338331102e-05,
+            "max": 1.4177458069752902e-05,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "goal_pr_auc": null,
+          "non_goal_pr_auc": null,
+          "recall": null,
+          "non_goal_fpr": 0.0,
+          "non_goal_recall": 1.0
+        },
+        "3": {
+          "distribution": {
+            "n": 4,
+            "mean": 1.3692396407805063e-06,
+            "p95": 4.591265042108715e-06,
+            "p99": 5.235319131315918e-06,
+            "max": 5.396332653617719e-06,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "given_goal": {
+            "n": 0
+          },
+          "given_non_goal": {
+            "n": 4,
+            "mean": 1.3692396407805063e-06,
+            "p95": 4.591265042108715e-06,
+            "p99": 5.235319131315918e-06,
+            "max": 5.396332653617719e-06,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "goal_pr_auc": null,
+          "non_goal_pr_auc": null,
+          "recall": null,
+          "non_goal_fpr": 0.0,
+          "non_goal_recall": 1.0
+        }
+      },
+      "selected_prefix_matches": {
+        "1": {
+          "valid_origins": 16773,
+          "exact_matches": 16773
+        },
+        "2": {
+          "valid_origins": 16517,
+          "exact_matches": 30
+        },
+        "3": {
+          "valid_origins": 16293,
+          "exact_matches": 4
+        }
+      },
+      "selected_vs_subsequent_observed_outcome": {
+        "1": {
+          "distribution": {
+            "n": 16773,
+            "mean": 6.744293180162518e-05,
+            "p95": 3.250876079619046e-06,
+            "p99": 4.03674789413339e-05,
+            "max": 0.18899503350257874,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "given_goal": {
+            "n": 119,
+            "mean": 1.0237259843101993e-05,
+            "p95": 4.488272279559159e-05,
+            "p99": 0.00010311273304978367,
+            "max": 0.00040535887819714844,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "given_non_goal": {
+            "n": 16654,
+            "mean": 6.785169095636665e-05,
+            "p95": 3.0487675076073966e-06,
+            "p99": 3.865183967718653e-05,
+            "max": 0.18899503350257874,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "goal_pr_auc": 0.03000393098542977,
+          "non_goal_pr_auc": 0.9986944785131165,
+          "recall": 0.0,
+          "non_goal_fpr": 0.0,
+          "non_goal_recall": 1.0
+        },
+        "2": {
+          "distribution": {
+            "n": 16517,
+            "mean": 0.0004140146782746428,
+            "p95": 9.218078776029811e-06,
+            "p99": 8.562063856516044e-05,
+            "max": 0.9995588660240173,
+            "calls": 7,
+            "trigger_rate": 0.00042380577586728825
+          },
+          "given_goal": {
+            "n": 87,
+            "mean": 2.672655573141992e-05,
+            "p95": 0.00012484479229897262,
+            "p99": 0.0001862412519403734,
+            "max": 0.00029946898575872183,
+            "calls": 0,
+            "trigger_rate": 0.0
+          },
+          "given_non_goal": {
+            "n": 16430,
+            "mean": 0.00041606544313534035,
+            "p95": 8.599793545727139e-06,
+            "p99": 8.06147227558539e-05,
+            "max": 0.9995588660240173,
+            "calls": 7,
+            "trigger_rate": 0.000426049908703591
+          },
+          "goal_pr_auc": 0.035724535638248484,
+          "non_goal_pr_auc": 0.9993449250468295,
+          "recall": 0.0,
+          "non_goal_fpr": 0.000426049908703591,
+          "non_goal_recall": 0.9995739500912965
+        },
+        "3": {
+          "distribution": {
+            "n": 16293,
+            "mean": 0.023449990174175595,
+            "p95": 0.0003073080151807492,
+            "p99": 0.9938451766967773,
+            "max": 0.9999104738235474,
+            "calls": 395,
+            "trigger_rate": 0.02424354017062542
+          },
+          "given_goal": {
+            "n": 87,
+            "mean": 0.18464558932597183,
+            "p95": 0.9989972472190857,
+            "p99": 0.9995100331306458,
+            "max": 0.9997021555900574,
+            "calls": 16,
+            "trigger_rate": 0.1839080459770115
+          },
+          "given_non_goal": {
+            "n": 16206,
+            "mean": 0.02258463060819964,
+            "p95": 0.0002606779016787186,
+            "p99": 0.9927419692277909,
+            "max": 0.9999104738235474,
+            "calls": 379,
+            "trigger_rate": 0.023386400098728867
+          },
+          "goal_pr_auc": 0.03725044363150363,
+          "non_goal_pr_auc": 0.9993505767841686,
+          "recall": 0.1839080459770115,
+          "non_goal_fpr": 0.023386400098728867,
+          "non_goal_recall": 0.9766135999012712
+        }
+      },
+      "selected_any_cutoff": 0.026530733917605676,
+      "matched_complete_3_steps": {
+        "n": 16293,
+        "executed_any_cutoff": 0.009206407659731172,
+        "selected_any_cutoff": 0.024673172528079542
+      }
+    },
+    "checkpoints": {
+      "tdmpc2": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1/checkpoints/10m/final.pt",
+      "reference_ppo": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_10m/checkpoints/final.pt"
+    },
+    "reference_actions": "Archived same-state tanh(mean) from this target PPO checkpoint, with its own LSTM advanced in original scene order. Source: diagnostics_tdmpc2_10m/raw/replay-*.npz, field ppo."
+  },
+  "oracle": {
+    "coverage": {
+      "collision": {
+        "ppo_min": 0.5771632361132651,
+        "ppo_within_025": 0.0321875,
+        "ppo_within_05": 0.115234375,
+        "brake_min": 0.361199313912075,
+        "brake_within_025": 0.2005859375,
+        "brake_within_05": 0.3690234375,
+        "states_needing_prior_backfill": 0,
+        "total_unique_backfill": 0,
+        "actor_median_rank_percent": 96.28180039138942,
+        "actor_mean_state_median_rank_percent": 80.3894324853229,
+        "ppo_states_within_025": 17,
+        "ppo_states_within_05": 27,
+        "brake_states_within_025": 35,
+        "brake_states_within_05": 38
+      },
+      "offroad": {
+        "ppo_min": 0.6620855412352831,
+        "ppo_within_025": 0.0616015625,
+        "ppo_within_05": 0.1409375,
+        "brake_min": 0.25900590907782317,
+        "brake_within_025": 0.26390625,
+        "brake_within_05": 0.3785546875,
+        "states_needing_prior_backfill": 1,
+        "total_unique_backfill": 1,
+        "actor_median_rank_percent": 95.8904109589041,
+        "actor_mean_state_median_rank_percent": 80.6027397260274,
+        "ppo_states_within_025": 15,
+        "ppo_states_within_05": 23,
+        "brake_states_within_025": 39,
+        "brake_states_within_05": 43
+      }
+    },
+    "top1": {
+      "collision": {
+        "original": {
+          "states": 50,
+          "top1_true_G5": -1.4202899690214934,
+          "incident_rate": 0.92,
+          "top1_incidents": 46,
+          "mean_state_spearman": -0.18564370519372864,
+          "rankable_states": 50,
+          "top1_ties": 0,
+          "regret_within_16": 0.5034323474710233
+        },
+        "q0": {
+          "states": 50,
+          "top1_true_G5": -1.2808627469118616,
+          "incident_rate": 0.84,
+          "top1_incidents": 42,
+          "mean_state_spearman": -0.05634565453274425,
+          "rankable_states": 50,
+          "top1_ties": 0,
+          "regret_within_16": 0.36400512536139185
+        },
+        "q02": {
+          "states": 50,
+          "top1_true_G5": -1.3625380819447495,
+          "incident_rate": 0.9,
+          "top1_incidents": 45,
+          "mean_state_spearman": -0.1353135739706891,
+          "rankable_states": 50,
+          "top1_ties": 0,
+          "regret_within_16": 0.44568046039427955
+        },
+        "oracle": {
+          "states": 50,
+          "top1_true_G5": -0.9168576215504699,
+          "incident_rate": 0.72,
+          "top1_incidents": 36,
+          "mean_state_spearman": 1.0,
+          "rankable_states": 50,
+          "top1_ties": 0,
+          "regret_within_16": 0.0
+        }
+      },
+      "offroad": {
+        "original": {
+          "states": 50,
+          "top1_true_G5": -1.1145432881626676,
+          "incident_rate": 0.84,
+          "top1_incidents": 42,
+          "mean_state_spearman": -0.20837533262678762,
+          "rankable_states": 50,
+          "top1_ties": 0,
+          "regret_within_16": 0.5125010946002072
+        },
+        "q0": {
+          "states": 50,
+          "top1_true_G5": -1.1282464763919453,
+          "incident_rate": 0.84,
+          "top1_incidents": 42,
+          "mean_state_spearman": -0.1422934068234722,
+          "rankable_states": 50,
+          "top1_ties": 0,
+          "regret_within_16": 0.5262042828294848
+        },
+        "q02": {
+          "states": 50,
+          "top1_true_G5": -1.1467668182407107,
+          "incident_rate": 0.86,
+          "top1_incidents": 43,
+          "mean_state_spearman": -0.1385877842726836,
+          "rankable_states": 50,
+          "top1_ties": 0,
+          "regret_within_16": 0.5447246246782502
+        },
+        "oracle": {
+          "states": 50,
+          "top1_true_G5": -0.6020421935624602,
+          "incident_rate": 0.54,
+          "top1_incidents": 27,
+          "mean_state_spearman": 1.0,
+          "rankable_states": 50,
+          "top1_ties": 0,
+          "regret_within_16": 0.0
+        }
+      }
+    },
+    "flips": {
+      "n": 224,
+      "counts": {
+        "both": 37,
+        "neither": 173,
+        "archive_only": 10,
+        "replay_only": 4
+      },
+      "flip_flags": [
+        "arrived",
+        "collision",
+        "offroad"
+      ],
+      "changed": [
+        {
+          "map_id": 2538,
+          "scenario_id": "b55ffb55a0e0818c",
+          "target_track_id": 680,
+          "direction": "archive_only",
+          "historical": [
+            1,
+            0,
+            0
+          ],
+          "replay": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "map_id": 9271,
+          "scenario_id": "92de7fc5f4a3d84c",
+          "target_track_id": 3354,
+          "direction": "archive_only",
+          "historical": [
+            1,
+            0,
+            0
+          ],
+          "replay": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "map_id": 8943,
+          "scenario_id": "4599fdb98cce1c09",
+          "target_track_id": 476,
+          "direction": "archive_only",
+          "historical": [
+            1,
+            0,
+            0
+          ],
+          "replay": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "map_id": 9223,
+          "scenario_id": "fde30c0f8bb8ec11",
+          "target_track_id": 1061,
+          "direction": "archive_only",
+          "historical": [
+            1,
+            0,
+            0
+          ],
+          "replay": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "map_id": 3865,
+          "scenario_id": "8f88cd1d38253ada",
+          "target_track_id": 725,
+          "direction": "replay_only",
+          "historical": [
+            0,
+            0,
+            0
+          ],
+          "replay": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "map_id": 4416,
+          "scenario_id": "2206086fb4210dfc",
+          "target_track_id": 2701,
+          "direction": "archive_only",
+          "historical": [
+            1,
+            0,
+            0
+          ],
+          "replay": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "map_id": 3216,
+          "scenario_id": "df45a9bb9e6cb705",
+          "target_track_id": 1073,
+          "direction": "replay_only",
+          "historical": [
+            0,
+            1,
+            0
+          ],
+          "replay": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "map_id": 3620,
+          "scenario_id": "950ce3a80c3c1d87",
+          "target_track_id": 896,
+          "direction": "archive_only",
+          "historical": [
+            1,
+            0,
+            0
+          ],
+          "replay": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "map_id": 7829,
+          "scenario_id": "b0a04c8842f2fea0",
+          "target_track_id": 1938,
+          "direction": "archive_only",
+          "historical": [
+            1,
+            0,
+            0
+          ],
+          "replay": [
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "map_id": 9120,
+          "scenario_id": "b33f97df291f91de",
+          "target_track_id": 135,
+          "direction": "archive_only",
+          "historical": [
+            1,
+            0,
+            0
+          ],
+          "replay": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "map_id": 2951,
+          "scenario_id": "19d992298d377f21",
+          "target_track_id": 1702,
+          "direction": "archive_only",
+          "historical": [
+            1,
+            0,
+            0
+          ],
+          "replay": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "map_id": 7495,
+          "scenario_id": "2ee34548b5a59bc7",
+          "target_track_id": 3106,
+          "direction": "replay_only",
+          "historical": [
+            0,
+            0,
+            0
+          ],
+          "replay": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "map_id": 2983,
+          "scenario_id": "481db0d975883d94",
+          "target_track_id": 196,
+          "direction": "archive_only",
+          "historical": [
+            1,
+            0,
+            0
+          ],
+          "replay": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "map_id": 9988,
+          "scenario_id": "548b5c5ade71146b",
+          "target_track_id": 141,
+          "direction": "replay_only",
+          "historical": [
+            0,
+            0,
+            0
+          ],
+          "replay": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "attribution": "Matched target, initial distance and seed. The archive has episode outcomes, not per-step random draws/candidate banks; the two end-to-end runs alone cannot identify CUDA Graph versus numerical or MPPI sampling effects."
+    },
+    "eligible_states": {
+      "collision": 299,
+      "offroad": 343
+    },
+    "branches": 1600,
+    "seed": 20261119,
+    "max_prefix_obs_error": 0.0,
+    "prior_candidates": 24,
+    "gaussian_candidates": 488,
+    "bank_size": 512,
+    "representatives": 16,
+    "ranking": "0th percentile = highest predicted J; median over all 24 prior ranks across each stratum, mean of per-state distance minima and candidate proportions. Equal scores take midranks.",
+    "selection": "Unique entire 3x2 sequences. Top4, four prior IDs, favoring distinct plans; exact aliases refer to the same simulated sequence; missing distinct slots are supplemented by unused uniformly sampled sequences, two nearest each reference, four random remaining. Top-1 score ties choose lowest original candidate index. Oracle is the best of these 16 by actual discounted DDR only.",
+    "continuation": "Three forced candidate actions, followed by original MPPI at ticks 4/5. Same evaluation lane/tick RNG across alternatives; shadow replanning at ticks 2/3 maintains time-aligned warm start. Stop on true termination or time limit. Background frozen deterministic PPO throughout."
+  }
+}

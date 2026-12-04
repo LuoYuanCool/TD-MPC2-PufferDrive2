@@ -1,0 +1,68 @@
+{
+  "scope": "Frozen before reading any 144-scene ablation outcome. Applies to all H=3/H=5, P0/P1 combinations. No 256/512 outcomes enter selection.",
+  "development_unit": "For each of 144 scenes, average signed outcome differences equally across P0/P1 and H=3/H=5. Bootstrap whole paired scenes or repeated maps, preserving all four measurements. H=8 exploratory only.",
+  "objectives": {
+    "higher": [
+      "safe_success",
+      "success",
+      "average_speed"
+    ],
+    "lower": [
+      "collision_rate",
+      "offroad_rate",
+      "episode_cost"
+    ]
+  },
+  "noninferiority": {
+    "bounds": "Two-sided paired bootstrap 95% interval must lie inside the one-sided harm margin for each guard, compared to A, using the direction of benefit. Also retain the prespecified point-estimate sign guards.",
+    "margins": {
+      "success": 0.02,
+      "collision_rate": 0.01,
+      "offroad_rate": 0.01,
+      "average_speed": 0.2,
+      "episode_cost": 0.1
+    },
+    "rationale": "No more than one lost arrival per 50 scenes or one extra collision/offroad scene per 100. Speed margin 0.20 m/s (0.72 km/h). Additional 0.1 native episode-cost per scene corresponds to one extra event step per ten scenes. Operational tolerances, not estimated from variability."
+  },
+  "pareto": "All five formulas, raw means. Nondominated when no competitor is at least as good in all six objectives and strictly better in at least one. Publish pooled and P0/P1 x H3/H5 fronts and all paired comparisons.",
+  "order": [
+    "require Pareto-nondominated and original point-estimate guards vs A",
+    "require simultaneous passing of each prespecified noninferiority guard (intersection-union)",
+    "require positive safe success point gain and positive two-sided 95% lower bound versus A",
+    "choose largest lower 95% bound on safe success gain, then largest mean gain, then lowest collision, offroad, episode cost; any residual tie D, B, C, D_pure",
+    "if none qualifies use D alongside A as the prespecified fallback; no claim of established superiority"
+  ],
+  "confirmation_family": {
+    "dataset": "512 only",
+    "horizons": [
+      3,
+      5
+    ],
+    "hypotheses": [
+      {
+        "contrast": "P1-Best - P1-A",
+        "metric": "collision_rate",
+        "improvement": "decrease"
+      },
+      {
+        "contrast": "P1-Best - P1-A",
+        "metric": "safe_success",
+        "improvement": "increase"
+      },
+      {
+        "contrast": "interaction Best",
+        "metric": "safe_success",
+        "improvement": "increase"
+      },
+      {
+        "contrast": "P1-A - implicit",
+        "metric": "safe_success",
+        "improvement": "increase"
+      }
+    ],
+    "n_tests": 8,
+    "alpha": 0.05,
+    "h0": "signed mean benefit <= 0; positive indicates benefit. Under boundary mean zero center the paired difference; p=(1+count(centered bootstrap mean >= observed mean))/(20000+1). Step-down Holm over all 8 one-sided hypotheses. Two-sided percentile CIs unadjusted. Other effects and H8 exploratory."
+  },
+  "pairing": "scenario_id + target_track_id; cluster all scenes of repeated map_id, resample unique maps with replacement retaining all their rows. If maps unique this is ordinary paired scene bootstrap."
+}

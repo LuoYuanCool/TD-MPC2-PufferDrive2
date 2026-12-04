@@ -1,0 +1,183 @@
+{
+  "training": {
+    "env_steps": 10000000,
+    "rollouts": 2501,
+    "elapsed_seconds": 1124.9204386959318,
+    "audit": {
+      "training_transitions": 10000000,
+      "native_episodes_checked": 135695,
+      "training_arrivals": 28744,
+      "max_native_return_error": 2.2163709218148142e-05,
+      "action_min": [
+        -0.9999992847442627,
+        -0.9999883770942688
+      ],
+      "action_max": [
+        0.9999997019767761,
+        0.9999096989631653
+      ]
+    },
+    "observation_dim": 1121,
+    "action_dim": 2,
+    "reward": "native",
+    "evaluation_policy_deterministic": true,
+    "validated_scenarios": 256
+  },
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+  "seed": 1,
+  "baseline": "experiments/pufferdrive/migration_fixed/h3-10000000-steps/evaluations/tdmpc2-seed-1.json",
+  "validation_ids": "experiments/pufferdrive/ddr_v1/configs/validation-map-ids.json",
+  "native_adapter": "womd-sdc-replay-v2",
+  "reward": "native",
+  "outside_definition": "start_goal_distance >= 2 m; native success",
+  "bootstrap": {
+    "unit": "matched scenario",
+    "samples": 20000,
+    "seed": 20261122,
+    "method": "percentile, two-sided 95%"
+  },
+  "ppo": {
+    "success_rate": {
+      "mean": 0.32421875,
+      "n": 256,
+      "count": 83
+    },
+    "collision_rate": {
+      "mean": 0.421875,
+      "n": 256,
+      "count": 108
+    },
+    "offroad_rate": {
+      "mean": 0.5390625,
+      "n": 256,
+      "count": 138
+    },
+    "native_episode_return": {
+      "mean": -3.492794978323218,
+      "n": 256
+    },
+    "timeout_rate": {
+      "mean": 0.67578125,
+      "n": 256,
+      "count": 173
+    },
+    "route_completion": {
+      "mean": 0.415479923132807,
+      "n": 256
+    },
+    "average_speed_mps": {
+      "mean": 9.801030239520673,
+      "n": 256
+    },
+    "outside_success_rate": {
+      "mean": 0.22767857142857142,
+      "n": 224,
+      "count": 51
+    }
+  },
+  "tdmpc2": {
+    "success_rate": {
+      "mean": 0.1796875,
+      "n": 256,
+      "count": 46
+    },
+    "collision_rate": {
+      "mean": 0.41796875,
+      "n": 256,
+      "count": 107
+    },
+    "offroad_rate": {
+      "mean": 0.19921875,
+      "n": 256,
+      "count": 51
+    },
+    "native_episode_return": {
+      "mean": -5.1648292654936085,
+      "n": 256
+    },
+    "timeout_rate": {
+      "mean": 0.8203125,
+      "n": 256,
+      "count": 210
+    },
+    "route_completion": {
+      "mean": 0.39940239442512393,
+      "n": 256
+    },
+    "average_speed_mps": {
+      "mean": 2.8665292744713518,
+      "n": 256
+    },
+    "outside_success_rate": {
+      "mean": 0.0625,
+      "n": 224,
+      "count": 14
+    }
+  },
+  "paired": {
+    "success_rate": {
+      "n": 256,
+      "ppo_minus_tdmpc2": 0.14453125,
+      "ci95": [
+        0.09765625,
+        0.19140625
+      ]
+    },
+    "collision_rate": {
+      "n": 256,
+      "ppo_minus_tdmpc2": 0.00390625,
+      "ci95": [
+        -0.0703125,
+        0.078125
+      ]
+    },
+    "offroad_rate": {
+      "n": 256,
+      "ppo_minus_tdmpc2": 0.33984375,
+      "ci95": [
+        0.26953125,
+        0.41015625
+      ]
+    },
+    "native_episode_return": {
+      "n": 256,
+      "ppo_minus_tdmpc2": 1.6720342871703906,
+      "ci95": [
+        0.7218285139752879,
+        2.6625451623191094
+      ]
+    },
+    "timeout_rate": {
+      "n": 256,
+      "ppo_minus_tdmpc2": -0.14453125,
+      "ci95": [
+        -0.19140625,
+        -0.09765625
+      ]
+    },
+    "route_completion": {
+      "n": 256,
+      "ppo_minus_tdmpc2": 0.016077528707683086,
+      "ci95": [
+        -0.037721751222852616,
+        0.07008546232827935
+      ]
+    },
+    "average_speed_mps": {
+      "n": 256,
+      "ppo_minus_tdmpc2": 6.934500965049322,
+      "ci95": [
+        6.319359674152697,
+        7.550134211360805
+      ]
+    },
+    "outside_success_rate": {
+      "n": 224,
+      "ppo_minus_tdmpc2": 0.16517857142857142,
+      "ci95": [
+        0.11160714285714286,
+        0.21875
+      ]
+    }
+  }
+}

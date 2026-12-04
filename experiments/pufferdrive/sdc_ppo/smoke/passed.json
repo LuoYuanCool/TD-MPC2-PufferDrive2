@@ -1,0 +1,60 @@
+{
+  "env_steps": 20000,
+  "rollouts": 5,
+  "elapsed_seconds": 2.0840230430476367,
+  "audit": {
+    "training_transitions": 20000,
+    "native_episodes_checked": 196,
+    "training_arrivals": 71,
+    "max_native_return_error": 6.886257324367762e-06,
+    "action_min": [
+      -0.9841041564941406,
+      -0.9854663610458374
+    ],
+    "action_max": [
+      0.9845703840255737,
+      0.9845383763313293
+    ]
+  },
+  "observation_dim": 1121,
+  "action_dim": 2,
+  "reward": "native",
+  "evaluation_policy_deterministic": true,
+  "validated_scenarios": 256,
+  "passed": true,
+  "config": {
+    "seed": 1,
+    "steps": 10000000,
+    "milestones": [
+      250000,
+      500000,
+      1000000,
+      2000000,
+      5000000,
+      10000000
+    ],
+    "smoke_steps": 20000,
+    "baseline": "experiments/pufferdrive/migration_fixed/h3-10000000-steps",
+    "validation_ids": "experiments/pufferdrive/ddr_v1/configs/validation-map-ids.json",
+    "reward_mode": "native",
+    "train_envs": 125,
+    "train_workers": 16,
+    "rollout_length": 32,
+    "hidden_size": 256,
+    "gamma": 0.98,
+    "gae_lambda": 0.95,
+    "clip_ratio": 0.2,
+    "value_clip": 0.2,
+    "entropy_coef": 0.005,
+    "value_coef": 0.5,
+    "learning_rate": 0.0003,
+    "adam_eps": 1e-05,
+    "update_epochs": 4,
+    "minibatch": 500,
+    "max_grad_norm": 1.0,
+    "initial_log_std": -0.5,
+    "resume_interval": 100000,
+    "bootstrap_samples": 20000,
+    "bootstrap_seed": 20261122
+  }
+}

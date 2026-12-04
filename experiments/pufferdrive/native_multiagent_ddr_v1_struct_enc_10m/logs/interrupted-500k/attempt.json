@@ -1,0 +1,8 @@
+{
+  "ego_steps": 500000,
+  "updates": 500000,
+  "training_seconds": 2282.5038052429445,
+  "elapsed_through_error_seconds": 2329.9855473041534,
+  "cause": "500k validation completed; same-named historical results module was imported for CSV aggregation, causing the parent to exit before the first scheduled 2M full resume. Fresh Seed 1 replay from zero.",
+  "budget": "excluded from committed 10M steps and updates"
+}

@@ -1,0 +1,2 @@
+ego_steps,policy,scenarios,outside_scenarios,successes,success,outside_successes,outside_success_rate,collision_rate,offroad_rate,episode_reward,timeout_rate,route_completion,average_speed,clean_successes,outside_clean_successes,outside_clean_success_rate
+500000,mppi,256,224,106,0.4140625,74,0.33035714285714285,0.2578125,0.30078125,-4.026528105525908,0.5859375,0.7428049959910435,4.689161506905303,75,46,0.20535714285714285

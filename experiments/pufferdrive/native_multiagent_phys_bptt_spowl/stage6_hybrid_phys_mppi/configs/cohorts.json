@@ -1,0 +1,2406 @@
+{
+  "dev": [
+    {
+      "map_id": 2538,
+      "scenario_id": "b55ffb55a0e0818c",
+      "target_track_id": 680,
+      "start_goal_distance": 15.866255760192871
+    },
+    {
+      "map_id": 5560,
+      "scenario_id": "d018515d47383df1",
+      "target_track_id": 1601,
+      "start_goal_distance": 67.81952667236328
+    },
+    {
+      "map_id": 1167,
+      "scenario_id": "8a5512082056c4d0",
+      "target_track_id": 2139,
+      "start_goal_distance": 185.45382690429688
+    },
+    {
+      "map_id": 3223,
+      "scenario_id": "8e5d944c5cc0e1c4",
+      "target_track_id": 8859,
+      "start_goal_distance": 13.778352737426758
+    },
+    {
+      "map_id": 3687,
+      "scenario_id": "a838d70ad5b309d0",
+      "target_track_id": 4515,
+      "start_goal_distance": 99.41666412353516
+    },
+    {
+      "map_id": 7579,
+      "scenario_id": "63ee7deaa239a913",
+      "target_track_id": 39,
+      "start_goal_distance": 3.8388991355895996
+    },
+    {
+      "map_id": 1465,
+      "scenario_id": "f5ad129b5d24a99a",
+      "target_track_id": 147,
+      "start_goal_distance": 18.703847885131836
+    },
+    {
+      "map_id": 7652,
+      "scenario_id": "e60fbdc1a9ee0665",
+      "target_track_id": 1725,
+      "start_goal_distance": 7.927035808563232
+    },
+    {
+      "map_id": 2346,
+      "scenario_id": "c1ddd238efb8f0d7",
+      "target_track_id": 4532,
+      "start_goal_distance": 52.01945877075195
+    },
+    {
+      "map_id": 2272,
+      "scenario_id": "345a3b2c4eee3e79",
+      "target_track_id": 3812,
+      "start_goal_distance": 49.504425048828125
+    },
+    {
+      "map_id": 3556,
+      "scenario_id": "1a8056713997db80",
+      "target_track_id": 2004,
+      "start_goal_distance": 44.76266098022461
+    },
+    {
+      "map_id": 9628,
+      "scenario_id": "73e0fdf8ad64f24a",
+      "target_track_id": 590,
+      "start_goal_distance": 82.65386962890625
+    },
+    {
+      "map_id": 9784,
+      "scenario_id": "eff9aee8cb44c23f",
+      "target_track_id": 185,
+      "start_goal_distance": 151.43701171875
+    },
+    {
+      "map_id": 7190,
+      "scenario_id": "1523ba865b8b0e92",
+      "target_track_id": 6714,
+      "start_goal_distance": 21.60689353942871
+    },
+    {
+      "map_id": 2762,
+      "scenario_id": "208bcf4e96a46c24",
+      "target_track_id": 854,
+      "start_goal_distance": 51.89994812011719
+    },
+    {
+      "map_id": 9584,
+      "scenario_id": "7a064a1b75569033",
+      "target_track_id": 290,
+      "start_goal_distance": 3.0910301208496094
+    },
+    {
+      "map_id": 3370,
+      "scenario_id": "2adbbb873ab1b2bb",
+      "target_track_id": 201,
+      "start_goal_distance": 16.633655548095703
+    },
+    {
+      "map_id": 6249,
+      "scenario_id": "4e249b169b9ab19a",
+      "target_track_id": 53,
+      "start_goal_distance": 36.69062423706055
+    },
+    {
+      "map_id": 655,
+      "scenario_id": "66c5feb96e0ba96f",
+      "target_track_id": 2512,
+      "start_goal_distance": 88.17215728759766
+    },
+    {
+      "map_id": 1699,
+      "scenario_id": "29ebf5734fdefbe8",
+      "target_track_id": 532,
+      "start_goal_distance": 16.47353172302246
+    },
+    {
+      "map_id": 2221,
+      "scenario_id": "6b23ea1b705fc085",
+      "target_track_id": 2180,
+      "start_goal_distance": 178.61289978027344
+    },
+    {
+      "map_id": 3704,
+      "scenario_id": "f19395e3aa3666e",
+      "target_track_id": 1312,
+      "start_goal_distance": 60.72513198852539
+    },
+    {
+      "map_id": 3677,
+      "scenario_id": "aa3ae9d33bb9ad4b",
+      "target_track_id": 345,
+      "start_goal_distance": 60.27127456665039
+    },
+    {
+      "map_id": 9271,
+      "scenario_id": "92de7fc5f4a3d84c",
+      "target_track_id": 3354,
+      "start_goal_distance": 22.655406951904297
+    },
+    {
+      "map_id": 7282,
+      "scenario_id": "98bdf7830c3303c2",
+      "target_track_id": 1145,
+      "start_goal_distance": 38.232215881347656
+    },
+    {
+      "map_id": 9479,
+      "scenario_id": "17908516e7e4e99c",
+      "target_track_id": 1090,
+      "start_goal_distance": 34.24304962158203
+    },
+    {
+      "map_id": 5582,
+      "scenario_id": "2c2e0f9882f308ea",
+      "target_track_id": 131,
+      "start_goal_distance": 24.984376907348633
+    },
+    {
+      "map_id": 8530,
+      "scenario_id": "d1b1ec7be7755b88",
+      "target_track_id": 842,
+      "start_goal_distance": 25.67388153076172
+    },
+    {
+      "map_id": 9192,
+      "scenario_id": "bbd4325b11e4918b",
+      "target_track_id": 5302,
+      "start_goal_distance": 88.70599365234375
+    },
+    {
+      "map_id": 4585,
+      "scenario_id": "4f4ba26a88d4377",
+      "target_track_id": 8107,
+      "start_goal_distance": 19.930421829223633
+    },
+    {
+      "map_id": 3237,
+      "scenario_id": "97b45830bb6dab04",
+      "target_track_id": 3045,
+      "start_goal_distance": 8.054128646850586
+    },
+    {
+      "map_id": 9072,
+      "scenario_id": "94435fb877977bfa",
+      "target_track_id": 259,
+      "start_goal_distance": 13.284704208374023
+    },
+    {
+      "map_id": 9655,
+      "scenario_id": "ec211bd06e730f24",
+      "target_track_id": 1782,
+      "start_goal_distance": 51.092350006103516
+    },
+    {
+      "map_id": 9648,
+      "scenario_id": "dc95ad0f2a0eb4d5",
+      "target_track_id": 1228,
+      "start_goal_distance": 82.36908721923828
+    },
+    {
+      "map_id": 7681,
+      "scenario_id": "724e908b3de2695b",
+      "target_track_id": 3235,
+      "start_goal_distance": 21.115266799926758
+    },
+    {
+      "map_id": 1123,
+      "scenario_id": "ba2a46c79d6475cb",
+      "target_track_id": 469,
+      "start_goal_distance": 54.14569854736328
+    },
+    {
+      "map_id": 4835,
+      "scenario_id": "ae58b1fe5223fba1",
+      "target_track_id": 3947,
+      "start_goal_distance": 4.369140625
+    },
+    {
+      "map_id": 6338,
+      "scenario_id": "b102bb7f1cda8b1c",
+      "target_track_id": 2260,
+      "start_goal_distance": 95.87232971191406
+    },
+    {
+      "map_id": 470,
+      "scenario_id": "636e268e3ce09a5d",
+      "target_track_id": 435,
+      "start_goal_distance": 4.517788410186768
+    },
+    {
+      "map_id": 583,
+      "scenario_id": "e10a581f8f7141ea",
+      "target_track_id": 1742,
+      "start_goal_distance": 78.0218505859375
+    },
+    {
+      "map_id": 6453,
+      "scenario_id": "dcf682bc4cafed2f",
+      "target_track_id": 1683,
+      "start_goal_distance": 12.591872215270996
+    },
+    {
+      "map_id": 349,
+      "scenario_id": "3068b44a0e6d8317",
+      "target_track_id": 909,
+      "start_goal_distance": 10.37971019744873
+    },
+    {
+      "map_id": 6932,
+      "scenario_id": "a301022765dcd59e",
+      "target_track_id": 2510,
+      "start_goal_distance": 97.25276947021484
+    },
+    {
+      "map_id": 4366,
+      "scenario_id": "9c427c709cce8055",
+      "target_track_id": 3856,
+      "start_goal_distance": 12.524930953979492
+    },
+    {
+      "map_id": 6485,
+      "scenario_id": "7277575a9b03f46",
+      "target_track_id": 2015,
+      "start_goal_distance": 64.17839813232422
+    },
+    {
+      "map_id": 8238,
+      "scenario_id": "ac711d334f5e8abe",
+      "target_track_id": 8158,
+      "start_goal_distance": 3.7508678436279297
+    },
+    {
+      "map_id": 2920,
+      "scenario_id": "bc7b95369a704178",
+      "target_track_id": 247,
+      "start_goal_distance": 28.053943634033203
+    },
+    {
+      "map_id": 9569,
+      "scenario_id": "dcec3657343de955",
+      "target_track_id": 1288,
+      "start_goal_distance": 140.346923828125
+    },
+    {
+      "map_id": 9410,
+      "scenario_id": "ec3b4a1fccb6b91",
+      "target_track_id": 1955,
+      "start_goal_distance": 78.14500427246094
+    },
+    {
+      "map_id": 463,
+      "scenario_id": "73ff5ea2ab50a4fe",
+      "target_track_id": 3491,
+      "start_goal_distance": 146.6105499267578
+    },
+    {
+      "map_id": 365,
+      "scenario_id": "159b1f239eceb1ef",
+      "target_track_id": 3771,
+      "start_goal_distance": 49.91716766357422
+    },
+    {
+      "map_id": 3338,
+      "scenario_id": "a4004e8e38529114",
+      "target_track_id": 3399,
+      "start_goal_distance": 112.0141830444336
+    },
+    {
+      "map_id": 9674,
+      "scenario_id": "c8adb7cdb2461335",
+      "target_track_id": 3630,
+      "start_goal_distance": 11.58564567565918
+    },
+    {
+      "map_id": 3694,
+      "scenario_id": "543f05c868157d8c",
+      "target_track_id": 130,
+      "start_goal_distance": 33.60005187988281
+    },
+    {
+      "map_id": 8943,
+      "scenario_id": "4599fdb98cce1c09",
+      "target_track_id": 476,
+      "start_goal_distance": 25.0889892578125
+    },
+    {
+      "map_id": 6138,
+      "scenario_id": "46eca0e867aa9bd9",
+      "target_track_id": 68,
+      "start_goal_distance": 95.82386016845703
+    },
+    {
+      "map_id": 457,
+      "scenario_id": "df96e758e21779da",
+      "target_track_id": 1340,
+      "start_goal_distance": 19.519672393798828
+    },
+    {
+      "map_id": 9223,
+      "scenario_id": "fde30c0f8bb8ec11",
+      "target_track_id": 1061,
+      "start_goal_distance": 59.88397216796875
+    },
+    {
+      "map_id": 2239,
+      "scenario_id": "129db584368b278c",
+      "target_track_id": 5608,
+      "start_goal_distance": 8.195719718933105
+    },
+    {
+      "map_id": 3865,
+      "scenario_id": "8f88cd1d38253ada",
+      "target_track_id": 725,
+      "start_goal_distance": 27.15584373474121
+    },
+    {
+      "map_id": 9714,
+      "scenario_id": "d34e503f66ed8ba4",
+      "target_track_id": 170,
+      "start_goal_distance": 78.22261047363281
+    },
+    {
+      "map_id": 7274,
+      "scenario_id": "e39fbec43726e413",
+      "target_track_id": 2143,
+      "start_goal_distance": 40.09521484375
+    },
+    {
+      "map_id": 4781,
+      "scenario_id": "890b0cac6d43ee27",
+      "target_track_id": 2086,
+      "start_goal_distance": 161.2852325439453
+    },
+    {
+      "map_id": 5192,
+      "scenario_id": "e5a20ef9cef6f513",
+      "target_track_id": 1963,
+      "start_goal_distance": 19.164413452148438
+    },
+    {
+      "map_id": 9381,
+      "scenario_id": "be8fdd150e6fa6a5",
+      "target_track_id": 3226,
+      "start_goal_distance": 21.779733657836914
+    },
+    {
+      "map_id": 6078,
+      "scenario_id": "4a73cc8c25209686",
+      "target_track_id": 4649,
+      "start_goal_distance": 14.187028884887695
+    },
+    {
+      "map_id": 6631,
+      "scenario_id": "d9d943d9c590fb2c",
+      "target_track_id": 4417,
+      "start_goal_distance": 8.464984893798828
+    },
+    {
+      "map_id": 3180,
+      "scenario_id": "1b4b174ae38e66ed",
+      "target_track_id": 2838,
+      "start_goal_distance": 99.93168640136719
+    },
+    {
+      "map_id": 357,
+      "scenario_id": "d2fb0260b1f3e3a",
+      "target_track_id": 4737,
+      "start_goal_distance": 9.755781173706055
+    },
+    {
+      "map_id": 1475,
+      "scenario_id": "421346a0c88af333",
+      "target_track_id": 862,
+      "start_goal_distance": 16.242252349853516
+    },
+    {
+      "map_id": 8703,
+      "scenario_id": "ea7cb81bd898adc3",
+      "target_track_id": 600,
+      "start_goal_distance": 68.30081939697266
+    },
+    {
+      "map_id": 3308,
+      "scenario_id": "59e4ab656af8caea",
+      "target_track_id": 3556,
+      "start_goal_distance": 90.54035186767578
+    },
+    {
+      "map_id": 7778,
+      "scenario_id": "e388919ab5cdbc86",
+      "target_track_id": 101,
+      "start_goal_distance": 14.109786033630371
+    },
+    {
+      "map_id": 8912,
+      "scenario_id": "2e17f65d5e0f1be",
+      "target_track_id": 1339,
+      "start_goal_distance": 180.3172149658203
+    },
+    {
+      "map_id": 4416,
+      "scenario_id": "2206086fb4210dfc",
+      "target_track_id": 2701,
+      "start_goal_distance": 36.3515625
+    },
+    {
+      "map_id": 2833,
+      "scenario_id": "727830b42db0b22e",
+      "target_track_id": 78,
+      "start_goal_distance": 83.60551452636719
+    },
+    {
+      "map_id": 3216,
+      "scenario_id": "df45a9bb9e6cb705",
+      "target_track_id": 1073,
+      "start_goal_distance": 10.337359428405762
+    },
+    {
+      "map_id": 223,
+      "scenario_id": "71e7d0034483a5d5",
+      "target_track_id": 64,
+      "start_goal_distance": 99.4078598022461
+    },
+    {
+      "map_id": 1385,
+      "scenario_id": "d7b20df5521510ff",
+      "target_track_id": 1298,
+      "start_goal_distance": 30.10561180114746
+    },
+    {
+      "map_id": 2509,
+      "scenario_id": "8516dcaa7047b360",
+      "target_track_id": 810,
+      "start_goal_distance": 49.43014144897461
+    },
+    {
+      "map_id": 6374,
+      "scenario_id": "d41fff47e43a6ea1",
+      "target_track_id": 4435,
+      "start_goal_distance": 21.884279251098633
+    },
+    {
+      "map_id": 5475,
+      "scenario_id": "b2b6ed905b9ec5dc",
+      "target_track_id": 1777,
+      "start_goal_distance": 16.98529624938965
+    },
+    {
+      "map_id": 2978,
+      "scenario_id": "bde7da8fe6c4c17d",
+      "target_track_id": 3317,
+      "start_goal_distance": 2.9108901023864746
+    },
+    {
+      "map_id": 2285,
+      "scenario_id": "3a9379df0c06c31f",
+      "target_track_id": 794,
+      "start_goal_distance": 73.3280029296875
+    },
+    {
+      "map_id": 6518,
+      "scenario_id": "1081536c3484a484",
+      "target_track_id": 3620,
+      "start_goal_distance": 92.99623107910156
+    },
+    {
+      "map_id": 5958,
+      "scenario_id": "c823a4e59bd63a17",
+      "target_track_id": 1038,
+      "start_goal_distance": 45.98359680175781
+    },
+    {
+      "map_id": 2629,
+      "scenario_id": "68c5eb7c00ef5510",
+      "target_track_id": 4141,
+      "start_goal_distance": 88.49645233154297
+    },
+    {
+      "map_id": 7532,
+      "scenario_id": "3c530bbab5e454e8",
+      "target_track_id": 576,
+      "start_goal_distance": 41.66626739501953
+    },
+    {
+      "map_id": 8264,
+      "scenario_id": "d19e8aa04c877236",
+      "target_track_id": 403,
+      "start_goal_distance": 97.16783142089844
+    },
+    {
+      "map_id": 3803,
+      "scenario_id": "5036c092ace1236a",
+      "target_track_id": 1968,
+      "start_goal_distance": 49.0981330871582
+    },
+    {
+      "map_id": 10,
+      "scenario_id": "3a7c04d2bd7807eb",
+      "target_track_id": 4563,
+      "start_goal_distance": 31.2731990814209
+    },
+    {
+      "map_id": 2714,
+      "scenario_id": "1ba9218714ff2205",
+      "target_track_id": 2945,
+      "start_goal_distance": 41.711280822753906
+    },
+    {
+      "map_id": 890,
+      "scenario_id": "6ddbaa0e546532c6",
+      "target_track_id": 2563,
+      "start_goal_distance": 19.37635612487793
+    },
+    {
+      "map_id": 9811,
+      "scenario_id": "67ca85890e486d02",
+      "target_track_id": 2454,
+      "start_goal_distance": 12.002401351928711
+    },
+    {
+      "map_id": 1740,
+      "scenario_id": "83df721ad82f5cac",
+      "target_track_id": 1131,
+      "start_goal_distance": 28.200939178466797
+    },
+    {
+      "map_id": 7677,
+      "scenario_id": "d7cc75a3101eead8",
+      "target_track_id": 2469,
+      "start_goal_distance": 166.07716369628906
+    },
+    {
+      "map_id": 1914,
+      "scenario_id": "83d7e71abff67e62",
+      "target_track_id": 4141,
+      "start_goal_distance": 114.40557098388672
+    },
+    {
+      "map_id": 2348,
+      "scenario_id": "695366461bd37341",
+      "target_track_id": 56,
+      "start_goal_distance": 45.29412841796875
+    },
+    {
+      "map_id": 8975,
+      "scenario_id": "5900dc4fea103082",
+      "target_track_id": 4141,
+      "start_goal_distance": 34.812965393066406
+    },
+    {
+      "map_id": 7829,
+      "scenario_id": "b0a04c8842f2fea0",
+      "target_track_id": 1938,
+      "start_goal_distance": 60.097564697265625
+    },
+    {
+      "map_id": 9120,
+      "scenario_id": "b33f97df291f91de",
+      "target_track_id": 135,
+      "start_goal_distance": 18.13899803161621
+    },
+    {
+      "map_id": 6571,
+      "scenario_id": "ba1669ca1c4874ca",
+      "target_track_id": 4271,
+      "start_goal_distance": 28.839651107788086
+    },
+    {
+      "map_id": 1696,
+      "scenario_id": "9e4643a024271680",
+      "target_track_id": 3390,
+      "start_goal_distance": 27.084699630737305
+    },
+    {
+      "map_id": 8129,
+      "scenario_id": "d93f9b6f0e8a771b",
+      "target_track_id": 3161,
+      "start_goal_distance": 6.529314994812012
+    },
+    {
+      "map_id": 9670,
+      "scenario_id": "2c0767313b28883b",
+      "target_track_id": 3354,
+      "start_goal_distance": 76.4870834350586
+    },
+    {
+      "map_id": 2960,
+      "scenario_id": "587803f94fff22c5",
+      "target_track_id": 1024,
+      "start_goal_distance": 39.245235443115234
+    },
+    {
+      "map_id": 7900,
+      "scenario_id": "26597a5a95c142ef",
+      "target_track_id": 1564,
+      "start_goal_distance": 100.12818145751953
+    },
+    {
+      "map_id": 4431,
+      "scenario_id": "aa159317c7b29873",
+      "target_track_id": 3080,
+      "start_goal_distance": 49.349979400634766
+    },
+    {
+      "map_id": 2951,
+      "scenario_id": "19d992298d377f21",
+      "target_track_id": 1702,
+      "start_goal_distance": 29.49551010131836
+    },
+    {
+      "map_id": 7429,
+      "scenario_id": "9ca47356ab637d80",
+      "target_track_id": 182,
+      "start_goal_distance": 13.904947280883789
+    },
+    {
+      "map_id": 7487,
+      "scenario_id": "8dc10685fa066fc5",
+      "target_track_id": 4998,
+      "start_goal_distance": 33.49668884277344
+    },
+    {
+      "map_id": 7072,
+      "scenario_id": "bf74bcf09a685f54",
+      "target_track_id": 3175,
+      "start_goal_distance": 31.33011245727539
+    },
+    {
+      "map_id": 8591,
+      "scenario_id": "c063fb2642a312d6",
+      "target_track_id": 2704,
+      "start_goal_distance": 20.11390495300293
+    },
+    {
+      "map_id": 2678,
+      "scenario_id": "3120d73163b8e88d",
+      "target_track_id": 1452,
+      "start_goal_distance": 34.453983306884766
+    },
+    {
+      "map_id": 2990,
+      "scenario_id": "371cf035d676f2a7",
+      "target_track_id": 3299,
+      "start_goal_distance": 5.240350723266602
+    },
+    {
+      "map_id": 261,
+      "scenario_id": "14176d10de230870",
+      "target_track_id": 124,
+      "start_goal_distance": 16.597536087036133
+    },
+    {
+      "map_id": 3526,
+      "scenario_id": "39f8e5c36e51ceb0",
+      "target_track_id": 2976,
+      "start_goal_distance": 92.6242446899414
+    },
+    {
+      "map_id": 2415,
+      "scenario_id": "29488a4d614b4e4",
+      "target_track_id": 2731,
+      "start_goal_distance": 31.555299758911133
+    },
+    {
+      "map_id": 3864,
+      "scenario_id": "90bcba9ae24f181",
+      "target_track_id": 1248,
+      "start_goal_distance": 53.74917221069336
+    },
+    {
+      "map_id": 556,
+      "scenario_id": "8a01f5fd38074b1e",
+      "target_track_id": 2280,
+      "start_goal_distance": 59.766395568847656
+    },
+    {
+      "map_id": 5251,
+      "scenario_id": "532720f1568146f4",
+      "target_track_id": 2710,
+      "start_goal_distance": 33.72005844116211
+    },
+    {
+      "map_id": 7054,
+      "scenario_id": "a5da0765eba1106a",
+      "target_track_id": 2277,
+      "start_goal_distance": 24.013168334960938
+    },
+    {
+      "map_id": 6329,
+      "scenario_id": "59f1195d84425084",
+      "target_track_id": 2128,
+      "start_goal_distance": 146.1560516357422
+    },
+    {
+      "map_id": 5789,
+      "scenario_id": "f04341facafbf83f",
+      "target_track_id": 1237,
+      "start_goal_distance": 112.52622985839844
+    },
+    {
+      "map_id": 6413,
+      "scenario_id": "88490c6d436a576f",
+      "target_track_id": 4319,
+      "start_goal_distance": 8.575897216796875
+    },
+    {
+      "map_id": 9419,
+      "scenario_id": "2e26d8c059506494",
+      "target_track_id": 2110,
+      "start_goal_distance": 38.75682830810547
+    },
+    {
+      "map_id": 3022,
+      "scenario_id": "37a442a7faf78c6d",
+      "target_track_id": 7921,
+      "start_goal_distance": 7.371577262878418
+    },
+    {
+      "map_id": 1198,
+      "scenario_id": "e4e34e4e85fcefd0",
+      "target_track_id": 892,
+      "start_goal_distance": 161.85986328125
+    },
+    {
+      "map_id": 7016,
+      "scenario_id": "5d3ce8b82d2f5608",
+      "target_track_id": 2842,
+      "start_goal_distance": 60.600826263427734
+    },
+    {
+      "map_id": 7468,
+      "scenario_id": "98f4cc265c9280d5",
+      "target_track_id": 6296,
+      "start_goal_distance": 8.216331481933594
+    },
+    {
+      "map_id": 7495,
+      "scenario_id": "2ee34548b5a59bc7",
+      "target_track_id": 3106,
+      "start_goal_distance": 10.432303428649902
+    },
+    {
+      "map_id": 1024,
+      "scenario_id": "f4a8ca681ef534b4",
+      "target_track_id": 1460,
+      "start_goal_distance": 273.7575988769531
+    },
+    {
+      "map_id": 7283,
+      "scenario_id": "c0e42717755c1c11",
+      "target_track_id": 160,
+      "start_goal_distance": 10.370966911315918
+    },
+    {
+      "map_id": 8324,
+      "scenario_id": "f2b59ca7e5c581e4",
+      "target_track_id": 277,
+      "start_goal_distance": 179.77719116210938
+    },
+    {
+      "map_id": 5943,
+      "scenario_id": "d4c1f0be48ea8a73",
+      "target_track_id": 7175,
+      "start_goal_distance": 20.65666961669922
+    },
+    {
+      "map_id": 4762,
+      "scenario_id": "bd4218a5bbe4051",
+      "target_track_id": 7048,
+      "start_goal_distance": 7.0514235496521
+    },
+    {
+      "map_id": 3712,
+      "scenario_id": "955ac75f9dd2ca1c",
+      "target_track_id": 2376,
+      "start_goal_distance": 15.05346965789795
+    },
+    {
+      "map_id": 7302,
+      "scenario_id": "93481368ecf12e3e",
+      "target_track_id": 2554,
+      "start_goal_distance": 17.096845626831055
+    },
+    {
+      "map_id": 5224,
+      "scenario_id": "e259af0fadca129f",
+      "target_track_id": 1989,
+      "start_goal_distance": 39.594974517822266
+    },
+    {
+      "map_id": 8621,
+      "scenario_id": "b2125a1343c05f35",
+      "target_track_id": 3187,
+      "start_goal_distance": 13.336371421813965
+    },
+    {
+      "map_id": 7277,
+      "scenario_id": "864ba8308eeec24c",
+      "target_track_id": 6687,
+      "start_goal_distance": 46.28105545043945
+    },
+    {
+      "map_id": 2983,
+      "scenario_id": "481db0d975883d94",
+      "target_track_id": 196,
+      "start_goal_distance": 62.739566802978516
+    },
+    {
+      "map_id": 9988,
+      "scenario_id": "548b5c5ade71146b",
+      "target_track_id": 141,
+      "start_goal_distance": 12.64125919342041
+    },
+    {
+      "map_id": 1913,
+      "scenario_id": "bb7878c7679dcbab",
+      "target_track_id": 147,
+      "start_goal_distance": 16.510452270507812
+    }
+  ],
+  "history": [
+    {
+      "map_id": 7199,
+      "scenario_id": "6b9c03aece1de25b",
+      "target_track_id": 1105,
+      "start_goal_distance": 10.447040557861328
+    },
+    {
+      "map_id": 2538,
+      "scenario_id": "b55ffb55a0e0818c",
+      "target_track_id": 680,
+      "start_goal_distance": 15.866255760192871
+    },
+    {
+      "map_id": 490,
+      "scenario_id": "7af3c558a614eea1",
+      "target_track_id": 3696,
+      "start_goal_distance": 13.939115524291992
+    },
+    {
+      "map_id": 5560,
+      "scenario_id": "d018515d47383df1",
+      "target_track_id": 1601,
+      "start_goal_distance": 67.81952667236328
+    },
+    {
+      "map_id": 6075,
+      "scenario_id": "c79b4bd185b933ae",
+      "target_track_id": 4638,
+      "start_goal_distance": 0.0011204564943909645
+    },
+    {
+      "map_id": 1167,
+      "scenario_id": "8a5512082056c4d0",
+      "target_track_id": 2139,
+      "start_goal_distance": 185.45382690429688
+    },
+    {
+      "map_id": 3223,
+      "scenario_id": "8e5d944c5cc0e1c4",
+      "target_track_id": 8859,
+      "start_goal_distance": 13.778352737426758
+    },
+    {
+      "map_id": 3687,
+      "scenario_id": "a838d70ad5b309d0",
+      "target_track_id": 4515,
+      "start_goal_distance": 99.41666412353516
+    },
+    {
+      "map_id": 3387,
+      "scenario_id": "7f1bd9f32b19355e",
+      "target_track_id": 1191,
+      "start_goal_distance": 20.258594512939453
+    },
+    {
+      "map_id": 7579,
+      "scenario_id": "63ee7deaa239a913",
+      "target_track_id": 39,
+      "start_goal_distance": 3.8388991355895996
+    },
+    {
+      "map_id": 8460,
+      "scenario_id": "c2c1d83e3d83ea63",
+      "target_track_id": 2248,
+      "start_goal_distance": 181.07110595703125
+    },
+    {
+      "map_id": 4371,
+      "scenario_id": "92808234702f7b64",
+      "target_track_id": 1070,
+      "start_goal_distance": 27.890825271606445
+    },
+    {
+      "map_id": 7464,
+      "scenario_id": "11b7c415740971b0",
+      "target_track_id": 62,
+      "start_goal_distance": 34.51614761352539
+    },
+    {
+      "map_id": 1465,
+      "scenario_id": "f5ad129b5d24a99a",
+      "target_track_id": 147,
+      "start_goal_distance": 18.703847885131836
+    },
+    {
+      "map_id": 3018,
+      "scenario_id": "136e90da42a4dcc6",
+      "target_track_id": 109,
+      "start_goal_distance": 11.42513370513916
+    },
+    {
+      "map_id": 7652,
+      "scenario_id": "e60fbdc1a9ee0665",
+      "target_track_id": 1725,
+      "start_goal_distance": 7.927035808563232
+    },
+    {
+      "map_id": 2346,
+      "scenario_id": "c1ddd238efb8f0d7",
+      "target_track_id": 4532,
+      "start_goal_distance": 52.01945877075195
+    },
+    {
+      "map_id": 7021,
+      "scenario_id": "e43c16a8c68ae55f",
+      "target_track_id": 5634,
+      "start_goal_distance": 140.22988891601562
+    },
+    {
+      "map_id": 2272,
+      "scenario_id": "345a3b2c4eee3e79",
+      "target_track_id": 3812,
+      "start_goal_distance": 49.504425048828125
+    },
+    {
+      "map_id": 3880,
+      "scenario_id": "a3a7b85d4be25b17",
+      "target_track_id": 1098,
+      "start_goal_distance": 0.8892547488212585
+    },
+    {
+      "map_id": 8061,
+      "scenario_id": "49b615604481c3a6",
+      "target_track_id": 3551,
+      "start_goal_distance": 29.926088333129883
+    },
+    {
+      "map_id": 3556,
+      "scenario_id": "1a8056713997db80",
+      "target_track_id": 2004,
+      "start_goal_distance": 44.76266098022461
+    },
+    {
+      "map_id": 9740,
+      "scenario_id": "e5beb72d7888a63f",
+      "target_track_id": 1294,
+      "start_goal_distance": 25.949325561523438
+    },
+    {
+      "map_id": 8743,
+      "scenario_id": "4aad0a857ec1117c",
+      "target_track_id": 1144,
+      "start_goal_distance": 56.83974075317383
+    },
+    {
+      "map_id": 9628,
+      "scenario_id": "73e0fdf8ad64f24a",
+      "target_track_id": 590,
+      "start_goal_distance": 82.65386962890625
+    },
+    {
+      "map_id": 4394,
+      "scenario_id": "8ac277c695408068",
+      "target_track_id": 4141,
+      "start_goal_distance": 0.9578021168708801
+    },
+    {
+      "map_id": 9784,
+      "scenario_id": "eff9aee8cb44c23f",
+      "target_track_id": 185,
+      "start_goal_distance": 151.43701171875
+    },
+    {
+      "map_id": 7190,
+      "scenario_id": "1523ba865b8b0e92",
+      "target_track_id": 6714,
+      "start_goal_distance": 21.60689353942871
+    },
+    {
+      "map_id": 2762,
+      "scenario_id": "208bcf4e96a46c24",
+      "target_track_id": 854,
+      "start_goal_distance": 51.89994812011719
+    },
+    {
+      "map_id": 9584,
+      "scenario_id": "7a064a1b75569033",
+      "target_track_id": 290,
+      "start_goal_distance": 3.0910301208496094
+    },
+    {
+      "map_id": 8010,
+      "scenario_id": "88812c979a461ee1",
+      "target_track_id": 997,
+      "start_goal_distance": 31.895357131958008
+    },
+    {
+      "map_id": 3370,
+      "scenario_id": "2adbbb873ab1b2bb",
+      "target_track_id": 201,
+      "start_goal_distance": 16.633655548095703
+    },
+    {
+      "map_id": 3751,
+      "scenario_id": "e8bb5b5c454418a0",
+      "target_track_id": 2233,
+      "start_goal_distance": 16.151525497436523
+    },
+    {
+      "map_id": 6249,
+      "scenario_id": "4e249b169b9ab19a",
+      "target_track_id": 53,
+      "start_goal_distance": 36.69062423706055
+    },
+    {
+      "map_id": 8007,
+      "scenario_id": "115f889cc0f6cab5",
+      "target_track_id": 696,
+      "start_goal_distance": 52.9578971862793
+    },
+    {
+      "map_id": 9721,
+      "scenario_id": "dd5b0b9d29fa1dce",
+      "target_track_id": 816,
+      "start_goal_distance": 151.61404418945312
+    },
+    {
+      "map_id": 655,
+      "scenario_id": "66c5feb96e0ba96f",
+      "target_track_id": 2512,
+      "start_goal_distance": 88.17215728759766
+    },
+    {
+      "map_id": 1699,
+      "scenario_id": "29ebf5734fdefbe8",
+      "target_track_id": 532,
+      "start_goal_distance": 16.47353172302246
+    },
+    {
+      "map_id": 298,
+      "scenario_id": "c4f5468269e82ea6",
+      "target_track_id": 3952,
+      "start_goal_distance": 14.576020240783691
+    },
+    {
+      "map_id": 5267,
+      "scenario_id": "e8d6b1b09962d619",
+      "target_track_id": 2719,
+      "start_goal_distance": 58.61731719970703
+    },
+    {
+      "map_id": 2980,
+      "scenario_id": "62815da7532fc3b8",
+      "target_track_id": 243,
+      "start_goal_distance": 8.416607856750488
+    },
+    {
+      "map_id": 2956,
+      "scenario_id": "e154c638f3f2b587",
+      "target_track_id": 3798,
+      "start_goal_distance": 20.719430923461914
+    },
+    {
+      "map_id": 7159,
+      "scenario_id": "abc82edcdf892d6a",
+      "target_track_id": 882,
+      "start_goal_distance": 23.552608489990234
+    },
+    {
+      "map_id": 2221,
+      "scenario_id": "6b23ea1b705fc085",
+      "target_track_id": 2180,
+      "start_goal_distance": 178.61289978027344
+    },
+    {
+      "map_id": 3704,
+      "scenario_id": "f19395e3aa3666e",
+      "target_track_id": 1312,
+      "start_goal_distance": 60.72513198852539
+    },
+    {
+      "map_id": 3677,
+      "scenario_id": "aa3ae9d33bb9ad4b",
+      "target_track_id": 345,
+      "start_goal_distance": 60.27127456665039
+    },
+    {
+      "map_id": 323,
+      "scenario_id": "b7d2e68bba6a6b8e",
+      "target_track_id": 2509,
+      "start_goal_distance": 43.9688835144043
+    },
+    {
+      "map_id": 9271,
+      "scenario_id": "92de7fc5f4a3d84c",
+      "target_track_id": 3354,
+      "start_goal_distance": 22.655406951904297
+    },
+    {
+      "map_id": 1190,
+      "scenario_id": "26012d8de3d7c83b",
+      "target_track_id": 29,
+      "start_goal_distance": 30.412586212158203
+    },
+    {
+      "map_id": 6846,
+      "scenario_id": "fe77ad61f90a2819",
+      "target_track_id": 3246,
+      "start_goal_distance": 154.4375
+    },
+    {
+      "map_id": 7282,
+      "scenario_id": "98bdf7830c3303c2",
+      "target_track_id": 1145,
+      "start_goal_distance": 38.232215881347656
+    },
+    {
+      "map_id": 571,
+      "scenario_id": "572543ae8c27b575",
+      "target_track_id": 132,
+      "start_goal_distance": 0.0013918157201260328
+    },
+    {
+      "map_id": 9479,
+      "scenario_id": "17908516e7e4e99c",
+      "target_track_id": 1090,
+      "start_goal_distance": 34.24304962158203
+    },
+    {
+      "map_id": 3608,
+      "scenario_id": "f2424e5740e16fe6",
+      "target_track_id": 2542,
+      "start_goal_distance": 52.566593170166016
+    },
+    {
+      "map_id": 5582,
+      "scenario_id": "2c2e0f9882f308ea",
+      "target_track_id": 131,
+      "start_goal_distance": 24.984376907348633
+    },
+    {
+      "map_id": 4078,
+      "scenario_id": "57696f633c1a169",
+      "target_track_id": 1542,
+      "start_goal_distance": 28.29329490661621
+    },
+    {
+      "map_id": 8530,
+      "scenario_id": "d1b1ec7be7755b88",
+      "target_track_id": 842,
+      "start_goal_distance": 25.67388153076172
+    },
+    {
+      "map_id": 6264,
+      "scenario_id": "9662e4e1b2dbd06a",
+      "target_track_id": 2836,
+      "start_goal_distance": 20.45303726196289
+    },
+    {
+      "map_id": 9192,
+      "scenario_id": "bbd4325b11e4918b",
+      "target_track_id": 5302,
+      "start_goal_distance": 88.70599365234375
+    },
+    {
+      "map_id": 4120,
+      "scenario_id": "3faa20bffdab53e",
+      "target_track_id": 2028,
+      "start_goal_distance": 36.64619445800781
+    },
+    {
+      "map_id": 4585,
+      "scenario_id": "4f4ba26a88d4377",
+      "target_track_id": 8107,
+      "start_goal_distance": 19.930421829223633
+    },
+    {
+      "map_id": 3237,
+      "scenario_id": "97b45830bb6dab04",
+      "target_track_id": 3045,
+      "start_goal_distance": 8.054128646850586
+    },
+    {
+      "map_id": 9072,
+      "scenario_id": "94435fb877977bfa",
+      "target_track_id": 259,
+      "start_goal_distance": 13.284704208374023
+    },
+    {
+      "map_id": 9655,
+      "scenario_id": "ec211bd06e730f24",
+      "target_track_id": 1782,
+      "start_goal_distance": 51.092350006103516
+    },
+    {
+      "map_id": 6470,
+      "scenario_id": "58b46ada7e32dcc8",
+      "target_track_id": 301,
+      "start_goal_distance": 123.13922882080078
+    },
+    {
+      "map_id": 9648,
+      "scenario_id": "dc95ad0f2a0eb4d5",
+      "target_track_id": 1228,
+      "start_goal_distance": 82.36908721923828
+    },
+    {
+      "map_id": 7681,
+      "scenario_id": "724e908b3de2695b",
+      "target_track_id": 3235,
+      "start_goal_distance": 21.115266799926758
+    },
+    {
+      "map_id": 6673,
+      "scenario_id": "b0dc32642eac8186",
+      "target_track_id": 1906,
+      "start_goal_distance": 114.219482421875
+    },
+    {
+      "map_id": 6102,
+      "scenario_id": "acac97f03feab6e",
+      "target_track_id": 367,
+      "start_goal_distance": 0.001220703125
+    },
+    {
+      "map_id": 5863,
+      "scenario_id": "6c4c7a4d6f79ddf8",
+      "target_track_id": 1415,
+      "start_goal_distance": 171.00079345703125
+    },
+    {
+      "map_id": 82,
+      "scenario_id": "681f5709c8ab07a2",
+      "target_track_id": 1438,
+      "start_goal_distance": 163.31834411621094
+    },
+    {
+      "map_id": 1123,
+      "scenario_id": "ba2a46c79d6475cb",
+      "target_track_id": 469,
+      "start_goal_distance": 54.14569854736328
+    },
+    {
+      "map_id": 5569,
+      "scenario_id": "f3b18c54f72d028",
+      "target_track_id": 79,
+      "start_goal_distance": 199.52688598632812
+    },
+    {
+      "map_id": 4835,
+      "scenario_id": "ae58b1fe5223fba1",
+      "target_track_id": 3947,
+      "start_goal_distance": 4.369140625
+    },
+    {
+      "map_id": 9937,
+      "scenario_id": "f96912248e70e82b",
+      "target_track_id": 818,
+      "start_goal_distance": 47.31544494628906
+    },
+    {
+      "map_id": 6338,
+      "scenario_id": "b102bb7f1cda8b1c",
+      "target_track_id": 2260,
+      "start_goal_distance": 95.87232971191406
+    },
+    {
+      "map_id": 470,
+      "scenario_id": "636e268e3ce09a5d",
+      "target_track_id": 435,
+      "start_goal_distance": 4.517788410186768
+    },
+    {
+      "map_id": 583,
+      "scenario_id": "e10a581f8f7141ea",
+      "target_track_id": 1742,
+      "start_goal_distance": 78.0218505859375
+    },
+    {
+      "map_id": 3519,
+      "scenario_id": "bb1b94bfabb2c59f",
+      "target_track_id": 705,
+      "start_goal_distance": 95.69743347167969
+    },
+    {
+      "map_id": 6453,
+      "scenario_id": "dcf682bc4cafed2f",
+      "target_track_id": 1683,
+      "start_goal_distance": 12.591872215270996
+    },
+    {
+      "map_id": 5230,
+      "scenario_id": "80398574fbe6a16d",
+      "target_track_id": 3885,
+      "start_goal_distance": 0.0011467464501038194
+    },
+    {
+      "map_id": 349,
+      "scenario_id": "3068b44a0e6d8317",
+      "target_track_id": 909,
+      "start_goal_distance": 10.37971019744873
+    },
+    {
+      "map_id": 6932,
+      "scenario_id": "a301022765dcd59e",
+      "target_track_id": 2510,
+      "start_goal_distance": 97.25276947021484
+    },
+    {
+      "map_id": 3093,
+      "scenario_id": "101c25888a0fcf63",
+      "target_track_id": 1214,
+      "start_goal_distance": 0.001091830083169043
+    },
+    {
+      "map_id": 4366,
+      "scenario_id": "9c427c709cce8055",
+      "target_track_id": 3856,
+      "start_goal_distance": 12.524930953979492
+    },
+    {
+      "map_id": 6485,
+      "scenario_id": "7277575a9b03f46",
+      "target_track_id": 2015,
+      "start_goal_distance": 64.17839813232422
+    },
+    {
+      "map_id": 8238,
+      "scenario_id": "ac711d334f5e8abe",
+      "target_track_id": 8158,
+      "start_goal_distance": 3.7508678436279297
+    },
+    {
+      "map_id": 7690,
+      "scenario_id": "6c509dced4d1fb97",
+      "target_track_id": 2831,
+      "start_goal_distance": 40.31869888305664
+    },
+    {
+      "map_id": 2920,
+      "scenario_id": "bc7b95369a704178",
+      "target_track_id": 247,
+      "start_goal_distance": 28.053943634033203
+    },
+    {
+      "map_id": 9569,
+      "scenario_id": "dcec3657343de955",
+      "target_track_id": 1288,
+      "start_goal_distance": 140.346923828125
+    },
+    {
+      "map_id": 6256,
+      "scenario_id": "1fddc0fdcc83d2bb",
+      "target_track_id": 130,
+      "start_goal_distance": 31.942304611206055
+    },
+    {
+      "map_id": 9410,
+      "scenario_id": "ec3b4a1fccb6b91",
+      "target_track_id": 1955,
+      "start_goal_distance": 78.14500427246094
+    },
+    {
+      "map_id": 463,
+      "scenario_id": "73ff5ea2ab50a4fe",
+      "target_track_id": 3491,
+      "start_goal_distance": 146.6105499267578
+    },
+    {
+      "map_id": 9022,
+      "scenario_id": "13fe5bb300932fc7",
+      "target_track_id": 4748,
+      "start_goal_distance": 0.001423572190105915
+    },
+    {
+      "map_id": 4622,
+      "scenario_id": "ef523325691095fc",
+      "target_track_id": 2566,
+      "start_goal_distance": 155.69500732421875
+    },
+    {
+      "map_id": 5460,
+      "scenario_id": "bec594c0d45543a5",
+      "target_track_id": 1161,
+      "start_goal_distance": 16.936851501464844
+    },
+    {
+      "map_id": 8147,
+      "scenario_id": "d5e4ef87caebab34",
+      "target_track_id": 2311,
+      "start_goal_distance": 0.001035800902172923
+    },
+    {
+      "map_id": 365,
+      "scenario_id": "159b1f239eceb1ef",
+      "target_track_id": 3771,
+      "start_goal_distance": 49.91716766357422
+    },
+    {
+      "map_id": 3338,
+      "scenario_id": "a4004e8e38529114",
+      "target_track_id": 3399,
+      "start_goal_distance": 112.0141830444336
+    },
+    {
+      "map_id": 1044,
+      "scenario_id": "84afacbe498759c5",
+      "target_track_id": 2462,
+      "start_goal_distance": 40.946311950683594
+    },
+    {
+      "map_id": 9674,
+      "scenario_id": "c8adb7cdb2461335",
+      "target_track_id": 3630,
+      "start_goal_distance": 11.58564567565918
+    },
+    {
+      "map_id": 8727,
+      "scenario_id": "ddd7cc439786016a",
+      "target_track_id": 132,
+      "start_goal_distance": 144.37896728515625
+    },
+    {
+      "map_id": 2442,
+      "scenario_id": "a97a563b7e5d3007",
+      "target_track_id": 1232,
+      "start_goal_distance": 81.1647720336914
+    },
+    {
+      "map_id": 6640,
+      "scenario_id": "a88cb7f1303330d",
+      "target_track_id": 10343,
+      "start_goal_distance": 0.10047803074121475
+    },
+    {
+      "map_id": 3694,
+      "scenario_id": "543f05c868157d8c",
+      "target_track_id": 130,
+      "start_goal_distance": 33.60005187988281
+    },
+    {
+      "map_id": 6552,
+      "scenario_id": "2dfc9b44472687e5",
+      "target_track_id": 3678,
+      "start_goal_distance": 0.0013810679083690047
+    },
+    {
+      "map_id": 8943,
+      "scenario_id": "4599fdb98cce1c09",
+      "target_track_id": 476,
+      "start_goal_distance": 25.0889892578125
+    },
+    {
+      "map_id": 4728,
+      "scenario_id": "fcff79597d67538f",
+      "target_track_id": 1188,
+      "start_goal_distance": 181.14393615722656
+    },
+    {
+      "map_id": 6138,
+      "scenario_id": "46eca0e867aa9bd9",
+      "target_track_id": 68,
+      "start_goal_distance": 95.82386016845703
+    },
+    {
+      "map_id": 2575,
+      "scenario_id": "2c33034761e8c06c",
+      "target_track_id": 1898,
+      "start_goal_distance": 21.845691680908203
+    },
+    {
+      "map_id": 457,
+      "scenario_id": "df96e758e21779da",
+      "target_track_id": 1340,
+      "start_goal_distance": 19.519672393798828
+    },
+    {
+      "map_id": 3595,
+      "scenario_id": "1d2ac278f0f2bbe3",
+      "target_track_id": 1485,
+      "start_goal_distance": 58.78673553466797
+    },
+    {
+      "map_id": 9223,
+      "scenario_id": "fde30c0f8bb8ec11",
+      "target_track_id": 1061,
+      "start_goal_distance": 59.88397216796875
+    },
+    {
+      "map_id": 2239,
+      "scenario_id": "129db584368b278c",
+      "target_track_id": 5608,
+      "start_goal_distance": 8.195719718933105
+    },
+    {
+      "map_id": 3865,
+      "scenario_id": "8f88cd1d38253ada",
+      "target_track_id": 725,
+      "start_goal_distance": 27.15584373474121
+    },
+    {
+      "map_id": 9714,
+      "scenario_id": "d34e503f66ed8ba4",
+      "target_track_id": 170,
+      "start_goal_distance": 78.22261047363281
+    },
+    {
+      "map_id": 856,
+      "scenario_id": "67c4d4e00b285066",
+      "target_track_id": 4555,
+      "start_goal_distance": 0.0006563053466379642
+    },
+    {
+      "map_id": 5464,
+      "scenario_id": "9caa66e19818ad62",
+      "target_track_id": 4920,
+      "start_goal_distance": 63.42022705078125
+    },
+    {
+      "map_id": 7274,
+      "scenario_id": "e39fbec43726e413",
+      "target_track_id": 2143,
+      "start_goal_distance": 40.09521484375
+    },
+    {
+      "map_id": 9752,
+      "scenario_id": "79c841e3a3ca28fb",
+      "target_track_id": 4377,
+      "start_goal_distance": 0.182861328125
+    },
+    {
+      "map_id": 9690,
+      "scenario_id": "90575c94793b1662",
+      "target_track_id": 6779,
+      "start_goal_distance": 5.475650310516357
+    },
+    {
+      "map_id": 4781,
+      "scenario_id": "890b0cac6d43ee27",
+      "target_track_id": 2086,
+      "start_goal_distance": 161.2852325439453
+    },
+    {
+      "map_id": 108,
+      "scenario_id": "b000147baf416cc8",
+      "target_track_id": 1502,
+      "start_goal_distance": 1.4061399698257446
+    },
+    {
+      "map_id": 3722,
+      "scenario_id": "d4433ee311cfa61c",
+      "target_track_id": 1216,
+      "start_goal_distance": 30.360931396484375
+    },
+    {
+      "map_id": 5192,
+      "scenario_id": "e5a20ef9cef6f513",
+      "target_track_id": 1963,
+      "start_goal_distance": 19.164413452148438
+    },
+    {
+      "map_id": 9381,
+      "scenario_id": "be8fdd150e6fa6a5",
+      "target_track_id": 3226,
+      "start_goal_distance": 21.779733657836914
+    },
+    {
+      "map_id": 6078,
+      "scenario_id": "4a73cc8c25209686",
+      "target_track_id": 4649,
+      "start_goal_distance": 14.187028884887695
+    },
+    {
+      "map_id": 6631,
+      "scenario_id": "d9d943d9c590fb2c",
+      "target_track_id": 4417,
+      "start_goal_distance": 8.464984893798828
+    },
+    {
+      "map_id": 3180,
+      "scenario_id": "1b4b174ae38e66ed",
+      "target_track_id": 2838,
+      "start_goal_distance": 99.93168640136719
+    },
+    {
+      "map_id": 357,
+      "scenario_id": "d2fb0260b1f3e3a",
+      "target_track_id": 4737,
+      "start_goal_distance": 9.755781173706055
+    },
+    {
+      "map_id": 1475,
+      "scenario_id": "421346a0c88af333",
+      "target_track_id": 862,
+      "start_goal_distance": 16.242252349853516
+    },
+    {
+      "map_id": 8703,
+      "scenario_id": "ea7cb81bd898adc3",
+      "target_track_id": 600,
+      "start_goal_distance": 68.30081939697266
+    },
+    {
+      "map_id": 3308,
+      "scenario_id": "59e4ab656af8caea",
+      "target_track_id": 3556,
+      "start_goal_distance": 90.54035186767578
+    },
+    {
+      "map_id": 7778,
+      "scenario_id": "e388919ab5cdbc86",
+      "target_track_id": 101,
+      "start_goal_distance": 14.109786033630371
+    },
+    {
+      "map_id": 1351,
+      "scenario_id": "80526e57441675b9",
+      "target_track_id": 1825,
+      "start_goal_distance": 178.69163513183594
+    },
+    {
+      "map_id": 8912,
+      "scenario_id": "2e17f65d5e0f1be",
+      "target_track_id": 1339,
+      "start_goal_distance": 180.3172149658203
+    },
+    {
+      "map_id": 4416,
+      "scenario_id": "2206086fb4210dfc",
+      "target_track_id": 2701,
+      "start_goal_distance": 36.3515625
+    },
+    {
+      "map_id": 2833,
+      "scenario_id": "727830b42db0b22e",
+      "target_track_id": 78,
+      "start_goal_distance": 83.60551452636719
+    },
+    {
+      "map_id": 9326,
+      "scenario_id": "f42b655502fe5b3e",
+      "target_track_id": 1898,
+      "start_goal_distance": 13.72007942199707
+    },
+    {
+      "map_id": 296,
+      "scenario_id": "380d3800ecfa071b",
+      "target_track_id": 586,
+      "start_goal_distance": 17.515518188476562
+    },
+    {
+      "map_id": 3216,
+      "scenario_id": "df45a9bb9e6cb705",
+      "target_track_id": 1073,
+      "start_goal_distance": 10.337359428405762
+    },
+    {
+      "map_id": 175,
+      "scenario_id": "d5435535ed9677c5",
+      "target_track_id": 2316,
+      "start_goal_distance": 40.248680114746094
+    },
+    {
+      "map_id": 8807,
+      "scenario_id": "519d8f12e000f139",
+      "target_track_id": 3409,
+      "start_goal_distance": 51.04518127441406
+    },
+    {
+      "map_id": 6994,
+      "scenario_id": "41ba355db6848a2f",
+      "target_track_id": 2942,
+      "start_goal_distance": 34.002418518066406
+    },
+    {
+      "map_id": 223,
+      "scenario_id": "71e7d0034483a5d5",
+      "target_track_id": 64,
+      "start_goal_distance": 99.4078598022461
+    },
+    {
+      "map_id": 1385,
+      "scenario_id": "d7b20df5521510ff",
+      "target_track_id": 1298,
+      "start_goal_distance": 30.10561180114746
+    },
+    {
+      "map_id": 9722,
+      "scenario_id": "26e66f8aa6085d1d",
+      "target_track_id": 331,
+      "start_goal_distance": 98.44172668457031
+    },
+    {
+      "map_id": 2509,
+      "scenario_id": "8516dcaa7047b360",
+      "target_track_id": 810,
+      "start_goal_distance": 49.43014144897461
+    },
+    {
+      "map_id": 9429,
+      "scenario_id": "fac3f0d79abd94c0",
+      "target_track_id": 3061,
+      "start_goal_distance": 41.03144836425781
+    },
+    {
+      "map_id": 6374,
+      "scenario_id": "d41fff47e43a6ea1",
+      "target_track_id": 4435,
+      "start_goal_distance": 21.884279251098633
+    },
+    {
+      "map_id": 919,
+      "scenario_id": "96bbf23212c3f201",
+      "target_track_id": 2835,
+      "start_goal_distance": 100.90084075927734
+    },
+    {
+      "map_id": 8248,
+      "scenario_id": "5cbdf80d7a0f93ef",
+      "target_track_id": 827,
+      "start_goal_distance": 17.35727882385254
+    },
+    {
+      "map_id": 921,
+      "scenario_id": "b610409eee123617",
+      "target_track_id": 1823,
+      "start_goal_distance": 141.11209106445312
+    },
+    {
+      "map_id": 8818,
+      "scenario_id": "d2946a885ef1034b",
+      "target_track_id": 7968,
+      "start_goal_distance": 1.3283253908157349
+    },
+    {
+      "map_id": 5475,
+      "scenario_id": "b2b6ed905b9ec5dc",
+      "target_track_id": 1777,
+      "start_goal_distance": 16.98529624938965
+    },
+    {
+      "map_id": 2978,
+      "scenario_id": "bde7da8fe6c4c17d",
+      "target_track_id": 3317,
+      "start_goal_distance": 2.9108901023864746
+    },
+    {
+      "map_id": 480,
+      "scenario_id": "fca5b9f391462731",
+      "target_track_id": 1098,
+      "start_goal_distance": 0.12641187012195587
+    },
+    {
+      "map_id": 2285,
+      "scenario_id": "3a9379df0c06c31f",
+      "target_track_id": 794,
+      "start_goal_distance": 73.3280029296875
+    },
+    {
+      "map_id": 6518,
+      "scenario_id": "1081536c3484a484",
+      "target_track_id": 3620,
+      "start_goal_distance": 92.99623107910156
+    },
+    {
+      "map_id": 5958,
+      "scenario_id": "c823a4e59bd63a17",
+      "target_track_id": 1038,
+      "start_goal_distance": 45.98359680175781
+    },
+    {
+      "map_id": 3620,
+      "scenario_id": "950ce3a80c3c1d87",
+      "target_track_id": 896,
+      "start_goal_distance": 14.251198768615723
+    },
+    {
+      "map_id": 2629,
+      "scenario_id": "68c5eb7c00ef5510",
+      "target_track_id": 4141,
+      "start_goal_distance": 88.49645233154297
+    },
+    {
+      "map_id": 7532,
+      "scenario_id": "3c530bbab5e454e8",
+      "target_track_id": 576,
+      "start_goal_distance": 41.66626739501953
+    },
+    {
+      "map_id": 3026,
+      "scenario_id": "4514e8a87fdc3cb2",
+      "target_track_id": 3461,
+      "start_goal_distance": 18.364686965942383
+    },
+    {
+      "map_id": 4569,
+      "scenario_id": "b2a2bd3ca3b66464",
+      "target_track_id": 3321,
+      "start_goal_distance": 19.03619384765625
+    },
+    {
+      "map_id": 8264,
+      "scenario_id": "d19e8aa04c877236",
+      "target_track_id": 403,
+      "start_goal_distance": 97.16783142089844
+    },
+    {
+      "map_id": 3803,
+      "scenario_id": "5036c092ace1236a",
+      "target_track_id": 1968,
+      "start_goal_distance": 49.0981330871582
+    },
+    {
+      "map_id": 8777,
+      "scenario_id": "c1f742e881dc0bc2",
+      "target_track_id": 4649,
+      "start_goal_distance": 1.5414067506790161
+    },
+    {
+      "map_id": 9191,
+      "scenario_id": "fb4c109bf8f5ae15",
+      "target_track_id": 4867,
+      "start_goal_distance": 12.655823707580566
+    },
+    {
+      "map_id": 10,
+      "scenario_id": "3a7c04d2bd7807eb",
+      "target_track_id": 4563,
+      "start_goal_distance": 31.2731990814209
+    },
+    {
+      "map_id": 2092,
+      "scenario_id": "aae21a9e33aa01b1",
+      "target_track_id": 981,
+      "start_goal_distance": 22.98942756652832
+    },
+    {
+      "map_id": 8515,
+      "scenario_id": "e4434063b26e33d3",
+      "target_track_id": 156,
+      "start_goal_distance": 0.10822048038244247
+    },
+    {
+      "map_id": 2714,
+      "scenario_id": "1ba9218714ff2205",
+      "target_track_id": 2945,
+      "start_goal_distance": 41.711280822753906
+    },
+    {
+      "map_id": 890,
+      "scenario_id": "6ddbaa0e546532c6",
+      "target_track_id": 2563,
+      "start_goal_distance": 19.37635612487793
+    },
+    {
+      "map_id": 7844,
+      "scenario_id": "abecdbde56be0b42",
+      "target_track_id": 1883,
+      "start_goal_distance": 0.3238247334957123
+    },
+    {
+      "map_id": 9811,
+      "scenario_id": "67ca85890e486d02",
+      "target_track_id": 2454,
+      "start_goal_distance": 12.002401351928711
+    },
+    {
+      "map_id": 1740,
+      "scenario_id": "83df721ad82f5cac",
+      "target_track_id": 1131,
+      "start_goal_distance": 28.200939178466797
+    },
+    {
+      "map_id": 7677,
+      "scenario_id": "d7cc75a3101eead8",
+      "target_track_id": 2469,
+      "start_goal_distance": 166.07716369628906
+    },
+    {
+      "map_id": 6707,
+      "scenario_id": "5c262d6aa5728250",
+      "target_track_id": 4306,
+      "start_goal_distance": 25.408458709716797
+    },
+    {
+      "map_id": 4433,
+      "scenario_id": "b3872f4478107031",
+      "target_track_id": 2387,
+      "start_goal_distance": 0.6304468512535095
+    },
+    {
+      "map_id": 1914,
+      "scenario_id": "83d7e71abff67e62",
+      "target_track_id": 4141,
+      "start_goal_distance": 114.40557098388672
+    },
+    {
+      "map_id": 2348,
+      "scenario_id": "695366461bd37341",
+      "target_track_id": 56,
+      "start_goal_distance": 45.29412841796875
+    },
+    {
+      "map_id": 8975,
+      "scenario_id": "5900dc4fea103082",
+      "target_track_id": 4141,
+      "start_goal_distance": 34.812965393066406
+    },
+    {
+      "map_id": 7829,
+      "scenario_id": "b0a04c8842f2fea0",
+      "target_track_id": 1938,
+      "start_goal_distance": 60.097564697265625
+    },
+    {
+      "map_id": 9120,
+      "scenario_id": "b33f97df291f91de",
+      "target_track_id": 135,
+      "start_goal_distance": 18.13899803161621
+    },
+    {
+      "map_id": 7253,
+      "scenario_id": "8a4447208bfe34a2",
+      "target_track_id": 2929,
+      "start_goal_distance": 1.758888840675354
+    },
+    {
+      "map_id": 6571,
+      "scenario_id": "ba1669ca1c4874ca",
+      "target_track_id": 4271,
+      "start_goal_distance": 28.839651107788086
+    },
+    {
+      "map_id": 1696,
+      "scenario_id": "9e4643a024271680",
+      "target_track_id": 3390,
+      "start_goal_distance": 27.084699630737305
+    },
+    {
+      "map_id": 1343,
+      "scenario_id": "4c25a14a6736212f",
+      "target_track_id": 882,
+      "start_goal_distance": 22.607975006103516
+    },
+    {
+      "map_id": 8129,
+      "scenario_id": "d93f9b6f0e8a771b",
+      "target_track_id": 3161,
+      "start_goal_distance": 6.529314994812012
+    },
+    {
+      "map_id": 9670,
+      "scenario_id": "2c0767313b28883b",
+      "target_track_id": 3354,
+      "start_goal_distance": 76.4870834350586
+    },
+    {
+      "map_id": 2960,
+      "scenario_id": "587803f94fff22c5",
+      "target_track_id": 1024,
+      "start_goal_distance": 39.245235443115234
+    },
+    {
+      "map_id": 7900,
+      "scenario_id": "26597a5a95c142ef",
+      "target_track_id": 1564,
+      "start_goal_distance": 100.12818145751953
+    },
+    {
+      "map_id": 4431,
+      "scenario_id": "aa159317c7b29873",
+      "target_track_id": 3080,
+      "start_goal_distance": 49.349979400634766
+    },
+    {
+      "map_id": 8099,
+      "scenario_id": "9f189f3b89de44d",
+      "target_track_id": 6910,
+      "start_goal_distance": 9.116511344909668
+    },
+    {
+      "map_id": 6322,
+      "scenario_id": "7b5a3c4b81faada7",
+      "target_track_id": 4632,
+      "start_goal_distance": 0.0009765625
+    },
+    {
+      "map_id": 3075,
+      "scenario_id": "e66473fba863c1f",
+      "target_track_id": 6018,
+      "start_goal_distance": 0.3226432204246521
+    },
+    {
+      "map_id": 2951,
+      "scenario_id": "19d992298d377f21",
+      "target_track_id": 1702,
+      "start_goal_distance": 29.49551010131836
+    },
+    {
+      "map_id": 7429,
+      "scenario_id": "9ca47356ab637d80",
+      "target_track_id": 182,
+      "start_goal_distance": 13.904947280883789
+    },
+    {
+      "map_id": 7487,
+      "scenario_id": "8dc10685fa066fc5",
+      "target_track_id": 4998,
+      "start_goal_distance": 33.49668884277344
+    },
+    {
+      "map_id": 7072,
+      "scenario_id": "bf74bcf09a685f54",
+      "target_track_id": 3175,
+      "start_goal_distance": 31.33011245727539
+    },
+    {
+      "map_id": 4595,
+      "scenario_id": "2959dfb2383f191f",
+      "target_track_id": 2219,
+      "start_goal_distance": 172.6260223388672
+    },
+    {
+      "map_id": 8591,
+      "scenario_id": "c063fb2642a312d6",
+      "target_track_id": 2704,
+      "start_goal_distance": 20.11390495300293
+    },
+    {
+      "map_id": 2678,
+      "scenario_id": "3120d73163b8e88d",
+      "target_track_id": 1452,
+      "start_goal_distance": 34.453983306884766
+    },
+    {
+      "map_id": 2990,
+      "scenario_id": "371cf035d676f2a7",
+      "target_track_id": 3299,
+      "start_goal_distance": 5.240350723266602
+    },
+    {
+      "map_id": 412,
+      "scenario_id": "331138b5c8a5bd18",
+      "target_track_id": 392,
+      "start_goal_distance": 181.44808959960938
+    },
+    {
+      "map_id": 8762,
+      "scenario_id": "687aaca9f505201",
+      "target_track_id": 5301,
+      "start_goal_distance": 0.0001220703125
+    },
+    {
+      "map_id": 261,
+      "scenario_id": "14176d10de230870",
+      "target_track_id": 124,
+      "start_goal_distance": 16.597536087036133
+    },
+    {
+      "map_id": 3526,
+      "scenario_id": "39f8e5c36e51ceb0",
+      "target_track_id": 2976,
+      "start_goal_distance": 92.6242446899414
+    },
+    {
+      "map_id": 5590,
+      "scenario_id": "5d89f48c49b0657c",
+      "target_track_id": 3582,
+      "start_goal_distance": 181.1878662109375
+    },
+    {
+      "map_id": 5208,
+      "scenario_id": "7283f322e3444192",
+      "target_track_id": 6372,
+      "start_goal_distance": 25.088035583496094
+    },
+    {
+      "map_id": 4869,
+      "scenario_id": "b054624270844cdc",
+      "target_track_id": 1860,
+      "start_goal_distance": 164.2036895751953
+    },
+    {
+      "map_id": 2415,
+      "scenario_id": "29488a4d614b4e4",
+      "target_track_id": 2731,
+      "start_goal_distance": 31.555299758911133
+    },
+    {
+      "map_id": 1641,
+      "scenario_id": "aab94deff272ba4d",
+      "target_track_id": 5665,
+      "start_goal_distance": 15.638848304748535
+    },
+    {
+      "map_id": 3864,
+      "scenario_id": "90bcba9ae24f181",
+      "target_track_id": 1248,
+      "start_goal_distance": 53.74917221069336
+    },
+    {
+      "map_id": 556,
+      "scenario_id": "8a01f5fd38074b1e",
+      "target_track_id": 2280,
+      "start_goal_distance": 59.766395568847656
+    },
+    {
+      "map_id": 675,
+      "scenario_id": "d30e43f50f7d5bd3",
+      "target_track_id": 1580,
+      "start_goal_distance": 181.4697723388672
+    },
+    {
+      "map_id": 5251,
+      "scenario_id": "532720f1568146f4",
+      "target_track_id": 2710,
+      "start_goal_distance": 33.72005844116211
+    },
+    {
+      "map_id": 7054,
+      "scenario_id": "a5da0765eba1106a",
+      "target_track_id": 2277,
+      "start_goal_distance": 24.013168334960938
+    },
+    {
+      "map_id": 6329,
+      "scenario_id": "59f1195d84425084",
+      "target_track_id": 2128,
+      "start_goal_distance": 146.1560516357422
+    },
+    {
+      "map_id": 1772,
+      "scenario_id": "f168f828cd927a65",
+      "target_track_id": 1898,
+      "start_goal_distance": 0.000984162325039506
+    },
+    {
+      "map_id": 5789,
+      "scenario_id": "f04341facafbf83f",
+      "target_track_id": 1237,
+      "start_goal_distance": 112.52622985839844
+    },
+    {
+      "map_id": 6413,
+      "scenario_id": "88490c6d436a576f",
+      "target_track_id": 4319,
+      "start_goal_distance": 8.575897216796875
+    },
+    {
+      "map_id": 9419,
+      "scenario_id": "2e26d8c059506494",
+      "target_track_id": 2110,
+      "start_goal_distance": 38.75682830810547
+    },
+    {
+      "map_id": 2723,
+      "scenario_id": "fb828f837b84642b",
+      "target_track_id": 3472,
+      "start_goal_distance": 1.9345468282699585
+    },
+    {
+      "map_id": 3022,
+      "scenario_id": "37a442a7faf78c6d",
+      "target_track_id": 7921,
+      "start_goal_distance": 7.371577262878418
+    },
+    {
+      "map_id": 5614,
+      "scenario_id": "f4212e72b4391284",
+      "target_track_id": 10165,
+      "start_goal_distance": 0.0035547411534935236
+    },
+    {
+      "map_id": 1198,
+      "scenario_id": "e4e34e4e85fcefd0",
+      "target_track_id": 892,
+      "start_goal_distance": 161.85986328125
+    },
+    {
+      "map_id": 4982,
+      "scenario_id": "34cd8f76b1be398c",
+      "target_track_id": 1539,
+      "start_goal_distance": 0.012246031314134598
+    },
+    {
+      "map_id": 7016,
+      "scenario_id": "5d3ce8b82d2f5608",
+      "target_track_id": 2842,
+      "start_goal_distance": 60.600826263427734
+    },
+    {
+      "map_id": 8387,
+      "scenario_id": "f69ba35d2a687c9",
+      "target_track_id": 2981,
+      "start_goal_distance": 0.0006103515625
+    },
+    {
+      "map_id": 7468,
+      "scenario_id": "98f4cc265c9280d5",
+      "target_track_id": 6296,
+      "start_goal_distance": 8.216331481933594
+    },
+    {
+      "map_id": 7495,
+      "scenario_id": "2ee34548b5a59bc7",
+      "target_track_id": 3106,
+      "start_goal_distance": 10.432303428649902
+    },
+    {
+      "map_id": 7387,
+      "scenario_id": "dc37ba25a8e3d6d4",
+      "target_track_id": 684,
+      "start_goal_distance": 22.587125778198242
+    },
+    {
+      "map_id": 1024,
+      "scenario_id": "f4a8ca681ef534b4",
+      "target_track_id": 1460,
+      "start_goal_distance": 273.7575988769531
+    },
+    {
+      "map_id": 7283,
+      "scenario_id": "c0e42717755c1c11",
+      "target_track_id": 160,
+      "start_goal_distance": 10.370966911315918
+    },
+    {
+      "map_id": 8324,
+      "scenario_id": "f2b59ca7e5c581e4",
+      "target_track_id": 277,
+      "start_goal_distance": 179.77719116210938
+    },
+    {
+      "map_id": 7750,
+      "scenario_id": "a6bb0cb8083a5c67",
+      "target_track_id": 465,
+      "start_goal_distance": 0.1211099922657013
+    },
+    {
+      "map_id": 7007,
+      "scenario_id": "3b83b67060b6e796",
+      "target_track_id": 82,
+      "start_goal_distance": 166.29818725585938
+    },
+    {
+      "map_id": 5943,
+      "scenario_id": "d4c1f0be48ea8a73",
+      "target_track_id": 7175,
+      "start_goal_distance": 20.65666961669922
+    },
+    {
+      "map_id": 430,
+      "scenario_id": "a431137a9fa4a1db",
+      "target_track_id": 713,
+      "start_goal_distance": 85.51421356201172
+    },
+    {
+      "map_id": 4762,
+      "scenario_id": "bd4218a5bbe4051",
+      "target_track_id": 7048,
+      "start_goal_distance": 7.0514235496521
+    },
+    {
+      "map_id": 1144,
+      "scenario_id": "2cff15627e18ee96",
+      "target_track_id": 1993,
+      "start_goal_distance": 70.1292953491211
+    },
+    {
+      "map_id": 3712,
+      "scenario_id": "955ac75f9dd2ca1c",
+      "target_track_id": 2376,
+      "start_goal_distance": 15.05346965789795
+    },
+    {
+      "map_id": 7302,
+      "scenario_id": "93481368ecf12e3e",
+      "target_track_id": 2554,
+      "start_goal_distance": 17.096845626831055
+    },
+    {
+      "map_id": 5224,
+      "scenario_id": "e259af0fadca129f",
+      "target_track_id": 1989,
+      "start_goal_distance": 39.594974517822266
+    },
+    {
+      "map_id": 5013,
+      "scenario_id": "1dcf489331d963e2",
+      "target_track_id": 3827,
+      "start_goal_distance": 116.02458190917969
+    },
+    {
+      "map_id": 333,
+      "scenario_id": "3f4ba69807d09547",
+      "target_track_id": 3170,
+      "start_goal_distance": 9.878985404968262
+    },
+    {
+      "map_id": 8621,
+      "scenario_id": "b2125a1343c05f35",
+      "target_track_id": 3187,
+      "start_goal_distance": 13.336371421813965
+    },
+    {
+      "map_id": 3618,
+      "scenario_id": "b7f119a6c0ca39c9",
+      "target_track_id": 2035,
+      "start_goal_distance": 0.0006905339541845024
+    },
+    {
+      "map_id": 7277,
+      "scenario_id": "864ba8308eeec24c",
+      "target_track_id": 6687,
+      "start_goal_distance": 46.28105545043945
+    },
+    {
+      "map_id": 4317,
+      "scenario_id": "d2a072c10443125a",
+      "target_track_id": 1379,
+      "start_goal_distance": 178.1285400390625
+    },
+    {
+      "map_id": 2983,
+      "scenario_id": "481db0d975883d94",
+      "target_track_id": 196,
+      "start_goal_distance": 62.739566802978516
+    },
+    {
+      "map_id": 6037,
+      "scenario_id": "21f5d4602187717e",
+      "target_track_id": 2927,
+      "start_goal_distance": 0.002702141646295786
+    },
+    {
+      "map_id": 9988,
+      "scenario_id": "548b5c5ade71146b",
+      "target_track_id": 141,
+      "start_goal_distance": 12.64125919342041
+    },
+    {
+      "map_id": 1913,
+      "scenario_id": "bb7878c7679dcbab",
+      "target_track_id": 147,
+      "start_goal_distance": 16.510452270507812
+    }
+  ]
+}

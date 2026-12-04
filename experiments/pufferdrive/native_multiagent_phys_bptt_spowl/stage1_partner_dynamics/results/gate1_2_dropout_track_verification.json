@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "track_key": "Hungarian-chain identity hashed with one per-window seed",
+  "counts": [
+    {
+      "step": 1,
+      "matched": 246882,
+      "relocated": 22032,
+      "sequences": 32768,
+      "dropped_relocated_10pct": 2142,
+      "dropped_relocated_15pct": 3261,
+      "dropped_total_10pct": 24552,
+      "dropped_total_15pct": 36944
+    },
+    {
+      "step": 2,
+      "matched": 190130,
+      "relocated": 35850,
+      "sequences": 32768,
+      "dropped_relocated_10pct": 3461,
+      "dropped_relocated_15pct": 5241,
+      "dropped_total_10pct": 18835,
+      "dropped_total_15pct": 28375
+    },
+    {
+      "step": 3,
+      "matched": 180424,
+      "relocated": 46002,
+      "sequences": 32768,
+      "dropped_relocated_10pct": 4478,
+      "dropped_relocated_15pct": 6787,
+      "dropped_total_10pct": 17857,
+      "dropped_total_15pct": 26925
+    }
+  ]
+}

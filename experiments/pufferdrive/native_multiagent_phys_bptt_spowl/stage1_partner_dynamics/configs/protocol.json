@@ -1,0 +1,30 @@
+{
+  "sampling_seed": 20261202,
+  "initialization_seed": 1,
+  "train_max_windows": 32768,
+  "replay_holdout_max_windows": 6400,
+  "window_sampling": "episode-uniform then anchor-uniform without replacement on duplicate keys; same frozen windows and batch order for all learned variants",
+  "batch_size": 64,
+  "epochs": 5,
+  "learning_rate": 0.001,
+  "optimizer": "AdamW with zero decoupled weight decay, explicit APHYNITY L2",
+  "loss_weights": {"step1": 1.0, "steps2_3_mean": 0.5, "position": 1.0, "heading": 0.4, "speed": 0.3, "control_residual_l2": 0.001},
+  "position_huber_beta_m": 0.25,
+  "speed_huber_beta_mps": 0.25,
+  "speed_gate_mps": 0.45,
+  "position_gate_m": 4.0,
+  "position_prior_residual_gate_m": 2.0,
+  "heading_gate_rad": 1.2,
+  "classic_heading_speed_floor_mps": 0.25,
+  "zero_speed_eps_mps": 0.0001,
+  "bound_rule": "per-axis shared residual radius is 1.05 times training P99 of infinity norm, lower bounded by training P99 of prior-vector infinity norm so stopping is representable through P99; yaw uses analogous absolute values",
+  "tau_selection": "maximize calibration F1 for observable mover vs future actual displacement >1cm in the expert replay cohort; ties choose larger threshold; independent holdout inspected once",
+  "candidate_objectives_minimize": [
+    "Replay H1 partner position mean",
+    "Replay H3 actor P95",
+    "Replay H3 actor P95 without ego anchor past",
+    "Probe H3 moving replay position mean",
+    "Probe H3 predicted vs true winner ID disagreement"
+  ],
+  "pareto_rule": "strict Pareto over the five objectives; P0 included. From nondominated P1 variants retain the best-history and the no-history variant if nondominated. Also retain distinct history variants when a trade-off exceeds 5% of P0 scale and they win an objective; any remaining nondominated near-ties use mean fractional P0-normalized rank, then variant order. No fixed-validation observations are available to this step."
+}

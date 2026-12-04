@@ -1,0 +1,563 @@
+{
+  "isolation": {
+    "original": {
+      "sizes": {
+        "Replay train": {
+          "scenarios": 815,
+          "episodes": 21657
+        },
+        "Replay holdout": {
+          "scenarios": 204,
+          "episodes": 6174
+        },
+        "Probe calibration": {
+          "scenarios": 60,
+          "episodes": 60
+        },
+        "Probe holdout": {
+          "scenarios": 36,
+          "episodes": 36
+        },
+        "Fixed validation": {
+          "scenarios": 256,
+          "episodes": 256
+        }
+      },
+      "matrix": {
+        "Replay train": {
+          "Replay train": 815,
+          "Replay holdout": 0,
+          "Probe calibration": 7,
+          "Probe holdout": 1,
+          "Fixed validation": 0
+        },
+        "Replay holdout": {
+          "Replay train": 0,
+          "Replay holdout": 204,
+          "Probe calibration": 1,
+          "Probe holdout": 1,
+          "Fixed validation": 0
+        },
+        "Probe calibration": {
+          "Replay train": 7,
+          "Replay holdout": 1,
+          "Probe calibration": 60,
+          "Probe holdout": 0,
+          "Fixed validation": 0
+        },
+        "Probe holdout": {
+          "Replay train": 1,
+          "Replay holdout": 1,
+          "Probe calibration": 0,
+          "Probe holdout": 36,
+          "Fixed validation": 0
+        },
+        "Fixed validation": {
+          "Replay train": 0,
+          "Replay holdout": 0,
+          "Probe calibration": 0,
+          "Probe holdout": 0,
+          "Fixed validation": 256
+        }
+      },
+      "overlapping_ids": {
+        "Replay train / Replay holdout": [],
+        "Replay train / Probe calibration": [
+          "2817ce29197b6888",
+          "515da30ab3afb0fb",
+          "655ab46b9606879e",
+          "7606747895cfa36e",
+          "9cc4ae034f5a6b12",
+          "a4e41b9399680250",
+          "e223f9e96c1b9829"
+        ],
+        "Replay train / Probe holdout": [
+          "ab1425ab16205b1e"
+        ],
+        "Replay train / Fixed validation": [],
+        "Replay holdout / Probe calibration": [
+          "51beba1dcf74070e"
+        ],
+        "Replay holdout / Probe holdout": [
+          "ca65171a996e6187"
+        ],
+        "Replay holdout / Fixed validation": [],
+        "Probe calibration / Probe holdout": [],
+        "Probe calibration / Fixed validation": [],
+        "Probe holdout / Fixed validation": []
+      }
+    },
+    "after": {
+      "sizes": {
+        "Replay train": {
+          "scenarios": 807,
+          "episodes": 21406
+        },
+        "Replay holdout": {
+          "scenarios": 202,
+          "episodes": 6143
+        },
+        "Probe calibration": {
+          "scenarios": 60,
+          "episodes": 60
+        },
+        "Probe holdout": {
+          "scenarios": 36,
+          "episodes": 36
+        },
+        "Fixed validation": {
+          "scenarios": 256,
+          "episodes": 256
+        }
+      },
+      "matrix": {
+        "Replay train": {
+          "Replay train": 807,
+          "Replay holdout": 0,
+          "Probe calibration": 0,
+          "Probe holdout": 0,
+          "Fixed validation": 0
+        },
+        "Replay holdout": {
+          "Replay train": 0,
+          "Replay holdout": 202,
+          "Probe calibration": 0,
+          "Probe holdout": 0,
+          "Fixed validation": 0
+        },
+        "Probe calibration": {
+          "Replay train": 0,
+          "Replay holdout": 0,
+          "Probe calibration": 60,
+          "Probe holdout": 0,
+          "Fixed validation": 0
+        },
+        "Probe holdout": {
+          "Replay train": 0,
+          "Replay holdout": 0,
+          "Probe calibration": 0,
+          "Probe holdout": 36,
+          "Fixed validation": 0
+        },
+        "Fixed validation": {
+          "Replay train": 0,
+          "Replay holdout": 0,
+          "Probe calibration": 0,
+          "Probe holdout": 0,
+          "Fixed validation": 256
+        }
+      },
+      "overlapping_ids": {
+        "Replay train / Replay holdout": [],
+        "Replay train / Probe calibration": [],
+        "Replay train / Probe holdout": [],
+        "Replay train / Fixed validation": [],
+        "Replay holdout / Probe calibration": [],
+        "Replay holdout / Probe holdout": [],
+        "Replay holdout / Fixed validation": [],
+        "Probe calibration / Probe holdout": [],
+        "Probe calibration / Fixed validation": [],
+        "Probe holdout / Fixed validation": []
+      }
+    },
+    "anchors": {
+      "train": {
+        "1": {
+          "episodes": 21406,
+          "anchors": 774149
+        },
+        "3": {
+          "episodes": 16465,
+          "anchors": 736112
+        },
+        "5": {
+          "episodes": 16100,
+          "anchors": 703371
+        }
+      },
+      "holdout": {
+        "1": {
+          "episodes": 6143,
+          "anchors": 188920
+        },
+        "3": {
+          "episodes": 4144,
+          "anchors": 178593
+        },
+        "5": {
+          "episodes": 4050,
+          "anchors": 170347
+        }
+      }
+    },
+    "removed_train_episodes": 251,
+    "removed_holdout_episodes": 31
+  },
+  "source": {
+    "checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/checkpoints/resume.pt",
+    "sha256": "aadd2688d81076e30653738e30c6b32d5db3a064a0dec91795b23866ad1a91d7",
+    "matched_stage0": true,
+    "speed_constant": "100.0f",
+    "dt": 0.1
+  },
+  "zero_classic": {
+    "status": "PASS",
+    "threshold": 1e-06,
+    "datasets": {
+      "Stage0-Replay": {
+        "torch.float32": {
+          "rows": 24576,
+          "error": {
+            "ego": 0,
+            "partner_pos": 0,
+            "partner_yaw_unit": 0,
+            "partner_speed": 0,
+            "road_position": 0,
+            "reward": 0,
+            "georisk": 0,
+            "comfort": 0
+          }
+        },
+        "torch.float64": {
+          "rows": 24576,
+          "error": {
+            "ego": 0,
+            "partner_pos": 0,
+            "partner_yaw_unit": 0,
+            "partner_speed": 0,
+            "road_position": 0,
+            "reward": 0,
+            "georisk": 0,
+            "comfort": 0
+          }
+        }
+      },
+      "original-calibration": {
+        "torch.float32": {
+          "rows": 3547,
+          "error": {
+            "ego": 0,
+            "partner_pos": 0,
+            "partner_yaw_unit": 0,
+            "partner_speed": 0,
+            "road_position": 0,
+            "reward": 0,
+            "georisk": 0,
+            "comfort": 0
+          }
+        },
+        "torch.float64": {
+          "rows": 3547,
+          "error": {
+            "ego": 0,
+            "partner_pos": 0,
+            "partner_yaw_unit": 0,
+            "partner_speed": 0,
+            "road_position": 0,
+            "reward": 0,
+            "georisk": 0,
+            "comfort": 0
+          }
+        }
+      }
+    }
+  },
+  "control_and_history": {
+    "status": "PASS",
+    "nonzero": {
+      "torch.float32": {
+        "cases": 108,
+        "maximum": 8.357218095333963e-08,
+        "threshold": 1e-05,
+        "components": {
+          "x_norm": 3.317431579441532e-08,
+          "y_norm": 1.9203752643637273e-08,
+          "cos": 8.357218095333963e-08,
+          "sin": 7.263418000391653e-08,
+          "velocity_norm": 6.54458999493901e-09,
+          "heading_unit": 5.960464477539063e-08
+        }
+      },
+      "torch.float64": {
+        "cases": 108,
+        "maximum": 2.220446049250313e-16,
+        "threshold": 1e-12,
+        "components": {
+          "x_norm": 1.1102230246251565e-16,
+          "y_norm": 2.7755575615628914e-17,
+          "cos": 2.220446049250313e-16,
+          "sin": 1.1102230246251565e-16,
+          "velocity_norm": 1.3877787807814457e-17,
+          "heading_unit": 1.1102230246251565e-16
+        }
+      }
+    },
+    "history_synthetic_max": {
+      "torch.float32": 4.76837158203125e-07,
+      "torch.float64": 6.938893903907228e-16
+    },
+    "history_threshold": 1e-06
+  },
+  "threshold": {
+    "tau_move": 0.02,
+    "calibration_scan": {
+      "0.02": {
+        "counts": {
+          "count": 24676,
+          "on": 629,
+          "expert_static_n": 11052,
+          "expert_static_on": 629,
+          "static_n": 7612,
+          "static_on": 0,
+          "vehicle_n": 5468,
+          "vehicle_on": 0,
+          "mover": 729,
+          "tp": 616,
+          "pedestrian_n": 440,
+          "pedestrian_on": 0,
+          "cyclist_n": 104,
+          "cyclist_on": 0
+        },
+        "f1": 0.9072164948453608,
+        "moving_replay_recall": {
+          "numerator": 616,
+          "denominator": 729,
+          "rate": 0.8449931412894376
+        },
+        "overall_activation": {
+          "numerator": 629,
+          "denominator": 24676,
+          "rate": 0.025490355000810504
+        },
+        "false_activation": {
+          "vehicle": {
+            "numerator": 0,
+            "denominator": 5468,
+            "rate": 0.0
+          },
+          "pedestrian": {
+            "numerator": 0,
+            "denominator": 440,
+            "rate": 0.0
+          },
+          "cyclist": {
+            "numerator": 0,
+            "denominator": 104,
+            "rate": 0.0
+          },
+          "static": {
+            "numerator": 0,
+            "denominator": 7612,
+            "rate": 0.0
+          }
+        }
+      },
+      "0.03": {
+        "counts": {
+          "count": 24676,
+          "on": 578,
+          "expert_static_n": 11052,
+          "expert_static_on": 578,
+          "static_n": 7612,
+          "static_on": 0,
+          "vehicle_n": 5468,
+          "vehicle_on": 0,
+          "mover": 729,
+          "tp": 573,
+          "pedestrian_n": 440,
+          "pedestrian_on": 0,
+          "cyclist_n": 104,
+          "cyclist_on": 0
+        },
+        "f1": 0.8768171384850804,
+        "moving_replay_recall": {
+          "numerator": 573,
+          "denominator": 729,
+          "rate": 0.7860082304526749
+        },
+        "overall_activation": {
+          "numerator": 578,
+          "denominator": 24676,
+          "rate": 0.023423569460204248
+        },
+        "false_activation": {
+          "vehicle": {
+            "numerator": 0,
+            "denominator": 5468,
+            "rate": 0.0
+          },
+          "pedestrian": {
+            "numerator": 0,
+            "denominator": 440,
+            "rate": 0.0
+          },
+          "cyclist": {
+            "numerator": 0,
+            "denominator": 104,
+            "rate": 0.0
+          },
+          "static": {
+            "numerator": 0,
+            "denominator": 7612,
+            "rate": 0.0
+          }
+        }
+      },
+      "0.05": {
+        "counts": {
+          "count": 24676,
+          "on": 524,
+          "expert_static_n": 11052,
+          "expert_static_on": 524,
+          "static_n": 7612,
+          "static_on": 0,
+          "vehicle_n": 5468,
+          "vehicle_on": 0,
+          "mover": 729,
+          "tp": 523,
+          "pedestrian_n": 440,
+          "pedestrian_on": 0,
+          "cyclist_n": 104,
+          "cyclist_on": 0
+        },
+        "f1": 0.8347964884277733,
+        "moving_replay_recall": {
+          "numerator": 523,
+          "denominator": 729,
+          "rate": 0.7174211248285323
+        },
+        "overall_activation": {
+          "numerator": 524,
+          "denominator": 24676,
+          "rate": 0.02123520829956233
+        },
+        "false_activation": {
+          "vehicle": {
+            "numerator": 0,
+            "denominator": 5468,
+            "rate": 0.0
+          },
+          "pedestrian": {
+            "numerator": 0,
+            "denominator": 440,
+            "rate": 0.0
+          },
+          "cyclist": {
+            "numerator": 0,
+            "denominator": 104,
+            "rate": 0.0
+          },
+          "static": {
+            "numerator": 0,
+            "denominator": 7612,
+            "rate": 0.0
+          }
+        }
+      },
+      "0.08": {
+        "counts": {
+          "count": 24676,
+          "on": 479,
+          "expert_static_n": 11052,
+          "expert_static_on": 479,
+          "static_n": 7612,
+          "static_on": 0,
+          "vehicle_n": 5468,
+          "vehicle_on": 0,
+          "mover": 729,
+          "tp": 479,
+          "pedestrian_n": 440,
+          "pedestrian_on": 0,
+          "cyclist_n": 104,
+          "cyclist_on": 0
+        },
+        "f1": 0.793046357615894,
+        "moving_replay_recall": {
+          "numerator": 479,
+          "denominator": 729,
+          "rate": 0.6570644718792867
+        },
+        "overall_activation": {
+          "numerator": 479,
+          "denominator": 24676,
+          "rate": 0.019411573999027393
+        },
+        "false_activation": {
+          "vehicle": {
+            "numerator": 0,
+            "denominator": 5468,
+            "rate": 0.0
+          },
+          "pedestrian": {
+            "numerator": 0,
+            "denominator": 440,
+            "rate": 0.0
+          },
+          "cyclist": {
+            "numerator": 0,
+            "denominator": 104,
+            "rate": 0.0
+          },
+          "static": {
+            "numerator": 0,
+            "denominator": 7612,
+            "rate": 0.0
+          }
+        }
+      }
+    },
+    "once_frozen_probe_holdout": {
+      "counts": {
+        "count": 13177,
+        "on": 500,
+        "cyclist_n": 167,
+        "cyclist_on": 0,
+        "expert_static_n": 6923,
+        "expert_static_on": 500,
+        "static_n": 2445,
+        "static_on": 0,
+        "vehicle_n": 3393,
+        "vehicle_on": 0,
+        "pedestrian_n": 249,
+        "pedestrian_on": 0,
+        "mover": 546,
+        "tp": 492
+      },
+      "f1": 0.9407265774378585,
+      "moving_replay_recall": {
+        "numerator": 492,
+        "denominator": 546,
+        "rate": 0.9010989010989011
+      },
+      "overall_activation": {
+        "numerator": 500,
+        "denominator": 13177,
+        "rate": 0.03794490399939288
+      },
+      "false_activation": {
+        "vehicle": {
+          "numerator": 0,
+          "denominator": 3393,
+          "rate": 0.0
+        },
+        "pedestrian": {
+          "numerator": 0,
+          "denominator": 249,
+          "rate": 0.0
+        },
+        "cyclist": {
+          "numerator": 0,
+          "denominator": 167,
+          "rate": 0.0
+        },
+        "static": {
+          "numerator": 0,
+          "denominator": 2445,
+          "rate": 0.0
+        }
+      }
+    }
+  },
+  "status": "PASS",
+  "elapsed_seconds": 27.02315139095299
+}

@@ -1,0 +1,43 @@
+{
+  "online_snapshot_ego_steps": 1649376,
+  "sample_seed": 119745,
+  "batches": 100,
+  "windows_per_half": 128,
+  "horizon": 3,
+  "ppo": {
+    "positive_windows_per_half": 3.61,
+    "negative_windows_per_half": 1.76,
+    "positive_window_fraction": 0.028203125,
+    "negative_window_fraction": 0.01375,
+    "mean_step_reward": 0.0018892958509371552,
+    "plus_one_windows": 275,
+    "plus_one_by_position": [
+      0,
+      0,
+      275
+    ],
+    "plus_one_position_fractions": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "online": {
+    "positive_windows_per_half": 1.14,
+    "negative_windows_per_half": 7.55,
+    "positive_window_fraction": 0.00890625,
+    "negative_window_fraction": 0.058984375,
+    "mean_step_reward": -0.02270178905725644,
+    "plus_one_windows": 76,
+    "plus_one_by_position": [
+      0,
+      0,
+      76
+    ],
+    "plus_one_position_fractions": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  }
+}

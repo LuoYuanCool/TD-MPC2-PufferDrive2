@@ -1,0 +1,586 @@
+{
+  "env_steps": 50000000,
+  "optimizer_updates": 400000,
+  "rollouts": 12500,
+  "seconds": 5835.169278421905,
+  "sps": 8568.731704990447,
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+  "seed": 1,
+  "evaluation_seed": 20261119,
+  "milestones": {
+    "5000000": {
+      "success_rate": {
+        "mean": 0.2578125,
+        "n": 256,
+        "count": 66
+      },
+      "collision_rate": {
+        "mean": 0.42578125,
+        "n": 256,
+        "count": 109
+      },
+      "offroad_rate": {
+        "mean": 0.625,
+        "n": 256,
+        "count": 160
+      },
+      "native_episode_return": {
+        "mean": -5.650850485690171,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.7421875,
+        "n": 256,
+        "count": 190
+      },
+      "route_completion": {
+        "mean": 0.33999544382095337,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 9.98756903531165,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.15178571428571427,
+        "n": 224,
+        "count": 34
+      }
+    },
+    "10000000": {
+      "success_rate": {
+        "mean": 0.22265625,
+        "n": 256,
+        "count": 57
+      },
+      "collision_rate": {
+        "mean": 0.41796875,
+        "n": 256,
+        "count": 107
+      },
+      "offroad_rate": {
+        "mean": 0.66015625,
+        "n": 256,
+        "count": 169
+      },
+      "native_episode_return": {
+        "mean": -4.683294431637478,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.77734375,
+        "n": 256,
+        "count": 199
+      },
+      "route_completion": {
+        "mean": 0.3102454219479114,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 9.859538225045583,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.11160714285714286,
+        "n": 224,
+        "count": 25
+      }
+    },
+    "20000000": {
+      "success_rate": {
+        "mean": 0.31640625,
+        "n": 256,
+        "count": 81
+      },
+      "collision_rate": {
+        "mean": 0.5,
+        "n": 256,
+        "count": 128
+      },
+      "offroad_rate": {
+        "mean": 0.6953125,
+        "n": 256,
+        "count": 178
+      },
+      "native_episode_return": {
+        "mean": -6.150058047031052,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.68359375,
+        "n": 256,
+        "count": 175
+      },
+      "route_completion": {
+        "mean": 0.39390615769661963,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 17.183675204304496,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.21875,
+        "n": 224,
+        "count": 49
+      }
+    },
+    "30000000": {
+      "success_rate": {
+        "mean": 0.22265625,
+        "n": 256,
+        "count": 57
+      },
+      "collision_rate": {
+        "mean": 0.4296875,
+        "n": 256,
+        "count": 110
+      },
+      "offroad_rate": {
+        "mean": 0.7890625,
+        "n": 256,
+        "count": 202
+      },
+      "native_episode_return": {
+        "mean": -6.131216939771548,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.77734375,
+        "n": 256,
+        "count": 199
+      },
+      "route_completion": {
+        "mean": 0.22493141796439886,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 17.708619246398214,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.11160714285714286,
+        "n": 224,
+        "count": 25
+      }
+    },
+    "40000000": {
+      "success_rate": {
+        "mean": 0.1953125,
+        "n": 256,
+        "count": 50
+      },
+      "collision_rate": {
+        "mean": 0.4140625,
+        "n": 256,
+        "count": 106
+      },
+      "offroad_rate": {
+        "mean": 0.78125,
+        "n": 256,
+        "count": 200
+      },
+      "native_episode_return": {
+        "mean": -5.851687545422465,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.8046875,
+        "n": 256,
+        "count": 206
+      },
+      "route_completion": {
+        "mean": 0.20003614481538534,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 17.679128445989125,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.08035714285714286,
+        "n": 224,
+        "count": 18
+      }
+    },
+    "50000000": {
+      "success_rate": {
+        "mean": 0.21875,
+        "n": 256,
+        "count": 56
+      },
+      "collision_rate": {
+        "mean": 0.41796875,
+        "n": 256,
+        "count": 107
+      },
+      "offroad_rate": {
+        "mean": 0.7578125,
+        "n": 256,
+        "count": 194
+      },
+      "native_episode_return": {
+        "mean": -5.519259795779362,
+        "n": 256
+      },
+      "timeout_rate": {
+        "mean": 0.78125,
+        "n": 256,
+        "count": 200
+      },
+      "route_completion": {
+        "mean": 0.2231695184018463,
+        "n": 256
+      },
+      "average_speed_mps": {
+        "mean": 17.41024477437176,
+        "n": 256
+      },
+      "outside_success_rate": {
+        "mean": 0.10714285714285714,
+        "n": 224,
+        "count": 24
+      }
+    }
+  },
+  "best_step": 20000000,
+  "tied_best_steps": [
+    20000000
+  ],
+  "best_checkpoint": "checkpoints/step-20000000.pt",
+  "final_checkpoint": "checkpoints/step-50000000.pt",
+  "historical_native_metrics": {
+    "original_10m": {
+      "5000000": {
+        "success_rate": {
+          "mean": 0.18359375,
+          "n": 256,
+          "count": 47
+        },
+        "collision_rate": {
+          "mean": 0.4296875,
+          "n": 256,
+          "count": 110
+        },
+        "offroad_rate": {
+          "mean": 0.69140625,
+          "n": 256,
+          "count": 177
+        },
+        "native_episode_return": {
+          "mean": -6.495106441005191,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.81640625,
+          "n": 256,
+          "count": 209
+        },
+        "route_completion": {
+          "mean": 0.24169655214063823,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 7.8680378876928865,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.06696428571428571,
+          "n": 224,
+          "count": 15
+        }
+      },
+      "10000000": {
+        "success_rate": {
+          "mean": 0.32421875,
+          "n": 256,
+          "count": 83
+        },
+        "collision_rate": {
+          "mean": 0.421875,
+          "n": 256,
+          "count": 108
+        },
+        "offroad_rate": {
+          "mean": 0.5390625,
+          "n": 256,
+          "count": 138
+        },
+        "native_episode_return": {
+          "mean": -3.492794978323218,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.67578125,
+          "n": 256,
+          "count": 173
+        },
+        "route_completion": {
+          "mean": 0.415479923132807,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 9.801030239520673,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.22767857142857142,
+          "n": 224,
+          "count": 51
+        }
+      }
+    },
+    "restarted": {
+      "20000000": {
+        "success_rate": {
+          "mean": 0.203125,
+          "n": 256,
+          "count": 52
+        },
+        "collision_rate": {
+          "mean": 0.3671875,
+          "n": 256,
+          "count": 94
+        },
+        "offroad_rate": {
+          "mean": 0.77734375,
+          "n": 256,
+          "count": 199
+        },
+        "native_episode_return": {
+          "mean": -5.352159371599555,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.796875,
+          "n": 256,
+          "count": 204
+        },
+        "route_completion": {
+          "mean": 0.23065397376194596,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 16.15459357946558,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.08928571428571429,
+          "n": 224,
+          "count": 20
+        }
+      },
+      "30000000": {
+        "success_rate": {
+          "mean": 0.14453125,
+          "n": 256,
+          "count": 37
+        },
+        "collision_rate": {
+          "mean": 0.40234375,
+          "n": 256,
+          "count": 103
+        },
+        "offroad_rate": {
+          "mean": 0.82421875,
+          "n": 256,
+          "count": 211
+        },
+        "native_episode_return": {
+          "mean": -6.031984806293622,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.85546875,
+          "n": 256,
+          "count": 219
+        },
+        "route_completion": {
+          "mean": 0.15858590393327177,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 17.646285093821433,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.022321428571428572,
+          "n": 224,
+          "count": 5
+        }
+      },
+      "40000000": {
+        "success_rate": {
+          "mean": 0.140625,
+          "n": 256,
+          "count": 36
+        },
+        "collision_rate": {
+          "mean": 0.41796875,
+          "n": 256,
+          "count": 107
+        },
+        "offroad_rate": {
+          "mean": 0.8203125,
+          "n": 256,
+          "count": 210
+        },
+        "native_episode_return": {
+          "mean": -6.39875873317942,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.859375,
+          "n": 256,
+          "count": 220
+        },
+        "route_completion": {
+          "mean": 0.1620334736071527,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 18.578668725128296,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.017857142857142856,
+          "n": 224,
+          "count": 4
+        }
+      },
+      "50000000": {
+        "success_rate": {
+          "mean": 0.140625,
+          "n": 256,
+          "count": 36
+        },
+        "collision_rate": {
+          "mean": 0.39453125,
+          "n": 256,
+          "count": 101
+        },
+        "offroad_rate": {
+          "mean": 0.80859375,
+          "n": 256,
+          "count": 207
+        },
+        "native_episode_return": {
+          "mean": -6.558526926906779,
+          "n": 256
+        },
+        "timeout_rate": {
+          "mean": 0.859375,
+          "n": 256,
+          "count": 220
+        },
+        "route_completion": {
+          "mean": 0.16775261494331062,
+          "n": 256
+        },
+        "average_speed_mps": {
+          "mean": 18.684586396845333,
+          "n": 256
+        },
+        "outside_success_rate": {
+          "mean": 0.017857142857142856,
+          "n": 224,
+          "count": 4
+        }
+      }
+    }
+  },
+  "first_lr": 0.0003,
+  "last_applied_lr": 2.3999999999990692e-08,
+  "stability_last_100_rollouts": {
+    "5000000": {
+      "last_applied_lr": 0.00027002399999999995,
+      "rollouts_averaged": 100,
+      "optimizer_steps_to_date": 40000,
+      "approx_kl": 0.01847934733144939,
+      "policy_gaussian_std_longitudinal": 0.617685753107071,
+      "policy_gaussian_std_steering": 0.40744240909814833,
+      "sample_action_std_longitudinal": 0.6025717663764953,
+      "sample_action_std_steering": 0.517748074233532,
+      "det_action_mean_longitudinal": 0.1885206679289695,
+      "det_lower_fraction_longitudinal": 0.0036000001622596756,
+      "det_upper_fraction_longitudinal": 0.0321100014494732,
+      "det_lower_fraction_steering": 0.008672500357497483,
+      "det_upper_fraction_steering": 0.001797500079846941
+    },
+    "10000000": {
+      "last_applied_lr": 0.00024002399999999998,
+      "rollouts_averaged": 100,
+      "optimizer_steps_to_date": 80000,
+      "approx_kl": 0.13491912603378295,
+      "policy_gaussian_std_longitudinal": 0.17306145384907723,
+      "policy_gaussian_std_steering": 0.08799624718725681,
+      "sample_action_std_longitudinal": 0.6095314681529999,
+      "sample_action_std_steering": 0.38354369312524794,
+      "det_action_mean_longitudinal": 0.1862968610599637,
+      "det_lower_fraction_longitudinal": 0.0027425001314259133,
+      "det_upper_fraction_longitudinal": 0.08378000404685736,
+      "det_lower_fraction_steering": 0.0033400001461268403,
+      "det_upper_fraction_steering": 0.00039750001422362403
+    },
+    "20000000": {
+      "last_applied_lr": 0.00018002399999999996,
+      "rollouts_averaged": 100,
+      "optimizer_steps_to_date": 160000,
+      "approx_kl": 0.3676541103422642,
+      "policy_gaussian_std_longitudinal": 0.03445955365896225,
+      "policy_gaussian_std_steering": 0.023292904570698738,
+      "sample_action_std_longitudinal": 0.44305794715881347,
+      "sample_action_std_steering": 0.25277896896004676,
+      "det_action_mean_longitudinal": 0.7515940678119659,
+      "det_lower_fraction_longitudinal": 0.0001875000077416189,
+      "det_upper_fraction_longitudinal": 0.5842425286769867,
+      "det_lower_fraction_steering": 2.5000001187436284e-06,
+      "det_upper_fraction_steering": 0.0
+    },
+    "30000000": {
+      "last_applied_lr": 0.00012002399999999999,
+      "rollouts_averaged": 100,
+      "optimizer_steps_to_date": 240000,
+      "approx_kl": 0.2597956031560898,
+      "policy_gaussian_std_longitudinal": 0.02181281931698322,
+      "policy_gaussian_std_steering": 0.016048015132546424,
+      "sample_action_std_longitudinal": 0.517864260673523,
+      "sample_action_std_steering": 0.22843437746167183,
+      "det_action_mean_longitudinal": 0.6919732940196991,
+      "det_lower_fraction_longitudinal": 7.5000003562308845e-06,
+      "det_upper_fraction_longitudinal": 0.5690400272607803,
+      "det_lower_fraction_steering": 2.5000001187436284e-06,
+      "det_upper_fraction_steering": 0.0
+    },
+    "40000000": {
+      "last_applied_lr": 6.002400000000001e-05,
+      "rollouts_averaged": 100,
+      "optimizer_steps_to_date": 320000,
+      "approx_kl": 0.1724021290242672,
+      "policy_gaussian_std_longitudinal": 0.012856048727408052,
+      "policy_gaussian_std_steering": 0.010331056481227278,
+      "sample_action_std_longitudinal": 0.5521149954199791,
+      "sample_action_std_steering": 0.24129704385995865,
+      "det_action_mean_longitudinal": 0.6180932146310806,
+      "det_lower_fraction_longitudinal": 0.0,
+      "det_upper_fraction_longitudinal": 0.5142900234460831,
+      "det_lower_fraction_steering": 0.0,
+      "det_upper_fraction_steering": 0.0
+    },
+    "50000000": {
+      "last_applied_lr": 2.3999999999990692e-08,
+      "rollouts_averaged": 100,
+      "optimizer_steps_to_date": 400000,
+      "approx_kl": 0.002239611034628979,
+      "policy_gaussian_std_longitudinal": 0.008598099257797002,
+      "policy_gaussian_std_steering": 0.007160234581679106,
+      "sample_action_std_longitudinal": 0.5630607864260674,
+      "sample_action_std_steering": 0.24004133701324462,
+      "det_action_mean_longitudinal": 0.6187079739570618,
+      "det_lower_fraction_longitudinal": 0.0,
+      "det_upper_fraction_longitudinal": 0.5037200233340263,
+      "det_lower_fraction_steering": 0.0,
+      "det_upper_fraction_steering": 0.0
+    }
+  }
+}

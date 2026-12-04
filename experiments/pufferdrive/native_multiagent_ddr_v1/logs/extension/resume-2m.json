@@ -1,0 +1,39 @@
+{
+  "step": 2000000,
+  "updates": 2000000,
+  "restored_elapsed": 11642.273519208888,
+  "environment_reset": false,
+  "lrs": [
+    [
+      8.999999999999999e-05,
+      0.0003,
+      0.0003,
+      0.0003,
+      0.0003,
+      0.0003
+    ],
+    [
+      0.0003
+    ]
+  ],
+  "scale": 1.6221927404403687,
+  "seed_steps": 1000,
+  "replay_rows": 1000000,
+  "replay_episodes_retained": 23896,
+  "committed_episodes": 49698,
+  "lstm_shape": [
+    512,
+    256
+  ],
+  "ddr_cache_shape": [
+    16,
+    24
+  ],
+  "plan_shape": [
+    3,
+    16,
+    2
+  ],
+  "simulator_lanes": 16,
+  "restored_target_tensors": 10
+}

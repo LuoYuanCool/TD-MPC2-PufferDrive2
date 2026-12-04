@@ -1,0 +1,8 @@
+{
+  "env_steps": 50000000,
+  "rollouts": 12500,
+  "optimizer_steps": 400000,
+  "elapsed_seconds": 5835.169278421905,
+  "native_transitions": 50000000,
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+}

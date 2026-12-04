@@ -1,0 +1,138 @@
+{
+  "eligible_nonreverse": {
+    "collision": 299,
+    "offroad": 343
+  },
+  "sample_seed": 20261119,
+  "heads": [
+    0,
+    1
+  ],
+  "gamma": 0.95,
+  "short_horizon": 5,
+  "threshold": "strict > for both observed and predicted ordering; exact ties counted separately",
+  "groups": {
+    "collision": {
+      "sampled": 100,
+      "unique_maps": 59,
+      "actions": {
+        "mppi": {
+          "n": 100,
+          "q": -0.04628348112106323,
+          "q0": -0.00865118145942688,
+          "q1": -0.08391578078269958,
+          "return_5": -1.3385688554667223,
+          "incident_5": 100,
+          "incident_rate": 1.0,
+          "strict_better_than_mppi": 0,
+          "true_return_ties_vs_mppi": 100,
+          "correct_higher_q_when_better": 0,
+          "rank_accuracy": null
+        },
+        "actor": {
+          "n": 100,
+          "q": -0.03263590276241302,
+          "q0": 0.013579070568084717,
+          "q1": -0.07885087728500366,
+          "return_5": -1.2302720389838373,
+          "incident_5": 88,
+          "incident_rate": 0.88,
+          "strict_better_than_mppi": 54,
+          "true_return_ties_vs_mppi": 0,
+          "correct_higher_q_when_better": 32,
+          "rank_accuracy": 0.5925925925925926
+        },
+        "brake": {
+          "n": 100,
+          "q": -0.040363810658454895,
+          "q0": -0.014274486303329469,
+          "q1": -0.06645313501358033,
+          "return_5": -1.3077750373160821,
+          "incident_5": 95,
+          "incident_rate": 0.95,
+          "strict_better_than_mppi": 43,
+          "true_return_ties_vs_mppi": 6,
+          "correct_higher_q_when_better": 19,
+          "rank_accuracy": 0.4418604651162791
+        },
+        "ppo": {
+          "n": 100,
+          "q": -0.03878109812736511,
+          "q0": -0.003993300199508667,
+          "q1": -0.07356889605522156,
+          "return_5": -1.0850684354671085,
+          "incident_5": 81,
+          "incident_rate": 0.81,
+          "strict_better_than_mppi": 62,
+          "true_return_ties_vs_mppi": 0,
+          "correct_higher_q_when_better": 35,
+          "rank_accuracy": 0.5645161290322581
+        }
+      }
+    },
+    "offroad": {
+      "sampled": 100,
+      "unique_maps": 48,
+      "actions": {
+        "mppi": {
+          "n": 100,
+          "q": 0.08897119402885437,
+          "q0": 0.12036945581436158,
+          "q1": 0.05757293462753296,
+          "return_5": -1.0520653794038157,
+          "incident_5": 100,
+          "incident_rate": 1.0,
+          "strict_better_than_mppi": 0,
+          "true_return_ties_vs_mppi": 100,
+          "correct_higher_q_when_better": 0,
+          "rank_accuracy": null
+        },
+        "actor": {
+          "n": 100,
+          "q": 0.12270580291748047,
+          "q0": 0.14485236406326293,
+          "q1": 0.100559241771698,
+          "return_5": -0.7745277712763419,
+          "incident_5": 72,
+          "incident_rate": 0.72,
+          "strict_better_than_mppi": 76,
+          "true_return_ties_vs_mppi": 1,
+          "correct_higher_q_when_better": 63,
+          "rank_accuracy": 0.8289473684210527
+        },
+        "brake": {
+          "n": 100,
+          "q": 0.09637970685958862,
+          "q0": 0.12138038873672485,
+          "q1": 0.07137902021408081,
+          "return_5": -1.0358751192216105,
+          "incident_5": 94,
+          "incident_rate": 0.94,
+          "strict_better_than_mppi": 38,
+          "true_return_ties_vs_mppi": 18,
+          "correct_higher_q_when_better": 25,
+          "rank_accuracy": 0.6578947368421053
+        },
+        "ppo": {
+          "n": 100,
+          "q": 0.11445122063159943,
+          "q0": 0.13622311115264893,
+          "q1": 0.09267933249473571,
+          "return_5": -0.6410239885987508,
+          "incident_5": 71,
+          "incident_rate": 0.71,
+          "strict_better_than_mppi": 82,
+          "true_return_ties_vs_mppi": 0,
+          "correct_higher_q_when_better": 43,
+          "rank_accuracy": 0.524390243902439
+        }
+      }
+    }
+  },
+  "checks": {
+    "max_prefix_obs": 0.0,
+    "max_prefix_ddr": 0.0,
+    "max_control_next_obs": 0.0,
+    "max_control_ddr": 0.0
+  }
+}

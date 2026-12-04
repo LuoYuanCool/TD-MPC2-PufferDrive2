@@ -1,0 +1,1352 @@
+{
+  "status": "partial at driver interruption",
+  "completed_scene_runs": 2176,
+  "planned_scene_runs": 4032,
+  "counts": {
+    "actor_A_h3": 144,
+    "implicit_A_h3": 144,
+    "P0_A_h3": 144,
+    "P0_B_h3": 144,
+    "P0_C_h3": 144,
+    "P0_D_h3": 144,
+    "P0_D_pure_h3": 144,
+    "P1_A_h3": 144,
+    "P1_B_h3": 144,
+    "P1_C_h3": 144,
+    "P1_D_h3": 144,
+    "P1_D_pure_h3": 144,
+    "implicit_A_h5": 80,
+    "P0_A_h5": 80,
+    "P0_B_h5": 64,
+    "P0_C_h5": 80,
+    "P0_D_h5": 64,
+    "P0_D_pure_h5": 80,
+    "P1_A_h5": 0,
+    "P1_B_h5": 0,
+    "P1_C_h5": 0,
+    "P1_D_h5": 0,
+    "P1_D_pure_h5": 0,
+    "implicit_A_h8": 0,
+    "P0_A_h8": 0,
+    "P0_D_h8": 0,
+    "P1_A_h8": 0,
+    "P1_D_h8": 0
+  },
+  "complete_models": {
+    "actor_A_h3": {
+      "n": 144,
+      "success": 0.6458333333333334,
+      "safe_success": 0.4444444444444444,
+      "collision_rate": 0.19444444444444445,
+      "offroad_rate": 0.125,
+      "episode_cost": 3.1875,
+      "initial_discounted_cost": 2.8772164184687536,
+      "ddr_episode_return": -0.2836308848861664
+    },
+    "implicit_A_h3": {
+      "n": 144,
+      "success": 0.7013888888888888,
+      "safe_success": 0.4930555555555556,
+      "collision_rate": 0.24305555555555555,
+      "offroad_rate": 0.06944444444444445,
+      "episode_cost": 2.7291666666666665,
+      "initial_discounted_cost": 2.4417823285673994,
+      "ddr_episode_return": -0.02642903416588322
+    },
+    "P0_A_h3": {
+      "n": 144,
+      "success": 0.7083333333333334,
+      "safe_success": 0.5763888888888888,
+      "collision_rate": 0.16666666666666666,
+      "offroad_rate": 0.020833333333333332,
+      "episode_cost": 1.0902777777777777,
+      "initial_discounted_cost": 0.9796074660307544,
+      "ddr_episode_return": 0.9794224024253455
+    },
+    "P0_B_h3": {
+      "n": 144,
+      "success": 0.7152777777777778,
+      "safe_success": 0.5763888888888888,
+      "collision_rate": 0.16666666666666666,
+      "offroad_rate": 0.020833333333333332,
+      "episode_cost": 1.0347222222222223,
+      "initial_discounted_cost": 0.9319029355322098,
+      "ddr_episode_return": 1.0378050601211473
+    },
+    "P0_C_h3": {
+      "n": 144,
+      "success": 0.6944444444444444,
+      "safe_success": 0.5486111111111112,
+      "collision_rate": 0.18055555555555555,
+      "offroad_rate": 0.027777777777777776,
+      "episode_cost": 1.2361111111111112,
+      "initial_discounted_cost": 1.0995435943186047,
+      "ddr_episode_return": 0.8640230304950163
+    },
+    "P0_D_h3": {
+      "n": 144,
+      "success": 0.6944444444444444,
+      "safe_success": 0.5694444444444444,
+      "collision_rate": 0.1527777777777778,
+      "offroad_rate": 0.020833333333333332,
+      "episode_cost": 1.0138888888888888,
+      "initial_discounted_cost": 0.9117510407691061,
+      "ddr_episode_return": 1.0390949803621021
+    },
+    "P0_D_pure_h3": {
+      "n": 144,
+      "success": 0.6805555555555556,
+      "safe_success": 0.5625,
+      "collision_rate": 0.14583333333333334,
+      "offroad_rate": 0.041666666666666664,
+      "episode_cost": 0.7847222222222222,
+      "initial_discounted_cost": 0.7119299306932284,
+      "ddr_episode_return": 1.14291744848443
+    },
+    "P1_A_h3": {
+      "n": 144,
+      "success": 0.7222222222222222,
+      "safe_success": 0.5694444444444444,
+      "collision_rate": 0.1736111111111111,
+      "offroad_rate": 0.034722222222222224,
+      "episode_cost": 0.9236111111111112,
+      "initial_discounted_cost": 0.8326102561365254,
+      "ddr_episode_return": 1.075635677708274
+    },
+    "P1_B_h3": {
+      "n": 144,
+      "success": 0.7152777777777778,
+      "safe_success": 0.5694444444444444,
+      "collision_rate": 0.16666666666666666,
+      "offroad_rate": 0.034722222222222224,
+      "episode_cost": 0.9444444444444444,
+      "initial_discounted_cost": 0.8550833626759927,
+      "ddr_episode_return": 1.072824530150677
+    },
+    "P1_C_h3": {
+      "n": 144,
+      "success": 0.7083333333333334,
+      "safe_success": 0.5625,
+      "collision_rate": 0.18055555555555555,
+      "offroad_rate": 0.020833333333333332,
+      "episode_cost": 1.1041666666666667,
+      "initial_discounted_cost": 0.9877984283382458,
+      "ddr_episode_return": 0.9655985578885407
+    },
+    "P1_D_h3": {
+      "n": 144,
+      "success": 0.7152777777777778,
+      "safe_success": 0.5625,
+      "collision_rate": 0.18055555555555555,
+      "offroad_rate": 0.020833333333333332,
+      "episode_cost": 0.9166666666666666,
+      "initial_discounted_cost": 0.8286097237621278,
+      "ddr_episode_return": 1.0857243000848673
+    },
+    "P1_D_pure_h3": {
+      "n": 144,
+      "success": 0.6875,
+      "safe_success": 0.5555555555555556,
+      "collision_rate": 0.1736111111111111,
+      "offroad_rate": 0.020833333333333332,
+      "episode_cost": 0.8194444444444444,
+      "initial_discounted_cost": 0.7475790375027835,
+      "ddr_episode_return": 1.1302293268990726
+    }
+  },
+  "available_contrasts": [
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "success",
+      "delta": 0.006944444444444444,
+      "lo": -0.04166666666666666,
+      "hi": 0.04861111111111112
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "safe_success",
+      "delta": 0.08333333333333333,
+      "lo": 0.02083333333333333,
+      "hi": 0.14583333333333337
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "collision_rate",
+      "delta": -0.0763888888888889,
+      "lo": -0.125,
+      "hi": -0.034722222222222224
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "offroad_rate",
+      "delta": -0.04861111111111111,
+      "lo": -0.09027777777777779,
+      "hi": -0.013888888888888888
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "episode_cost",
+      "delta": -1.6388888888888888,
+      "lo": -2.833333333333333,
+      "hi": -0.6875
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "initial_discounted_cost",
+      "delta": -1.4621748625366446,
+      "lo": -2.528790335108521,
+      "hi": -0.6200698021844621
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-A - implicit",
+      "metric": "ddr_episode_return",
+      "delta": 1.0058514365912288,
+      "lo": 0.4643410983296411,
+      "hi": 1.6846251488797852
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-B - P0-A",
+      "metric": "success",
+      "delta": 0.006944444444444444,
+      "lo": -0.013888888888888888,
+      "hi": 0.034722222222222224
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-B - P0-A",
+      "metric": "safe_success",
+      "delta": 0.0,
+      "lo": -0.027777777777777776,
+      "hi": 0.027777777777777776
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-B - P0-A",
+      "metric": "collision_rate",
+      "delta": 0.0,
+      "lo": -0.020833333333333332,
+      "hi": 0.020833333333333332
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-B - P0-A",
+      "metric": "offroad_rate",
+      "delta": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-B - P0-A",
+      "metric": "episode_cost",
+      "delta": -0.05555555555555555,
+      "lo": -0.1736111111111111,
+      "hi": 0.04166666666666666
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-B - P0-A",
+      "metric": "initial_discounted_cost",
+      "delta": -0.04770453049854454,
+      "lo": -0.1516767034391265,
+      "hi": 0.03491509973892992
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-B - P0-A",
+      "metric": "ddr_episode_return",
+      "delta": 0.058382657695801754,
+      "lo": -0.019359017233768497,
+      "hi": 0.14312027029204974
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-C - P0-A",
+      "metric": "success",
+      "delta": -0.013888888888888888,
+      "lo": -0.034722222222222224,
+      "hi": 0.0
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-C - P0-A",
+      "metric": "safe_success",
+      "delta": -0.027777777777777776,
+      "lo": -0.05555555555555555,
+      "hi": -0.006944444444444444
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-C - P0-A",
+      "metric": "collision_rate",
+      "delta": 0.013888888888888888,
+      "lo": 0.0,
+      "hi": 0.034722222222222224
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-C - P0-A",
+      "metric": "offroad_rate",
+      "delta": 0.006944444444444444,
+      "lo": 0.0,
+      "hi": 0.020833333333333332
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-C - P0-A",
+      "metric": "episode_cost",
+      "delta": 0.14583333333333334,
+      "lo": 0.013888888888888888,
+      "hi": 0.31250000000000006
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-C - P0-A",
+      "metric": "initial_discounted_cost",
+      "delta": 0.11993612828785058,
+      "lo": 0.010095341550711198,
+      "hi": 0.2613866724662392
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-C - P0-A",
+      "metric": "ddr_episode_return",
+      "delta": -0.11539937193032933,
+      "lo": -0.2157568873543394,
+      "hi": -0.03160204162360308
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "success",
+      "delta": -0.013888888888888888,
+      "lo": -0.048611111111111105,
+      "hi": 0.020833333333333332
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "safe_success",
+      "delta": -0.006944444444444444,
+      "lo": -0.04166666666666667,
+      "hi": 0.027777777777777776
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "collision_rate",
+      "delta": -0.013888888888888888,
+      "lo": -0.034722222222222224,
+      "hi": 0.0
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "offroad_rate",
+      "delta": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "episode_cost",
+      "delta": -0.0763888888888889,
+      "lo": -0.22916666666666669,
+      "hi": 0.048611111111111105
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "initial_discounted_cost",
+      "delta": -0.06785642526164845,
+      "lo": -0.20341945549245147,
+      "hi": 0.042688559947474
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-D - P0-A",
+      "metric": "ddr_episode_return",
+      "delta": 0.059672577936756475,
+      "lo": -0.041091235055537516,
+      "hi": 0.1745721693854054
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-D_pure - P0-A",
+      "metric": "success",
+      "delta": -0.027777777777777776,
+      "lo": -0.0625,
+      "hi": 0.0
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-D_pure - P0-A",
+      "metric": "safe_success",
+      "delta": -0.013888888888888888,
+      "lo": -0.05555555555555555,
+      "hi": 0.020833333333333336
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-D_pure - P0-A",
+      "metric": "collision_rate",
+      "delta": -0.020833333333333332,
+      "lo": -0.048611111111111105,
+      "hi": 0.0
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-D_pure - P0-A",
+      "metric": "offroad_rate",
+      "delta": 0.020833333333333332,
+      "lo": 0.0,
+      "hi": 0.048611111111111105
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-D_pure - P0-A",
+      "metric": "episode_cost",
+      "delta": -0.3055555555555556,
+      "lo": -0.6666666666666666,
+      "hi": -0.020833333333333332
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-D_pure - P0-A",
+      "metric": "initial_discounted_cost",
+      "delta": -0.267677535337526,
+      "lo": -0.5700564942219082,
+      "hi": -0.027488769091391745
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P0-D_pure - P0-A",
+      "metric": "ddr_episode_return",
+      "delta": 0.16349504605908452,
+      "lo": -0.01858258344294907,
+      "hi": 0.387677413485896
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "success",
+      "delta": 0.020833333333333332,
+      "lo": -0.020833333333333332,
+      "hi": 0.0625
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "safe_success",
+      "delta": 0.0763888888888889,
+      "lo": 0.013888888888888888,
+      "hi": 0.13888888888888892
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "collision_rate",
+      "delta": -0.06944444444444445,
+      "lo": -0.11805555555555555,
+      "hi": -0.027777777777777776
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "offroad_rate",
+      "delta": -0.034722222222222224,
+      "lo": -0.0763888888888889,
+      "hi": 0.006944444444444444
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "episode_cost",
+      "delta": -1.8055555555555556,
+      "lo": -3.0277777777777772,
+      "hi": -0.8333333333333334
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "initial_discounted_cost",
+      "delta": -1.6091720724308727,
+      "lo": -2.6918268388863584,
+      "hi": -0.7502311057213599
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-A - implicit",
+      "metric": "ddr_episode_return",
+      "delta": 1.1020647118741573,
+      "lo": 0.5481121453607023,
+      "hi": 1.789419037996571
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-B - P1-A",
+      "metric": "success",
+      "delta": -0.006944444444444444,
+      "lo": -0.020833333333333332,
+      "hi": 0.0
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-B - P1-A",
+      "metric": "safe_success",
+      "delta": 0.0,
+      "lo": -0.034722222222222224,
+      "hi": 0.034722222222222224
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-B - P1-A",
+      "metric": "collision_rate",
+      "delta": -0.006944444444444444,
+      "lo": -0.034722222222222224,
+      "hi": 0.013888888888888888
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-B - P1-A",
+      "metric": "offroad_rate",
+      "delta": 0.0,
+      "lo": -0.027777777777777776,
+      "hi": 0.027777777777777776
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-B - P1-A",
+      "metric": "episode_cost",
+      "delta": 0.020833333333333332,
+      "lo": -0.1111111111111111,
+      "hi": 0.17361111111111108
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-B - P1-A",
+      "metric": "initial_discounted_cost",
+      "delta": 0.02247310653946749,
+      "lo": -0.09588385409785473,
+      "hi": 0.158000353584492
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-B - P1-A",
+      "metric": "ddr_episode_return",
+      "delta": -0.0028111475575971984,
+      "lo": -0.10560199675499446,
+      "hi": 0.09158305235102675
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-C - P1-A",
+      "metric": "success",
+      "delta": -0.013888888888888888,
+      "lo": -0.034722222222222224,
+      "hi": 0.0
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-C - P1-A",
+      "metric": "safe_success",
+      "delta": -0.006944444444444444,
+      "lo": -0.041666666666666664,
+      "hi": 0.020833333333333332
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-C - P1-A",
+      "metric": "collision_rate",
+      "delta": 0.006944444444444444,
+      "lo": 0.0,
+      "hi": 0.020833333333333332
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-C - P1-A",
+      "metric": "offroad_rate",
+      "delta": -0.013888888888888888,
+      "lo": -0.034722222222222224,
+      "hi": 0.0
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-C - P1-A",
+      "metric": "episode_cost",
+      "delta": 0.18055555555555555,
+      "lo": -0.027777777777777783,
+      "hi": 0.4305555555555556
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-C - P1-A",
+      "metric": "initial_discounted_cost",
+      "delta": 0.1551881722017207,
+      "lo": -0.02508292870684555,
+      "hi": 0.36668881486294397
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-C - P1-A",
+      "metric": "ddr_episode_return",
+      "delta": -0.11003711981973335,
+      "lo": -0.26236501273120394,
+      "hi": 0.023671290065144342
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "success",
+      "delta": -0.006944444444444444,
+      "lo": -0.034722222222222224,
+      "hi": 0.013888888888888888
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "safe_success",
+      "delta": -0.006944444444444444,
+      "lo": -0.04166666666666667,
+      "hi": 0.02777777777777778
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "collision_rate",
+      "delta": 0.006944444444444444,
+      "lo": -0.013888888888888888,
+      "hi": 0.034722222222222224
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "offroad_rate",
+      "delta": -0.013888888888888888,
+      "lo": -0.034722222222222224,
+      "hi": 0.0
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "episode_cost",
+      "delta": -0.006944444444444444,
+      "lo": -0.16666666666666666,
+      "hi": 0.14583333333333331
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "initial_discounted_cost",
+      "delta": -0.00400053237439752,
+      "lo": -0.14435980726447833,
+      "hi": 0.13410410749047416
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-D - P1-A",
+      "metric": "ddr_episode_return",
+      "delta": 0.010088622376593371,
+      "lo": -0.09530047253672112,
+      "hi": 0.11801524624564379
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-D_pure - P1-A",
+      "metric": "success",
+      "delta": -0.034722222222222224,
+      "lo": -0.06944444444444445,
+      "hi": -0.006944444444444444
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-D_pure - P1-A",
+      "metric": "safe_success",
+      "delta": -0.013888888888888888,
+      "lo": -0.04861111111111111,
+      "hi": 0.020833333333333332
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-D_pure - P1-A",
+      "metric": "collision_rate",
+      "delta": 0.0,
+      "lo": -0.020833333333333332,
+      "hi": 0.020833333333333332
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-D_pure - P1-A",
+      "metric": "offroad_rate",
+      "delta": -0.013888888888888888,
+      "lo": -0.034722222222222224,
+      "hi": 0.0
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-D_pure - P1-A",
+      "metric": "episode_cost",
+      "delta": -0.10416666666666667,
+      "lo": -0.41666666666666663,
+      "hi": 0.2152777777777778
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-D_pure - P1-A",
+      "metric": "initial_discounted_cost",
+      "delta": -0.08503121863374191,
+      "lo": -0.35196501778976597,
+      "hi": 0.19744559169161885
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1-D_pure - P1-A",
+      "metric": "ddr_episode_return",
+      "delta": 0.05459364919079866,
+      "lo": -0.134850943706557,
+      "hi": 0.239597008742406
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "success",
+      "delta": 0.013888888888888888,
+      "lo": -0.020833333333333332,
+      "hi": 0.04861111111111111
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "safe_success",
+      "delta": -0.006944444444444444,
+      "lo": -0.04166666666666667,
+      "hi": 0.02777777777777778
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "collision_rate",
+      "delta": 0.006944444444444444,
+      "lo": 0.0,
+      "hi": 0.020833333333333332
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "offroad_rate",
+      "delta": 0.013888888888888888,
+      "lo": 0.0,
+      "hi": 0.034722222222222224
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "episode_cost",
+      "delta": -0.16666666666666666,
+      "lo": -0.3819444444444445,
+      "hi": 0.02083333333333333
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "initial_discounted_cost",
+      "delta": -0.14699720989422904,
+      "lo": -0.3347199851618566,
+      "hi": 0.015090756071019925
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / A",
+      "metric": "ddr_episode_return",
+      "delta": 0.09621327528292846,
+      "lo": -0.029711298242964635,
+      "hi": 0.23726613339068775
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / B",
+      "metric": "success",
+      "delta": 0.0,
+      "lo": -0.034722222222222224,
+      "hi": 0.034722222222222224
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / B",
+      "metric": "safe_success",
+      "delta": -0.006944444444444444,
+      "lo": -0.05555555555555555,
+      "hi": 0.034722222222222224
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / B",
+      "metric": "collision_rate",
+      "delta": 0.0,
+      "lo": -0.020833333333333332,
+      "hi": 0.020833333333333332
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / B",
+      "metric": "offroad_rate",
+      "delta": 0.013888888888888888,
+      "lo": -0.013888888888888888,
+      "hi": 0.041666666666666664
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / B",
+      "metric": "episode_cost",
+      "delta": -0.09027777777777778,
+      "lo": -0.3055555555555555,
+      "hi": 0.09027777777777776
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / B",
+      "metric": "initial_discounted_cost",
+      "delta": -0.07681957285621697,
+      "lo": -0.25713263768866024,
+      "hi": 0.07664878360213505
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / B",
+      "metric": "ddr_episode_return",
+      "delta": 0.03501947002952951,
+      "lo": -0.09230320858840609,
+      "hi": 0.1771874331237236
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / C",
+      "metric": "success",
+      "delta": 0.013888888888888888,
+      "lo": -0.013888888888888888,
+      "hi": 0.04166666666666667
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / C",
+      "metric": "safe_success",
+      "delta": 0.013888888888888888,
+      "lo": -0.020833333333333332,
+      "hi": 0.04861111111111111
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / C",
+      "metric": "collision_rate",
+      "delta": 0.0,
+      "lo": -0.020833333333333332,
+      "hi": 0.020833333333333332
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / C",
+      "metric": "offroad_rate",
+      "delta": -0.006944444444444444,
+      "lo": -0.034722222222222224,
+      "hi": 0.013888888888888888
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / C",
+      "metric": "episode_cost",
+      "delta": -0.13194444444444445,
+      "lo": -0.3402777777777778,
+      "hi": 0.055555555555555546
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / C",
+      "metric": "initial_discounted_cost",
+      "delta": -0.11174516598035884,
+      "lo": -0.29617458828984383,
+      "hi": 0.05448446794711136
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / C",
+      "metric": "ddr_episode_return",
+      "delta": 0.10157552739352443,
+      "lo": -0.025555108685128555,
+      "hi": 0.2378471845142422
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "success",
+      "delta": 0.020833333333333332,
+      "lo": -0.006944444444444444,
+      "hi": 0.05555555555555555
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "safe_success",
+      "delta": -0.006944444444444444,
+      "lo": -0.055555555555555546,
+      "hi": 0.034722222222222224
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "collision_rate",
+      "delta": 0.027777777777777776,
+      "lo": 0.006944444444444444,
+      "hi": 0.05555555555555555
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "offroad_rate",
+      "delta": 0.0,
+      "lo": -0.020833333333333332,
+      "hi": 0.020833333333333332
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "episode_cost",
+      "delta": -0.09722222222222222,
+      "lo": -0.3890624999999999,
+      "hi": 0.16666666666666663
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "initial_discounted_cost",
+      "delta": -0.0831413170069781,
+      "lo": -0.3385221155334718,
+      "hi": 0.14493779359705936
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / D",
+      "metric": "ddr_episode_return",
+      "delta": 0.04662931972276536,
+      "lo": -0.12560782429106387,
+      "hi": 0.23244597434049125
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / D_pure",
+      "metric": "success",
+      "delta": 0.006944444444444444,
+      "lo": -0.013888888888888888,
+      "hi": 0.034722222222222224
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / D_pure",
+      "metric": "safe_success",
+      "delta": -0.006944444444444444,
+      "lo": -0.04861111111111111,
+      "hi": 0.034722222222222224
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / D_pure",
+      "metric": "collision_rate",
+      "delta": 0.027777777777777776,
+      "lo": 0.006944444444444444,
+      "hi": 0.05555555555555555
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / D_pure",
+      "metric": "offroad_rate",
+      "delta": -0.020833333333333332,
+      "lo": -0.05555555555555555,
+      "hi": 0.006944444444444444
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / D_pure",
+      "metric": "episode_cost",
+      "delta": 0.034722222222222224,
+      "lo": -0.13888888888888887,
+      "hi": 0.24305555555555552
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / D_pure",
+      "metric": "initial_discounted_cost",
+      "delta": 0.035649106809555076,
+      "lo": -0.117612796116171,
+      "hi": 0.21741718065738874
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "P1 - P0 / D_pure",
+      "metric": "ddr_episode_return",
+      "delta": -0.012688121585357395,
+      "lo": -0.14904787536303396,
+      "hi": 0.11472987884309843
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "success",
+      "delta": 0.006944444444444444,
+      "lo": -0.04166666666666666,
+      "hi": 0.04861111111111111
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "safe_success",
+      "delta": 0.0,
+      "lo": -0.05555555555555555,
+      "hi": 0.05555555555555555
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "collision_rate",
+      "delta": 0.020833333333333332,
+      "lo": -0.006944444444444444,
+      "hi": 0.05555555555555555
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "offroad_rate",
+      "delta": -0.013888888888888888,
+      "lo": -0.034722222222222224,
+      "hi": 0.0
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "episode_cost",
+      "delta": 0.06944444444444445,
+      "lo": -0.15277777777777776,
+      "hi": 0.2777777777777778
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "initial_discounted_cost",
+      "delta": 0.0638558928872509,
+      "lo": -0.13232500445434164,
+      "hi": 0.2512736578331898
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "interaction D",
+      "metric": "ddr_episode_return",
+      "delta": -0.0495839555601631,
+      "lo": -0.20722395589710274,
+      "hi": 0.1073010786178245
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "interaction B",
+      "metric": "success",
+      "delta": -0.013888888888888888,
+      "lo": -0.04861111111111111,
+      "hi": 0.013888888888888888
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "interaction B",
+      "metric": "safe_success",
+      "delta": 0.0,
+      "lo": -0.04861111111111112,
+      "hi": 0.04861111111111112
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "interaction B",
+      "metric": "collision_rate",
+      "delta": -0.006944444444444444,
+      "lo": -0.041666666666666664,
+      "hi": 0.020833333333333332
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "interaction B",
+      "metric": "offroad_rate",
+      "delta": 0.0,
+      "lo": -0.027777777777777776,
+      "hi": 0.027777777777777776
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "interaction B",
+      "metric": "episode_cost",
+      "delta": 0.0763888888888889,
+      "lo": -0.11805555555555555,
+      "hi": 0.3263888888888889
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "interaction B",
+      "metric": "initial_discounted_cost",
+      "delta": 0.070177637038012,
+      "lo": -0.10162529971079047,
+      "hi": 0.29141297975190994
+    },
+    {
+      "scope": "all",
+      "n": 144,
+      "h": 3,
+      "contrast": "interaction B",
+      "metric": "ddr_episode_return",
+      "delta": -0.06119380525339895,
+      "lo": -0.224983748780838,
+      "hi": 0.08507778994521441
+    }
+  ],
+  "selection": "pending full prespecified matrix",
+  "actor_updates": 0,
+  "critic_updates": 0
+}

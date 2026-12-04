@@ -1,0 +1,11 @@
+{
+  "ego_steps": 10000000,
+  "rollouts": 2500,
+  "optimizer_steps": 80000,
+  "training_seconds": 1064.602229441516,
+  "elapsed_with_checkpoints_evaluations_seconds": 1104.7111206101254,
+  "background_actions": 64345470,
+  "ppo_trainable_parameters": 591365,
+  "final_checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_10m/checkpoints/final.pt",
+  "resume": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_10m/checkpoints/resume.pt"
+}

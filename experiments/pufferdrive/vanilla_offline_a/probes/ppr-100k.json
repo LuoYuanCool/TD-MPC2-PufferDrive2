@@ -1,0 +1,26 @@
+{
+  "weights": "/home/liangshuang/tdmpc2/experiments/pufferdrive/ppr_v1/checkpoints/step-00100000.pt",
+  "reward": {
+    "n": 201,
+    "mean": -0.012219025753438473,
+    "maximum": 0.24160528182983398,
+    "over_half": 0,
+    "fraction_over_half": 0.0
+  },
+  "critic": {
+    "n": 500,
+    "q_ppo": -0.3302384912967682,
+    "q_brake": -0.34854549169540405,
+    "delta_mean": 0.01830701343715191,
+    "delta_median": 0.0017931163311004639,
+    "delta_positive": 274,
+    "delta_positive_fraction": 0.5480000376701355
+  },
+  "actor": {
+    "long_mean": -0.20003609359264374,
+    "long_below_zero": 0.5740000009536743,
+    "long_below_minus_half": 0.492000013589859,
+    "mse_ppo": 0.8301197290420532,
+    "q_actor": -0.2821258008480072
+  }
+}

@@ -1,0 +1,2 @@
+env_steps,scenes,outside_scenes,success_rate,collision_rate,offroad_rate,native_episode_return,timeout_rate,route_completion,average_speed_mps,outside_success_rate,success_rate_count,collision_rate_count,offroad_rate_count,timeout_rate_count,outside_success_rate_count
+20000,256,224,0.19921875,0.41796875,0.421875,-7.328310687388239,0.80078125,0.3765126618091017,5.129779458434959,0.08482142857142858,51,107,108,205,19

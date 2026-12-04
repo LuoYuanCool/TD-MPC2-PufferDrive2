@@ -1,0 +1,18 @@
+{
+  "train_det": {
+    "scenes": 1024,
+    "steps": 58169
+  },
+  "train_random": {
+    "scenes": 256,
+    "steps": 14357
+  },
+  "val_det": {
+    "scenes": 256,
+    "steps": 14153
+  },
+  "val_random": {
+    "scenes": 64,
+    "steps": 3656
+  }
+}

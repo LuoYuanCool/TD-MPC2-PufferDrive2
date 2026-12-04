@@ -1,0 +1,47 @@
+{
+  "training": {
+    "raw_scenes_compared": 48,
+    "scenes": 10000,
+    "background_with_log": 670847,
+    "background_in_old_sim": 216096,
+    "old_binary_expert_flags": 258872,
+    "late_background": 308379,
+    "reappearing_background": 191979,
+    "scenes_with_late_background": 9908,
+    "scenes_with_reappearing_background": 9593,
+    "scenes_over_old_actor_cap": 6648,
+    "old_experts_with_nonzero_logged_speed": 144124,
+    "max_abs_logged_heading_rad": 3.141592502593994,
+    "examples": {
+      "moving_traffic": 0,
+      "late_and_returning_traffic": 3,
+      "dense_traffic": 3,
+      "early_success": 16
+    }
+  },
+  "validation": {
+    "raw_scenes_compared": 302,
+    "scenes": 10000,
+    "background_with_log": 678442,
+    "background_in_old_sim": 214422,
+    "old_binary_expert_flags": 264388,
+    "late_background": 315622,
+    "reappearing_background": 194925,
+    "scenes_with_late_background": 9907,
+    "scenes_with_reappearing_background": 9506,
+    "scenes_over_old_actor_cap": 6615,
+    "old_experts_with_nonzero_logged_speed": 141451,
+    "max_abs_logged_heading_rad": 3.141592502593994,
+    "examples": {
+      "late_and_returning_traffic": 1,
+      "dense_traffic": 1,
+      "moving_traffic": 3,
+      "early_success": 6
+    }
+  },
+  "scenario_overlap": 0,
+  "fixed_validation_scenes": 256,
+  "old_seed_1_logged_episodes": 131522,
+  "old_seed_1_distinct_training_maps": 9999,
+  "old_seed_1_max_episodes_per_map": 32
+}

@@ -1,0 +1,40 @@
+{
+  "terminal.integrated.shellIntegration.enabled": false,
+  "terminal.integrated.enablePersistentSessions": false,
+  "terminal.integrated.gpuAcceleration": "off",
+  "terminal.integrated.scrollback": 2000,
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/__pycache__/**": true,
+    "**/.cache/**": true,
+    "**/compiler-cache/**": true,
+    "**/checkpoints/**": true,
+    "**/wandb/**": true,
+    "**/runs/**": true,
+    "**/logs/**": true,
+    "**/data/**": true,
+    "**/*.npz": true,
+    "**/*.npy": true,
+    "**/*.pt": true,
+    "**/*.pth": true,
+    "**/*.ckpt": true,
+    "**/*.cubin": true
+  },
+  "search.exclude": {
+    "**/__pycache__/**": true,
+    "**/.cache/**": true,
+    "**/compiler-cache/**": true,
+    "**/checkpoints/**": true,
+    "**/wandb/**": true,
+    "**/runs/**": true,
+    "**/logs/**": true,
+    "**/data/**": true,
+    "**/*.npz": true,
+    "**/*.npy": true,
+    "**/*.pt": true,
+    "**/*.pth": true,
+    "**/*.ckpt": true,
+    "**/*.cubin": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "seed": 20261203,
+  "bootstrap": 20000,
+  "gamma_cost": 0.997,
+  "cost_limit": 0.2987392118022703,
+  "actor_updates": 0,
+  "critic_updates": 0,
+  "selection": "Equal weight over both horizons 3/5 and P0/P1 on dev only. Eligible: positive safe success gain; arrival and mean speed at least A; no increase in mean collision, offroad or episode cost. Order ties by larger safe success, fewer collisions, fewer offroad, less episode cost, then D/B/C/D_pure. Otherwise confirm prespecified D.",
+  "h8": "For each of 5 common dev arms compare 8 versus 5. Promote H8 if paired 95% lower bound for safe success > 0 and arrival/speed point estimates do not decline. Exploratory, report all five contrasts.",
+  "telemetry": "All 512 candidates and six iterations in active native scenes. Stepwise means and activation use alive windows. Longest uninterrupted streak includes zeros; mean positive streak also provided. Distribution means accumulate original values; P50/P90 use counts of all candidates after rounding to float16.",
+  "selection_addendum": "configs/selection_and_confirmation.json supersedes the original tie-break and adds joint protection, paired intervals, Pareto screening and eight Holm tests, before reading development outcomes."
+}

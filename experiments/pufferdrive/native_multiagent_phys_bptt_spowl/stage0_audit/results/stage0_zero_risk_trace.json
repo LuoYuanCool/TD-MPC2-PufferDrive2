@@ -1,0 +1,13 @@
+{
+  "row": 1264,
+  "scenario_id": "182cef7b778b4615",
+  "tick": 33,
+  "original_geo_risk": 0.3733261227607727,
+  "classic_geo_risk": 0.37332719564437866,
+  "swap_only_partner_position_geo_risk": 0.3733261227607727,
+  "unexplained_absolute_difference": 0.0,
+  "partner_position_max_abs": 1.1920928955078125e-07,
+  "changed_slots": 4,
+  "ego_road_partner_nonposition_and_velocity_equal": true,
+  "observed_error_reproduced": true
+}

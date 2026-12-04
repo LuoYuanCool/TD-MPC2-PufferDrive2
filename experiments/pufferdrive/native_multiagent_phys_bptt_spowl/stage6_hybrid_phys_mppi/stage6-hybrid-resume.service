@@ -1,0 +1,20 @@
+[Unit]
+Description=Complete the frozen Stage 6 PufferDrive experiment after CUDA recovers
+ConditionPathExists=!/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/stage6_hybrid_phys_mppi/REPORT_STAGE6_HYBRID_MPPI.md
+
+[Service]
+Type=exec
+WorkingDirectory=/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/stage6_hybrid_phys_mppi
+Environment=CUDA_VISIBLE_DEVICES=GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97
+Environment=CUDA_DEVICE_ORDER=PCI_BUS_ID
+Environment=CUDA_HOME=/usr/local/cuda-12.8
+Environment=LD_LIBRARY_PATH=/usr/local/cuda-12.8/lib64
+Environment=PATH=/usr/local/cuda-12.8/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/bin/bash /home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/stage6_hybrid_phys_mppi/resume.sh
+ExecStartPost=
+ExecStopPost=/bin/sh -c 'if test -s /home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/stage6_hybrid_phys_mppi/REPORT_STAGE6_HYBRID_MPPI.md; then /usr/bin/systemctl --user disable stage6-hybrid-resume.service; fi'
+Restart=no
+
+[Install]
+WantedBy=default.target
+

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "seed": 20261203,
+  "actor_updates": 0,
+  "horizons": [
+    3,
+    5
+  ],
+  "cost_limit": 0.2987392118022703,
+  "w_geo": 0.05700387805700302,
+  "gamma_R": 0.95,
+  "gamma_C": 0.997,
+  "split": {
+    "cal_train": 1024,
+    "cal_val": 256,
+    "stochastic_auxiliary": "repeat one quarter of the training and cal_val maps under stochastic policy; report separately and exclude from deterministic fit/selection"
+  },
+  "fit": {
+    "epochs": 30,
+    "lr": 0.0003,
+    "batch": 256,
+    "selection": "last epoch fixed a priori",
+    "target": "whole observed discounted return + soft target tail only at genuine truncation; deterministic frozen actor at true final obs"
+  },
+  "gate_A": {
+    "population": "cal_val deterministic only; both all real states and H=3 real nonabsorbed endpoint cohort (time index >=3); scene clustered resampling",
+    "absolute_overall_reward_bias_max": 0.15,
+    "absolute_overall_cost_bias_max": 0.65,
+    "timeout_cost_pearson_min": 0.5,
+    "timeout_cost_pearson_lower95_min": 0.085,
+    "overall_rank_spearman_min_each": 0.5,
+    "reference": "observed discounted suffix (censored on timeout), separately report bootstrap-completed value against identical frozen pre-cal target for before/after; Gate uses observed suffix to avoid circular validation; report timeout limitations"
+  },
+  "audit": {
+    "scenes": 48,
+    "horizon": 3,
+    "prefixes_per_generator": 4,
+    "elite": 2,
+    "nonelite": 2,
+    "severe_if": "among predicted-safe candidate tails at least 20% empirically exceed budget (>=20 predicted-safe candidates) OR nonpositive within-scene cost rank with >=12 informative scenes; qualification of A2-Post only"
+  },
+  "eval": {
+    "low_speed_mps": 2,
+    "stopped_mps": 0.2,
+    "bootstrap_replicates": 20000,
+    "eval_seed": 20261119,
+    "decision": "A1 nonblocking; if A fails complete terminal audit then stop; if A passes run Gate B and A2-Post"
+  },
+  "implicit_no_critic": "apply native adaptive elite selection to short-horizon learned reward/cost only, no terminal values or ADM"
+}

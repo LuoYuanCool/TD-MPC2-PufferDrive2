@@ -1,0 +1,417 @@
+{
+  "count": 23,
+  "shards": [
+    {
+      "file": "native_a_03_offset_112.json",
+      "count": 5,
+      "baseline_reproduced": true,
+      "candidates": [
+        {
+          "scenario_id": "e5a20ef9cef6f513",
+          "target_track_id": 1963,
+          "state_id": 63,
+          "tick": 4,
+          "method": "A_phys",
+          "target": "GeoRisk",
+          "delta": 0.025,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "e5a20ef9cef6f513",
+          "target_track_id": 1963,
+          "state_id": 63,
+          "tick": 4,
+          "method": "A_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.025,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "e5a20ef9cef6f513",
+          "target_track_id": 1963,
+          "state_id": 63,
+          "tick": 4,
+          "method": "B_phys",
+          "target": "GeoRisk",
+          "delta": 0.025,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "e5a20ef9cef6f513",
+          "target_track_id": 1963,
+          "state_id": 63,
+          "tick": 4,
+          "method": "B_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.025,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "e5a20ef9cef6f513",
+          "target_track_id": 1963,
+          "state_id": 63,
+          "tick": 4,
+          "method": "A_phys",
+          "target": "GeoRisk",
+          "delta": 0.05,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "e5a20ef9cef6f513",
+          "target_track_id": 1963,
+          "state_id": 63,
+          "tick": 4,
+          "method": "A_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.05,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "e5a20ef9cef6f513",
+          "target_track_id": 1963,
+          "state_id": 63,
+          "tick": 4,
+          "method": "B_phys",
+          "target": "GeoRisk",
+          "delta": 0.05,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "e5a20ef9cef6f513",
+          "target_track_id": 1963,
+          "state_id": 63,
+          "tick": 4,
+          "method": "B_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.05,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "e5a20ef9cef6f513",
+          "target_track_id": 1963,
+          "state_id": 63,
+          "tick": 4,
+          "method": "A_phys",
+          "target": "GeoRisk",
+          "delta": 0.1,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "e5a20ef9cef6f513",
+          "target_track_id": 1963,
+          "state_id": 63,
+          "tick": 4,
+          "method": "A_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.1,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "e5a20ef9cef6f513",
+          "target_track_id": 1963,
+          "state_id": 63,
+          "tick": 4,
+          "method": "B_phys",
+          "target": "GeoRisk",
+          "delta": 0.1,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "e5a20ef9cef6f513",
+          "target_track_id": 1963,
+          "state_id": 63,
+          "tick": 4,
+          "method": "B_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.1,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        }
+      ]
+    },
+    {
+      "file": "native_a_08_offset_240.json",
+      "count": 18,
+      "baseline_reproduced": true,
+      "candidates": [
+        {
+          "scenario_id": "481db0d975883d94",
+          "target_track_id": 196,
+          "state_id": 141,
+          "tick": 0,
+          "method": "A_phys",
+          "target": "GeoRisk",
+          "delta": 0.025,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "548b5c5ade71146b",
+          "target_track_id": 141,
+          "state_id": 142,
+          "tick": 4,
+          "method": "A_phys",
+          "target": "GeoRisk",
+          "delta": 0.025,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "481db0d975883d94",
+          "target_track_id": 196,
+          "state_id": 141,
+          "tick": 0,
+          "method": "A_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.025,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "548b5c5ade71146b",
+          "target_track_id": 141,
+          "state_id": 142,
+          "tick": 4,
+          "method": "A_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.025,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "481db0d975883d94",
+          "target_track_id": 196,
+          "state_id": 141,
+          "tick": 0,
+          "method": "B_phys",
+          "target": "GeoRisk",
+          "delta": 0.025,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "548b5c5ade71146b",
+          "target_track_id": 141,
+          "state_id": 142,
+          "tick": 4,
+          "method": "B_phys",
+          "target": "GeoRisk",
+          "delta": 0.025,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "481db0d975883d94",
+          "target_track_id": 196,
+          "state_id": 141,
+          "tick": 0,
+          "method": "B_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.025,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "548b5c5ade71146b",
+          "target_track_id": 141,
+          "state_id": 142,
+          "tick": 4,
+          "method": "B_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.025,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "481db0d975883d94",
+          "target_track_id": 196,
+          "state_id": 141,
+          "tick": 0,
+          "method": "A_phys",
+          "target": "GeoRisk",
+          "delta": 0.05,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "548b5c5ade71146b",
+          "target_track_id": 141,
+          "state_id": 142,
+          "tick": 4,
+          "method": "A_phys",
+          "target": "GeoRisk",
+          "delta": 0.05,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "481db0d975883d94",
+          "target_track_id": 196,
+          "state_id": 141,
+          "tick": 0,
+          "method": "A_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.05,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "548b5c5ade71146b",
+          "target_track_id": 141,
+          "state_id": 142,
+          "tick": 4,
+          "method": "A_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.05,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "481db0d975883d94",
+          "target_track_id": 196,
+          "state_id": 141,
+          "tick": 0,
+          "method": "B_phys",
+          "target": "GeoRisk",
+          "delta": 0.05,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "548b5c5ade71146b",
+          "target_track_id": 141,
+          "state_id": 142,
+          "tick": 4,
+          "method": "B_phys",
+          "target": "GeoRisk",
+          "delta": 0.05,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "481db0d975883d94",
+          "target_track_id": 196,
+          "state_id": 141,
+          "tick": 0,
+          "method": "B_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.05,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "548b5c5ade71146b",
+          "target_track_id": 141,
+          "state_id": 142,
+          "tick": 4,
+          "method": "B_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.05,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "481db0d975883d94",
+          "target_track_id": 196,
+          "state_id": 141,
+          "tick": 0,
+          "method": "A_phys",
+          "target": "GeoRisk",
+          "delta": 0.1,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "548b5c5ade71146b",
+          "target_track_id": 141,
+          "state_id": 142,
+          "tick": 4,
+          "method": "A_phys",
+          "target": "GeoRisk",
+          "delta": 0.1,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "481db0d975883d94",
+          "target_track_id": 196,
+          "state_id": 141,
+          "tick": 0,
+          "method": "A_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.1,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "548b5c5ade71146b",
+          "target_track_id": 141,
+          "state_id": 142,
+          "tick": 4,
+          "method": "A_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.1,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "481db0d975883d94",
+          "target_track_id": 196,
+          "state_id": 141,
+          "tick": 0,
+          "method": "B_phys",
+          "target": "GeoRisk",
+          "delta": 0.1,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "548b5c5ade71146b",
+          "target_track_id": 141,
+          "state_id": 142,
+          "tick": 4,
+          "method": "B_phys",
+          "target": "GeoRisk",
+          "delta": 0.1,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "481db0d975883d94",
+          "target_track_id": 196,
+          "state_id": 141,
+          "tick": 0,
+          "method": "B_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.1,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        },
+        {
+          "scenario_id": "548b5c5ade71146b",
+          "target_track_id": 141,
+          "state_id": 142,
+          "tick": 4,
+          "method": "B_phys_detached",
+          "target": "GeoRisk",
+          "delta": 0.1,
+          "actual_plus_l2": 0.0,
+          "actual_minus_l2": 0.0
+        }
+      ]
+    }
+  ],
+  "raw_outcome_magnitudes": null,
+  "interpretation": "Native batch returns differed despite identical actions. Archival writer replaced null results with the matched control; original magnitudes and exact row assignment within ambiguous shards cannot be recovered. Repeated same-size baseline controls agree. Floating point vs subsequent trajectory divergence cannot be distinguished."
+}

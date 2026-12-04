@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/checkpoints/resume.pt",
+  "sha256": "aadd2688d81076e30653738e30c6b32d5db3a064a0dec91795b23866ad1a91d7",
+  "steps": 10000000,
+  "updates": 10000000,
+  "capacity": 1000000,
+  "total_replay_rows": 10316218,
+  "first": 9316218,
+  "total_episodes": 316808,
+  "retained_episodes": 27831,
+  "fifo_partial_episodes": 1,
+  "fifo_lost_prefix_rows": 41,
+  "writer_cursor": 316218,
+  "replay_fields": [
+    "obs",
+    "action",
+    "reward",
+    "terminated",
+    "truncated",
+    "event",
+    "initial_goal_distance",
+    "clean_goal",
+    "cost",
+    "episode",
+    "__batch_size",
+    "__device"
+  ],
+  "semantics": "r=start is an observation-only placeholder; an action executed from state obs[r] is stored with reward, event, flags and next obs on row r+1.",
+  "verified_against": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/logs/episodes.jsonl",
+  "episode_checks": {
+    "placeholders": 27830,
+    "incoming_rows": 972170,
+    "collisions": 10872,
+    "offroad": 11163,
+    "both_ends": 4974,
+    "terminated": 16119,
+    "truncated": 16686
+  },
+  "horizons": {
+    "1": {
+      "eligible_episodes": 27831,
+      "eligible_anchors": 972169,
+      "sampled": 12000,
+      "exhaustive_prev_valid_fraction": 0.9713722614072244,
+      "episode_uniform_prev_valid_fraction": 0.7201529515135968,
+      "sampled_prev_valid_fraction": 0.7243333333333334,
+      "sampled_end_on_boundary": 3348
+    },
+    "3": {
+      "eligible_episodes": 20874,
+      "eligible_anchors": 923252,
+      "sampled": 12000,
+      "exhaustive_prev_valid_fraction": 0.9773907882138354,
+      "episode_uniform_prev_valid_fraction": 0.9368028661114234,
+      "sampled_prev_valid_fraction": 0.93625,
+      "sampled_end_on_boundary": 780
+    },
+    "5": {
+      "eligible_episodes": 20411,
+      "eligible_anchors": 881738,
+      "sampled": 12000,
+      "exhaustive_prev_valid_fraction": 0.9768514003025842,
+      "episode_uniform_prev_valid_fraction": 0.9310007581096978,
+      "sampled_prev_valid_fraction": 0.9296666666666666,
+      "sampled_end_on_boundary": 812
+    }
+  },
+  "split": {
+    "train": {
+      "episodes": 21657,
+      "scenarios": 815,
+      "path": "data/replay_train_episodes.csv"
+    },
+    "holdout": {
+      "episodes": 6174,
+      "scenarios": 204,
+      "path": "data/replay_holdout_episodes.csv"
+    },
+    "fixed_validation_scenarios": 256,
+    "excluded_overlapping_replay_episodes": 0,
+    "overlap_train_holdout": 0,
+    "overlap_with_fixed_validation_after_filter": 0
+  },
+  "synthetic": {
+    "wrap": true,
+    "fifo_partial": true,
+    "prev": true,
+    "terminal_and_truncation": true,
+    "cross_boundary_rejected": true
+  },
+  "seed": 20261201
+}

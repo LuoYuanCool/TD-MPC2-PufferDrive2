@@ -1,0 +1,1221 @@
+{
+  "status": "PASS",
+  "assets": {
+    "model_sha256": "aadd2688d81076e30653738e30c6b32d5db3a064a0dec91795b23866ad1a91d7",
+    "partner_sha256": "95fa6e6f706038d68f453ea0102f5b921932b0126f17580b13a34421658d69bc",
+    "checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/checkpoints/resume.pt",
+    "partner": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/stage1_partner_dynamics/checkpoints/P1_h1_drop15.pt",
+    "environment_steps": 10000000,
+    "updates": 10000000,
+    "replay_size": 1000000,
+    "physical_params": {
+      "sat_temperature_m": 0.12,
+      "edge_temperature_m": 0.12,
+      "lane_temperature_m": 0.24,
+      "w_geo": 0.05700387805700302,
+      "delta": 0.1
+    },
+    "residual_bounds": {
+      "r_max": 2.33525224685669,
+      "psi_max": 1.6508692619204468,
+      "tau_move": 0.02
+    },
+    "scene_manifest": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/stage4_terminal_bootstrap/data/holdout/plan.json",
+    "scene_manifest_sha256": "4afc1bcbba09e1428d06128d414d1602b97ba96803f3486ecf5621129c979e14",
+    "development_scenes": 144
+  },
+  "engineering": {
+    "status": "PASS",
+    "graph": {
+      "open/A_phys": {
+        "max_forward_absolute_difference": 0.0,
+        "jacobians": {
+          "GeoRisk": [
+            [
+              1.101975917816162,
+              0.0,
+              0.0
+            ],
+            [
+              0.15732043981552124,
+              0.3137209117412567,
+              0.0
+            ],
+            [
+              0.25294479727745056,
+              0.10369443148374557,
+              0.03732907772064209
+            ]
+          ],
+          "smooth_reward": [
+            [
+              0.022480977699160576,
+              0.0,
+              0.0
+            ],
+            [
+              0.016658132895827293,
+              0.02594628557562828,
+              0.0
+            ],
+            [
+              0.005028878804296255,
+              0.009120134636759758,
+              0.008646705187857151
+            ]
+          ],
+          "joint_phys": [
+            [
+              0.07264376431703568,
+              0.0,
+              0.0
+            ],
+            [
+              0.021725958213210106,
+              0.0430707149207592,
+              0.0
+            ],
+            [
+              0.01522913109511137,
+              0.01151358988136053,
+              0.008661294355988503
+            ]
+          ],
+          "comfort": [
+            [
+              5.844733715057373,
+              0.0,
+              0.0
+            ],
+            [
+              6.1840691566467285,
+              6.1840691566467285,
+              0.0
+            ],
+            [
+              0.0,
+              4.147002696990967,
+              4.147002696990967
+            ]
+          ]
+        },
+        "full_vs_detached_actor_grad_difference": null
+      },
+      "open/A_phys_detached": {
+        "max_forward_absolute_difference": 0.0,
+        "jacobians": {
+          "GeoRisk": [
+            [
+              1.101975917816162,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.3137209117412567,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.03732907772064209
+            ]
+          ],
+          "smooth_reward": [
+            [
+              0.022480977699160576,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.02594628557562828,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008646705187857151
+            ]
+          ],
+          "joint_phys": [
+            [
+              0.07264376431703568,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0430707149207592,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008661294355988503
+            ]
+          ],
+          "comfort": [
+            [
+              5.844733715057373,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              6.1840691566467285,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              4.147002696990967
+            ]
+          ]
+        },
+        "full_vs_detached_actor_grad_difference": null
+      },
+      "open/B_phys": {
+        "max_forward_absolute_difference": 0.0,
+        "jacobians": {
+          "GeoRisk": [
+            [
+              1.1020395755767822,
+              0.0,
+              0.0
+            ],
+            [
+              0.3887401521205902,
+              1.0304467678070068,
+              0.0
+            ],
+            [
+              0.25294438004493713,
+              0.10369358211755753,
+              0.03732353821396828
+            ]
+          ],
+          "smooth_reward": [
+            [
+              0.02249399572610855,
+              0.0,
+              0.0
+            ],
+            [
+              0.028357017785310745,
+              0.06726787984371185,
+              0.0
+            ],
+            [
+              0.005028903018683195,
+              0.009119240567088127,
+              0.008648166432976723
+            ]
+          ],
+          "joint_phys": [
+            [
+              0.07265803217887878,
+              0.0,
+              0.0
+            ],
+            [
+              0.04836959391832352,
+              0.12562783062458038,
+              0.0
+            ],
+            [
+              0.01522909663617611,
+              0.011512198485434055,
+              0.008663889952003956
+            ]
+          ],
+          "comfort": [
+            [
+              5.844733715057373,
+              0.0,
+              0.0
+            ],
+            [
+              6.1840691566467285,
+              6.1840691566467285,
+              0.0
+            ],
+            [
+              0.0,
+              4.147002696990967,
+              4.147002696990967
+            ]
+          ]
+        },
+        "full_vs_detached_actor_grad_difference": null
+      },
+      "open/B_phys_detached": {
+        "max_forward_absolute_difference": 0.0,
+        "jacobians": {
+          "GeoRisk": [
+            [
+              1.1020395755767822,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0304467678070068,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.03732353821396828
+            ]
+          ],
+          "smooth_reward": [
+            [
+              0.02249399572610855,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.06726787984371185,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008648166432976723
+            ]
+          ],
+          "joint_phys": [
+            [
+              0.07265803217887878,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.12562783062458038,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.008663889952003956
+            ]
+          ],
+          "comfort": [
+            [
+              5.844733715057373,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              6.1840691566467285,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              4.147002696990967
+            ]
+          ]
+        },
+        "full_vs_detached_actor_grad_difference": null
+      },
+      "actor/A_phys": {
+        "max_forward_absolute_difference": 0.0,
+        "jacobians": {
+          "GeoRisk": [
+            [
+              1.7415623664855957,
+              0.0,
+              0.0
+            ],
+            [
+              0.047861598432064056,
+              0.095240518450737,
+              0.0
+            ],
+            [
+              0.11441221833229065,
+              0.07523685693740845,
+              0.026931993663311005
+            ]
+          ],
+          "smooth_reward": [
+            [
+              0.11157110333442688,
+              0.0,
+              0.0
+            ],
+            [
+              0.016090834513306618,
+              0.007081803400069475,
+              0.0
+            ],
+            [
+              0.008629837073385715,
+              0.02583736926317215,
+              0.015304578468203545
+            ]
+          ],
+          "joint_phys": [
+            [
+              0.2106856256723404,
+              0.0,
+              0.0
+            ],
+            [
+              0.016111526638269424,
+              0.01108969934284687,
+              0.0
+            ],
+            [
+              0.014337207190692425,
+              0.022358568385243416,
+              0.014068085700273514
+            ]
+          ],
+          "comfort": [
+            [
+              5.502564907073975,
+              0.0,
+              0.0
+            ],
+            [
+              6.873285293579102,
+              4.161149501800537,
+              0.0
+            ],
+            [
+              4.910877704620361,
+              12.49698543548584,
+              7.665767192840576
+            ]
+          ]
+        },
+        "full_vs_detached_actor_grad_difference": null
+      },
+      "actor/A_phys_detached": {
+        "max_forward_absolute_difference": 0.0,
+        "jacobians": {
+          "GeoRisk": [
+            [
+              1.7415623664855957,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.095240518450737,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.026931993663311005
+            ]
+          ],
+          "smooth_reward": [
+            [
+              0.11157110333442688,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.007081803400069475,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.015304578468203545
+            ]
+          ],
+          "joint_phys": [
+            [
+              0.2106856256723404,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.01108969934284687,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.014068085700273514
+            ]
+          ],
+          "comfort": [
+            [
+              5.502564907073975,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              4.161149501800537,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              7.665767192840576
+            ]
+          ]
+        },
+        "full_vs_detached_actor_grad_difference": 0.021117286756634712
+      },
+      "actor/B_phys": {
+        "max_forward_absolute_difference": 0.0,
+        "jacobians": {
+          "GeoRisk": [
+            [
+              1.3854632377624512,
+              0.0,
+              0.0
+            ],
+            [
+              0.04912714287638664,
+              0.048278823494911194,
+              0.0
+            ],
+            [
+              0.10412018746137619,
+              0.15436533093452454,
+              0.1638702005147934
+            ]
+          ],
+          "smooth_reward": [
+            [
+              0.08842471241950989,
+              0.0,
+              0.0
+            ],
+            [
+              0.016449833288788795,
+              0.005808442365378141,
+              0.0
+            ],
+            [
+              0.009864412248134613,
+              0.024410568177700043,
+              0.018567802384495735
+            ]
+          ],
+          "joint_phys": [
+            [
+              0.16715669631958008,
+              0.0,
+              0.0
+            ],
+            [
+              0.0164505448192358,
+              0.006026396062225103,
+              0.0
+            ],
+            [
+              0.015326390042901039,
+              0.023828556761145592,
+              0.024342769756913185
+            ]
+          ],
+          "comfort": [
+            [
+              5.502564907073975,
+              0.0,
+              0.0
+            ],
+            [
+              7.15312385559082,
+              4.345602512359619,
+              0.0
+            ],
+            [
+              5.018441200256348,
+              11.16407585144043,
+              7.007663726806641
+            ]
+          ]
+        },
+        "full_vs_detached_actor_grad_difference": null
+      },
+      "actor/B_phys_detached": {
+        "max_forward_absolute_difference": 0.0,
+        "jacobians": {
+          "GeoRisk": [
+            [
+              1.3854632377624512,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.048278823494911194,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.1638702005147934
+            ]
+          ],
+          "smooth_reward": [
+            [
+              0.08842471241950989,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.005808442365378141,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.018567802384495735
+            ]
+          ],
+          "joint_phys": [
+            [
+              0.16715669631958008,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.006026396062225103,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.024342769756913185
+            ]
+          ],
+          "comfort": [
+            [
+              5.502564907073975,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              4.345602512359619,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              7.007663726806641
+            ]
+          ]
+        },
+        "full_vs_detached_actor_grad_difference": 0.01842612214386463
+      }
+    },
+    "step_a_prior_action_and_actor_norms": [
+      2.465204306645319e-05,
+      5.148658965481445e-05
+    ],
+    "finite_differences": [
+      {
+        "method": "A_phys",
+        "path": "open",
+        "target": "GeoRisk",
+        "eps": 0.001,
+        "max_relative_error": 0.00034286833389917694,
+        "direction_agreement": 0.999999999636269,
+        "passed": true
+      },
+      {
+        "method": "A_phys",
+        "path": "open",
+        "target": "GeoRisk",
+        "eps": 0.0001,
+        "max_relative_error": 3.428387267593763e-06,
+        "direction_agreement": 0.9999999999999636,
+        "passed": true
+      },
+      {
+        "method": "A_phys",
+        "path": "open",
+        "target": "smooth_reward",
+        "eps": 0.001,
+        "max_relative_error": 0.0020081349197784175,
+        "direction_agreement": 0.9999979837062123,
+        "passed": true
+      },
+      {
+        "method": "A_phys",
+        "path": "open",
+        "target": "smooth_reward",
+        "eps": 0.0001,
+        "max_relative_error": 2.0147343098354315e-05,
+        "direction_agreement": 0.9999999997970463,
+        "passed": true
+      },
+      {
+        "method": "A_phys",
+        "path": "open",
+        "target": "joint_phys",
+        "eps": 0.001,
+        "max_relative_error": 0.001683502919215942,
+        "direction_agreement": 0.9999994074025288,
+        "passed": true
+      },
+      {
+        "method": "A_phys",
+        "path": "open",
+        "target": "joint_phys",
+        "eps": 0.0001,
+        "max_relative_error": 1.691434019850156e-05,
+        "direction_agreement": 0.9999999999402985,
+        "passed": true
+      },
+      {
+        "method": "A_phys",
+        "path": "actor",
+        "target": "GeoRisk",
+        "eps": 0.001,
+        "max_relative_error": 8.414194007122897e-05,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "A_phys",
+        "path": "actor",
+        "target": "GeoRisk",
+        "eps": 0.0001,
+        "max_relative_error": 8.418484123803266e-07,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "A_phys",
+        "path": "actor",
+        "target": "smooth_reward",
+        "eps": 0.001,
+        "max_relative_error": 0.0039037445312725227,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "A_phys",
+        "path": "actor",
+        "target": "smooth_reward",
+        "eps": 0.0001,
+        "max_relative_error": 7.105785919559774e-07,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "A_phys",
+        "path": "actor",
+        "target": "joint_phys",
+        "eps": 0.001,
+        "max_relative_error": 0.000982670313921696,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "A_phys",
+        "path": "actor",
+        "target": "joint_phys",
+        "eps": 0.0001,
+        "max_relative_error": 7.947450209578359e-07,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "A_phys_detached",
+        "path": "open",
+        "target": "GeoRisk",
+        "eps": 0.001,
+        "max_relative_error": 0.0004134694831999566,
+        "direction_agreement": 0.9999999998076848,
+        "passed": true
+      },
+      {
+        "method": "A_phys_detached",
+        "path": "open",
+        "target": "GeoRisk",
+        "eps": 0.0001,
+        "max_relative_error": 4.134320825811174e-06,
+        "direction_agreement": 0.999999999999981,
+        "passed": true
+      },
+      {
+        "method": "A_phys_detached",
+        "path": "open",
+        "target": "smooth_reward",
+        "eps": 0.001,
+        "max_relative_error": 0.0019505157623482467,
+        "direction_agreement": 0.9999983173370521,
+        "passed": true
+      },
+      {
+        "method": "A_phys_detached",
+        "path": "open",
+        "target": "smooth_reward",
+        "eps": 0.0001,
+        "max_relative_error": 1.9569241901159655e-05,
+        "direction_agreement": 0.9999999998304058,
+        "passed": true
+      },
+      {
+        "method": "A_phys_detached",
+        "path": "open",
+        "target": "joint_phys",
+        "eps": 0.001,
+        "max_relative_error": 0.0012640045279250875,
+        "direction_agreement": 0.999999425852098,
+        "passed": true
+      },
+      {
+        "method": "A_phys_detached",
+        "path": "open",
+        "target": "joint_phys",
+        "eps": 0.0001,
+        "max_relative_error": 1.2699472944501587e-05,
+        "direction_agreement": 0.9999999999421841,
+        "passed": true
+      },
+      {
+        "method": "A_phys_detached",
+        "path": "actor",
+        "target": "GeoRisk",
+        "eps": 0.001,
+        "max_relative_error": 8.594110472069259e-05,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "A_phys_detached",
+        "path": "actor",
+        "target": "GeoRisk",
+        "eps": 0.0001,
+        "max_relative_error": 8.588990164103905e-07,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "A_phys_detached",
+        "path": "actor",
+        "target": "smooth_reward",
+        "eps": 0.001,
+        "max_relative_error": 6.406784723626694e-05,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "A_phys_detached",
+        "path": "actor",
+        "target": "smooth_reward",
+        "eps": 0.0001,
+        "max_relative_error": 6.416787076017591e-07,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "A_phys_detached",
+        "path": "actor",
+        "target": "joint_phys",
+        "eps": 0.001,
+        "max_relative_error": 7.826689022242517e-05,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "A_phys_detached",
+        "path": "actor",
+        "target": "joint_phys",
+        "eps": 0.0001,
+        "max_relative_error": 7.818291631657897e-07,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "B_phys",
+        "path": "open",
+        "target": "GeoRisk",
+        "eps": 0.001,
+        "max_relative_error": 0.0015215721137012356,
+        "direction_agreement": 0.999999898353203,
+        "passed": true
+      },
+      {
+        "method": "B_phys",
+        "path": "open",
+        "target": "GeoRisk",
+        "eps": 0.0001,
+        "max_relative_error": 1.5242974592716668e-05,
+        "direction_agreement": 0.9999999999898233,
+        "passed": true
+      },
+      {
+        "method": "B_phys",
+        "path": "open",
+        "target": "smooth_reward",
+        "eps": 0.001,
+        "max_relative_error": 0.0016835959446336417,
+        "direction_agreement": 0.9999994073773724,
+        "passed": true
+      },
+      {
+        "method": "B_phys",
+        "path": "open",
+        "target": "smooth_reward",
+        "eps": 0.0001,
+        "max_relative_error": 1.6915276705262883e-05,
+        "direction_agreement": 0.9999999999402958,
+        "passed": true
+      },
+      {
+        "method": "B_phys",
+        "path": "open",
+        "target": "joint_phys",
+        "eps": 0.001,
+        "max_relative_error": 0.001683502919215942,
+        "direction_agreement": 0.9999994074025288,
+        "passed": true
+      },
+      {
+        "method": "B_phys",
+        "path": "open",
+        "target": "joint_phys",
+        "eps": 0.0001,
+        "max_relative_error": 1.691434019850156e-05,
+        "direction_agreement": 0.9999999999402985,
+        "passed": true
+      },
+      {
+        "method": "B_phys",
+        "path": "actor",
+        "target": "GeoRisk",
+        "eps": 0.001,
+        "max_relative_error": 9.301468917983343e-05,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "B_phys",
+        "path": "actor",
+        "target": "GeoRisk",
+        "eps": 0.0001,
+        "max_relative_error": 9.302498839335196e-07,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "B_phys",
+        "path": "actor",
+        "target": "smooth_reward",
+        "eps": 0.001,
+        "max_relative_error": 0.003343109492127798,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "B_phys",
+        "path": "actor",
+        "target": "smooth_reward",
+        "eps": 0.0001,
+        "max_relative_error": 5.452628495534184e-07,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "B_phys",
+        "path": "actor",
+        "target": "joint_phys",
+        "eps": 0.001,
+        "max_relative_error": 0.0006143920551989805,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "B_phys",
+        "path": "actor",
+        "target": "joint_phys",
+        "eps": 0.0001,
+        "max_relative_error": 7.36699982208592e-07,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "B_phys_detached",
+        "path": "open",
+        "target": "GeoRisk",
+        "eps": 0.001,
+        "max_relative_error": 0.0016170576427094927,
+        "direction_agreement": 0.9999999998091703,
+        "passed": true
+      },
+      {
+        "method": "B_phys_detached",
+        "path": "open",
+        "target": "GeoRisk",
+        "eps": 0.0001,
+        "max_relative_error": 1.6199598849142186e-05,
+        "direction_agreement": 0.9999999999999811,
+        "passed": true
+      },
+      {
+        "method": "B_phys_detached",
+        "path": "open",
+        "target": "smooth_reward",
+        "eps": 0.001,
+        "max_relative_error": 0.0016258082617786756,
+        "direction_agreement": 0.9999994712282603,
+        "passed": true
+      },
+      {
+        "method": "B_phys_detached",
+        "path": "open",
+        "target": "smooth_reward",
+        "eps": 0.0001,
+        "max_relative_error": 1.628781905955102e-05,
+        "direction_agreement": 0.999999999946689,
+        "passed": true
+      },
+      {
+        "method": "B_phys_detached",
+        "path": "open",
+        "target": "joint_phys",
+        "eps": 0.001,
+        "max_relative_error": 0.0016173775314246872,
+        "direction_agreement": 0.9999994711735307,
+        "passed": true
+      },
+      {
+        "method": "B_phys_detached",
+        "path": "open",
+        "target": "joint_phys",
+        "eps": 0.0001,
+        "max_relative_error": 1.6202959055049916e-05,
+        "direction_agreement": 0.9999999999466834,
+        "passed": true
+      },
+      {
+        "method": "B_phys_detached",
+        "path": "actor",
+        "target": "GeoRisk",
+        "eps": 0.001,
+        "max_relative_error": 0.00012011544105885942,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "B_phys_detached",
+        "path": "actor",
+        "target": "GeoRisk",
+        "eps": 0.0001,
+        "max_relative_error": 1.2015472128213609e-06,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "B_phys_detached",
+        "path": "actor",
+        "target": "smooth_reward",
+        "eps": 0.001,
+        "max_relative_error": 0.00010259005245180683,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "B_phys_detached",
+        "path": "actor",
+        "target": "smooth_reward",
+        "eps": 0.0001,
+        "max_relative_error": 1.0262312115485426e-06,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "B_phys_detached",
+        "path": "actor",
+        "target": "joint_phys",
+        "eps": 0.001,
+        "max_relative_error": 0.00011638800470420683,
+        "direction_agreement": 1.0,
+        "passed": true
+      },
+      {
+        "method": "B_phys_detached",
+        "path": "actor",
+        "target": "joint_phys",
+        "eps": 0.0001,
+        "max_relative_error": 1.1633058917633597e-06,
+        "direction_agreement": 1.0,
+        "passed": true
+      }
+    ],
+    "fd_inputs": [
+      "e43c16a8c68ae55f",
+      "b0dc32642eac8186",
+      "1dcf489331d963e2",
+      "92808234702f7b64"
+    ],
+    "fd_mirror": "FP64; stop-gradient boundary incoming values fixed for local numerical derivative. Actor directions scaled by frozen layer RMS.",
+    "isolated_parameters": true,
+    "forbidden_parameter_grads_none": true,
+    "loss_units": "alive-masked sum of 0.95^k smooth DDR or dimensionless GeoRisk divided by H=3. Joint loss is minus smooth reward plus w_geo times risk. No terminal term."
+  },
+  "design": {
+    "horizon": 3,
+    "physical_discount": 0.95,
+    "native_reward_discount": 0.95,
+    "native_cost_discount": 0.997,
+    "seed": 20261202,
+    "evaluation_seed": 20261119,
+    "bootstrap_draws": 20000,
+    "direction_threshold": 1e-10,
+    "radius_l2_6": [
+      0.025,
+      0.05,
+      0.1
+    ],
+    "parameter_and_kl": [
+      [
+        "param",
+        0.001
+      ],
+      [
+        "param",
+        0.003
+      ],
+      [
+        "kl",
+        0.001
+      ],
+      [
+        "kl",
+        0.005
+      ]
+    ],
+    "kl_relative_tolerance": 0.001,
+    "forward_max_abs": 1e-06,
+    "fd_eps": [
+      0.001,
+      0.0001
+    ],
+    "fd_relative_floor": 0.0005,
+    "fd_relative_tolerances": [
+      0.08,
+      0.18
+    ],
+    "fd_min_cos": 0.98,
+    "actor_fd_layer_rms": [
+      0.01,
+      0.1
+    ],
+    "default_inference_precision": "native eval high; analytical gradient/behavior KL highest; FD float64",
+    "targets": [
+      "GeoRisk",
+      "smooth_reward",
+      "joint_phys"
+    ],
+    "methods": [
+      "A_phys",
+      "A_phys_detached",
+      "B_phys",
+      "B_phys_detached"
+    ],
+    "primary_open_radius": 0.05,
+    "primary_closed_kl": 0.001,
+    "native_cost_lower_better": true,
+    "clipping": "per objective, scene, sign; match min attained sign radius among two-sided feasible methods plus eight random directions, then scale towards base. Zero gradient or blocked sign uses baseline on both sides.",
+    "random": "common random numbers across targets/radii; each anchor has 8 independent action vectors; 4 fixed independent Actor directions reused across all targets; average random outcomes within scene before inference",
+    "noninferiority_not_claimed": true,
+    "meaningful_reward": [
+      0.015,
+      0.03,
+      0.06
+    ],
+    "meaningful_cost": [
+      0.025,
+      0.05,
+      0.1
+    ],
+    "primary_family": "9 planned contrasts, separately by cohort/target/radius or step size/outcome/estimator. All 9 included in one family, no search over settings.",
+    "p_method": "paired sign randomization under the exchangeable sign null, exact for n<=15; above 15 use 20000 common random signs with plus-one p. Right tail for improvement, two-sided absolute; Holm separately for each tail. CIs paired percentile means, unadjusted.",
+    "promotion": "Prioritize joint_phys at delta .05 and common KL .001; require positive corrected evidence on real DDR or discounted cost for P1+BPTT vs random and vs relevant factorial alternatives, same-direction A/B and both smaller radius and unclipped subset supportive, no material opposite-endpoint deterioration. No post-hoc best-setting promotion."
+  },
+  "benchmark": {
+    "a": {
+      "scenes": 16,
+      "observed_seconds": 183.58100390294567,
+      "wall_seconds": 183.67701615695842,
+      "projected_single_worker_seconds_144": 1652.229035126511,
+      "replicates": 1,
+      "checks": [
+        {
+          "prefix_obs_max_abs": 0.0,
+          "prefix_reward_max_abs": 0.0,
+          "repeated_baseline_exact": true,
+          "branches": 210,
+          "baseline_signature": "58518af18613a7bb7327c29bb980ab793930efd3ad45d3d260853de88c8c01ff",
+          "zero_mixed_batch_outcome_discrepancies": 0,
+          "seconds": 103.654282760981,
+          "offset": 0
+        },
+        {
+          "prefix_obs_max_abs": 0.0,
+          "prefix_reward_max_abs": 0.0,
+          "repeated_baseline_exact": true,
+          "branches": 154,
+          "baseline_signature": "70c02aa4e532a6d0cb8b37a1b1ff46207b562dda47b3fea12cfa163ac1e82d29",
+          "zero_mixed_batch_outcome_discrepancies": 0,
+          "seconds": 79.92672114196466,
+          "offset": 16
+        }
+      ]
+    },
+    "b": {
+      "scenes": 16,
+      "observed_seconds": 480.03096805297537,
+      "wall_seconds": 480.06261812197044,
+      "projected_single_worker_seconds_144": 4320.278712476778,
+      "replicates": 1,
+      "checks": [
+        {
+          "prefix_obs_max_abs": 0.0,
+          "prefix_reward_max_abs": 0.0,
+          "branches": 66,
+          "repeated_baseline_exact": true,
+          "baseline_signature": "18ae4d005263e9461ac8611b69e4f545328378ddf102f6ea14025dc1a40a9015",
+          "original_actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0",
+          "model_rng_restored_per_evaluation": true,
+          "seconds": 239.09796572796768,
+          "offset": 0
+        },
+        {
+          "prefix_obs_max_abs": 0.0,
+          "prefix_reward_max_abs": 0.0,
+          "branches": 66,
+          "repeated_baseline_exact": true,
+          "baseline_signature": "ac27c710b9eaa908c6e61e02560b184b0e8694b3c4c050d4ec415d2410d884fd",
+          "original_actor_sha": "7835332f9e1c96c5c1098ee7c42d95e309426e5d1e8f6a9915137a62540d93d0",
+          "model_rng_restored_per_evaluation": true,
+          "seconds": 240.9330023250077,
+          "offset": 16
+        }
+      ]
+    }
+  },
+  "replay": {
+    "batch_count": 32,
+    "windows_per_batch": 256,
+    "anchor_sha256": "a0efb7bf241d56e986092c710d5b9ce3c67d57592d462c69fc9f4a83541d49f0",
+    "overlap": []
+  },
+  "atomic_cache": "native_<phase>_<16-scene block>_offset_<offset>.json; checked block manifests are atomically replaced"
+}

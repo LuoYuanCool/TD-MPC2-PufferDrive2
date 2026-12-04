@@ -1,0 +1,96 @@
+{
+  "ppo_checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ppo_ddr_v1_10m/checkpoints/final.pt",
+  "td_checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1/checkpoints/10m/final.pt",
+  "parameter_shapes": {
+    "policy.ego_encoder.0.weight": [
+      64,
+      8
+    ],
+    "policy.road_encoder.0.weight": [
+      64,
+      13
+    ],
+    "policy.partner_encoder.0.weight": [
+      64,
+      7
+    ],
+    "policy.shared_embedding.1.weight": [
+      256,
+      192
+    ],
+    "policy.actor.weight": [
+      2,
+      256
+    ],
+    "policy.log_std": [
+      2
+    ],
+    "lstm.weight_ih_l0": [
+      1024,
+      256
+    ],
+    "lstm.weight_hh_l0": [
+      1024,
+      256
+    ],
+    "cell.weight_hh": [
+      1024,
+      256
+    ]
+  },
+  "ppo_model": "official TanhDrive, ego/road/partner encoders, object max pooling, shared embedding, tied LSTMCell for inference",
+  "episode_criteria": "success and no collision or offroad",
+  "outside_min_m": 2,
+  "checked_pair_keys": [
+    "scenario_id",
+    "target_track_id",
+    "target_entity_index",
+    "start_goal_distance"
+  ],
+  "total": 256,
+  "outside": 224,
+  "clean_outside": {
+    "ppo_ddr": 99,
+    "td_mppi": 47
+  },
+  "ppo_clean_td_incident_archived": [
+    3223,
+    8061,
+    3556,
+    3751,
+    6249,
+    2980,
+    4078,
+    9072,
+    470,
+    6932,
+    7690,
+    1044,
+    9674,
+    3694,
+    3595,
+    7274,
+    3180,
+    357,
+    3216,
+    1385,
+    919,
+    5475,
+    2285,
+    2629,
+    3026,
+    4569,
+    2714,
+    9811,
+    6571,
+    1696,
+    1343,
+    2960,
+    2990,
+    556,
+    7016,
+    5224,
+    8621,
+    7277
+  ]
+}

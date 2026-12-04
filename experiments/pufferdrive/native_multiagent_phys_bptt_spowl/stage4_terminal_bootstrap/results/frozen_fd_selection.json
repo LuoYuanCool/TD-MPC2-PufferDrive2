@@ -1,0 +1,9 @@
+{
+  "state_ids": [
+    35,
+    36,
+    44,
+    50
+  ],
+  "rule": "Preselected archived event-free, active forward states, nearby moving visible vehicle, unsaturated commands, away from the goal. Selection precedes gradients."
+}

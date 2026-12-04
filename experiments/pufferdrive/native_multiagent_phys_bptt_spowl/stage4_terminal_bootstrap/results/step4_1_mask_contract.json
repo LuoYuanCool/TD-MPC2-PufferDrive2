@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "synthetic": {
+    "P0": {
+      "synthetic_cases": [
+        "inactive",
+        "early_goal",
+        "goal_at_H",
+        "timeout_before_H",
+        "ordinary"
+      ],
+      "masks": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "complete": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "masked_terminal_gradients_zero": true,
+      "recursive_bellman_match": true
+    },
+    "P1": {
+      "synthetic_cases": [
+        "inactive",
+        "early_goal",
+        "goal_at_H",
+        "timeout_before_H",
+        "ordinary"
+      ],
+      "masks": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "complete": [
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "masked_terminal_gradients_zero": true,
+      "recursive_bellman_match": true
+    }
+  },
+  "exact_replay_partition": {
+    "P0": {
+      "inactive_initial": 3206,
+      "goal_before_H": 45,
+      "goal_at_H": 100,
+      "ordinary_H_complete": 4841,
+      "actual_timeout_before_H": 0,
+      "total": 8192
+    },
+    "P1": {
+      "inactive_initial": 3206,
+      "goal_before_H": 45,
+      "goal_at_H": 100,
+      "ordinary_H_complete": 4841,
+      "actual_timeout_before_H": 0,
+      "total": 8192
+    }
+  }
+}

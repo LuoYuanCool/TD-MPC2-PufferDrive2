@@ -1,0 +1,8 @@
+{
+  "source_ppo_config": "../sdc_ppo/config.json",
+  "experiment": "native_sdc_ppo_seed1_50m_from_scratch",
+  "steps": 50000000,
+  "milestones": [5000000, 10000000, 20000000, 30000000, 40000000, 50000000],
+  "lr_schedule": "learning_rate * max(0, 1 - env_steps_before_rollout / steps)",
+  "action_limit_threshold": 0.95
+}

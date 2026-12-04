@@ -1,0 +1,15 @@
+{
+  "action_mapping": {
+    "action": -1.0,
+    "acceleration_mps2": -4.0,
+    "interpretation": "maximum negative longitudinal acceleration; brakes a forward-moving vehicle, accelerates a reversing vehicle backwards"
+  },
+  "eligible_nonterminal": 10337,
+  "selected_nonterminal": 500,
+  "outside_scenes": 224,
+  "pre_action_plus_one": 201,
+  "seed": 718817,
+  "evaluation_seed": 20261119,
+  "q": "pairwise mean of the same two distinct online heads per state, action and model",
+  "signed_reverse_states": 30
+}

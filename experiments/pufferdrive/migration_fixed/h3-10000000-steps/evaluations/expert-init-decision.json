@@ -1,0 +1,8 @@
+{
+  "replay_clean_goals_from_15m": 113,
+  "expected_clean_goals_from_15m_per_batch": 0.04486554684066475,
+  "validation_scenes_from_15m": 181,
+  "validation_clean_goals_from_15m": 2,
+  "mean_predicted_goal_reward": -0.044485416263341904,
+  "run_expert_initialization": true
+}

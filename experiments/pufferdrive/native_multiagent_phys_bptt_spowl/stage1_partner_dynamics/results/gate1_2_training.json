@@ -1,0 +1,4121 @@
+{
+  "status": "PASS",
+  "preflight": {
+    "status": "PASS",
+    "source": "60-map calibration partition only (192 frames)",
+    "classic_max_obs": 0.0,
+    "classic_max_cost": 0.0,
+    "mover_zero_residual_max_obs": 1.1920928955078125e-07,
+    "unchanged_non_mover_max": 0.0,
+    "full_zero_heads_vs_P0": {
+      "moving_expert": {
+        "n": 110,
+        "p50": 0.029232208617031574,
+        "p90": 0.049318476021289845,
+        "p95": 0.06681711524724958,
+        "p99": 0.07849284328520298,
+        "max": 0.08328144997358322
+      },
+      "other": {
+        "n": 2336,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.03397834673523903
+      },
+      "non_mover": {
+        "n": 2335,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      },
+      "mover": {
+        "n": 111,
+        "p50": 0.029260553419589996,
+        "p90": 0.049124665558338165,
+        "p95": 0.06646797060966492,
+        "p99": 0.07847059592604638,
+        "max": 0.08328144997358322
+      }
+    },
+    "id_permutation_consistency": true,
+    "observed_dropout_fraction": {
+      "P1_nohist": 1.0,
+      "P1_h1_drop0": 0.0,
+      "P1_h1_drop10": 0.1008758544921875,
+      "P1_h1_drop15": 0.1515655517578125
+    }
+  },
+  "dataset": {
+    "train": {
+      "sequences": 32768,
+      "scenarios": 807,
+      "legal_horizon": {
+        "1": 32768,
+        "2": 27541,
+        "3": 26243
+      },
+      "filtering": {
+        "1": {
+          "anchor_tracks_at_live_step": 249737,
+          "hungarian_chain": 246882,
+          "after_speed": 246761,
+          "after_position": 246754,
+          "after_heading": 246692
+        },
+        "2": {
+          "anchor_tracks_at_live_step": 195432,
+          "hungarian_chain": 190130,
+          "after_speed": 190092,
+          "after_position": 190091,
+          "after_heading": 190022
+        },
+        "3": {
+          "anchor_tracks_at_live_step": 188102,
+          "hungarian_chain": 180424,
+          "after_speed": 180360,
+          "after_position": 180359,
+          "after_heading": 180295
+        }
+      },
+      "anchor_ego_history": {
+        "numerator": 27472,
+        "denominator": 32768,
+        "rate": 0.83837890625
+      }
+    },
+    "replay_holdout": {
+      "sequences": 6400,
+      "scenarios": 202,
+      "legal_horizon": {
+        "1": 6400,
+        "2": 4793,
+        "3": 4563,
+        "4": 4358,
+        "5": 4159
+      },
+      "filtering": {
+        "1": {
+          "anchor_tracks_at_live_step": 58175,
+          "hungarian_chain": 57642,
+          "after_speed": 57619,
+          "after_position": 57618,
+          "after_heading": 57594
+        },
+        "2": {
+          "anchor_tracks_at_live_step": 34629,
+          "hungarian_chain": 33631,
+          "after_speed": 33620,
+          "after_position": 33619,
+          "after_heading": 33618
+        },
+        "3": {
+          "anchor_tracks_at_live_step": 33444,
+          "hungarian_chain": 31993,
+          "after_speed": 31984,
+          "after_position": 31982,
+          "after_heading": 31982
+        },
+        "4": {
+          "anchor_tracks_at_live_step": 32358,
+          "hungarian_chain": 30482,
+          "after_speed": 30478,
+          "after_position": 30476,
+          "after_heading": 30476
+        },
+        "5": {
+          "anchor_tracks_at_live_step": 31297,
+          "hungarian_chain": 28997,
+          "after_speed": 28991,
+          "after_position": 28990,
+          "after_heading": 28990
+        }
+      },
+      "anchor_ego_history": {
+        "numerator": 4820,
+        "denominator": 6400,
+        "rate": 0.753125
+      }
+    },
+    "probe_holdout": {
+      "sequences": 1207,
+      "scenarios": 36,
+      "scenarios_with_valid_steps": 32,
+      "legal_horizon": {
+        "1": 1207,
+        "2": 1175,
+        "3": 1143,
+        "4": 1111,
+        "5": 1079
+      },
+      "groups": {
+        "1": "vehicle",
+        "2": "pedestrian",
+        "3": "cyclist",
+        "4": "stationary_expert_static",
+        "6": "static",
+        "5": "moving_expert_static"
+      }
+    },
+    "bounds": {
+      "r_max": 2.33525224685669,
+      "psi_max": 1.6508692619204468,
+      "used_split": "train only",
+      "n": 12912,
+      "tau_move": 0.02,
+      "residual_position_inf_m": {
+        "n": 12912,
+        "p50": 0.020965583622455597,
+        "p90": 0.08326977789402006,
+        "p95": 0.1352051317691803,
+        "p99": 0.8317925930023193,
+        "max": 1.3973040580749512
+      },
+      "residual_position_l2_m": {
+        "n": 12912,
+        "p50": 0.022710098884999752,
+        "p90": 0.08628036454319954,
+        "p95": 0.13801094591617583,
+        "p99": 0.8318131172657013,
+        "max": 1.6909160614013672
+      },
+      "residual_yaw_abs_rad": {
+        "n": 12912,
+        "p50": 0.002776999259367585,
+        "p90": 0.025429287925362587,
+        "p95": 0.06099804174154931,
+        "p99": 1.572256439924235,
+        "max": 3.1359598636627197
+      },
+      "stopping_required_position_inf": {
+        "n": 12912,
+        "p50": 0.33559826016426086,
+        "p90": 1.3755284190177917,
+        "p95": 1.85913308262825,
+        "p99": 2.224049758911133,
+        "max": 2.6845269203186035
+      },
+      "zero_heading_required_yaw": {
+        "n": 12912,
+        "p50": 0.0040328181348741055,
+        "p90": 0.03654279299080372,
+        "p95": 0.0595402343198657,
+        "p99": 1.2277908277511531,
+        "max": 3.138787031173706
+      },
+      "residual_above_bound": {
+        "numerator": 0,
+        "denominator": 12912,
+        "rate": 0.0
+      },
+      "yaw_above_bound": {
+        "numerator": 129,
+        "denominator": 12912,
+        "rate": 0.009990706319702601
+      },
+      "stop_expressible": {
+        "numerator": 12824,
+        "denominator": 12912,
+        "rate": 0.993184634448575
+      },
+      "zero_yaw_expressible": {
+        "numerator": 12798,
+        "denominator": 12912,
+        "rate": 0.9911710037174721
+      }
+    }
+  },
+  "protocol": {
+    "sampling_seed": 20261202,
+    "initialization_seed": 1,
+    "train_max_windows": 32768,
+    "replay_holdout_max_windows": 6400,
+    "window_sampling": "episode-uniform then anchor-uniform without replacement on duplicate keys; same frozen windows and batch order for all learned variants",
+    "batch_size": 64,
+    "epochs": 5,
+    "learning_rate": 0.001,
+    "optimizer": "AdamW with zero decoupled weight decay, explicit APHYNITY L2",
+    "loss_weights": {
+      "step1": 1.0,
+      "steps2_3_mean": 0.5,
+      "position": 1.0,
+      "heading": 0.4,
+      "speed": 0.3,
+      "control_residual_l2": 0.001
+    },
+    "position_huber_beta_m": 0.25,
+    "speed_huber_beta_mps": 0.25,
+    "speed_gate_mps": 0.45,
+    "position_gate_m": 4.0,
+    "position_prior_residual_gate_m": 2.0,
+    "heading_gate_rad": 1.2,
+    "classic_heading_speed_floor_mps": 0.25,
+    "zero_speed_eps_mps": 0.0001,
+    "bound_rule": "per-axis shared residual radius is 1.05 times training P99 of infinity norm, lower bounded by training P99 of prior-vector infinity norm so stopping is representable through P99; yaw uses analogous absolute values",
+    "tau_selection": "maximize calibration F1 for observable mover vs future actual displacement >1cm in the expert replay cohort; ties choose larger threshold; independent holdout inspected once",
+    "candidate_objectives_minimize": [
+      "Replay H1 partner position mean",
+      "Replay H3 actor P95",
+      "Replay H3 actor P95 without ego anchor past",
+      "Probe H3 moving replay position mean",
+      "Probe H3 predicted vs true winner ID disagreement"
+    ],
+    "pareto_rule": "strict Pareto over the five objectives; P0 included. From nondominated P1 variants retain the best-history and the no-history variant if nondominated. Also retain distinct history variants when a trade-off exceeds 5% of P0 scale and they win an objective; any remaining nondominated near-ties use mean fractional P0-normalized rank, then variant order. No fixed-validation observations are available to this step."
+  },
+  "models": {
+    "P0": {
+      "trained": false
+    },
+    "P1_nohist": {
+      "checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/stage1_partner_dynamics/checkpoints/P1_nohist.pt",
+      "runs": [
+        {
+          "epoch": 1,
+          "optimization_steps": 512,
+          "loss": 0.05244707688689232,
+          "hours": 0.018160246250271385,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 5442,
+              "position_targets": 241250,
+              "heading_targets": 59774,
+              "classic_low_speed_heading_removed": 181476,
+              "mover_heading_targets": 0,
+              "speed_targets": 246692,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.00953175372478654,
+              "heading_loss": 0.0020178714215717264,
+              "speed_loss": 0.008545310087811231,
+              "regularizer": 0.14354337396788708,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 5442,
+                "eligible": 246692,
+                "fraction": 0.022059896551165015
+              },
+              "classic_low_speed_filtered": {
+                "count": 181476,
+                "eligible": 241250,
+                "fraction": 0.7522321243523316
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 4656,
+              "position_targets": 185366,
+              "heading_targets": 45572,
+              "classic_low_speed_heading_removed": 139794,
+              "mover_heading_targets": 0,
+              "speed_targets": 190022,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.03945467564608407,
+              "heading_loss": 0.008530236671958846,
+              "speed_loss": 0.024867768676813284,
+              "regularizer": 0.35858745266730807,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 4656,
+                "eligible": 190022,
+                "fraction": 0.024502426034880172
+              },
+              "classic_low_speed_filtered": {
+                "count": 139794,
+                "eligible": 185366,
+                "fraction": 0.7541512467227
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 4521,
+              "position_targets": 175774,
+              "heading_targets": 42570,
+              "classic_low_speed_heading_removed": 133204,
+              "mover_heading_targets": 0,
+              "speed_targets": 180295,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.0844356441666605,
+              "heading_loss": 0.018330699903344794,
+              "speed_loss": 0.04930658687590039,
+              "regularizer": 0.3585415839960291,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 4521,
+                "eligible": 180295,
+                "fraction": 0.025075570592639842
+              },
+              "classic_low_speed_filtered": {
+                "count": 133204,
+                "eligible": 175774,
+                "fraction": 0.7578140111734386
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            }
+          }
+        },
+        {
+          "epoch": 2,
+          "optimization_steps": 1024,
+          "loss": 0.04327918589115143,
+          "hours": 0.03779397934277464,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 5442,
+              "position_targets": 241250,
+              "heading_targets": 59774,
+              "classic_low_speed_heading_removed": 181476,
+              "mover_heading_targets": 0,
+              "speed_targets": 246692,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.007783751164197383,
+              "heading_loss": 0.001699113295785537,
+              "speed_loss": 0.005366309676674064,
+              "regularizer": 0.16313279401219916,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 5442,
+                "eligible": 246692,
+                "fraction": 0.022059896551165015
+              },
+              "classic_low_speed_filtered": {
+                "count": 181476,
+                "eligible": 241250,
+                "fraction": 0.7522321243523316
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 4656,
+              "position_targets": 185366,
+              "heading_targets": 45572,
+              "classic_low_speed_heading_removed": 139794,
+              "mover_heading_targets": 0,
+              "speed_targets": 190022,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.034296769785214565,
+              "heading_loss": 0.007224540532206447,
+              "speed_loss": 0.01588992920551391,
+              "regularizer": 0.5328488558297977,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 4656,
+                "eligible": 190022,
+                "fraction": 0.024502426034880172
+              },
+              "classic_low_speed_filtered": {
+                "count": 139794,
+                "eligible": 185366,
+                "fraction": 0.7541512467227
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 4521,
+              "position_targets": 175774,
+              "heading_targets": 42570,
+              "classic_low_speed_heading_removed": 133204,
+              "mover_heading_targets": 0,
+              "speed_targets": 180295,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.07355722059946856,
+              "heading_loss": 0.015380091660063044,
+              "speed_loss": 0.03147723250549461,
+              "regularizer": 0.532272151845973,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 4521,
+                "eligible": 180295,
+                "fraction": 0.025075570592639842
+              },
+              "classic_low_speed_filtered": {
+                "count": 133204,
+                "eligible": 175774,
+                "fraction": 0.7578140111734386
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            }
+          }
+        },
+        {
+          "epoch": 3,
+          "optimization_steps": 1536,
+          "loss": 0.04060793295502663,
+          "hours": 0.05427477361443582,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 5442,
+              "position_targets": 241250,
+              "heading_targets": 59774,
+              "classic_low_speed_heading_removed": 181476,
+              "mover_heading_targets": 0,
+              "speed_targets": 246692,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.007258319830953042,
+              "heading_loss": 0.0016302017061207152,
+              "speed_loss": 0.005199049932116395,
+              "regularizer": 0.1578671558672795,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 5442,
+                "eligible": 246692,
+                "fraction": 0.022059896551165015
+              },
+              "classic_low_speed_filtered": {
+                "count": 181476,
+                "eligible": 241250,
+                "fraction": 0.7522321243523316
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 4656,
+              "position_targets": 185366,
+              "heading_targets": 45572,
+              "classic_low_speed_heading_removed": 139794,
+              "mover_heading_targets": 0,
+              "speed_targets": 190022,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.03176718382837862,
+              "heading_loss": 0.006780080017506407,
+              "speed_loss": 0.015060187852213858,
+              "regularizer": 0.42659334087511525,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 4656,
+                "eligible": 190022,
+                "fraction": 0.024502426034880172
+              },
+              "classic_low_speed_filtered": {
+                "count": 139794,
+                "eligible": 185366,
+                "fraction": 0.7541512467227
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 4521,
+              "position_targets": 175774,
+              "heading_targets": 42570,
+              "classic_low_speed_heading_removed": 133204,
+              "mover_heading_targets": 0,
+              "speed_targets": 180295,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.06931014167275862,
+              "heading_loss": 0.01440498266765644,
+              "speed_loss": 0.029995458826306276,
+              "regularizer": 0.4251479293452576,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 4521,
+                "eligible": 180295,
+                "fraction": 0.025075570592639842
+              },
+              "classic_low_speed_filtered": {
+                "count": 133204,
+                "eligible": 175774,
+                "fraction": 0.7578140111734386
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            }
+          }
+        },
+        {
+          "epoch": 4,
+          "optimization_steps": 2048,
+          "loss": 0.03940020129084587,
+          "hours": 0.07109021683082876,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 5442,
+              "position_targets": 241250,
+              "heading_targets": 59774,
+              "classic_low_speed_heading_removed": 181476,
+              "mover_heading_targets": 0,
+              "speed_targets": 246692,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.007073694556083865,
+              "heading_loss": 0.00160485455376147,
+              "speed_loss": 0.004995741621087291,
+              "regularizer": 0.158272490312811,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 5442,
+                "eligible": 246692,
+                "fraction": 0.022059896551165015
+              },
+              "classic_low_speed_filtered": {
+                "count": 181476,
+                "eligible": 241250,
+                "fraction": 0.7522321243523316
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 4656,
+              "position_targets": 185366,
+              "heading_targets": 45572,
+              "classic_low_speed_heading_removed": 139794,
+              "mover_heading_targets": 0,
+              "speed_targets": 190022,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.030908993003322394,
+              "heading_loss": 0.0065923218303396425,
+              "speed_loss": 0.014637038457294693,
+              "regularizer": 0.3926938264921773,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 4656,
+                "eligible": 190022,
+                "fraction": 0.024502426034880172
+              },
+              "classic_low_speed_filtered": {
+                "count": 139794,
+                "eligible": 185366,
+                "fraction": 0.7541512467227
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 4521,
+              "position_targets": 175774,
+              "heading_targets": 42570,
+              "classic_low_speed_heading_removed": 133204,
+              "mover_heading_targets": 0,
+              "speed_targets": 180295,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.0672165685609798,
+              "heading_loss": 0.013972655720863258,
+              "speed_loss": 0.028613101116206963,
+              "regularizer": 0.39083480584667996,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 4521,
+                "eligible": 180295,
+                "fraction": 0.025075570592639842
+              },
+              "classic_low_speed_filtered": {
+                "count": 133204,
+                "eligible": 175774,
+                "fraction": 0.7578140111734386
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            }
+          }
+        },
+        {
+          "epoch": 5,
+          "optimization_steps": 2560,
+          "loss": 0.038738690316677094,
+          "hours": 0.08753937836833453,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 5442,
+              "position_targets": 241250,
+              "heading_targets": 59774,
+              "classic_low_speed_heading_removed": 181476,
+              "mover_heading_targets": 0,
+              "speed_targets": 246692,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.0071808535174113786,
+              "heading_loss": 0.0015692205849973107,
+              "speed_loss": 0.004886703950433002,
+              "regularizer": 0.16100750990881352,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 5442,
+                "eligible": 246692,
+                "fraction": 0.022059896551165015
+              },
+              "classic_low_speed_filtered": {
+                "count": 181476,
+                "eligible": 241250,
+                "fraction": 0.7522321243523316
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 4656,
+              "position_targets": 185366,
+              "heading_targets": 45572,
+              "classic_low_speed_heading_removed": 139794,
+              "mover_heading_targets": 0,
+              "speed_targets": 190022,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.03073709716591111,
+              "heading_loss": 0.006407169126077861,
+              "speed_loss": 0.014451246439421084,
+              "regularizer": 0.38267645839368924,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 4656,
+                "eligible": 190022,
+                "fraction": 0.024502426034880172
+              },
+              "classic_low_speed_filtered": {
+                "count": 139794,
+                "eligible": 185366,
+                "fraction": 0.7541512467227
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 4521,
+              "position_targets": 175774,
+              "heading_targets": 42570,
+              "classic_low_speed_heading_removed": 133204,
+              "mover_heading_targets": 0,
+              "speed_targets": 180295,
+              "mover_targets": 0,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 249737,
+              "anchor_tracks": 249737,
+              "position_loss": 0.06514695519763336,
+              "heading_loss": 0.013496189792476798,
+              "speed_loss": 0.0275605788356188,
+              "regularizer": 0.3809095982578583,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 4521,
+                "eligible": 180295,
+                "fraction": 0.025075570592639842
+              },
+              "classic_low_speed_filtered": {
+                "count": 133204,
+                "eligible": 175774,
+                "fraction": 0.7578140111734386
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 0,
+                "fraction": null
+              },
+              "actual_dropout": {
+                "count": 249737,
+                "eligible": 249737,
+                "fraction": 1.0
+              }
+            }
+          }
+        }
+      ],
+      "elapsed_seconds": 315.1464272479643,
+      "trainable_parameters": 7573
+    },
+    "P1_h1_drop0": {
+      "checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/stage1_partner_dynamics/checkpoints/P1_h1_drop0.pt",
+      "runs": [
+        {
+          "epoch": 1,
+          "optimization_steps": 512,
+          "loss": 0.03400010988116264,
+          "hours": 0.016750434541673815,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1125,
+              "position_targets": 245567,
+              "heading_targets": 64162,
+              "classic_low_speed_heading_removed": 181405,
+              "mover_heading_targets": 4388,
+              "speed_targets": 242304,
+              "mover_targets": 4388,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.00522268487452493,
+              "heading_loss": 0.0022496860408409702,
+              "speed_loss": 0.006941700985180432,
+              "regularizer": 0.13723221524370643,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1125,
+                "eligible": 246692,
+                "fraction": 0.0045603424513158105
+              },
+              "classic_low_speed_filtered": {
+                "count": 181405,
+                "eligible": 241179,
+                "fraction": 0.7521591846719656
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 4388,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 4388,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 251,
+              "position_targets": 189771,
+              "heading_targets": 49752,
+              "classic_low_speed_heading_removed": 140019,
+              "mover_heading_targets": 4180,
+              "speed_targets": 185842,
+              "mover_targets": 4180,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.021605926173378975,
+              "heading_loss": 0.006639910817511918,
+              "speed_loss": 0.020576262330905593,
+              "regularizer": 0.19532099640640865,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 251,
+                "eligible": 190022,
+                "fraction": 0.001320899685299597
+              },
+              "classic_low_speed_filtered": {
+                "count": 140019,
+                "eligible": 185591,
+                "fraction": 0.7544492998044087
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 4180,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 4180,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 239,
+              "position_targets": 180056,
+              "heading_targets": 46534,
+              "classic_low_speed_heading_removed": 133522,
+              "mover_heading_targets": 3964,
+              "speed_targets": 176331,
+              "mover_targets": 3964,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.053716318940132624,
+              "heading_loss": 0.015042312678360759,
+              "speed_loss": 0.04024561644109781,
+              "regularizer": 0.19420613218354532,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 239,
+                "eligible": 180295,
+                "fraction": 0.0013256052580493081
+              },
+              "classic_low_speed_filtered": {
+                "count": 133522,
+                "eligible": 176092,
+                "fraction": 0.7582513686027759
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3964,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3964,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            }
+          }
+        },
+        {
+          "epoch": 2,
+          "optimization_steps": 1024,
+          "loss": 0.02315160632133484,
+          "hours": 0.0320459608413997,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1125,
+              "position_targets": 245567,
+              "heading_targets": 64162,
+              "classic_low_speed_heading_removed": 181405,
+              "mover_heading_targets": 4388,
+              "speed_targets": 242304,
+              "mover_targets": 4388,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.0036861788158830677,
+              "heading_loss": 0.0014479191645193623,
+              "speed_loss": 0.0029744290791313688,
+              "regularizer": 0.16617818575468846,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1125,
+                "eligible": 246692,
+                "fraction": 0.0045603424513158105
+              },
+              "classic_low_speed_filtered": {
+                "count": 181405,
+                "eligible": 241179,
+                "fraction": 0.7521591846719656
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 4388,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 4388,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 251,
+              "position_targets": 189771,
+              "heading_targets": 49752,
+              "classic_low_speed_heading_removed": 140019,
+              "mover_heading_targets": 4180,
+              "speed_targets": 185842,
+              "mover_targets": 4180,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.01440149430072779,
+              "heading_loss": 0.0051372465790109345,
+              "speed_loss": 0.010381297358890151,
+              "regularizer": 0.26791135300300084,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 251,
+                "eligible": 190022,
+                "fraction": 0.001320899685299597
+              },
+              "classic_low_speed_filtered": {
+                "count": 140019,
+                "eligible": 185591,
+                "fraction": 0.7544492998044087
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 4180,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 4180,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 239,
+              "position_targets": 180056,
+              "heading_targets": 46534,
+              "classic_low_speed_heading_removed": 133522,
+              "mover_heading_targets": 3964,
+              "speed_targets": 176331,
+              "mover_targets": 3964,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.04014768144043046,
+              "heading_loss": 0.010878474706714769,
+              "speed_loss": 0.022360703502272372,
+              "regularizer": 0.2650142330676317,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 239,
+                "eligible": 180295,
+                "fraction": 0.0013256052580493081
+              },
+              "classic_low_speed_filtered": {
+                "count": 133522,
+                "eligible": 176092,
+                "fraction": 0.7582513686027759
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3964,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3964,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            }
+          }
+        },
+        {
+          "epoch": 3,
+          "optimization_steps": 1536,
+          "loss": 0.021071793511509895,
+          "hours": 0.04835789818028893,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1125,
+              "position_targets": 245567,
+              "heading_targets": 64162,
+              "classic_low_speed_heading_removed": 181405,
+              "mover_heading_targets": 4388,
+              "speed_targets": 242304,
+              "mover_targets": 4388,
+              "saturated_position": 0,
+              "saturated_yaw": 4,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.003640391496446682,
+              "heading_loss": 0.001253000053480946,
+              "speed_loss": 0.00197210630221889,
+              "regularizer": 0.17382376633759122,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1125,
+                "eligible": 246692,
+                "fraction": 0.0045603424513158105
+              },
+              "classic_low_speed_filtered": {
+                "count": 181405,
+                "eligible": 241179,
+                "fraction": 0.7521591846719656
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 4388,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 4,
+                "eligible": 4388,
+                "fraction": 0.0009115770282588879
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 251,
+              "position_targets": 189771,
+              "heading_targets": 49752,
+              "classic_low_speed_heading_removed": 140019,
+              "mover_heading_targets": 4180,
+              "speed_targets": 185842,
+              "mover_targets": 4180,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.013961926980300632,
+              "heading_loss": 0.004747738680521252,
+              "speed_loss": 0.006657951163560938,
+              "regularizer": 0.3047890035668388,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 251,
+                "eligible": 190022,
+                "fraction": 0.001320899685299597
+              },
+              "classic_low_speed_filtered": {
+                "count": 140019,
+                "eligible": 185591,
+                "fraction": 0.7544492998044087
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 4180,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 4180,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 239,
+              "position_targets": 180056,
+              "heading_targets": 46534,
+              "classic_low_speed_heading_removed": 133522,
+              "mover_heading_targets": 3964,
+              "speed_targets": 176331,
+              "mover_targets": 3964,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.037254180086165434,
+              "heading_loss": 0.010276551733795714,
+              "speed_loss": 0.016101619927212596,
+              "regularizer": 0.30051776822074316,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 239,
+                "eligible": 180295,
+                "fraction": 0.0013256052580493081
+              },
+              "classic_low_speed_filtered": {
+                "count": 133522,
+                "eligible": 176092,
+                "fraction": 0.7582513686027759
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3964,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3964,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            }
+          }
+        },
+        {
+          "epoch": 4,
+          "optimization_steps": 2048,
+          "loss": 0.0192442387342453,
+          "hours": 0.062190457798893074,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1125,
+              "position_targets": 245567,
+              "heading_targets": 64162,
+              "classic_low_speed_heading_removed": 181405,
+              "mover_heading_targets": 4388,
+              "speed_targets": 242304,
+              "mover_targets": 4388,
+              "saturated_position": 0,
+              "saturated_yaw": 11,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.0031820529336528125,
+              "heading_loss": 0.0012298475510021945,
+              "speed_loss": 0.0015965354124034548,
+              "regularizer": 0.17703656188677996,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1125,
+                "eligible": 246692,
+                "fraction": 0.0045603424513158105
+              },
+              "classic_low_speed_filtered": {
+                "count": 181405,
+                "eligible": 241179,
+                "fraction": 0.7521591846719656
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 4388,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 11,
+                "eligible": 4388,
+                "fraction": 0.0025068368277119417
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 251,
+              "position_targets": 189771,
+              "heading_targets": 49752,
+              "classic_low_speed_heading_removed": 140019,
+              "mover_heading_targets": 4180,
+              "speed_targets": 185842,
+              "mover_targets": 4180,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.013351806251421294,
+              "heading_loss": 0.004470989196022401,
+              "speed_loss": 0.005272688538525472,
+              "regularizer": 0.31485988429631107,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 251,
+                "eligible": 190022,
+                "fraction": 0.001320899685299597
+              },
+              "classic_low_speed_filtered": {
+                "count": 140019,
+                "eligible": 185591,
+                "fraction": 0.7544492998044087
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 4180,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 4180,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 239,
+              "position_targets": 180056,
+              "heading_targets": 46534,
+              "classic_low_speed_heading_removed": 133522,
+              "mover_heading_targets": 3964,
+              "speed_targets": 176331,
+              "mover_targets": 3964,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.03462648571257887,
+              "heading_loss": 0.009510477444450771,
+              "speed_loss": 0.012929244034239673,
+              "regularizer": 0.3107183881511446,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 239,
+                "eligible": 180295,
+                "fraction": 0.0013256052580493081
+              },
+              "classic_low_speed_filtered": {
+                "count": 133522,
+                "eligible": 176092,
+                "fraction": 0.7582513686027759
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3964,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3964,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            }
+          }
+        },
+        {
+          "epoch": 5,
+          "optimization_steps": 2560,
+          "loss": 0.019323792308568954,
+          "hours": 0.07586756312695797,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1125,
+              "position_targets": 245567,
+              "heading_targets": 64162,
+              "classic_low_speed_heading_removed": 181405,
+              "mover_heading_targets": 4388,
+              "speed_targets": 242304,
+              "mover_targets": 4388,
+              "saturated_position": 0,
+              "saturated_yaw": 25,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.0036919080951633987,
+              "heading_loss": 0.0012602234377112609,
+              "speed_loss": 0.0015507097095337485,
+              "regularizer": 0.17988117496133782,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1125,
+                "eligible": 246692,
+                "fraction": 0.0045603424513158105
+              },
+              "classic_low_speed_filtered": {
+                "count": 181405,
+                "eligible": 241179,
+                "fraction": 0.7521591846719656
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 4388,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 25,
+                "eligible": 4388,
+                "fraction": 0.005697356426618049
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 251,
+              "position_targets": 189771,
+              "heading_targets": 49752,
+              "classic_low_speed_heading_removed": 140019,
+              "mover_heading_targets": 4180,
+              "speed_targets": 185842,
+              "mover_targets": 4180,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.012803888110283879,
+              "heading_loss": 0.00468726684999865,
+              "speed_loss": 0.004629568755490254,
+              "regularizer": 0.3060115178814158,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 251,
+                "eligible": 190022,
+                "fraction": 0.001320899685299597
+              },
+              "classic_low_speed_filtered": {
+                "count": 140019,
+                "eligible": 185591,
+                "fraction": 0.7544492998044087
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 4180,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 4180,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 239,
+              "position_targets": 180056,
+              "heading_targets": 46534,
+              "classic_low_speed_heading_removed": 133522,
+              "mover_heading_targets": 3964,
+              "speed_targets": 176331,
+              "mover_targets": 3964,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 0,
+              "anchor_tracks": 249737,
+              "position_loss": 0.033820450434177474,
+              "heading_loss": 0.009688510218893498,
+              "speed_loss": 0.011868506405789958,
+              "regularizer": 0.3007077104994096,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 239,
+                "eligible": 180295,
+                "fraction": 0.0013256052580493081
+              },
+              "classic_low_speed_filtered": {
+                "count": 133522,
+                "eligible": 176092,
+                "fraction": 0.7582513686027759
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3964,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3964,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 0,
+                "eligible": 249737,
+                "fraction": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "elapsed_seconds": 273.1249725969974,
+      "trainable_parameters": 7573
+    },
+    "P1_h1_drop10": {
+      "checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/stage1_partner_dynamics/checkpoints/P1_h1_drop10.pt",
+      "runs": [
+        {
+          "epoch": 1,
+          "optimization_steps": 512,
+          "loss": 0.03683335334062576,
+          "hours": 0.012692532003614664,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1557,
+              "position_targets": 245135,
+              "heading_targets": 63718,
+              "classic_low_speed_heading_removed": 181417,
+              "mover_heading_targets": 3944,
+              "speed_targets": 242748,
+              "mover_targets": 3944,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 24854,
+              "anchor_tracks": 249737,
+              "position_loss": 0.005862082171802285,
+              "heading_loss": 0.00212053480385066,
+              "speed_loss": 0.007365512525666418,
+              "regularizer": 0.1298306722914333,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1557,
+                "eligible": 246692,
+                "fraction": 0.006311513952621082
+              },
+              "classic_low_speed_filtered": {
+                "count": 181417,
+                "eligible": 241191,
+                "fraction": 0.7521715155208942
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3944,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3944,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 24854,
+                "eligible": 249737,
+                "fraction": 0.09952069577195209
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 680,
+              "position_targets": 189342,
+              "heading_targets": 49332,
+              "classic_low_speed_heading_removed": 140010,
+              "mover_heading_targets": 3760,
+              "speed_targets": 186262,
+              "mover_targets": 3760,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 24854,
+              "anchor_tracks": 249737,
+              "position_loss": 0.02465653613944596,
+              "heading_loss": 0.006885555658982412,
+              "speed_loss": 0.02219130381490686,
+              "regularizer": 0.2189667638335564,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 680,
+                "eligible": 190022,
+                "fraction": 0.0035785330119670355
+              },
+              "classic_low_speed_filtered": {
+                "count": 140010,
+                "eligible": 185582,
+                "fraction": 0.7544373915573709
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3760,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3760,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 24854,
+                "eligible": 249737,
+                "fraction": 0.09952069577195209
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 666,
+              "position_targets": 179629,
+              "heading_targets": 46130,
+              "classic_low_speed_heading_removed": 133499,
+              "mover_heading_targets": 3560,
+              "speed_targets": 176735,
+              "mover_targets": 3560,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 24854,
+              "anchor_tracks": 249737,
+              "position_loss": 0.057316278198413784,
+              "heading_loss": 0.01544809090137278,
+              "speed_loss": 0.04377849504999176,
+              "regularizer": 0.21810616682406447,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 666,
+                "eligible": 180295,
+                "fraction": 0.0036939460328905406
+              },
+              "classic_low_speed_filtered": {
+                "count": 133499,
+                "eligible": 176069,
+                "fraction": 0.7582197888327872
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3560,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3560,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 24854,
+                "eligible": 249737,
+                "fraction": 0.09952069577195209
+              }
+            }
+          }
+        },
+        {
+          "epoch": 2,
+          "optimization_steps": 1024,
+          "loss": 0.025597907602787018,
+          "hours": 0.02745969421277146,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1512,
+              "position_targets": 245180,
+              "heading_targets": 63761,
+              "classic_low_speed_heading_removed": 181419,
+              "mover_heading_targets": 3987,
+              "speed_targets": 242705,
+              "mover_targets": 3987,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 24778,
+              "anchor_tracks": 249737,
+              "position_loss": 0.004217114240191222,
+              "heading_loss": 0.001440399749583321,
+              "speed_loss": 0.003348118838061964,
+              "regularizer": 0.16384322616067948,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1512,
+                "eligible": 246692,
+                "fraction": 0.00612910025456845
+              },
+              "classic_low_speed_filtered": {
+                "count": 181419,
+                "eligible": 241193,
+                "fraction": 0.7521735705430921
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3987,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3987,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 24778,
+                "eligible": 249737,
+                "fraction": 0.09921637562715978
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 654,
+              "position_targets": 189368,
+              "heading_targets": 49363,
+              "classic_low_speed_heading_removed": 140005,
+              "mover_heading_targets": 3791,
+              "speed_targets": 186231,
+              "mover_targets": 3791,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 24778,
+              "anchor_tracks": 249737,
+              "position_loss": 0.017029639705015143,
+              "heading_loss": 0.0052250403111884225,
+              "speed_loss": 0.011823766725683527,
+              "regularizer": 0.3098859609453939,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 654,
+                "eligible": 190022,
+                "fraction": 0.0034417067497447664
+              },
+              "classic_low_speed_filtered": {
+                "count": 140005,
+                "eligible": 185577,
+                "fraction": 0.7544307753654818
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3791,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3791,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 24778,
+                "eligible": 249737,
+                "fraction": 0.09921637562715978
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 620,
+              "position_targets": 179675,
+              "heading_targets": 46170,
+              "classic_low_speed_heading_removed": 133505,
+              "mover_heading_targets": 3600,
+              "speed_targets": 176695,
+              "mover_targets": 3600,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 24778,
+              "anchor_tracks": 249737,
+              "position_loss": 0.043183685425901785,
+              "heading_loss": 0.0113707894252002,
+              "speed_loss": 0.025097678168094717,
+              "regularizer": 0.3074184260040056,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 620,
+                "eligible": 180295,
+                "fraction": 0.00343880861920741
+              },
+              "classic_low_speed_filtered": {
+                "count": 133505,
+                "eligible": 176075,
+                "fraction": 0.7582280278290501
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3600,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3600,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 24778,
+                "eligible": 249737,
+                "fraction": 0.09921637562715978
+              }
+            }
+          }
+        },
+        {
+          "epoch": 3,
+          "optimization_steps": 1536,
+          "loss": 0.02341282181441784,
+          "hours": 0.04188714648444956,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1567,
+              "position_targets": 245125,
+              "heading_targets": 63717,
+              "classic_low_speed_heading_removed": 181408,
+              "mover_heading_targets": 3943,
+              "speed_targets": 242749,
+              "mover_targets": 3943,
+              "saturated_position": 0,
+              "saturated_yaw": 12,
+              "dropped_trajectories": 25017,
+              "anchor_tracks": 249737,
+              "position_loss": 0.003985965853473772,
+              "heading_loss": 0.0013386014762204468,
+              "speed_loss": 0.0023471687682103948,
+              "regularizer": 0.17064630263485014,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1567,
+                "eligible": 246692,
+                "fraction": 0.0063520503299661114
+              },
+              "classic_low_speed_filtered": {
+                "count": 181408,
+                "eligible": 241182,
+                "fraction": 0.752162267499233
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3943,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 12,
+                "eligible": 3943,
+                "fraction": 0.003043367993913264
+              },
+              "actual_dropout": {
+                "count": 25017,
+                "eligible": 249737,
+                "fraction": 0.100173382398283
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 697,
+              "position_targets": 189325,
+              "heading_targets": 49327,
+              "classic_low_speed_heading_removed": 139998,
+              "mover_heading_targets": 3755,
+              "speed_targets": 186267,
+              "mover_targets": 3755,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 25017,
+              "anchor_tracks": 249737,
+              "position_loss": 0.016076680886726535,
+              "heading_loss": 0.00503048414600471,
+              "speed_loss": 0.008299487504700664,
+              "regularizer": 0.3281783903075848,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 697,
+                "eligible": 190022,
+                "fraction": 0.0036679963372662112
+              },
+              "classic_low_speed_filtered": {
+                "count": 139998,
+                "eligible": 185570,
+                "fraction": 0.7544215120978607
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3755,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3755,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 25017,
+                "eligible": 249737,
+                "fraction": 0.100173382398283
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 673,
+              "position_targets": 179622,
+              "heading_targets": 46129,
+              "classic_low_speed_heading_removed": 133493,
+              "mover_heading_targets": 3559,
+              "speed_targets": 176736,
+              "mover_targets": 3559,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 25017,
+              "anchor_tracks": 249737,
+              "position_loss": 0.04068760170775931,
+              "heading_loss": 0.01075830723789295,
+              "speed_loss": 0.01948070484922937,
+              "regularizer": 0.3244591039256193,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 673,
+                "eligible": 180295,
+                "fraction": 0.003732771291494495
+              },
+              "classic_low_speed_filtered": {
+                "count": 133493,
+                "eligible": 176063,
+                "fraction": 0.7582115492749755
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3559,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3559,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 25017,
+                "eligible": 249737,
+                "fraction": 0.100173382398283
+              }
+            }
+          }
+        },
+        {
+          "epoch": 4,
+          "optimization_steps": 2048,
+          "loss": 0.02328614704310894,
+          "hours": 0.05634149159416362,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1530,
+              "position_targets": 245162,
+              "heading_targets": 63751,
+              "classic_low_speed_heading_removed": 181411,
+              "mover_heading_targets": 3977,
+              "speed_targets": 242715,
+              "mover_targets": 3977,
+              "saturated_position": 0,
+              "saturated_yaw": 14,
+              "dropped_trajectories": 24784,
+              "anchor_tracks": 249737,
+              "position_loss": 0.004227806593974037,
+              "heading_loss": 0.0012748258940007418,
+              "speed_loss": 0.0021511507444529343,
+              "regularizer": 0.1723259017453529,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1530,
+                "eligible": 246692,
+                "fraction": 0.006202065733789503
+              },
+              "classic_low_speed_filtered": {
+                "count": 181411,
+                "eligible": 241185,
+                "fraction": 0.7521653502498082
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3977,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 14,
+                "eligible": 3977,
+                "fraction": 0.00352024138798089
+              },
+              "actual_dropout": {
+                "count": 24784,
+                "eligible": 249737,
+                "fraction": 0.09924040090174864
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 666,
+              "position_targets": 189356,
+              "heading_targets": 49361,
+              "classic_low_speed_heading_removed": 139995,
+              "mover_heading_targets": 3789,
+              "speed_targets": 186233,
+              "mover_targets": 3789,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 24784,
+              "anchor_tracks": 249737,
+              "position_loss": 0.016238390024682303,
+              "heading_loss": 0.004852098807987204,
+              "speed_loss": 0.007428759776757943,
+              "regularizer": 0.33509559798403643,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 666,
+                "eligible": 190022,
+                "fraction": 0.0035048573323088906
+              },
+              "classic_low_speed_filtered": {
+                "count": 139995,
+                "eligible": 185567,
+                "fraction": 0.7544175419120857
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3789,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3789,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 24784,
+                "eligible": 249737,
+                "fraction": 0.09924040090174864
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 640,
+              "position_targets": 179655,
+              "heading_targets": 46165,
+              "classic_low_speed_heading_removed": 133490,
+              "mover_heading_targets": 3595,
+              "speed_targets": 176700,
+              "mover_targets": 3595,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 24784,
+              "anchor_tracks": 249737,
+              "position_loss": 0.040593574462036486,
+              "heading_loss": 0.010216438440011189,
+              "speed_loss": 0.01722833474923391,
+              "regularizer": 0.33135249456972815,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 640,
+                "eligible": 180295,
+                "fraction": 0.0035497379295044234
+              },
+              "classic_low_speed_filtered": {
+                "count": 133490,
+                "eligible": 176060,
+                "fraction": 0.7582074292854709
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3595,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3595,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 24784,
+                "eligible": 249737,
+                "fraction": 0.09924040090174864
+              }
+            }
+          }
+        },
+        {
+          "epoch": 5,
+          "optimization_steps": 2560,
+          "loss": 0.021897779777646065,
+          "hours": 0.07045663620888566,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1556,
+              "position_targets": 245136,
+              "heading_targets": 63720,
+              "classic_low_speed_heading_removed": 181416,
+              "mover_heading_targets": 3946,
+              "speed_targets": 242746,
+              "mover_targets": 3946,
+              "saturated_position": 0,
+              "saturated_yaw": 26,
+              "dropped_trajectories": 25112,
+              "anchor_tracks": 249737,
+              "position_loss": 0.0034063330548406157,
+              "heading_loss": 0.0013390982533110218,
+              "speed_loss": 0.0019361512435125405,
+              "regularizer": 0.17392994824331254,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1556,
+                "eligible": 246692,
+                "fraction": 0.0063074603148865795
+              },
+              "classic_low_speed_filtered": {
+                "count": 181416,
+                "eligible": 241190,
+                "fraction": 0.7521704879970148
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3946,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 26,
+                "eligible": 3946,
+                "fraction": 0.006588950836289914
+              },
+              "actual_dropout": {
+                "count": 25112,
+                "eligible": 249737,
+                "fraction": 0.1005537825792734
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 693,
+              "position_targets": 189329,
+              "heading_targets": 49334,
+              "classic_low_speed_heading_removed": 139995,
+              "mover_heading_targets": 3762,
+              "speed_targets": 186260,
+              "mover_targets": 3762,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 25112,
+              "anchor_tracks": 249737,
+              "position_loss": 0.015836874370961596,
+              "heading_loss": 0.004962650635548016,
+              "speed_loss": 0.006924430973413109,
+              "regularizer": 0.33363638434093446,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 693,
+                "eligible": 190022,
+                "fraction": 0.00364694614307817
+              },
+              "classic_low_speed_filtered": {
+                "count": 139995,
+                "eligible": 185567,
+                "fraction": 0.7544175419120857
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3762,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3762,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 25112,
+                "eligible": 249737,
+                "fraction": 0.1005537825792734
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 670,
+              "position_targets": 179625,
+              "heading_targets": 46141,
+              "classic_low_speed_heading_removed": 133484,
+              "mover_heading_targets": 3571,
+              "speed_targets": 176724,
+              "mover_targets": 3571,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 25112,
+              "anchor_tracks": 249737,
+              "position_loss": 0.03930451486212405,
+              "heading_loss": 0.010179341198636394,
+              "speed_loss": 0.016218468883835158,
+              "regularizer": 0.3294579733046703,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 670,
+                "eligible": 180295,
+                "fraction": 0.0037161318949499433
+              },
+              "classic_low_speed_filtered": {
+                "count": 133484,
+                "eligible": 176054,
+                "fraction": 0.7581991888852284
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3571,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3571,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 25112,
+                "eligible": 249737,
+                "fraction": 0.1005537825792734
+              }
+            }
+          }
+        }
+      ],
+      "elapsed_seconds": 253.6463782300125,
+      "trainable_parameters": 7573
+    },
+    "P1_h1_drop15": {
+      "checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/stage1_partner_dynamics/checkpoints/P1_h1_drop15.pt",
+      "runs": [
+        {
+          "epoch": 1,
+          "optimization_steps": 512,
+          "loss": 0.03825807571411133,
+          "hours": 0.010697079458057285,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1750,
+              "position_targets": 244942,
+              "heading_targets": 63522,
+              "classic_low_speed_heading_removed": 181420,
+              "mover_heading_targets": 3748,
+              "speed_targets": 242944,
+              "mover_targets": 3748,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 37514,
+              "anchor_tracks": 249737,
+              "position_loss": 0.006160624506378554,
+              "heading_loss": 0.0021646582375751677,
+              "speed_loss": 0.007469525324268034,
+              "regularizer": 0.1265258536241447,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1750,
+                "eligible": 246692,
+                "fraction": 0.00709386603538015
+              },
+              "classic_low_speed_filtered": {
+                "count": 181420,
+                "eligible": 241194,
+                "fraction": 0.7521745980414106
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3748,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3748,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 37514,
+                "eligible": 249737,
+                "fraction": 0.1502140251544625
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 884,
+              "position_targets": 189138,
+              "heading_targets": 49144,
+              "classic_low_speed_heading_removed": 139994,
+              "mover_heading_targets": 3572,
+              "speed_targets": 186450,
+              "mover_targets": 3572,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 37514,
+              "anchor_tracks": 249737,
+              "position_loss": 0.025806934901083878,
+              "heading_loss": 0.007118520391486527,
+              "speed_loss": 0.02248242299810954,
+              "regularizer": 0.20354257775071005,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 884,
+                "eligible": 190022,
+                "fraction": 0.004652092915557146
+              },
+              "classic_low_speed_filtered": {
+                "count": 139994,
+                "eligible": 185566,
+                "fraction": 0.7544162184883006
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3572,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3572,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 37514,
+                "eligible": 249737,
+                "fraction": 0.1502140251544625
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 877,
+              "position_targets": 179418,
+              "heading_targets": 45944,
+              "classic_low_speed_heading_removed": 133474,
+              "mover_heading_targets": 3374,
+              "speed_targets": 176921,
+              "mover_targets": 3374,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 37514,
+              "anchor_tracks": 249737,
+              "position_loss": 0.05987544423442159,
+              "heading_loss": 0.015934174480662477,
+              "speed_loss": 0.04467494716482179,
+              "regularizer": 0.20265091576495564,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 877,
+                "eligible": 180295,
+                "fraction": 0.00486425025652403
+              },
+              "classic_low_speed_filtered": {
+                "count": 133474,
+                "eligible": 176044,
+                "fraction": 0.7581854536365908
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3374,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3374,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 37514,
+                "eligible": 249737,
+                "fraction": 0.1502140251544625
+              }
+            }
+          }
+        },
+        {
+          "epoch": 2,
+          "optimization_steps": 1024,
+          "loss": 0.026458557695150375,
+          "hours": 0.021359898450011516,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1747,
+              "position_targets": 244945,
+              "heading_targets": 63522,
+              "classic_low_speed_heading_removed": 181423,
+              "mover_heading_targets": 3748,
+              "speed_targets": 242944,
+              "mover_targets": 3748,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 37353,
+              "anchor_tracks": 249737,
+              "position_loss": 0.003948672305909895,
+              "heading_loss": 0.001472118635120978,
+              "speed_loss": 0.0035647811394028395,
+              "regularizer": 0.16075979556626407,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1747,
+                "eligible": 246692,
+                "fraction": 0.007081705122176641
+              },
+              "classic_low_speed_filtered": {
+                "count": 181423,
+                "eligible": 241197,
+                "fraction": 0.7521776804852465
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3748,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3748,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 37353,
+                "eligible": 249737,
+                "fraction": 0.14956934695299456
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 890,
+              "position_targets": 189132,
+              "heading_targets": 49141,
+              "classic_low_speed_heading_removed": 139991,
+              "mover_heading_targets": 3569,
+              "speed_targets": 186453,
+              "mover_targets": 3569,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 37353,
+              "anchor_tracks": 249737,
+              "position_loss": 0.018251393168156937,
+              "heading_loss": 0.005394635397692582,
+              "speed_loss": 0.012577947037243575,
+              "regularizer": 0.3030585102678742,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 890,
+                "eligible": 190022,
+                "fraction": 0.004683668206839208
+              },
+              "classic_low_speed_filtered": {
+                "count": 139991,
+                "eligible": 185563,
+                "fraction": 0.7544122481313624
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3569,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3569,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 37353,
+                "eligible": 249737,
+                "fraction": 0.14956934695299456
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 856,
+              "position_targets": 179439,
+              "heading_targets": 45956,
+              "classic_low_speed_heading_removed": 133483,
+              "mover_heading_targets": 3386,
+              "speed_targets": 176909,
+              "mover_targets": 3386,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 37353,
+              "anchor_tracks": 249737,
+              "position_loss": 0.04555293555131357,
+              "heading_loss": 0.0115330801854725,
+              "speed_loss": 0.0260354556630773,
+              "regularizer": 0.30085507381591015,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 856,
+                "eligible": 180295,
+                "fraction": 0.004747774480712166
+              },
+              "classic_low_speed_filtered": {
+                "count": 133483,
+                "eligible": 176053,
+                "fraction": 0.7581978154305805
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3386,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3386,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 37353,
+                "eligible": 249737,
+                "fraction": 0.14956934695299456
+              }
+            }
+          }
+        },
+        {
+          "epoch": 3,
+          "optimization_steps": 1536,
+          "loss": 0.024426639080047607,
+          "hours": 0.032053882446667153,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1765,
+              "position_targets": 244927,
+              "heading_targets": 63514,
+              "classic_low_speed_heading_removed": 181413,
+              "mover_heading_targets": 3740,
+              "speed_targets": 242952,
+              "mover_targets": 3740,
+              "saturated_position": 0,
+              "saturated_yaw": 10,
+              "dropped_trajectories": 37337,
+              "anchor_tracks": 249737,
+              "position_loss": 0.00406445843043457,
+              "heading_loss": 0.001352354293459257,
+              "speed_loss": 0.0025855380978327958,
+              "regularizer": 0.16857279135729186,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1765,
+                "eligible": 246692,
+                "fraction": 0.007154670601397694
+              },
+              "classic_low_speed_filtered": {
+                "count": 181413,
+                "eligible": 241187,
+                "fraction": 0.7521674053742532
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3740,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 10,
+                "eligible": 3740,
+                "fraction": 0.00267379679144385
+              },
+              "actual_dropout": {
+                "count": 37337,
+                "eligible": 249737,
+                "fraction": 0.1495052795540909
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 895,
+              "position_targets": 189127,
+              "heading_targets": 49136,
+              "classic_low_speed_heading_removed": 139991,
+              "mover_heading_targets": 3564,
+              "speed_targets": 186458,
+              "mover_targets": 3564,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 37337,
+              "anchor_tracks": 249737,
+              "position_loss": 0.016582920029577508,
+              "heading_loss": 0.005126181923856166,
+              "speed_loss": 0.008811058185983711,
+              "regularizer": 0.33062644794699736,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 895,
+                "eligible": 190022,
+                "fraction": 0.004709980949574259
+              },
+              "classic_low_speed_filtered": {
+                "count": 139991,
+                "eligible": 185563,
+                "fraction": 0.7544122481313624
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3564,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3564,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 37337,
+                "eligible": 249737,
+                "fraction": 0.1495052795540909
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 865,
+              "position_targets": 179430,
+              "heading_targets": 45949,
+              "classic_low_speed_heading_removed": 133481,
+              "mover_heading_targets": 3379,
+              "speed_targets": 176916,
+              "mover_targets": 3379,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 37337,
+              "anchor_tracks": 249737,
+              "position_loss": 0.04301296157063916,
+              "heading_loss": 0.010945369864202803,
+              "speed_loss": 0.020607330316124717,
+              "regularizer": 0.3273702902079094,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 865,
+                "eligible": 180295,
+                "fraction": 0.004797692670345822
+              },
+              "classic_low_speed_filtered": {
+                "count": 133481,
+                "eligible": 176051,
+                "fraction": 0.7581950684744762
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3379,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3379,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 37337,
+                "eligible": 249737,
+                "fraction": 0.1495052795540909
+              }
+            }
+          }
+        },
+        {
+          "epoch": 4,
+          "optimization_steps": 2048,
+          "loss": 0.024807801470160484,
+          "hours": 0.0426758191630587,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1770,
+              "position_targets": 244922,
+              "heading_targets": 63509,
+              "classic_low_speed_heading_removed": 181413,
+              "mover_heading_targets": 3735,
+              "speed_targets": 242957,
+              "mover_targets": 3735,
+              "saturated_position": 0,
+              "saturated_yaw": 12,
+              "dropped_trajectories": 37214,
+              "anchor_tracks": 249737,
+              "position_loss": 0.004742661593127195,
+              "heading_loss": 0.0013199250961406506,
+              "speed_loss": 0.00241259869710575,
+              "regularizer": 0.17044410204107407,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1770,
+                "eligible": 246692,
+                "fraction": 0.007174938790070209
+              },
+              "classic_low_speed_filtered": {
+                "count": 181413,
+                "eligible": 241187,
+                "fraction": 0.7521674053742532
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3735,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 12,
+                "eligible": 3735,
+                "fraction": 0.00321285140562249
+              },
+              "actual_dropout": {
+                "count": 37214,
+                "eligible": 249737,
+                "fraction": 0.14901276142501912
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 910,
+              "position_targets": 189112,
+              "heading_targets": 49132,
+              "classic_low_speed_heading_removed": 139980,
+              "mover_heading_targets": 3560,
+              "speed_targets": 186462,
+              "mover_targets": 3560,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 37214,
+              "anchor_tracks": 249737,
+              "position_loss": 0.01758667502190292,
+              "heading_loss": 0.004979621869097173,
+              "speed_loss": 0.008020451245101867,
+              "regularizer": 0.3410653482424095,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 910,
+                "eligible": 190022,
+                "fraction": 0.004788919177779415
+              },
+              "classic_low_speed_filtered": {
+                "count": 139980,
+                "eligible": 185552,
+                "fraction": 0.7543976890575149
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3560,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3560,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 37214,
+                "eligible": 249737,
+                "fraction": 0.14901276142501912
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 881,
+              "position_targets": 179414,
+              "heading_targets": 45947,
+              "classic_low_speed_heading_removed": 133467,
+              "mover_heading_targets": 3377,
+              "speed_targets": 176918,
+              "mover_targets": 3377,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 37214,
+              "anchor_tracks": 249737,
+              "position_loss": 0.04217575974598731,
+              "heading_loss": 0.010528451756727009,
+              "speed_loss": 0.01840448986240517,
+              "regularizer": 0.3375504292489495,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 881,
+                "eligible": 180295,
+                "fraction": 0.004886436118583433
+              },
+              "classic_low_speed_filtered": {
+                "count": 133467,
+                "eligible": 176037,
+                "fraction": 0.7581758380340496
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3377,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3377,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 37214,
+                "eligible": 249737,
+                "fraction": 0.14901276142501912
+              }
+            }
+          }
+        },
+        {
+          "epoch": 5,
+          "optimization_steps": 2560,
+          "loss": 0.02287522330880165,
+          "hours": 0.05339619992250745,
+          "mask_and_saturation_by_horizon": {
+            "1": {
+              "chain": 246882,
+              "speed": 246761,
+              "position": 246754,
+              "jumps_final": 246692,
+              "unidentifiable": 1793,
+              "position_targets": 244899,
+              "heading_targets": 63485,
+              "classic_low_speed_heading_removed": 181414,
+              "mover_heading_targets": 3711,
+              "speed_targets": 242981,
+              "mover_targets": 3711,
+              "saturated_position": 0,
+              "saturated_yaw": 25,
+              "dropped_trajectories": 37688,
+              "anchor_tracks": 249737,
+              "position_loss": 0.0035734976123649176,
+              "heading_loss": 0.0013303658780046135,
+              "speed_loss": 0.002257674918837438,
+              "regularizer": 0.17204651242354885,
+              "speed_filtered": {
+                "count": 121,
+                "eligible": 246882,
+                "fraction": 0.0004901126854124642
+              },
+              "position_filtered": {
+                "count": 7,
+                "eligible": 246761,
+                "fraction": 2.8367529714987377e-05
+              },
+              "heading_jump_filtered": {
+                "count": 62,
+                "eligible": 246754,
+                "fraction": 0.00025126239088322784
+              },
+              "unidentifiable_filtered": {
+                "count": 1793,
+                "eligible": 246692,
+                "fraction": 0.007268172457963777
+              },
+              "classic_low_speed_filtered": {
+                "count": 181414,
+                "eligible": 241188,
+                "fraction": 0.7521684329236944
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3711,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 25,
+                "eligible": 3711,
+                "fraction": 0.006736728644570197
+              },
+              "actual_dropout": {
+                "count": 37688,
+                "eligible": 249737,
+                "fraction": 0.15091075811753965
+              }
+            },
+            "2": {
+              "chain": 190130,
+              "speed": 190092,
+              "position": 190091,
+              "jumps_final": 190022,
+              "unidentifiable": 926,
+              "position_targets": 189096,
+              "heading_targets": 49113,
+              "classic_low_speed_heading_removed": 139983,
+              "mover_heading_targets": 3541,
+              "speed_targets": 186481,
+              "mover_targets": 3541,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 37688,
+              "anchor_tracks": 249737,
+              "position_loss": 0.016476516796274154,
+              "heading_loss": 0.005059513376181712,
+              "speed_loss": 0.007307542819489754,
+              "regularizer": 0.33448454047902487,
+              "speed_filtered": {
+                "count": 38,
+                "eligible": 190130,
+                "fraction": 0.0001998632514595277
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 190092,
+                "fraction": 5.260610651684447e-06
+              },
+              "heading_jump_filtered": {
+                "count": 69,
+                "eligible": 190091,
+                "fraction": 0.0003629840444839577
+              },
+              "unidentifiable_filtered": {
+                "count": 926,
+                "eligible": 190022,
+                "fraction": 0.004873119954531581
+              },
+              "classic_low_speed_filtered": {
+                "count": 139983,
+                "eligible": 185555,
+                "fraction": 0.7544016598852092
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3541,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3541,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 37688,
+                "eligible": 249737,
+                "fraction": 0.15091075811753965
+              }
+            },
+            "3": {
+              "chain": 180424,
+              "speed": 180360,
+              "position": 180359,
+              "jumps_final": 180295,
+              "unidentifiable": 898,
+              "position_targets": 179397,
+              "heading_targets": 45927,
+              "classic_low_speed_heading_removed": 133470,
+              "mover_heading_targets": 3357,
+              "speed_targets": 176938,
+              "mover_targets": 3357,
+              "saturated_position": 0,
+              "saturated_yaw": 0,
+              "dropped_trajectories": 37688,
+              "anchor_tracks": 249737,
+              "position_loss": 0.040953355837700656,
+              "heading_loss": 0.010432496089151755,
+              "speed_loss": 0.017322998957752134,
+              "regularizer": 0.33060241636121646,
+              "speed_filtered": {
+                "count": 64,
+                "eligible": 180424,
+                "fraction": 0.00035471999290560016
+              },
+              "position_filtered": {
+                "count": 1,
+                "eligible": 180360,
+                "fraction": 5.544466622310933e-06
+              },
+              "heading_jump_filtered": {
+                "count": 64,
+                "eligible": 180359,
+                "fraction": 0.0003548478312698562
+              },
+              "unidentifiable_filtered": {
+                "count": 898,
+                "eligible": 180295,
+                "fraction": 0.004980726032335894
+              },
+              "classic_low_speed_filtered": {
+                "count": 133470,
+                "eligible": 176040,
+                "fraction": 0.7581799591002045
+              },
+              "position_saturation": {
+                "count": 0,
+                "eligible": 3357,
+                "fraction": 0.0
+              },
+              "yaw_saturation": {
+                "count": 0,
+                "eligible": 3357,
+                "fraction": 0.0
+              },
+              "actual_dropout": {
+                "count": 37688,
+                "eligible": 249737,
+                "fraction": 0.15091075811753965
+              }
+            }
+          }
+        }
+      ],
+      "elapsed_seconds": 192.22832782601472,
+      "trainable_parameters": 7573
+    }
+  }
+}

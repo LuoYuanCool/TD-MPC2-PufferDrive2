@@ -1,0 +1,185 @@
+hydra:
+  run:
+    dir: /home/liangshuang/tdmpc2/experiments/pufferdrive/migration_fixed/h3-100000-steps/logs/hydra/1
+  sweep:
+    dir: multirun/${now:%Y-%m-%d}/${now:%H-%M-%S}
+    subdir: ${hydra.job.num}
+  launcher:
+    submitit_folder: ${hydra.sweep.dir}/.submitit/%j
+    timeout_min: 60
+    cpus_per_task: null
+    gpus_per_node: null
+    tasks_per_node: 1
+    mem_gb: null
+    nodes: 1
+    name: ${hydra.job.name}
+    stderr_to_stdout: false
+    _target_: hydra_plugins.hydra_submitit_launcher.submitit_launcher.LocalLauncher
+  sweeper:
+    _target_: hydra._internal.core_plugins.basic_sweeper.BasicSweeper
+    max_batch_size: null
+    params: null
+  help:
+    app_name: ${hydra.job.name}
+    header: '${hydra.help.app_name} is powered by Hydra.
+
+      '
+    footer: 'Powered by Hydra (https://hydra.cc)
+
+      Use --hydra-help to view Hydra specific help
+
+      '
+    template: '${hydra.help.header}
+
+      == Configuration groups ==
+
+      Compose your configuration from those groups (group=option)
+
+
+      $APP_CONFIG_GROUPS
+
+
+      == Config ==
+
+      Override anything in the config (foo.bar=value)
+
+
+      $CONFIG
+
+
+      ${hydra.help.footer}
+
+      '
+  hydra_help:
+    template: 'Hydra (${hydra.runtime.version})
+
+      See https://hydra.cc for more info.
+
+
+      == Flags ==
+
+      $FLAGS_HELP
+
+
+      == Configuration groups ==
+
+      Compose your configuration from those groups (For example, append hydra/job_logging=disabled
+      to command line)
+
+
+      $HYDRA_CONFIG_GROUPS
+
+
+      Use ''--cfg hydra'' to Show the Hydra config.
+
+      '
+    hydra_help: ???
+  hydra_logging:
+    version: 1
+    formatters:
+      simple:
+        format: '[%(asctime)s][HYDRA] %(message)s'
+    handlers:
+      console:
+        class: logging.StreamHandler
+        formatter: simple
+        stream: ext://sys.stdout
+    root:
+      level: INFO
+      handlers:
+      - console
+    loggers:
+      logging_example:
+        level: DEBUG
+    disable_existing_loggers: false
+  job_logging:
+    version: 1
+    formatters:
+      simple:
+        format: '[%(asctime)s][%(name)s][%(levelname)s] - %(message)s'
+    handlers:
+      console:
+        class: logging.StreamHandler
+        formatter: simple
+        stream: ext://sys.stdout
+      file:
+        class: logging.FileHandler
+        formatter: simple
+        filename: ${hydra.runtime.output_dir}/${hydra.job.name}.log
+    root:
+      level: INFO
+      handlers:
+      - console
+      - file
+    disable_existing_loggers: false
+  env: {}
+  mode: RUN
+  searchpath: []
+  callbacks: {}
+  output_subdir: .hydra
+  overrides:
+    hydra:
+    - hydra.run.dir=/home/liangshuang/tdmpc2/experiments/pufferdrive/migration_fixed/h3-100000-steps/logs/hydra/1
+    - hydra.job.chdir=false
+    - hydra.mode=RUN
+    task:
+    - task=pufferdrive-sdc
+    - model_size=5
+    - obs=state
+    - episodic=true
+    - steps=100000
+    - horizon=3
+    - seed=1
+    - enable_wandb=false
+    - save_video=false
+    - +drive_output=/home/liangshuang/tdmpc2/experiments/pufferdrive/migration_fixed/h3-100000-steps
+    - +drive_adapter_version=womd-sdc-replay-v2
+    - +drive_map_dir=/home/liangshuang/pufferdrive/PufferDrive/resources/drive/binaries/training
+    - +drive_validation_dir=/home/liangshuang/pufferdrive/PufferDrive/resources/drive/binaries/validation
+    - +drive_num_maps=10000
+    - +drive_envs=16
+    - +drive_workers=8
+    - +drive_eval_seed=20261119
+    - +drive_eval_scenarios=256
+    - +drive_checkpoint_freq=100000
+    - +drive_gpu_index=0
+  job:
+    name: train
+    chdir: false
+    override_dirname: +drive_adapter_version=womd-sdc-replay-v2,+drive_checkpoint_freq=100000,+drive_envs=16,+drive_eval_scenarios=256,+drive_eval_seed=20261119,+drive_gpu_index=0,+drive_map_dir=/home/liangshuang/pufferdrive/PufferDrive/resources/drive/binaries/training,+drive_num_maps=10000,+drive_output=/home/liangshuang/tdmpc2/experiments/pufferdrive/migration_fixed/h3-100000-steps,+drive_validation_dir=/home/liangshuang/pufferdrive/PufferDrive/resources/drive/binaries/validation,+drive_workers=8,enable_wandb=false,episodic=true,horizon=3,model_size=5,obs=state,save_video=false,seed=1,steps=100000,task=pufferdrive-sdc
+    id: ???
+    num: ???
+    config_name: config
+    env_set: {}
+    env_copy: []
+    config:
+      override_dirname:
+        kv_sep: '='
+        item_sep: ','
+        exclude_keys: []
+  runtime:
+    version: 1.3.2
+    version_base: '1.1'
+    cwd: /home/liangshuang/pufferdrive/PufferDrive
+    config_sources:
+    - path: hydra.conf
+      schema: pkg
+      provider: hydra
+    - path: /home/liangshuang/tdmpc2/tdmpc2
+      schema: file
+      provider: main
+    - path: ''
+      schema: structured
+      provider: schema
+    output_dir: /home/liangshuang/tdmpc2/experiments/pufferdrive/migration_fixed/h3-100000-steps/logs/hydra/1
+    choices:
+      hydra/env: default
+      hydra/callbacks: null
+      hydra/job_logging: default
+      hydra/hydra_logging: default
+      hydra/hydra_help: default
+      hydra/help: default
+      hydra/sweeper: basic
+      hydra/launcher: submitit_local
+      hydra/output: default
+  verbose: false

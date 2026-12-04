@@ -1,0 +1,14 @@
+{
+  "seed": 20261204,
+  "max_epochs": 30,
+  "validation_patience": 5,
+  "batch_size": 256,
+  "lr": 0.0003,
+  "selection": "Lowest deterministic cal_val sum of five-head Reward and Cost two-hot cross entropy, common frozen pre-calibration targets, earliest epoch on ties.",
+  "samples": "All four cal_train sources, no outcome reweighting. Drop common Actor approach before a planner intervention. Sample one native random Q-head pair per target minibatch.",
+  "reward": "Native PufferDrive target reward",
+  "cost": "Native collision or off-road event indicator",
+  "audit": "One final cal_audit pass after checkpoint selection, main calibration on the full split, separately audit the first 48 eligible scenario snapshots in frozen manifest order, with 2 elite and 2 nonelite proposals per generator per horizon",
+  "audit_horizons": [1,3,4,5],
+  "gates": "Inherited decision and thresholds in critic_calibration_gate_a.json"
+}

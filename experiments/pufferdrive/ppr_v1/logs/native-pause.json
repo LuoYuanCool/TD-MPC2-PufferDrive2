@@ -1,0 +1,28 @@
+{
+  "stopped": true,
+  "signal": "SIGTERM",
+  "pid": 1079106,
+  "ego_steps": 8700960,
+  "updates": 8700960,
+  "episodes": 208553,
+  "resume": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_tdmpc2/checkpoints/resume/latest.pt",
+  "size": 4618343431,
+  "model_tensors": 88,
+  "replay_rows": 1000000,
+  "live_scenes": 16,
+  "state_fields": [
+    "model",
+    "optimizer",
+    "policy_optimizer",
+    "scale",
+    "buffer",
+    "episode_boundaries",
+    "collector",
+    "simulator",
+    "plan_mean",
+    "torch_rng",
+    "cuda_rng",
+    "numpy_rng",
+    "python_rng"
+  ]
+}

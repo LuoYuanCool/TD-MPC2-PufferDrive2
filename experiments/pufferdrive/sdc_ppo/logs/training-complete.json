@@ -1,0 +1,24 @@
+{
+  "env_steps": 10000000,
+  "rollouts": 2501,
+  "elapsed_seconds": 1124.9204386959318,
+  "audit": {
+    "training_transitions": 10000000,
+    "native_episodes_checked": 135695,
+    "training_arrivals": 28744,
+    "max_native_return_error": 2.2163709218148142e-05,
+    "action_min": [
+      -0.9999992847442627,
+      -0.9999883770942688
+    ],
+    "action_max": [
+      0.9999997019767761,
+      0.9999096989631653
+    ]
+  },
+  "observation_dim": 1121,
+  "action_dim": 2,
+  "reward": "native",
+  "evaluation_policy_deterministic": true,
+  "validated_scenarios": 256
+}

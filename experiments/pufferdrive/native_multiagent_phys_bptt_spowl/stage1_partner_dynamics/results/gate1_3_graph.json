@@ -1,0 +1,124 @@
+{
+  "P0": {
+    "status": "PASS",
+    "cuda_graph": true,
+    "graph_disabled": false,
+    "batch": 256,
+    "horizon": 3,
+    "numeric_failures": 0,
+    "dynamic_replay_input_verified": true,
+    "largest_eager_difference": 0.0,
+    "checks": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "real_actor_one_step_gradient_l2": 0.02376648411154747,
+    "real_actor_three_step_gradient_l2": 0.01704203523695469,
+    "learned_two_step_interaction_jacobian": null,
+    "encoder_and_partner_parameters_gradient_none": true
+  },
+  "P1_nohist": {
+    "status": "PASS",
+    "cuda_graph": true,
+    "graph_disabled": false,
+    "batch": 256,
+    "horizon": 3,
+    "numeric_failures": 0,
+    "dynamic_replay_input_verified": true,
+    "largest_eager_difference": 0.0,
+    "checks": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "real_actor_one_step_gradient_l2": 0.022575829178094864,
+    "real_actor_three_step_gradient_l2": 0.01878051832318306,
+    "learned_two_step_interaction_jacobian": {
+      "prior_action_norm": 2.681912974367151e-06,
+      "actor_parameter_norm": 1.6980848158709705e-05
+    },
+    "encoder_and_partner_parameters_gradient_none": true
+  },
+  "P1_h1_drop0": {
+    "status": "PASS",
+    "cuda_graph": true,
+    "graph_disabled": false,
+    "batch": 256,
+    "horizon": 3,
+    "numeric_failures": 0,
+    "dynamic_replay_input_verified": true,
+    "largest_eager_difference": 0.0,
+    "checks": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "real_actor_one_step_gradient_l2": 0.021785767748951912,
+    "real_actor_three_step_gradient_l2": 0.015923073515295982,
+    "learned_two_step_interaction_jacobian": {
+      "prior_action_norm": 1.8134439869754715e-06,
+      "actor_parameter_norm": 1.99482892639935e-05
+    },
+    "encoder_and_partner_parameters_gradient_none": true
+  },
+  "P1_h1_drop10": {
+    "status": "PASS",
+    "cuda_graph": true,
+    "graph_disabled": false,
+    "batch": 256,
+    "horizon": 3,
+    "numeric_failures": 0,
+    "dynamic_replay_input_verified": true,
+    "largest_eager_difference": 0.0,
+    "checks": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "real_actor_one_step_gradient_l2": 0.0250103697180748,
+    "real_actor_three_step_gradient_l2": 0.01631532981991768,
+    "learned_two_step_interaction_jacobian": {
+      "prior_action_norm": 1.6691305972926784e-06,
+      "actor_parameter_norm": 6.747772204107605e-06
+    },
+    "encoder_and_partner_parameters_gradient_none": true
+  },
+  "P1_h1_drop15": {
+    "status": "PASS",
+    "cuda_graph": true,
+    "graph_disabled": false,
+    "batch": 256,
+    "horizon": 3,
+    "numeric_failures": 0,
+    "dynamic_replay_input_verified": true,
+    "largest_eager_difference": 0.0,
+    "checks": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "real_actor_one_step_gradient_l2": 0.03204504773020744,
+    "real_actor_three_step_gradient_l2": 0.02689257264137268,
+    "learned_two_step_interaction_jacobian": {
+      "prior_action_norm": 1.4121003459877102e-06,
+      "actor_parameter_norm": 6.652404408669099e-06
+    },
+    "encoder_and_partner_parameters_gradient_none": true
+  }
+}

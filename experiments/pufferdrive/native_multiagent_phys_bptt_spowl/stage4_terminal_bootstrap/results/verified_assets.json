@@ -1,0 +1,16 @@
+{
+  "resume": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/checkpoints/resume.pt",
+  "sha256": "aadd2688d81076e30653738e30c6b32d5db3a064a0dec91795b23866ad1a91d7",
+  "step": 10000000,
+  "updates": 10000000,
+  "stage1_candidate": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/stage1_partner_dynamics/checkpoints/P1_h1_drop15.pt",
+  "stage1_sha256": "95fa6e6f706038d68f453ea0102f5b921932b0126f17580b13a34421658d69bc",
+  "frozen_tau": 0.02,
+  "r_max": 2.33525224685669,
+  "psi_max": 1.6508692619204468,
+  "checked_scene_overlap": 0,
+  "archived_validation_files": 16,
+  "git_branch": "main",
+  "expected_branch_available": false,
+  "working_tree_preserved": true
+}

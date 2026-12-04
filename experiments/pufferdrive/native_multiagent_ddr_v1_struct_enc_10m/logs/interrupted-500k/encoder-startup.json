@@ -1,0 +1,65 @@
+{
+  "2d": {
+    "input": [
+      16,
+      1121
+    ],
+    "ego": [
+      16,
+      64
+    ],
+    "road": [
+      16,
+      64
+    ],
+    "other_vehicles": [
+      16,
+      64
+    ],
+    "fused": [
+      16,
+      256
+    ],
+    "latent": [
+      16,
+      512
+    ]
+  },
+  "3d": {
+    "input": [
+      4,
+      256,
+      1121
+    ],
+    "ego": [
+      4,
+      256,
+      64
+    ],
+    "road": [
+      4,
+      256,
+      64
+    ],
+    "other_vehicles": [
+      4,
+      256,
+      64
+    ],
+    "fused": [
+      4,
+      256,
+      256
+    ],
+    "latent": [
+      4,
+      256,
+      512
+    ]
+  },
+  "encoder_parameters": 196864,
+  "adam_encoder_parameters": 196864,
+  "encoder_lr": 8.999999999999999e-05,
+  "enc_lr_scale": 0.3,
+  "native_grad_clip_norm": 20
+}

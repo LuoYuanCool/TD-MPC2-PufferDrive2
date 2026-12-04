@@ -1,0 +1,4 @@
+{
+  "tau_move": 0.02,
+  "selection": "maximize calibration F1 for observable mover vs future actual displacement >1cm in the expert replay cohort; ties choose larger threshold; independent holdout inspected once"
+}

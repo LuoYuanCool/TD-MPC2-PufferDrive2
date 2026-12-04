@@ -1,0 +1,345 @@
+{
+  "ppr_pause": {
+    "step": 1649376,
+    "updates": 1649376,
+    "replay_episodes": 38459,
+    "physical_rows": 1000000,
+    "model_entries": 88,
+    "size_bytes": 4618079495,
+    "live_scenes": 16,
+    "milestones": [
+      "step-00100000.pt",
+      "step-00250000.pt",
+      "step-00500000.pt",
+      "step-01000000.pt"
+    ],
+    "resume": "/home/liangshuang/tdmpc2/experiments/pufferdrive/ppr_v1/checkpoints/resume.pt",
+    "state_fields": [
+      "version",
+      "step",
+      "updates",
+      "elapsed",
+      "model",
+      "optimizer",
+      "policy_optimizer",
+      "scale",
+      "episodes",
+      "episode_boundaries",
+      "total_replay_rows",
+      "buffer",
+      "window_totals",
+      "offline_manifest",
+      "offline_transitions",
+      "simulator",
+      "collector",
+      "plan_mean",
+      "python_rng",
+      "numpy_rng",
+      "torch_rng",
+      "cuda_rng",
+      "log_offsets"
+    ]
+  },
+  "training": {
+    "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/ppr_v1/checkpoints/step-00100000.pt",
+    "start_updates": 100000,
+    "end_updates": 500000,
+    "start_ego_steps": 100000,
+    "reference_end_ego_steps": 500000,
+    "offline_update_budget": 400000,
+    "offline_milestones": [
+      50000,
+      150000,
+      400000
+    ],
+    "initialization_loaded": {
+      "optimizer": false,
+      "policy_optimizer": false,
+      "scale": false
+    },
+    "source_config": "/home/liangshuang/tdmpc2/experiments/pufferdrive/ppr_v1/configs/resolved.json",
+    "batch": 256,
+    "isolated_eval_seed": 20261119,
+    "ppo_buffer": "/home/liangshuang/tdmpc2/experiments/pufferdrive/ppr_v1/offline/manifest.json",
+    "new_online_training_steps": 0,
+    "cumulative_updates": 500000,
+    "training_ego_steps": 100000,
+    "offline_updates": 400000,
+    "update_loop_seconds": 1865.1648313067853,
+    "elapsed_including_closed_loop_seconds": 2004.916231947951
+  },
+  "batch": {
+    "online_snapshot_ego_steps": 1649376,
+    "sample_seed": 119745,
+    "batches": 100,
+    "windows_per_half": 128,
+    "horizon": 3,
+    "ppo": {
+      "positive_windows_per_half": 3.61,
+      "negative_windows_per_half": 1.76,
+      "positive_window_fraction": 0.028203125,
+      "negative_window_fraction": 0.01375,
+      "mean_step_reward": 0.0018892958509371552,
+      "plus_one_windows": 275,
+      "plus_one_by_position": [
+        0,
+        0,
+        275
+      ],
+      "plus_one_position_fractions": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "online": {
+      "positive_windows_per_half": 1.14,
+      "negative_windows_per_half": 7.55,
+      "positive_window_fraction": 0.00890625,
+      "negative_window_fraction": 0.058984375,
+      "mean_step_reward": -0.02270178905725644,
+      "plus_one_windows": 76,
+      "plus_one_by_position": [
+        0,
+        0,
+        76
+      ],
+      "plus_one_position_fractions": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "probe_population": {
+    "action_mapping": {
+      "action": -1.0,
+      "acceleration_mps2": -4.0,
+      "interpretation": "maximum negative longitudinal acceleration; brakes a forward-moving vehicle, accelerates a reversing vehicle backwards"
+    },
+    "eligible_nonterminal": 10337,
+    "selected_nonterminal": 500,
+    "outside_scenes": 224,
+    "pre_action_plus_one": 201,
+    "seed": 718817,
+    "evaluation_seed": 20261119,
+    "q": "pairwise mean of the same two distinct online heads per state, action and model",
+    "signed_reverse_states": 30
+  },
+  "probes": {
+    "ppr-100k": {
+      "weights": "/home/liangshuang/tdmpc2/experiments/pufferdrive/ppr_v1/checkpoints/step-00100000.pt",
+      "reward": {
+        "n": 201,
+        "mean": -0.012219025753438473,
+        "maximum": 0.24160528182983398,
+        "over_half": 0,
+        "fraction_over_half": 0.0
+      },
+      "critic": {
+        "n": 500,
+        "q_ppo": -0.3302384912967682,
+        "q_brake": -0.34854549169540405,
+        "delta_mean": 0.01830701343715191,
+        "delta_median": 0.0017931163311004639,
+        "delta_positive": 274,
+        "delta_positive_fraction": 0.5480000376701355
+      },
+      "actor": {
+        "long_mean": -0.20003609359264374,
+        "long_below_zero": 0.5740000009536743,
+        "long_below_minus_half": 0.492000013589859,
+        "mse_ppo": 0.8301197290420532,
+        "q_actor": -0.2821258008480072
+      }
+    },
+    "ppr-500k": {
+      "weights": "/home/liangshuang/tdmpc2/experiments/pufferdrive/ppr_v1/checkpoints/step-00500000.pt",
+      "reward": {
+        "n": 201,
+        "mean": -0.026337120682001114,
+        "maximum": -0.00022280216217041016,
+        "over_half": 0,
+        "fraction_over_half": 0.0
+      },
+      "critic": {
+        "n": 500,
+        "q_ppo": -0.47842493653297424,
+        "q_brake": -0.4907509684562683,
+        "delta_mean": 0.012326039373874664,
+        "delta_median": -0.0010114610195159912,
+        "delta_positive": 223,
+        "delta_positive_fraction": 0.44600000977516174
+      },
+      "actor": {
+        "long_mean": -0.25902774930000305,
+        "long_below_zero": 0.6100000143051147,
+        "long_below_minus_half": 0.49800002574920654,
+        "mse_ppo": 0.9001988768577576,
+        "q_actor": -0.4240485727787018
+      }
+    },
+    "a-final": {
+      "weights": "/home/liangshuang/tdmpc2/experiments/pufferdrive/vanilla_offline_a/checkpoints/final.pt",
+      "reward": {
+        "n": 201,
+        "mean": -0.003962814807891846,
+        "maximum": -0.0001068115234375,
+        "over_half": 0,
+        "fraction_over_half": 0.0
+      },
+      "critic": {
+        "n": 500,
+        "q_ppo": -0.04305613040924072,
+        "q_brake": -0.047331031411886215,
+        "delta_mean": 0.0042748949490487576,
+        "delta_median": 0.0003789067268371582,
+        "delta_positive": 291,
+        "delta_positive_fraction": 0.5820000171661377
+      },
+      "actor": {
+        "long_mean": -0.03222629800438881,
+        "long_below_zero": 0.5120000243186951,
+        "long_below_minus_half": 0.49400001764297485,
+        "mse_ppo": 0.9419456720352173,
+        "q_actor": -0.03245272487401962
+      }
+    }
+  },
+  "learning_curve": [
+    {
+      "group": "ppr_v1",
+      "policy": "MPPI",
+      "online_training_steps": 100000,
+      "offline_updates": 0,
+      "cumulative_updates": 100000,
+      "scenarios": 256,
+      "success": 0.18359375,
+      "collision_rate": 0.296875,
+      "offroad_rate": 0.3828125,
+      "timeout_rate": 0.81640625,
+      "episode_reward": -4.789349222406315,
+      "route_completion": 0.3999445147138453,
+      "average_speed": 4.879247601835299,
+      "successes": 47,
+      "outside_scenarios": 224,
+      "outside_successes": 15,
+      "outside_success_rate": 0.06696428571428571
+    },
+    {
+      "group": "ppr_v1",
+      "policy": "MPPI",
+      "online_training_steps": 250000,
+      "offline_updates": 0,
+      "cumulative_updates": 250000,
+      "scenarios": 256,
+      "success": 0.14453125,
+      "collision_rate": 0.26171875,
+      "offroad_rate": 0.19921875,
+      "timeout_rate": 0.85546875,
+      "episode_reward": -3.904736018729463,
+      "route_completion": 0.35157519625053135,
+      "average_speed": 3.0312710002561056,
+      "successes": 37,
+      "outside_scenarios": 224,
+      "outside_successes": 5,
+      "outside_success_rate": 0.022321428571428572
+    },
+    {
+      "group": "ppr_v1",
+      "policy": "MPPI",
+      "online_training_steps": 500000,
+      "offline_updates": 0,
+      "cumulative_updates": 500000,
+      "scenarios": 256,
+      "success": 0.140625,
+      "collision_rate": 0.23046875,
+      "offroad_rate": 0.1953125,
+      "timeout_rate": 0.859375,
+      "episode_reward": -3.0933615345565055,
+      "route_completion": 0.28206960353701993,
+      "average_speed": 2.350199540975993,
+      "successes": 36,
+      "outside_scenarios": 224,
+      "outside_successes": 4,
+      "outside_success_rate": 0.017857142857142856
+    },
+    {
+      "group": "offline_a",
+      "policy": "MPPI",
+      "online_training_steps": 100000,
+      "offline_updates": 50000,
+      "cumulative_updates": 150000,
+      "scenarios": 256,
+      "success": 0.140625,
+      "collision_rate": 0.3515625,
+      "offroad_rate": 0.6796875,
+      "timeout_rate": 0.859375,
+      "episode_reward": -9.717502423348925,
+      "route_completion": 0.25463278037017345,
+      "average_speed": 5.343044543195796,
+      "successes": 36,
+      "outside_scenarios": 224,
+      "outside_successes": 4,
+      "outside_success_rate": 0.017857142857142856
+    },
+    {
+      "group": "offline_a",
+      "policy": "MPPI",
+      "online_training_steps": 100000,
+      "offline_updates": 150000,
+      "cumulative_updates": 250000,
+      "scenarios": 256,
+      "success": 0.12890625,
+      "collision_rate": 0.40625,
+      "offroad_rate": 0.73046875,
+      "timeout_rate": 0.87109375,
+      "episode_reward": -10.510470172824746,
+      "route_completion": 0.23082294111680512,
+      "average_speed": 5.930654277571458,
+      "successes": 33,
+      "outside_scenarios": 224,
+      "outside_successes": 1,
+      "outside_success_rate": 0.004464285714285714
+    },
+    {
+      "group": "offline_a",
+      "policy": "MPPI",
+      "online_training_steps": 100000,
+      "offline_updates": 400000,
+      "cumulative_updates": 500000,
+      "scenarios": 256,
+      "success": 0.1328125,
+      "collision_rate": 0.390625,
+      "offroad_rate": 0.72265625,
+      "timeout_rate": 0.8671875,
+      "episode_reward": -9.920456183179333,
+      "route_completion": 0.19609360497282993,
+      "average_speed": 5.554325462847874,
+      "successes": 34,
+      "outside_scenarios": 224,
+      "outside_successes": 2,
+      "outside_success_rate": 0.008928571428571428
+    },
+    {
+      "group": "offline_a",
+      "policy": "Actor-only",
+      "online_training_steps": 100000,
+      "offline_updates": 400000,
+      "cumulative_updates": 500000,
+      "scenarios": 256,
+      "success": 0.16015625,
+      "collision_rate": 0.44921875,
+      "offroad_rate": 0.78515625,
+      "timeout_rate": 0.83984375,
+      "episode_reward": -11.306866194248459,
+      "route_completion": 0.25766473043978055,
+      "average_speed": 9.490468100118347,
+      "successes": 41,
+      "outside_scenarios": 224,
+      "outside_successes": 9,
+      "outside_success_rate": 0.04017857142857143
+    }
+  ],
+  "weights": "/home/liangshuang/tdmpc2/experiments/pufferdrive/vanilla_offline_a/checkpoints/final.pt"
+}

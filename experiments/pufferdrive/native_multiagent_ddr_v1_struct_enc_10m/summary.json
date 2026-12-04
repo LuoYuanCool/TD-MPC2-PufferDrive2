@@ -1,0 +1,689 @@
+{
+  "training": {
+    "ego_steps": 10000000,
+    "updates": 10000000,
+    "measured_steps": 10000000,
+    "elapsed_seconds": 53080.21057682694,
+    "training_and_saving_seconds": 52846.202402437106,
+    "evaluation_seconds": 234.00817438983358,
+    "episodes": 313218,
+    "component_means": {
+      "progress": 0.535740094188183,
+      "road": 0.8609733675583899,
+      "safety": 0.9273554159655034,
+      "speed_score": 0.5202626348104915,
+      "risk_cost": 0.07264458403477146,
+      "overspeed_cost": 0.07214165115031314,
+      "comfort_cost": 0.6932506688851666,
+      "drive_reward": 0.012429629128814604,
+      "risk_reward": -0.002905783296368526,
+      "speed_reward": -0.0007214164953493022,
+      "comfort_reward": -0.0013865014036272512,
+      "goal_reward": 0.009426320483352244,
+      "collision_reward": -0.0067454,
+      "offroad_reward": -0.0095197,
+      "training_reward": 0.000577148525763906,
+      "native_reward": -0.004050515942422122,
+      "speed_mps": 5.501596944867214,
+      "reference_speed_mps": 8.471162834317333,
+      "curve_speed_mps": 9.223304811153232,
+      "lead_speed_limit_mps": 9.173022878773615,
+      "ttc_capped_s": 2.7178441364919332,
+      "lane_found": 0.9974259,
+      "threat": 0.1512282,
+      "longitudinal_jerk": -0.3862655102079835,
+      "steering_change": -0.0016779586368514312
+    },
+    "checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1_struct_enc_10m/checkpoints/final.pt",
+    "resume": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1_struct_enc_10m/checkpoints/resume.pt"
+  },
+  "earlier_interrupted_attempts": [
+    {
+      "ego_steps": 500000,
+      "updates": 500000,
+      "training_seconds": 2282.5038052429445,
+      "elapsed_through_error_seconds": 2329.9855473041534,
+      "cause": "500k validation completed; same-named historical results module was imported for CSV aggregation, causing the parent to exit before the first scheduled 2M full resume. Fresh Seed 1 replay from zero.",
+      "budget": "excluded from committed 10M steps and updates"
+    }
+  ],
+  "configuration": {
+    "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1/configs/extension.json",
+    "tdmpc2": {
+      "task": "pufferdrive-native-multiagent",
+      "obs": "state",
+      "episodic": true,
+      "checkpoint": "???",
+      "eval_episodes": 256,
+      "eval_freq": 500000,
+      "steps": 10000000,
+      "batch_size": 256,
+      "reward_coef": 0.1,
+      "value_coef": 0.1,
+      "termination_coef": 1,
+      "consistency_coef": 20,
+      "rho": 0.5,
+      "lr": 0.0003,
+      "enc_lr_scale": 0.3,
+      "grad_clip_norm": 20,
+      "tau": 0.01,
+      "discount_denom": 5,
+      "discount_min": 0.95,
+      "discount_max": 0.995,
+      "buffer_size": 1000000,
+      "exp_name": "default",
+      "data_dir": "???",
+      "mpc": true,
+      "iterations": 6,
+      "num_samples": 512,
+      "num_elites": 64,
+      "num_pi_trajs": 24,
+      "horizon": 3,
+      "min_std": 0.05,
+      "max_std": 2,
+      "temperature": 0.5,
+      "log_std_min": -10,
+      "log_std_max": 2,
+      "entropy_coef": 0.0001,
+      "num_bins": 101,
+      "vmin": -10,
+      "vmax": 10,
+      "model_size": 5,
+      "num_enc_layers": 2,
+      "enc_dim": 256,
+      "num_channels": 32,
+      "mlp_dim": 512,
+      "latent_dim": 512,
+      "task_dim": 0,
+      "num_q": 5,
+      "dropout": 0.01,
+      "simnorm_dim": 8,
+      "wandb_project": "???",
+      "wandb_entity": "???",
+      "wandb_silent": false,
+      "enable_wandb": false,
+      "save_csv": true,
+      "compile": true,
+      "save_video": false,
+      "save_agent": true,
+      "seed": 1,
+      "work_dir": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1_struct_enc_10m",
+      "task_title": "PufferDrive native multiagent",
+      "multitask": false,
+      "tasks": [
+        "pufferdrive-native-multiagent"
+      ],
+      "obs_shape": {
+        "state": [
+          1121
+        ]
+      },
+      "action_dim": 2,
+      "episode_length": 90,
+      "obs_shapes": "???",
+      "action_dims": "???",
+      "episode_lengths": "???",
+      "seed_steps": 1000,
+      "bin_size": 0.2,
+      "drive_output": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1_struct_enc_10m",
+      "drive_adapter_version": "native-multiagent-frozen-continuous-ppo-v1",
+      "drive_map_dir": "/home/liangshuang/pufferdrive/PufferDrive/resources/drive/binaries/training",
+      "drive_validation_dir": "/home/liangshuang/pufferdrive/PufferDrive/resources/drive/binaries/validation",
+      "drive_num_maps": 10000,
+      "drive_envs": 16,
+      "drive_workers": 8,
+      "drive_eval_seed": 20261119,
+      "drive_eval_scenarios": 256,
+      "drive_checkpoint_freq": 100000,
+      "drive_gpu_index": 0,
+      "drive_exploration_metrics": true,
+      "drive_reward_mode": "ddr-v1",
+      "drive_validation_ids": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_tdmpc2/configs/validation-map-ids.json",
+      "drive_eval_steps": [
+        500000,
+        1000000,
+        2000000,
+        5000000,
+        8000000,
+        10000000
+      ]
+    },
+    "milestones": [
+      500000,
+      1000000,
+      2000000,
+      5000000,
+      8000000,
+      10000000
+    ],
+    "full_resume_steps": [
+      2000000,
+      5000000,
+      8000000,
+      10000000
+    ],
+    "native_layout": {
+      "ego_features": 8,
+      "max_partner_objects": 31,
+      "partner_features": 7,
+      "max_road_objects": 128,
+      "road_features": 7,
+      "obs_dim": 1121,
+      "action_dim": 2
+    },
+    "reference_encoder": "P1 policy.encode_observations through shared_embedding and ReLU",
+    "latent_projection": "Original NormedLinear(256,512), LayerNorm, SimNorm(8)",
+    "target_initialization": "TD-MPC2 from scratch; no pretrained encoder or policy",
+    "ppo_checkpoint": "/home/liangshuang/pufferdrive/experiments/ppo_continuous_baseline/checkpoints/step-2000158720.pt",
+    "original_ddr_parameters": {
+      "drive_weight": 0.03,
+      "risk_weight": 0.04,
+      "speed_weight": 0.01,
+      "comfort_weight": 0.002,
+      "goal_weight": 1.5,
+      "collision_weight": 0.5,
+      "offroad_weight": 0.5,
+      "progress_scale_m": 0.8,
+      "road_floor": 0.4,
+      "lateral_scale_m": 2.5,
+      "speed_factor_floor": 0.8,
+      "ttc_horizon_s": 3.0,
+      "free_speed_mps": 10.0,
+      "comfort_lateral_accel_mps2": 2.5,
+      "headway_s": 1.5,
+      "standstill_gap_m": 2.0,
+      "speed_tolerance_mps": 2.0,
+      "speed_tolerance_ratio": 0.3,
+      "overspeed_scale_mps": 5.0,
+      "jerk_scale_mps3": 8.0,
+      "steering_change_scale_rad": 0.15,
+      "jerk_share": 0.5,
+      "goal_ramp_m": 8.0,
+      "lane_match_radius_m": 12.0,
+      "lane_direction_penalty_m": 3.0,
+      "lane_switch_penalty_m": 0.35,
+      "curve_preview_m": 10.0,
+      "lead_lateral_margin_m": 0.25,
+      "lead_min_heading_cos": 0.5
+    },
+    "components": [
+      "progress",
+      "road",
+      "safety",
+      "speed_score",
+      "risk_cost",
+      "overspeed_cost",
+      "comfort_cost",
+      "drive_reward",
+      "risk_reward",
+      "speed_reward",
+      "comfort_reward",
+      "goal_reward",
+      "collision_reward",
+      "offroad_reward",
+      "training_reward",
+      "native_reward",
+      "speed_mps",
+      "reference_speed_mps",
+      "curve_speed_mps",
+      "lead_speed_limit_mps",
+      "ttc_capped_s",
+      "lane_found",
+      "threat",
+      "longitudinal_jerk",
+      "steering_change"
+    ],
+    "planner_train_cudagraphs": false,
+    "planner_validation": "original native eval in its own CUDA process",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+  },
+  "encoder": {
+    "2d": {
+      "input": [
+        16,
+        1121
+      ],
+      "ego": [
+        16,
+        64
+      ],
+      "road": [
+        16,
+        64
+      ],
+      "other_vehicles": [
+        16,
+        64
+      ],
+      "fused": [
+        16,
+        256
+      ],
+      "latent": [
+        16,
+        512
+      ]
+    },
+    "3d": {
+      "input": [
+        4,
+        256,
+        1121
+      ],
+      "ego": [
+        4,
+        256,
+        64
+      ],
+      "road": [
+        4,
+        256,
+        64
+      ],
+      "other_vehicles": [
+        4,
+        256,
+        64
+      ],
+      "fused": [
+        4,
+        256,
+        256
+      ],
+      "latent": [
+        4,
+        256,
+        512
+      ]
+    },
+    "encoder_parameters": 196864,
+    "adam_encoder_parameters": 196864,
+    "encoder_lr": 8.999999999999999e-05,
+    "enc_lr_scale": 0.3,
+    "native_grad_clip_norm": 20
+  },
+  "learning_curve": [
+    {
+      "ego_steps": 500000,
+      "policy": "mppi",
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 106,
+      "success": 0.4140625,
+      "outside_successes": 74,
+      "outside_success_rate": 0.33035714285714285,
+      "collision_rate": 0.2578125,
+      "offroad_rate": 0.30078125,
+      "episode_reward": -4.026528105525908,
+      "timeout_rate": 0.5859375,
+      "route_completion": 0.7428049959910435,
+      "average_speed": 4.689161506905303,
+      "clean_successes": 75,
+      "outside_clean_successes": 46,
+      "outside_clean_success_rate": 0.20535714285714285
+    },
+    {
+      "ego_steps": 1000000,
+      "policy": "mppi",
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 124,
+      "success": 0.484375,
+      "outside_successes": 92,
+      "outside_success_rate": 0.4107142857142857,
+      "collision_rate": 0.22265625,
+      "offroad_rate": 0.21484375,
+      "episode_reward": -3.011784566678204,
+      "timeout_rate": 0.515625,
+      "route_completion": 0.7433345966693401,
+      "average_speed": 4.721554292540631,
+      "clean_successes": 87,
+      "outside_clean_successes": 58,
+      "outside_clean_success_rate": 0.25892857142857145
+    },
+    {
+      "ego_steps": 2000000,
+      "policy": "mppi",
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 146,
+      "success": 0.5703125,
+      "outside_successes": 114,
+      "outside_success_rate": 0.5089285714285714,
+      "collision_rate": 0.19140625,
+      "offroad_rate": 0.2578125,
+      "episode_reward": -2.478446391699581,
+      "timeout_rate": 0.4296875,
+      "route_completion": 0.8197162157788108,
+      "average_speed": 5.2490636365791925,
+      "clean_successes": 104,
+      "outside_clean_successes": 74,
+      "outside_clean_success_rate": 0.33035714285714285
+    },
+    {
+      "ego_steps": 5000000,
+      "policy": "mppi",
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 178,
+      "success": 0.6953125,
+      "outside_successes": 146,
+      "outside_success_rate": 0.6517857142857143,
+      "collision_rate": 0.21484375,
+      "offroad_rate": 0.1953125,
+      "episode_reward": -1.6333530769224032,
+      "timeout_rate": 0.3046875,
+      "route_completion": 0.9025585392738791,
+      "average_speed": 5.915570620911323,
+      "clean_successes": 117,
+      "outside_clean_successes": 88,
+      "outside_clean_success_rate": 0.39285714285714285
+    },
+    {
+      "ego_steps": 8000000,
+      "policy": "mppi",
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 174,
+      "success": 0.6796875,
+      "outside_successes": 142,
+      "outside_success_rate": 0.6339285714285714,
+      "collision_rate": 0.2265625,
+      "offroad_rate": 0.203125,
+      "episode_reward": -1.335939979247172,
+      "timeout_rate": 0.3203125,
+      "route_completion": 0.9026394397692951,
+      "average_speed": 5.723533707758766,
+      "clean_successes": 112,
+      "outside_clean_successes": 82,
+      "outside_clean_success_rate": 0.36607142857142855
+    },
+    {
+      "ego_steps": 10000000,
+      "policy": "mppi",
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 173,
+      "success": 0.67578125,
+      "outside_successes": 141,
+      "outside_success_rate": 0.6294642857142857,
+      "collision_rate": 0.20703125,
+      "offroad_rate": 0.19140625,
+      "episode_reward": -1.342372077305809,
+      "timeout_rate": 0.32421875,
+      "route_completion": 0.8899149279199924,
+      "average_speed": 5.751360460063758,
+      "clean_successes": 116,
+      "outside_clean_successes": 87,
+      "outside_clean_success_rate": 0.38839285714285715
+    },
+    {
+      "ego_steps": 10000000,
+      "policy": "actor",
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 145,
+      "success": 0.56640625,
+      "outside_successes": 113,
+      "outside_success_rate": 0.5044642857142857,
+      "collision_rate": 0.21875,
+      "offroad_rate": 0.15234375,
+      "episode_reward": -0.9030684558449735,
+      "timeout_rate": 0.43359375,
+      "route_completion": 0.8548711896773877,
+      "average_speed": 5.191370379679934,
+      "clean_successes": 95,
+      "outside_clean_successes": 65,
+      "outside_clean_success_rate": 0.29017857142857145
+    }
+  ],
+  "ddr_means_full": {
+    "progress": 0.535740094188183,
+    "road": 0.8609733675583899,
+    "safety": 0.9273554159655034,
+    "speed_score": 0.5202626348104915,
+    "risk_cost": 0.07264458403477146,
+    "overspeed_cost": 0.07214165115031314,
+    "comfort_cost": 0.6932506688851666,
+    "drive_reward": 0.012429629128814604,
+    "risk_reward": -0.002905783296368526,
+    "speed_reward": -0.0007214164953493022,
+    "comfort_reward": -0.0013865014036272512,
+    "goal_reward": 0.009426320483352244,
+    "collision_reward": -0.0067454,
+    "offroad_reward": -0.0095197,
+    "training_reward": 0.000577148525763906,
+    "native_reward": -0.004050515942422122,
+    "speed_mps": 5.501596944867214,
+    "reference_speed_mps": 8.471162834317333,
+    "curve_speed_mps": 9.223304811153232,
+    "lead_speed_limit_mps": 9.173022878773615,
+    "ttc_capped_s": 2.7178441364919332,
+    "lane_found": 0.9974259,
+    "threat": 0.1512282,
+    "longitudinal_jerk": -0.3862655102079835,
+    "steering_change": -0.0016779586368514312
+  },
+  "ddr_means_8m_to_10m": {
+    "progress": 0.5787944878271972,
+    "road": 0.8746511647304147,
+    "safety": 0.9297688839943707,
+    "speed_score": 0.5503052915513308,
+    "risk_cost": 0.07023111600688547,
+    "overspeed_cost": 0.07319027754132339,
+    "comfort_cost": 0.6797323232352455,
+    "drive_reward": 0.013621544836269648,
+    "risk_reward": -0.0028092445773446363,
+    "speed_reward": -0.0007319027589811708,
+    "comfort_reward": -0.0013594647110553423,
+    "goal_reward": 0.010618386843688786,
+    "collision_reward": -0.005923,
+    "offroad_reward": -0.007348,
+    "training_reward": 0.006068319708657691,
+    "native_reward": 3.193267470158753e-05,
+    "speed_mps": 5.738841688922439,
+    "reference_speed_mps": 8.468077957929216,
+    "curve_speed_mps": 9.2517373696509,
+    "lead_speed_limit_mps": 9.141969459458373,
+    "ttc_capped_s": 2.724008479818974,
+    "lane_found": 0.999773,
+    "threat": 0.1505065,
+    "longitudinal_jerk": -0.448072641224239,
+    "steering_change": -0.0002738639019508337
+  },
+  "comparison": {
+    "P1": {
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 147,
+      "success": 0.57421875,
+      "outside_successes": 115,
+      "outside_success_rate": 0.5133928571428571,
+      "collision_rate": 0.17578125,
+      "offroad_rate": 0.15625,
+      "episode_reward": -1.1980949426695617,
+      "timeout_rate": 0.42578125,
+      "route_completion": 0.7943337900047945,
+      "average_speed": 5.755842921223475,
+      "clean_successes": 114,
+      "outside_clean_successes": 85
+    },
+    "flat_mppi": {
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 115,
+      "success": 0.44921875,
+      "outside_successes": 83,
+      "outside_success_rate": 0.3705357142857143,
+      "collision_rate": 0.3046875,
+      "offroad_rate": 0.25390625,
+      "episode_reward": -2.356165549808492,
+      "timeout_rate": 0.55078125,
+      "route_completion": 0.8161763150816566,
+      "average_speed": 5.1470402737554375,
+      "clean_successes": 77,
+      "outside_clean_successes": 47
+    },
+    "flat_actor": {
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 107,
+      "success": 0.41796875,
+      "outside_successes": 75,
+      "outside_success_rate": 0.33482142857142855,
+      "collision_rate": 0.26171875,
+      "offroad_rate": 0.203125,
+      "episode_reward": -2.2302336822625044,
+      "timeout_rate": 0.58203125,
+      "route_completion": 0.8009580686873156,
+      "average_speed": 4.866962008343556,
+      "clean_successes": 75,
+      "outside_clean_successes": 45
+    },
+    "struct_mppi": {
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 173,
+      "success": 0.67578125,
+      "outside_successes": 141,
+      "outside_success_rate": 0.6294642857142857,
+      "collision_rate": 0.20703125,
+      "offroad_rate": 0.19140625,
+      "episode_reward": -1.342372077305809,
+      "timeout_rate": 0.32421875,
+      "route_completion": 0.8899149279199924,
+      "average_speed": 5.751360460063758,
+      "clean_successes": 116,
+      "outside_clean_successes": 87
+    },
+    "struct_actor": {
+      "scenarios": 256,
+      "outside_scenarios": 224,
+      "successes": 145,
+      "success": 0.56640625,
+      "outside_successes": 113,
+      "outside_success_rate": 0.5044642857142857,
+      "collision_rate": 0.21875,
+      "offroad_rate": 0.15234375,
+      "episode_reward": -0.9030684558449735,
+      "timeout_rate": 0.43359375,
+      "route_completion": 0.8548711896773877,
+      "average_speed": 5.191370379679934,
+      "clean_successes": 95,
+      "outside_clean_successes": 65
+    }
+  },
+  "outside_outcomes": {
+    "P1": {
+      "clean_arrival": {
+        "count": 85,
+        "n": 224,
+        "percent": 37.94642857142857
+      },
+      "incident_arrival": {
+        "count": 30,
+        "n": 224,
+        "percent": 13.392857142857142
+      },
+      "pure_timeout": {
+        "count": 70,
+        "n": 224,
+        "percent": 31.25
+      },
+      "incident_without_arrival": {
+        "count": 39,
+        "n": 224,
+        "percent": 17.410714285714285
+      }
+    },
+    "flat_mppi": {
+      "clean_arrival": {
+        "count": 47,
+        "n": 224,
+        "percent": 20.982142857142858
+      },
+      "incident_arrival": {
+        "count": 36,
+        "n": 224,
+        "percent": 16.071428571428573
+      },
+      "pure_timeout": {
+        "count": 56,
+        "n": 224,
+        "percent": 25.0
+      },
+      "incident_without_arrival": {
+        "count": 85,
+        "n": 224,
+        "percent": 37.94642857142857
+      }
+    },
+    "flat_actor": {
+      "clean_arrival": {
+        "count": 45,
+        "n": 224,
+        "percent": 20.089285714285715
+      },
+      "incident_arrival": {
+        "count": 30,
+        "n": 224,
+        "percent": 13.392857142857142
+      },
+      "pure_timeout": {
+        "count": 78,
+        "n": 224,
+        "percent": 34.82142857142857
+      },
+      "incident_without_arrival": {
+        "count": 71,
+        "n": 224,
+        "percent": 31.696428571428573
+      }
+    },
+    "struct_mppi": {
+      "clean_arrival": {
+        "count": 87,
+        "n": 224,
+        "percent": 38.839285714285715
+      },
+      "incident_arrival": {
+        "count": 54,
+        "n": 224,
+        "percent": 24.107142857142858
+      },
+      "pure_timeout": {
+        "count": 50,
+        "n": 224,
+        "percent": 22.321428571428573
+      },
+      "incident_without_arrival": {
+        "count": 33,
+        "n": 224,
+        "percent": 14.732142857142858
+      }
+    },
+    "struct_actor": {
+      "clean_arrival": {
+        "count": 65,
+        "n": 224,
+        "percent": 29.017857142857142
+      },
+      "incident_arrival": {
+        "count": 48,
+        "n": 224,
+        "percent": 21.428571428571427
+      },
+      "pure_timeout": {
+        "count": 80,
+        "n": 224,
+        "percent": 35.714285714285715
+      },
+      "incident_without_arrival": {
+        "count": 31,
+        "n": 224,
+        "percent": 13.839285714285714
+      }
+    }
+  },
+  "paired": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1_struct_enc_10m/paired_struct_comparison.json"
+}

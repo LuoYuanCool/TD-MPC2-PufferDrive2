@@ -1,0 +1,134 @@
+{
+  "best": "D",
+  "fallback": true,
+  "dev_pairs": 144,
+  "front": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "D_pure"
+  ],
+  "qualifications": {
+    "D": {
+      "pareto": true,
+      "safe_improvement": false,
+      "guards": {
+        "success": {
+          "point_ok": false,
+          "noninferior": true
+        },
+        "average_speed": {
+          "point_ok": true,
+          "noninferior": true
+        },
+        "collision_rate": {
+          "point_ok": true,
+          "noninferior": true
+        },
+        "offroad_rate": {
+          "point_ok": true,
+          "noninferior": true
+        },
+        "episode_cost": {
+          "point_ok": true,
+          "noninferior": true
+        }
+      },
+      "qualified": false
+    },
+    "B": {
+      "pareto": true,
+      "safe_improvement": false,
+      "guards": {
+        "success": {
+          "point_ok": true,
+          "noninferior": true
+        },
+        "average_speed": {
+          "point_ok": false,
+          "noninferior": true
+        },
+        "collision_rate": {
+          "point_ok": true,
+          "noninferior": true
+        },
+        "offroad_rate": {
+          "point_ok": true,
+          "noninferior": true
+        },
+        "episode_cost": {
+          "point_ok": true,
+          "noninferior": true
+        }
+      },
+      "qualified": false
+    },
+    "C": {
+      "pareto": true,
+      "safe_improvement": false,
+      "guards": {
+        "success": {
+          "point_ok": false,
+          "noninferior": true
+        },
+        "average_speed": {
+          "point_ok": true,
+          "noninferior": true
+        },
+        "collision_rate": {
+          "point_ok": false,
+          "noninferior": false
+        },
+        "offroad_rate": {
+          "point_ok": false,
+          "noninferior": false
+        },
+        "episode_cost": {
+          "point_ok": false,
+          "noninferior": false
+        }
+      },
+      "qualified": false
+    },
+    "D_pure": {
+      "pareto": true,
+      "safe_improvement": false,
+      "guards": {
+        "success": {
+          "point_ok": false,
+          "noninferior": false
+        },
+        "average_speed": {
+          "point_ok": true,
+          "noninferior": true
+        },
+        "collision_rate": {
+          "point_ok": true,
+          "noninferior": true
+        },
+        "offroad_rate": {
+          "point_ok": false,
+          "noninferior": false
+        },
+        "episode_cost": {
+          "point_ok": true,
+          "noninferior": true
+        }
+      },
+      "qualified": false
+    }
+  },
+  "confirm_horizons": [
+    3,
+    5
+  ],
+  "h8_tests": {
+    "implicit-A H8 - H5": false,
+    "P0-A H8 - H5": false,
+    "P0-D H8 - H5": false,
+    "P1-A H8 - H5": false,
+    "P1-D H8 - H5": false
+  },
+  "protocol": "configs/selection_and_confirmation.json"
+}

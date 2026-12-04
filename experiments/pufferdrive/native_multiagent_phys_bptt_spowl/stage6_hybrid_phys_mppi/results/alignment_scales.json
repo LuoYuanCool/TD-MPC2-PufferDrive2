@@ -1,0 +1,44 @@
+{
+  "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/stage5_mppi_and_critic_cal/data/onpolicy/val_det/0000.npz",
+  "episodes": 16,
+  "transitions": 912,
+  "timing": "pre-action neural expected native event cost vs same transition post-action 0-second SAT and post-action distance to edge, including original outgoing observation at episode end; no TTC horizon",
+  "scales": {
+    "c_n": {
+      "mean": 0.040946513414382935,
+      "p50": -1.1920929132713809e-08,
+      "p90": 0.08180575817823402,
+      "p99": 0.8044301176071167,
+      "unit": "expected binary event cost"
+    },
+    "r_v": {
+      "mean": 0.027527840808033943,
+      "p50": 1.8293553910321532e-29,
+      "p90": 1.8622839525050896e-05,
+      "p99": 0.9996892976760864,
+      "unit": "geometric proximity proxy"
+    },
+    "r_e": {
+      "mean": 0.017526892945170403,
+      "p50": 5.432338606725651e-12,
+      "p90": 0.00038172416388988463,
+      "p99": 0.6773471671342844,
+      "unit": "geometric proximity proxy"
+    }
+  },
+  "cost_decoder": {
+    "example_logits_shape": [
+      5,
+      16,
+      101
+    ],
+    "bins": 101,
+    "ensemble_heads": 5,
+    "vmin": -10,
+    "vmax": 10,
+    "order": "softmax per head over 101 bins, expected symlog bin, symexp per head, then arithmetic mean over five decoded scalars",
+    "max_abs_difference_from_native": 0.0,
+    "ap": "eligible_elites compares imagined reward/cost to valid priors; no cost_limit threshold in AP",
+    "adm": "original action_gate compares neural Q/Cost Value of proposed action to neural policy bootstrap interval; neural values never replaced"
+  }
+}
