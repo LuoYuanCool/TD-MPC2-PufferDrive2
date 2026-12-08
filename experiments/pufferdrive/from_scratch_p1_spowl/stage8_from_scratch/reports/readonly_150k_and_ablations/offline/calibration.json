@@ -1,0 +1,1298 @@
+{
+  "states": 18526,
+  "scenes": 256,
+  "reference": "Frozen C 150K deterministic Actor-only, same native obs and executed action for every checkpoint",
+  "label": "Observed finite rollout return; timeout no bootstrap; Q/CV associated with the fixed C behavior",
+  "results": {
+    "100000": {
+      "alignment": {
+        "raw_cosine": 0.43783339858055115,
+        "centered_procrustes_cosine": 0.7453730098122654,
+        "linear_cka": 0.7621698565495029
+      },
+      "calibration": {
+        "B": {
+          "reward_step": {
+            "head1": {
+              "pearson": 0.5941467761226957,
+              "spearman": 0.7297720508791035,
+              "bias": 0.007322746942027433,
+              "mae": 0.057883820180081286,
+              "rmse": 0.15490543157653686,
+              "pred_mean": -0.05358119308948517,
+              "target_mean": -0.060903940277639956,
+              "future_collision_auroc": 0.6155379177267688,
+              "future_offroad_auroc": 0.6739093872330616,
+              "clean_goal_vs_clean_timeout_auroc": 0.45649466216989,
+              "target_gt_zero_auroc": 0.843165935773199
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.5941467761226957,
+              "spearman": 0.7297720508791035,
+              "bias": 0.007322746942027433,
+              "mae": 0.057883820180081286,
+              "rmse": 0.15490543157653686,
+              "pred_mean": -0.05358119308948517,
+              "target_mean": -0.060903940277639956,
+              "future_collision_auroc": 0.6155379177267688,
+              "future_offroad_auroc": 0.6739093872330616,
+              "clean_goal_vs_clean_timeout_auroc": 0.45649466216989,
+              "target_gt_zero_auroc": 0.843165935773199
+            }
+          },
+          "reward_q": {
+            "head1": {
+              "pearson": 0.3269760965487039,
+              "spearman": 0.4502316049686845,
+              "bias": 0.36696057630891016,
+              "mae": 1.1958859443710173,
+              "rmse": 2.099609287844541,
+              "pred_mean": -0.5909988284111023,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6302396674291221,
+              "future_offroad_auroc": 0.6704644135958671,
+              "clean_goal_vs_clean_timeout_auroc": 0.3447213086401156,
+              "target_gt_zero_auroc": 0.7278396478098008
+            },
+            "head2": {
+              "pearson": 0.3103404187764666,
+              "spearman": 0.444892564807764,
+              "bias": 0.4185774044941714,
+              "mae": 1.1925965586353038,
+              "rmse": 2.106371981126885,
+              "pred_mean": -0.5393819808959961,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6291205738667764,
+              "future_offroad_auroc": 0.6714102318881565,
+              "clean_goal_vs_clean_timeout_auroc": 0.33438109345317296,
+              "target_gt_zero_auroc": 0.7270946816816019
+            },
+            "head3": {
+              "pearson": 0.332543049703289,
+              "spearman": 0.44928310521303744,
+              "bias": 0.38554922850194806,
+              "mae": 1.1902127695659146,
+              "rmse": 2.0940973544889605,
+              "pred_mean": -0.5724101066589355,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6260737782921335,
+              "future_offroad_auroc": 0.6707683771398999,
+              "clean_goal_vs_clean_timeout_auroc": 0.33154947709628735,
+              "target_gt_zero_auroc": 0.729493240105967
+            },
+            "head4": {
+              "pearson": 0.32896812959083,
+              "spearman": 0.4550643466155208,
+              "bias": 0.3540187091925794,
+              "mae": 1.2048004205372556,
+              "rmse": 2.1156802626747893,
+              "pred_mean": -0.6039407253265381,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6296233259575887,
+              "future_offroad_auroc": 0.6755942058177137,
+              "clean_goal_vs_clean_timeout_auroc": 0.3458514306277355,
+              "target_gt_zero_auroc": 0.7304667364775287
+            },
+            "head5": {
+              "pearson": 0.3193199092642488,
+              "spearman": 0.4495942740046374,
+              "bias": 0.3467907700382737,
+              "mae": 1.2136226913952881,
+              "rmse": 2.1234691255011433,
+              "pred_mean": -0.611168622970581,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6297790224230033,
+              "future_offroad_auroc": 0.669073022241262,
+              "clean_goal_vs_clean_timeout_auroc": 0.32085735845056473,
+              "target_gt_zero_auroc": 0.7308536419477417
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.3411293939277631,
+              "spearman": 0.45540672848437325,
+              "bias": 0.37437933739979273,
+              "mae": 1.1823376571954458,
+              "rmse": 2.067809920933274,
+              "pred_mean": -0.5835800170898438,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6325565433591457,
+              "future_offroad_auroc": 0.6780775092964559,
+              "clean_goal_vs_clean_timeout_auroc": 0.33197439738450507,
+              "target_gt_zero_auroc": 0.7327801779150351
+            }
+          },
+          "cost_step": {
+            "head1": {
+              "pearson": 0.627134438131874,
+              "spearman": 0.46858404502422113,
+              "bias": 0.014929892801123975,
+              "mae": 0.10276925340528095,
+              "rmse": 0.2899169314739716,
+              "pred_mean": 0.14928162097930908,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.5616648336579625,
+              "future_offroad_auroc": 0.6832422135400078,
+              "clean_goal_vs_clean_timeout_auroc": 0.5611031608546108,
+              "target_gt_zero_auroc": 0.8959214019267868
+            },
+            "head2": {
+              "pearson": 0.6098228310568027,
+              "spearman": 0.47036564359237154,
+              "bias": 0.02086508558492198,
+              "mae": 0.10824198528768743,
+              "rmse": 0.29965898227199134,
+              "pred_mean": 0.15521681308746338,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.5744634260686676,
+              "future_offroad_auroc": 0.7048334469067774,
+              "clean_goal_vs_clean_timeout_auroc": 0.5224730737365368,
+              "target_gt_zero_auroc": 0.8970377311226326
+            },
+            "head3": {
+              "pearson": 0.6411253005114643,
+              "spearman": 0.47922356621195333,
+              "bias": 0.010458665475543678,
+              "mae": 0.0984174216538748,
+              "rmse": 0.28245410671794235,
+              "pred_mean": 0.14481037855148315,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.5793829950364747,
+              "future_offroad_auroc": 0.7184270637992259,
+              "clean_goal_vs_clean_timeout_auroc": 0.49360618055729905,
+              "target_gt_zero_auroc": 0.9042892674891804
+            },
+            "head4": {
+              "pearson": 0.600973916195322,
+              "spearman": 0.4639401061611155,
+              "bias": 0.011443105865397388,
+              "mae": 0.10768608804090381,
+              "rmse": 0.2981275789098118,
+              "pred_mean": 0.1457948237657547,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.555075954702774,
+              "future_offroad_auroc": 0.700886470772017,
+              "clean_goal_vs_clean_timeout_auroc": 0.5198735490781887,
+              "target_gt_zero_auroc": 0.891935904147733
+            },
+            "head5": {
+              "pearson": 0.6460230055770996,
+              "spearman": 0.4825229712513204,
+              "bias": 0.012218010383098594,
+              "mae": 0.09631416937399667,
+              "rmse": 0.2825828676362327,
+              "pred_mean": 0.14656974375247955,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.5771712467227474,
+              "future_offroad_auroc": 0.7211705960045014,
+              "clean_goal_vs_clean_timeout_auroc": 0.49598867716100525,
+              "target_gt_zero_auroc": 0.9070989362611216
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.6619045520923794,
+              "spearman": 0.4828462891845606,
+              "bias": 0.013982952016644425,
+              "mae": 0.10268497948854939,
+              "rmse": 0.2696597710414118,
+              "pred_mean": 0.14833466708660126,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.5654738156583886,
+              "future_offroad_auroc": 0.7076223180742424,
+              "clean_goal_vs_clean_timeout_auroc": 0.5222650420247769,
+              "target_gt_zero_auroc": 0.9087027004371395
+            }
+          },
+          "cost_value": {
+            "head1": {
+              "pearson": 0.2086520223437991,
+              "spearman": 0.25921849138180186,
+              "bias": 22.40397180062389,
+              "mae": 23.24238169727901,
+              "rmse": 25.07338345477803,
+              "pred_mean": 27.589736938476562,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6864045895713629,
+              "future_offroad_auroc": 0.6197063443980817,
+              "clean_goal_vs_clean_timeout_auroc": 0.3591097386457784,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 29.297561645507812,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 28.99882243370781,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6498971985468737
+            },
+            "head2": {
+              "pearson": 0.20975070990307865,
+              "spearman": 0.28447490862594915,
+              "bias": 22.473614385186885,
+              "mae": 23.29594800146857,
+              "rmse": 25.190181161147763,
+              "pred_mean": 27.659379959106445,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6993988897044311,
+              "future_offroad_auroc": 0.6403392544355475,
+              "clean_goal_vs_clean_timeout_auroc": 0.33538575481408955,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 29.676219940185547,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 29.377480728385546,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6687948431856522
+            },
+            "head3": {
+              "pearson": 0.18344643177693576,
+              "spearman": 0.25341390453208695,
+              "bias": 22.785833476590913,
+              "mae": 23.598770298002698,
+              "rmse": 25.553674592409276,
+              "pred_mean": 27.971599578857422,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6903327871852798,
+              "future_offroad_auroc": 0.6159030923359683,
+              "clean_goal_vs_clean_timeout_auroc": 0.3605291383874648,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 29.530696868896484,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 29.231957657096483,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6457239295585512
+            },
+            "head4": {
+              "pearson": 0.21228230324101593,
+              "spearman": 0.27316768410499903,
+              "bias": 22.730396369499328,
+              "mae": 23.51462768335866,
+              "rmse": 25.264893076826215,
+              "pred_mean": 27.916162490844727,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.688762552691295,
+              "future_offroad_auroc": 0.6338117709454048,
+              "clean_goal_vs_clean_timeout_auroc": 0.3397952181299323,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 29.617359161376953,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 29.318619949576952,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6588638173902276
+            },
+            "head5": {
+              "pearson": 0.19357131436131314,
+              "spearman": 0.2690232214063631,
+              "bias": 22.292940314447364,
+              "mae": 23.18076147099626,
+              "rmse": 25.16704565100741,
+              "pred_mean": 27.47870635986328,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.7024094509951203,
+              "future_offroad_auroc": 0.6286942504304358,
+              "clean_goal_vs_clean_timeout_auroc": 0.34880899578496927,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 29.334789276123047,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 29.036050064323046,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6569757224282052
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.21644224158138853,
+              "spearman": 0.2775991286078663,
+              "bias": 22.537351278839363,
+              "mae": 23.325107838842158,
+              "rmse": 25.08159825276969,
+              "pred_mean": 27.72311782836914,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.702616680166263,
+              "future_offroad_auroc": 0.6313463463883878,
+              "clean_goal_vs_clean_timeout_auroc": 0.34427344419059414,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 29.49132537841797,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 29.192586166617968,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6613522644626164
+            }
+          }
+        },
+        "C": {
+          "reward_step": {
+            "head1": {
+              "pearson": 0.6017185000395457,
+              "spearman": 0.7353900471875419,
+              "bias": 0.022357032487839854,
+              "mae": 0.05417998937879648,
+              "rmse": 0.15100244599409754,
+              "pred_mean": -0.038546908646821976,
+              "target_mean": -0.060903940277639956,
+              "future_collision_auroc": 0.6301684092857945,
+              "future_offroad_auroc": 0.660875186634943,
+              "clean_goal_vs_clean_timeout_auroc": 0.4637829552079759,
+              "target_gt_zero_auroc": 0.8468585681359637
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.6017185000395457,
+              "spearman": 0.7353900471875419,
+              "bias": 0.022357032487839854,
+              "mae": 0.05417998937879648,
+              "rmse": 0.15100244599409754,
+              "pred_mean": -0.038546908646821976,
+              "target_mean": -0.060903940277639956,
+              "future_collision_auroc": 0.6301684092857945,
+              "future_offroad_auroc": 0.660875186634943,
+              "clean_goal_vs_clean_timeout_auroc": 0.4637829552079759,
+              "target_gt_zero_auroc": 0.8468585681359637
+            }
+          },
+          "reward_q": {
+            "head1": {
+              "pearson": 0.361250367993974,
+              "spearman": 0.5262629454946751,
+              "bias": 0.5577776178967294,
+              "mae": 1.1093817142938986,
+              "rmse": 2.0597419780641837,
+              "pred_mean": -0.40018174052238464,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6519081615006754,
+              "future_offroad_auroc": 0.6873039808104628,
+              "clean_goal_vs_clean_timeout_auroc": 0.385113144703037,
+              "target_gt_zero_auroc": 0.7652907020424811
+            },
+            "head2": {
+              "pearson": 0.3527420124651142,
+              "spearman": 0.5084271024419674,
+              "bias": 0.5447639518219183,
+              "mae": 1.1202251358940698,
+              "rmse": 2.0690344066660455,
+              "pred_mean": -0.41319540143013,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6508791549084566,
+              "future_offroad_auroc": 0.6844388398545607,
+              "clean_goal_vs_clean_timeout_auroc": 0.37913197146834265,
+              "target_gt_zero_auroc": 0.7574772403056932
+            },
+            "head3": {
+              "pearson": 0.363236560902011,
+              "spearman": 0.5156129783543788,
+              "bias": 0.5395396249637973,
+              "mae": 1.1127407602088288,
+              "rmse": 2.0577318491117342,
+              "pred_mean": -0.418419748544693,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6415545034574993,
+              "future_offroad_auroc": 0.6847242244864579,
+              "clean_goal_vs_clean_timeout_auroc": 0.38842156723266913,
+              "target_gt_zero_auroc": 0.7598992478999577
+            },
+            "head4": {
+              "pearson": 0.3652893452573077,
+              "spearman": 0.5205828984655383,
+              "bias": 0.5391499235738989,
+              "mae": 1.1170846781834314,
+              "rmse": 2.0527173193051063,
+              "pred_mean": -0.4188094139099121,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6521076686113034,
+              "future_offroad_auroc": 0.6808793157033749,
+              "clean_goal_vs_clean_timeout_auroc": 0.38013168135371944,
+              "target_gt_zero_auroc": 0.7608622854750942
+            },
+            "head5": {
+              "pearson": 0.354276858476924,
+              "spearman": 0.5182661463099576,
+              "bias": 0.5597300996774813,
+              "mae": 1.110291624327369,
+              "rmse": 2.066029505110441,
+              "pred_mean": -0.3982292711734772,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6535335263512233,
+              "future_offroad_auroc": 0.6831755540365764,
+              "clean_goal_vs_clean_timeout_auroc": 0.39567352620376645,
+              "target_gt_zero_auroc": 0.7634969047095733
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.3796997778523526,
+              "spearman": 0.5256442530585237,
+              "bias": 0.5481922437153819,
+              "mae": 1.1008661645442928,
+              "rmse": 2.029946847695951,
+              "pred_mean": -0.4097670912742615,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6555471236781575,
+              "future_offroad_auroc": 0.6900942300840478,
+              "clean_goal_vs_clean_timeout_auroc": 0.3842774611622996,
+              "target_gt_zero_auroc": 0.7648961901748678
+            }
+          },
+          "cost_step": {
+            "head1": {
+              "pearson": 0.6332658472591364,
+              "spearman": 0.4738765341932635,
+              "bias": -0.029707085220162303,
+              "mae": 0.0874615354413388,
+              "rmse": 0.2746137994125444,
+              "pred_mean": 0.10464464128017426,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6178658331772671,
+              "future_offroad_auroc": 0.6930520687283251,
+              "clean_goal_vs_clean_timeout_auroc": 0.5079764086599216,
+              "target_gt_zero_auroc": 0.8926184859825835
+            },
+            "head2": {
+              "pearson": 0.6222982049280987,
+              "spearman": 0.46246081132989275,
+              "bias": -0.03073189400911048,
+              "mae": 0.09038908996631449,
+              "rmse": 0.2776540155210191,
+              "pred_mean": 0.10361982882022858,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6203654271806892,
+              "future_offroad_auroc": 0.6901835736517077,
+              "clean_goal_vs_clean_timeout_auroc": 0.5208385986347875,
+              "target_gt_zero_auroc": 0.8876647446432194
+            },
+            "head3": {
+              "pearson": 0.6456265788655111,
+              "spearman": 0.46820414779925423,
+              "bias": -0.018562620277861906,
+              "mae": 0.08835127502181135,
+              "rmse": 0.27208707392597015,
+              "pred_mean": 0.11578911542892456,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6222611762256025,
+              "future_offroad_auroc": 0.6876420470122893,
+              "clean_goal_vs_clean_timeout_auroc": 0.4847231636999657,
+              "target_gt_zero_auroc": 0.893155337121797
+            },
+            "head4": {
+              "pearson": 0.6232288331764451,
+              "spearman": 0.46985010690185125,
+              "bias": -0.02657786318952883,
+              "mae": 0.0904588308947449,
+              "rmse": 0.27862417125776,
+              "pred_mean": 0.10777386277914047,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6413457612556317,
+              "future_offroad_auroc": 0.6925437517339346,
+              "clean_goal_vs_clean_timeout_auroc": 0.47978054502495265,
+              "target_gt_zero_auroc": 0.8887527895077306
+            },
+            "head5": {
+              "pearson": 0.631382310949343,
+              "spearman": 0.46068358886579125,
+              "bias": -0.03191319081305325,
+              "mae": 0.08860440121913953,
+              "rmse": 0.2741621211662616,
+              "pred_mean": 0.1024385318160057,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6192940893510768,
+              "future_offroad_auroc": 0.6847979349349581,
+              "clean_goal_vs_clean_timeout_auroc": 0.5229390703500065,
+              "target_gt_zero_auroc": 0.8866355231710679
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.6667631925721332,
+              "spearman": 0.4690598698994512,
+              "bias": -0.02749853076639387,
+              "mae": 0.08905215976572234,
+              "rmse": 0.2594096119594426,
+              "pred_mean": 0.1068531945347786,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6286812457824269,
+              "future_offroad_auroc": 0.6971208869438489,
+              "clean_goal_vs_clean_timeout_auroc": 0.497473143475629,
+              "target_gt_zero_auroc": 0.8967259395853197
+            }
+          },
+          "cost_value": {
+            "head1": {
+              "pearson": 0.25064755201620853,
+              "spearman": 0.2808323132517788,
+              "bias": 4.816432124355497,
+              "mae": 9.091586054495705,
+              "rmse": 11.83901439100659,
+              "pred_mean": 10.002197265625,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6363387727348276,
+              "future_offroad_auroc": 0.6613897379189239,
+              "clean_goal_vs_clean_timeout_auroc": 0.5245251465218326,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 10.975470542907715,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 10.676731331107716,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6595805931301746
+            },
+            "head2": {
+              "pearson": 0.21012976603634678,
+              "spearman": 0.2423631234545424,
+              "bias": 5.197106243203423,
+              "mae": 9.49283041282423,
+              "rmse": 12.357505984382403,
+              "pred_mean": 10.382871627807617,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6304169497995459,
+              "future_offroad_auroc": 0.6328532726184984,
+              "clean_goal_vs_clean_timeout_auroc": 0.5375253501599815,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 11.364903450012207,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 11.066164238212208,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.636511798704522
+            },
+            "head3": {
+              "pearson": 0.25653648257926315,
+              "spearman": 0.27974514749574925,
+              "bias": 4.845233294859515,
+              "mae": 9.09814796801083,
+              "rmse": 11.790557247932114,
+              "pred_mean": 10.030998229980469,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.641567100839239,
+              "future_offroad_auroc": 0.6566631328817462,
+              "clean_goal_vs_clean_timeout_auroc": 0.5264096362687912,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 10.650003433227539,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 10.35126422142754,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6593630722386326
+            },
+            "head4": {
+              "pearson": 0.23445531738372571,
+              "spearman": 0.26973687995611445,
+              "bias": 5.040599408925408,
+              "mae": 9.312191257369037,
+              "rmse": 12.085262928403715,
+              "pred_mean": 10.226364135742188,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6426905990021394,
+              "future_offroad_auroc": 0.6509402081608149,
+              "clean_goal_vs_clean_timeout_auroc": 0.5529348999522985,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 11.114246368408203,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 10.815507156608204,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6546839574331142
+            },
+            "head5": {
+              "pearson": 0.22283223760539123,
+              "spearman": 0.26469755199837147,
+              "bias": 4.964024127180035,
+              "mae": 9.319732297655964,
+              "rmse": 12.123244717865632,
+              "pred_mean": 10.149789810180664,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.64310202007534,
+              "future_offroad_auroc": 0.6451530301534869,
+              "clean_goal_vs_clean_timeout_auroc": 0.5132534960206874,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 10.708724021911621,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 10.409984810111622,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6531888166611214
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.2521786872861116,
+              "spearman": 0.2814089128718542,
+              "bias": 4.972679042971352,
+              "mae": 9.183743009852716,
+              "rmse": 11.725515214629173,
+              "pred_mean": 10.15844440460205,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6455303111048946,
+              "future_offroad_auroc": 0.6563521256842114,
+              "clean_goal_vs_clean_timeout_auroc": 0.525028244332304,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 10.962669372558594,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 10.663930160758595,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6605068796847597
+            }
+          }
+        }
+      }
+    },
+    "150000": {
+      "alignment": {
+        "raw_cosine": 0.43717023730278015,
+        "centered_procrustes_cosine": 0.7357272000717047,
+        "linear_cka": 0.7597111266110277
+      },
+      "calibration": {
+        "B": {
+          "reward_step": {
+            "head1": {
+              "pearson": 0.5876191138944892,
+              "spearman": 0.7463915565578345,
+              "bias": 0.009145445435403462,
+              "mae": 0.05769856786588213,
+              "rmse": 0.15564812426041216,
+              "pred_mean": -0.05175849050283432,
+              "target_mean": -0.060903940277639956,
+              "future_collision_auroc": 0.6044579152745383,
+              "future_offroad_auroc": 0.6758741290660985,
+              "clean_goal_vs_clean_timeout_auroc": 0.4927736352757065,
+              "target_gt_zero_auroc": 0.8546739606013809
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.5876191138944892,
+              "spearman": 0.7463915565578345,
+              "bias": 0.009145445435403462,
+              "mae": 0.05769856786588213,
+              "rmse": 0.15564812426041216,
+              "pred_mean": -0.05175849050283432,
+              "target_mean": -0.060903940277639956,
+              "future_collision_auroc": 0.6044579152745383,
+              "future_offroad_auroc": 0.6758741290660985,
+              "clean_goal_vs_clean_timeout_auroc": 0.4927736352757065,
+              "target_gt_zero_auroc": 0.8546739606013809
+            }
+          },
+          "reward_q": {
+            "head1": {
+              "pearson": 0.37770117655462715,
+              "spearman": 0.478980051522735,
+              "bias": 0.48913373068745747,
+              "mae": 1.140101827777331,
+              "rmse": 2.0346040712545514,
+              "pred_mean": -0.46882563829421997,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6225302491266731,
+              "future_offroad_auroc": 0.6626869878549331,
+              "clean_goal_vs_clean_timeout_auroc": 0.40771990827914606,
+              "target_gt_zero_auroc": 0.7393605224708378
+            },
+            "head2": {
+              "pearson": 0.3605398901559758,
+              "spearman": 0.49935026346754496,
+              "bias": 0.49198047384248256,
+              "mae": 1.1524515976015657,
+              "rmse": 2.0518377171977273,
+              "pred_mean": -0.46597886085510254,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6188657559566618,
+              "future_offroad_auroc": 0.6764206101209747,
+              "clean_goal_vs_clean_timeout_auroc": 0.4174370046780983,
+              "target_gt_zero_auroc": 0.7476025032047199
+            },
+            "head3": {
+              "pearson": 0.36860603744165116,
+              "spearman": 0.4853614050408109,
+              "bias": 0.5189372123124597,
+              "mae": 1.1424485058671512,
+              "rmse": 2.045386224694619,
+              "pred_mean": -0.43902215361595154,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6210715418085694,
+              "future_offroad_auroc": 0.6550403874050259,
+              "clean_goal_vs_clean_timeout_auroc": 0.4161791904128275,
+              "target_gt_zero_auroc": 0.744165624870213
+            },
+            "head4": {
+              "pearson": 0.3826937901792757,
+              "spearman": 0.4918651995139028,
+              "bias": 0.5096185417016306,
+              "mae": 1.1362682373818254,
+              "rmse": 2.02722536726293,
+              "pred_mean": -0.4483408033847809,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6325342177502264,
+              "future_offroad_auroc": 0.6615564304269032,
+              "clean_goal_vs_clean_timeout_auroc": 0.4083816625241646,
+              "target_gt_zero_auroc": 0.7456798462667755
+            },
+            "head5": {
+              "pearson": 0.36715972908831634,
+              "spearman": 0.48494759368452467,
+              "bias": 0.5293421532833203,
+              "mae": 1.137659183234571,
+              "rmse": 2.0424883160028173,
+              "pred_mean": -0.4286171793937683,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6194190881042274,
+              "future_offroad_auroc": 0.6594126150055077,
+              "clean_goal_vs_clean_timeout_auroc": 0.39528263859249774,
+              "target_gt_zero_auroc": 0.743615642672916
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.39785884860908405,
+              "spearman": 0.4971116910517058,
+              "bias": 0.5078024223047825,
+              "mae": 1.1275660909902674,
+              "rmse": 1.999926223915589,
+              "pred_mean": -0.45015692710876465,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6272230540155331,
+              "future_offroad_auroc": 0.672678373889611,
+              "clean_goal_vs_clean_timeout_auroc": 0.4091612758348467,
+              "target_gt_zero_auroc": 0.7478716436771472
+            }
+          },
+          "cost_step": {
+            "head1": {
+              "pearson": 0.6297955786218609,
+              "spearman": 0.4767149155059466,
+              "bias": 0.008744975666782067,
+              "mae": 0.10033433856632595,
+              "rmse": 0.286212509270933,
+              "pred_mean": 0.1430967003107071,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6117439987877822,
+              "future_offroad_auroc": 0.722730400676844,
+              "clean_goal_vs_clean_timeout_auroc": 0.4998387632190449,
+              "target_gt_zero_auroc": 0.901248551555384
+            },
+            "head2": {
+              "pearson": 0.6106266455192865,
+              "spearman": 0.46381008992897793,
+              "bias": 0.022243847841064937,
+              "mae": 0.10924437179764133,
+              "rmse": 0.2992690057547731,
+              "pred_mean": 0.15659557282924652,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.5875731872575018,
+              "future_offroad_auroc": 0.7051637402984245,
+              "clean_goal_vs_clean_timeout_auroc": 0.4895906733727778,
+              "target_gt_zero_auroc": 0.8910982971204121
+            },
+            "head3": {
+              "pearson": 0.6230844725951283,
+              "spearman": 0.47041666468645704,
+              "bias": 0.008029654321255623,
+              "mae": 0.10109691851264932,
+              "rmse": 0.28893409311816076,
+              "pred_mean": 0.14238137006759644,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6196835770825831,
+              "future_offroad_auroc": 0.7123779945881408,
+              "clean_goal_vs_clean_timeout_auroc": 0.4646051093648442,
+              "target_gt_zero_auroc": 0.8956438572282112
+            },
+            "head4": {
+              "pearson": 0.6188169463722263,
+              "spearman": 0.47072845245342937,
+              "bias": 0.0036529568028504066,
+              "mae": 0.10136771539909258,
+              "rmse": 0.2882064203649053,
+              "pred_mean": 0.13800469040870667,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.5909303558681888,
+              "future_offroad_auroc": 0.7161360097699995,
+              "clean_goal_vs_clean_timeout_auroc": 0.5004063696897169,
+              "target_gt_zero_auroc": 0.8963140255234899
+            },
+            "head5": {
+              "pearson": 0.6373960105211793,
+              "spearman": 0.4740490475068264,
+              "bias": 0.002319634777931033,
+              "mae": 0.09590657715095785,
+              "rmse": 0.2815133203229551,
+              "pred_mean": 0.13667134940624237,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6016915347275855,
+              "future_offroad_auroc": 0.7119202737755826,
+              "clean_goal_vs_clean_timeout_auroc": 0.4629278144605402,
+              "target_gt_zero_auroc": 0.898805401620845
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.6729639981270803,
+              "spearman": 0.4839879832462423,
+              "bias": 0.008998213873990477,
+              "mae": 0.10158979938099197,
+              "rmse": 0.26200945449801566,
+              "pred_mean": 0.14334993064403534,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6091469768133085,
+              "future_offroad_auroc": 0.7225792173313892,
+              "clean_goal_vs_clean_timeout_auroc": 0.4822493088855972,
+              "target_gt_zero_auroc": 0.9096048177861495
+            }
+          },
+          "cost_value": {
+            "head1": {
+              "pearson": 0.12543441227948876,
+              "spearman": 0.3003950094537746,
+              "bias": 3.230849582144549,
+              "mae": 8.389531445128059,
+              "rmse": 12.164250756661257,
+              "pred_mean": 8.41661548614502,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.628845572126791,
+              "future_offroad_auroc": 0.68086193260819,
+              "clean_goal_vs_clean_timeout_auroc": 0.3861570691728107,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 7.667006015777588,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 7.368266803977588,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6738591606973303
+            },
+            "head2": {
+              "pearson": 0.16477323379711858,
+              "spearman": 0.2801795415742385,
+              "bias": 3.060622601501551,
+              "mae": 8.272725292899281,
+              "rmse": 11.034147489552936,
+              "pred_mean": 8.24638843536377,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6340033929994198,
+              "future_offroad_auroc": 0.6695381367025272,
+              "clean_goal_vs_clean_timeout_auroc": 0.38137994136337133,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 7.480837345123291,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 7.182098133323291,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6633834938224773
+            },
+            "head3": {
+              "pearson": 0.11168568759136982,
+              "spearman": 0.2901146754127756,
+              "bias": 3.234365779413486,
+              "mae": 8.471704547278776,
+              "rmse": 12.198236729674806,
+              "pred_mean": 8.420130729675293,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6341644691296341,
+              "future_offroad_auroc": 0.6737587288804143,
+              "clean_goal_vs_clean_timeout_auroc": 0.3605534075915186,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 7.60087776184082,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 7.30213855004082,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6675585540405956
+            },
+            "head4": {
+              "pearson": 0.12135086432471223,
+              "spearman": 0.2897356947069605,
+              "bias": 3.0578727226507234,
+              "mae": 8.335470114450494,
+              "rmse": 11.695130515827747,
+              "pred_mean": 8.243638038635254,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6357447120416736,
+              "future_offroad_auroc": 0.6740781359628707,
+              "clean_goal_vs_clean_timeout_auroc": 0.38896016224102387,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 7.344466209411621,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 7.045726997611621,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6702697569366761
+            },
+            "head5": {
+              "pearson": 0.1945196457615959,
+              "spearman": 0.3089399520125713,
+              "bias": 2.8900053904138896,
+              "mae": 8.083283838409555,
+              "rmse": 10.801288204445058,
+              "pred_mean": 8.075770378112793,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6399874631394894,
+              "future_offroad_auroc": 0.6840868686348996,
+              "clean_goal_vs_clean_timeout_auroc": 0.37444208726313116,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 7.732061386108398,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 7.433322174308398,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6797237038131397
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.1589979352690473,
+              "spearman": 0.2997934725964009,
+              "bias": 3.0947432190483397,
+              "mae": 8.278527296805837,
+              "rmse": 11.130773012285436,
+              "pred_mean": 8.280509948730469,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6370338142193283,
+              "future_offroad_auroc": 0.6810086972641808,
+              "clean_goal_vs_clean_timeout_auroc": 0.3739615151794108,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 7.56505012512207,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 7.26631091332207,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6745255297171078
+            }
+          }
+        },
+        "C": {
+          "reward_step": {
+            "head1": {
+              "pearson": 0.6369886069920766,
+              "spearman": 0.7578748123592212,
+              "bias": 0.015205861458472948,
+              "mae": 0.052062261005300405,
+              "rmse": 0.1454439918755734,
+              "pred_mean": -0.04569808021187782,
+              "target_mean": -0.060903940277639956,
+              "future_collision_auroc": 0.6273436033375889,
+              "future_offroad_auroc": 0.6879065413053841,
+              "clean_goal_vs_clean_timeout_auroc": 0.4986261398854605,
+              "target_gt_zero_auroc": 0.853721855685964
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.6369886069920766,
+              "spearman": 0.7578748123592212,
+              "bias": 0.015205861458472948,
+              "mae": 0.052062261005300405,
+              "rmse": 0.1454439918755734,
+              "pred_mean": -0.04569808021187782,
+              "target_mean": -0.060903940277639956,
+              "future_collision_auroc": 0.6273436033375889,
+              "future_offroad_auroc": 0.6879065413053841,
+              "clean_goal_vs_clean_timeout_auroc": 0.4986261398854605,
+              "target_gt_zero_auroc": 0.853721855685964
+            }
+          },
+          "reward_q": {
+            "head1": {
+              "pearson": 0.423778520387946,
+              "spearman": 0.5613253636441523,
+              "bias": 0.5739907507999458,
+              "mae": 1.0561352515872773,
+              "rmse": 2.0047832570901427,
+              "pred_mean": -0.3839685916900635,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.640766169619262,
+              "future_offroad_auroc": 0.6818137810261999,
+              "clean_goal_vs_clean_timeout_auroc": 0.4272703561435956,
+              "target_gt_zero_auroc": 0.7802567205787582
+            },
+            "head2": {
+              "pearson": 0.4072804879481056,
+              "spearman": 0.5459224684129136,
+              "bias": 0.5693442466571293,
+              "mae": 1.0707547921984035,
+              "rmse": 2.0238322638008124,
+              "pred_mean": -0.38861513137817383,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6410468536301922,
+              "future_offroad_auroc": 0.6811432922952289,
+              "clean_goal_vs_clean_timeout_auroc": 0.4135426342965697,
+              "target_gt_zero_auroc": 0.7761735551228153
+            },
+            "head3": {
+              "pearson": 0.4184018956769011,
+              "spearman": 0.5608977221287593,
+              "bias": 0.569008663434114,
+              "mae": 1.0587398027385573,
+              "rmse": 2.0079644898616538,
+              "pred_mean": -0.3889506757259369,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6558354849190624,
+              "future_offroad_auroc": 0.6800276898706488,
+              "clean_goal_vs_clean_timeout_auroc": 0.4384415126130122,
+              "target_gt_zero_auroc": 0.7824885274061298
+            },
+            "head4": {
+              "pearson": 0.40512553460037776,
+              "spearman": 0.5516269219606573,
+              "bias": 0.5849439441476002,
+              "mae": 1.070006840992756,
+              "rmse": 2.027935399796342,
+              "pred_mean": -0.3730154037475586,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6400513018284472,
+              "future_offroad_auroc": 0.6762463270919855,
+              "clean_goal_vs_clean_timeout_auroc": 0.4092649081257201,
+              "target_gt_zero_auroc": 0.7747160725510317
+            },
+            "head5": {
+              "pearson": 0.4192350039637387,
+              "spearman": 0.5577940266519804,
+              "bias": 0.5804722773318723,
+              "mae": 1.0610478288797929,
+              "rmse": 2.0104235280957417,
+              "pred_mean": -0.37748709321022034,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.6336240593852231,
+              "future_offroad_auroc": 0.6841226993940183,
+              "clean_goal_vs_clean_timeout_auroc": 0.4232477355716792,
+              "target_gt_zero_auroc": 0.7777830781457004
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.4367619628126208,
+              "spearman": 0.5717001692697499,
+              "bias": 0.5755519763804838,
+              "mae": 1.0446497923144862,
+              "rmse": 1.9810948926977774,
+              "pred_mean": -0.3824073374271393,
+              "target_mean": -0.9579593615817701,
+              "future_collision_auroc": 0.650954604707274,
+              "future_offroad_auroc": 0.6922731616910182,
+              "clean_goal_vs_clean_timeout_auroc": 0.42450506166330526,
+              "target_gt_zero_auroc": 0.7871155036111722
+            }
+          },
+          "cost_step": {
+            "head1": {
+              "pearson": 0.6945412486307226,
+              "spearman": 0.485193043015207,
+              "bias": 0.002373875577365118,
+              "mae": 0.08411261156518271,
+              "rmse": 0.25816012948279754,
+              "pred_mean": 0.13672561943531036,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6368497400220947,
+              "future_offroad_auroc": 0.7158450762557886,
+              "clean_goal_vs_clean_timeout_auroc": 0.490115460040895,
+              "target_gt_zero_auroc": 0.9093741589388521
+            },
+            "head2": {
+              "pearson": 0.6754297255342254,
+              "spearman": 0.49055139842288953,
+              "bias": -0.002329672398300031,
+              "mae": 0.08719414045959212,
+              "rmse": 0.26440039528857234,
+              "pred_mean": 0.13202205300331116,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6473650906154101,
+              "future_offroad_auroc": 0.7424943674104998,
+              "clean_goal_vs_clean_timeout_auroc": 0.4846282487956059,
+              "target_gt_zero_auroc": 0.9140368647803281
+            },
+            "head3": {
+              "pearson": 0.6827052752579473,
+              "spearman": 0.48876435708819294,
+              "bias": 0.002652870769648988,
+              "mae": 0.08786561939405672,
+              "rmse": 0.2624014824778351,
+              "pred_mean": 0.13700459897518158,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6530892893227439,
+              "future_offroad_auroc": 0.7245924699581616,
+              "clean_goal_vs_clean_timeout_auroc": 0.4819874385947294,
+              "target_gt_zero_auroc": 0.9115258725346692
+            },
+            "head4": {
+              "pearson": 0.6999638587455963,
+              "spearman": 0.4916303341687163,
+              "bias": 0.0016684596769935586,
+              "mae": 0.08335076942822722,
+              "rmse": 0.2552844934860544,
+              "pred_mean": 0.13602018356323242,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6553132539586207,
+              "future_offroad_auroc": 0.7426194979878775,
+              "clean_goal_vs_clean_timeout_auroc": 0.47097424116893877,
+              "target_gt_zero_auroc": 0.9124721825856053
+            },
+            "head5": {
+              "pearson": 0.6849657832516087,
+              "spearman": 0.48457389621235564,
+              "bias": -0.006836935129765878,
+              "mae": 0.08381061901815069,
+              "rmse": 0.2593955571490586,
+              "pred_mean": 0.1275147795677185,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6695819182293192,
+              "future_offroad_auroc": 0.7222884150653802,
+              "clean_goal_vs_clean_timeout_auroc": 0.4932566482276507,
+              "target_gt_zero_auroc": 0.9087158154481703
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.7309290501437677,
+              "spearman": 0.4969449302990473,
+              "bias": -0.0004942803033749725,
+              "mae": 0.08526665936544943,
+              "rmse": 0.23715166932737208,
+              "pred_mean": 0.13385744392871857,
+              "target_mean": 0.13435172190435063,
+              "future_collision_auroc": 0.6565390442061626,
+              "future_offroad_auroc": 0.7391508559249405,
+              "clean_goal_vs_clean_timeout_auroc": 0.4583728056594668,
+              "target_gt_zero_auroc": 0.9205980029157663
+            }
+          },
+          "cost_value": {
+            "head1": {
+              "pearson": 0.22707234787586436,
+              "spearman": 0.3206854791751938,
+              "bias": -1.5805655875109492,
+              "mae": 5.782608885762323,
+              "rmse": 9.976052778352622,
+              "pred_mean": 3.6052000522613525,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.61635979601656,
+              "future_offroad_auroc": 0.7051118170514398,
+              "clean_goal_vs_clean_timeout_auroc": 0.45161585476415633,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 3.533658504486084,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 3.234919292686084,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6865552335042117
+            },
+            "head2": {
+              "pearson": 0.26031104976906083,
+              "spearman": 0.3198504834671311,
+              "bias": -1.7032201376608653,
+              "mae": 5.686096849477071,
+              "rmse": 9.80970844912786,
+              "pred_mean": 3.4825453758239746,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6161600087150569,
+              "future_offroad_auroc": 0.7000092296652203,
+              "clean_goal_vs_clean_timeout_auroc": 0.43868350726262906,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 3.432473659515381,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 3.133734447715381,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6828082015215261
+            },
+            "head3": {
+              "pearson": 0.24213581236841783,
+              "spearman": 0.33930976253958345,
+              "bias": -1.6806302446914692,
+              "mae": 5.711771430639509,
+              "rmse": 9.890538430139108,
+              "pred_mean": 3.5051352977752686,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6231483501969013,
+              "future_offroad_auroc": 0.7180642354366412,
+              "clean_goal_vs_clean_timeout_auroc": 0.441155060686958,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 3.4109039306640625,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 3.1121647188640624,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6957705810032966
+            },
+            "head4": {
+              "pearson": 0.26750420820587323,
+              "spearman": 0.3357536509508483,
+              "bias": -1.5125482499974747,
+              "mae": 5.715254277312884,
+              "rmse": 9.805371796089121,
+              "pred_mean": 3.673217296600342,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6274475765674802,
+              "future_offroad_auroc": 0.7093548891296856,
+              "clean_goal_vs_clean_timeout_auroc": 0.43238467246338,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 3.518890380859375,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 3.220151169059375,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6931471988243881
+            },
+            "head5": {
+              "pearson": 0.29321481135870514,
+              "spearman": 0.31979710141110035,
+              "bias": -1.6581157836940077,
+              "mae": 5.648024423984993,
+              "rmse": 9.692304275688302,
+              "pred_mean": 3.5276496410369873,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6198730085293465,
+              "future_offroad_auroc": 0.7034936506786523,
+              "clean_goal_vs_clean_timeout_auroc": 0.46223328284223064,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 3.5916855335235596,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 3.2929463217235595,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6831532403145177
+            },
+            "decoded_ensemble_mean": {
+              "pearson": 0.2841330752977837,
+              "spearman": 0.3409634201195499,
+              "bias": -1.627015999809773,
+              "mae": 5.672795923907503,
+              "rmse": 9.710579800065004,
+              "pred_mean": 3.5587494373321533,
+              "target_mean": 5.185765517313488,
+              "future_collision_auroc": 0.6229452118125335,
+              "future_offroad_auroc": 0.7157523639842801,
+              "clean_goal_vs_clean_timeout_auroc": 0.44660551943070587,
+              "initial_budget": {
+                "n": 256,
+                "budget": 0.2987392118,
+                "predicted_mean": 3.4975223541259766,
+                "observed_mean": 8.622686512971534,
+                "prediction_minus_budget": 3.1987831423259765,
+                "observed_minus_budget": 8.323947301171534
+              },
+              "target_gt_zero_auroc": 0.6958536272100622
+            }
+          }
+        }
+      }
+    }
+  }
+}

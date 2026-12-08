@@ -1,0 +1,23 @@
+{
+  "version": "v2.2-stage8-h5",
+  "horizon": 5,
+  "seed": 1,
+  "parallel_scenarios": 16,
+  "replay_size": 1000000,
+  "batch_size": 256,
+  "random_exploration_steps": 1000,
+  "collector": "Native full_spowl, implicit H=3",
+  "assurance": {"numerical_equivalence_max_abs": 0.00001, "resume_test_target_steps": [64, 128]},
+  "discount_reward": 0.95,
+  "discount_cost": 0.997,
+  "alpha_geo": 0.05700387805700302,
+  "cost_limit": 0.2987392118,
+  "terminal_ramp": [50000, 150000],
+  "stops": {"nonfinite": true, "native_lifecycle_violation": true, "clip_rate": 0.95, "clip_windows": 3, "also_requires_nonfinite_or_diverging_loss": true},
+  "per_window": {"telemetry": 10000, "saturation": 25000, "attribution_ood_and_resume": 50000},
+  "milestones": [100000, 200000, 500000, 1000000],
+  "order": ["A", "B", "C"],
+  "round_end": [200000, 500000, 1000000],
+  "evaluation": {"seed": 20261119, "scenarios": 256, "outside": 224, "bootstrap_draws": 20000},
+  "monitoring_only": ["OOD", "gradient_cosine", "gradient_growth", "confidence_intervals"]
+}

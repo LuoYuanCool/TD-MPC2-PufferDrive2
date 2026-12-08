@@ -1,0 +1,29 @@
+{
+  "allow_200k": false,
+  "checks": {
+    "no_nonfinite": true,
+    "no_persistent_clipping": true,
+    "exact_zero_under_half_percent": true,
+    "fifth_channel_not_dominant": true,
+    "cosine_at_100k": true,
+    "cosine_at_150k": false,
+    "all_review_cosines": false,
+    "improved_100k_actor_route_on_outside_scenes": true
+  },
+  "expected_terminal": 150000,
+  "zero_jacobian": 0.00010220351396128535,
+  "rho_presat_total": 0.058069721485800765,
+  "cosine_100k": 0.07090461254119873,
+  "cosine_150k": -0.061944934888742864,
+  "cosine_history": {
+    "100000": 0.07090461254119873,
+    "110000": -0.32723208516836166,
+    "120000": 0.2789493650197983,
+    "125000": -0.2366156429052353,
+    "130000": -0.44469447433948517,
+    "140000": -0.02695546206086874,
+    "150000": -0.061944934888742864
+  },
+  "route_100k": 0.5905266487446929,
+  "old_route_100k": 0.3974290572934027
+}

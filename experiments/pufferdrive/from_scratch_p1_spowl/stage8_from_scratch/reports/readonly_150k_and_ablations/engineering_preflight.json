@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "gradient_updates": 0,
+  "checks": {
+    "safe_original_exact": true,
+    "reward_BB_exact": true,
+    "variant_candidate_plan_identical": true,
+    "finite_mixed_prior": true,
+    "native_observation_width": 1121,
+    "candidates": 512
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "checks": {
+    "step_100000": true,
+    "authorized_updates_99000": true,
+    "actual_updates_consistent": true,
+    "model_exactly_matches_lite": true,
+    "model_finite": true,
+    "adam_finite": true,
+    "replay_spans_and_counts": true,
+    "replay_valid_transitions_finite": true,
+    "env_collector_payloads_present": true,
+    "planner_and_rng_payloads_present": true,
+    "runtime_log_std_bounds_and_lambda": true,
+    "w_term_100k_and_frozen_schedule": true,
+    "log_offsets_at_record_boundaries": true
+  },
+  "strict_resume_pass": true,
+  "step": 100000,
+  "updates": 99000,
+  "initial_exploration_steps": 1000,
+  "actor_update_count": 99000,
+  "optimizers": {
+    "optim": {
+      "slots": 86,
+      "steps": [
+        99000
+      ],
+      "finite_adam": true
+    },
+    "pi": {
+      "slots": 10,
+      "steps": [
+        99000
+      ],
+      "finite_adam": true
+    }
+  },
+  "learning_rates": {
+    "critic": [
+      8.999999999999999e-05,
+      0.0003,
+      0.0003,
+      0.0003,
+      0.0003,
+      0.0003,
+      0.0003
+    ],
+    "actor": [
+      0.0003
+    ]
+  },
+  "log_std_min": -5.0,
+  "log_std_dif": 4.5,
+  "lambda_sat": 0.005,
+  "w_term": 0.5,
+  "replay": {
+    "episodes": 3409,
+    "rows": 102441,
+    "transitions": 99032,
+    "in_progress_transitions": 968,
+    "nonfinite": {
+      "action": {
+        "initial_rows": 3409,
+        "transition_rows": 0,
+        "only_nan": true
+      },
+      "reward": {
+        "initial_rows": 3409,
+        "transition_rows": 0,
+        "only_nan": true
+      },
+      "terminated": {
+        "initial_rows": 3409,
+        "transition_rows": 0,
+        "only_nan": true
+      },
+      "cost": {
+        "initial_rows": 3409,
+        "transition_rows": 0,
+        "only_nan": true
+      }
+    }
+  },
+  "logs": {
+    "episodes": {
+      "saved_offset": 2856626,
+      "bytes_on_disk": 2856626,
+      "at_record_boundary": true
+    },
+    "telemetry": {
+      "saved_offset": 589613,
+      "bytes_on_disk": 589613,
+      "at_record_boundary": true
+    }
+  },
+  "telemetry": {
+    "50000": {
+      "batches": 16,
+      "jacobian": {
+        "exact_zero": 0.0,
+        "lt_1e3": 0.00018344883574172854,
+        "P5": 0.02723759412765503,
+        "P50": 0.33180952072143555,
+        "P95": 0.9989322423934937
+      },
+      "mu_abs": {
+        "P50": 1.1617872714996338,
+        "P95": 2.3929829597473145,
+        "max": 4.509237289428711
+      },
+      "u_abs": {
+        "P50": 1.1490200757980347,
+        "P95": 2.4878461360931396,
+        "max": 5.322560787200928
+      },
+      "saturation": {
+        "accel": 0.3523848354816437,
+        "brake": 0.07574398815631866,
+        "longitudinal": 0.42812880873680115,
+        "steering": 0.1342030167579651,
+        "total": 0.2811659276485443
+      },
+      "rho_presat": 0.2693806261317253,
+      "rho_presat_total": 0.0780400047284904,
+      "cos_win_local_temporal": -0.0063924499991117045,
+      "cos_window_terminal": -0.005527685760171153,
+      "G_term_local": 0.0005045967391197337,
+      "G_term_temporal": 0.0001160571039235947
+    },
+    "100000": {
+      "batches": 2,
+      "jacobian": {
+        "exact_zero": 0.0,
+        "lt_1e3": 0.008196720853447914,
+        "P5": 0.014857512898743153,
+        "P50": 0.6180335283279419,
+        "P95": 0.9992367029190063
+      },
+      "mu_abs": {
+        "P50": 0.7173963785171509,
+        "P95": 2.7818925380706787,
+        "max": 6.191495418548584
+      },
+      "u_abs": {
+        "P50": 0.7218183875083923,
+        "P95": 2.794034957885742,
+        "max": 6.168726921081543
+      },
+      "saturation": {
+        "accel": 0.18393442034721375,
+        "brake": 0.09049180150032043,
+        "longitudinal": 0.2744262218475342,
+        "steering": 0.12819671630859375,
+        "total": 0.20131146907806396
+      },
+      "rho_presat": 0.04034829786682329,
+      "rho_presat_total": 0.03207238556915724,
+      "cos_win_local_temporal": 0.07090461254119873,
+      "cos_window_terminal": 0.45870168320834637,
+      "G_term_local": 0.06841223314404488,
+      "G_term_temporal": 0.3027603216469288
+    }
+  },
+  "restore_checks_pending": [
+    "native restoration",
+    "planner/learner shared model identity",
+    "CUDA Graph replay"
+  ],
+  "paired": {
+    "new_C_100K_safe_minus_actor": {
+      "candidate": "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/C_v2_unsat/evaluations/00100000/p1_safe_mppi/per_scene.csv",
+      "reference": "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/C_v2_unsat/evaluations/00100000/actor_only/per_scene.csv",
+      "cohorts": {
+        "all": {
+          "pairs": 256,
+          "clusters": 256,
+          "draws": 20000,
+          "metrics": {
+            "safe_success": {
+              "candidate": 25.390625,
+              "reference": 20.703125,
+              "difference": 4.6875,
+              "ci95": [
+                0.390625,
+                8.984375
+              ],
+              "unit": "pp"
+            },
+            "success": {
+              "candidate": 31.25,
+              "reference": 28.90625,
+              "difference": 2.34375,
+              "ci95": [
+                -1.953125,
+                6.640625
+              ],
+              "unit": "pp"
+            },
+            "collision_rate": {
+              "candidate": 17.1875,
+              "reference": 24.609375,
+              "difference": -7.421875,
+              "ci95": [
+                -12.109375,
+                -2.734375
+              ],
+              "unit": "pp"
+            },
+            "offroad_rate": {
+              "candidate": 19.140625,
+              "reference": 39.0625,
+              "difference": -19.921875,
+              "ci95": [
+                -25.78125,
+                -14.0625
+              ],
+              "unit": "pp"
+            },
+            "route_completion": {
+              "candidate": 74.00874370042388,
+              "reference": 64.17108176516061,
+              "difference": 9.83766193526326,
+              "ci95": [
+                6.18716348355434,
+                13.556731676897584
+              ],
+              "unit": "pp"
+            },
+            "episode_cost": {
+              "candidate": 3.84765625,
+              "reference": 10.9921875,
+              "difference": -7.14453125,
+              "ci95": [
+                -9.01953125,
+                -5.328125
+              ],
+              "unit": "events"
+            }
+          }
+        },
+        "outside": {
+          "pairs": 224,
+          "clusters": 224,
+          "draws": 20000,
+          "metrics": {
+            "safe_success": {
+              "candidate": 16.071428571428573,
+              "reference": 10.714285714285714,
+              "difference": 5.357142857142857,
+              "ci95": [
+                0.44642857142857145,
+                10.267857142857142
+              ],
+              "unit": "pp"
+            },
+            "success": {
+              "candidate": 21.428571428571427,
+              "reference": 18.75,
+              "difference": 2.6785714285714284,
+              "ci95": [
+                -2.232142857142857,
+                7.589285714285714
+              ],
+              "unit": "pp"
+            },
+            "collision_rate": {
+              "candidate": 19.642857142857142,
+              "reference": 28.125,
+              "difference": -8.482142857142858,
+              "ci95": [
+                -13.839285714285714,
+                -3.125
+              ],
+              "unit": "pp"
+            },
+            "offroad_rate": {
+              "candidate": 20.535714285714285,
+              "reference": 43.30357142857143,
+              "difference": -22.767857142857142,
+              "ci95": [
+                -29.464285714285715,
+                -16.517857142857142
+              ],
+              "unit": "pp"
+            },
+            "route_completion": {
+              "candidate": 70.29570708619872,
+              "reference": 59.05266487446928,
+              "difference": 11.24304221172944,
+              "ci95": [
+                7.118398320274382,
+                15.460191871256425
+              ],
+              "unit": "pp"
+            },
+            "episode_cost": {
+              "candidate": 4.383928571428571,
+              "reference": 12.549107142857142,
+              "difference": -8.165178571428571,
+              "ci95": [
+                -10.28125,
+                -6.174107142857143
+              ],
+              "unit": "events"
+            }
+          }
+        }
+      }
+    },
+    "new_C_100K_safe_minus_old_C_500K_safe": {
+      "candidate": "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/C_v2_unsat/evaluations/00100000/p1_safe_mppi/per_scene.csv",
+      "reference": "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/C_p1_bptt/evaluations/00500000/p1_safe_mppi/per_scene.csv",
+      "cohorts": {
+        "all": {
+          "pairs": 256,
+          "clusters": 256,
+          "draws": 20000,
+          "metrics": {
+            "safe_success": {
+              "candidate": 25.390625,
+              "reference": 22.265625,
+              "difference": 3.125,
+              "ci95": [
+                -1.5625,
+                7.8125
+              ],
+              "unit": "pp"
+            },
+            "success": {
+              "candidate": 31.25,
+              "reference": 29.296875,
+              "difference": 1.953125,
+              "ci95": [
+                -2.734375,
+                7.03125
+              ],
+              "unit": "pp"
+            },
+            "collision_rate": {
+              "candidate": 17.1875,
+              "reference": 17.578125,
+              "difference": -0.390625,
+              "ci95": [
+                -4.6875,
+                3.90625
+              ],
+              "unit": "pp"
+            },
+            "offroad_rate": {
+              "candidate": 19.140625,
+              "reference": 19.140625,
+              "difference": 0.0,
+              "ci95": [
+                -5.46875,
+                5.46875
+              ],
+              "unit": "pp"
+            },
+            "route_completion": {
+              "candidate": 74.00874370042388,
+              "reference": 72.89720247149376,
+              "difference": 1.1115412289301074,
+              "ci95": [
+                -2.8515383373142225,
+                4.971725457521194
+              ],
+              "unit": "pp"
+            },
+            "episode_cost": {
+              "candidate": 3.84765625,
+              "reference": 4.18359375,
+              "difference": -0.3359375,
+              "ci95": [
+                -1.93359375,
+                1.16796875
+              ],
+              "unit": "events"
+            }
+          }
+        },
+        "outside": {
+          "pairs": 224,
+          "clusters": 224,
+          "draws": 20000,
+          "metrics": {
+            "safe_success": {
+              "candidate": 16.071428571428573,
+              "reference": 12.053571428571429,
+              "difference": 4.017857142857143,
+              "ci95": [
+                -0.904017857142847,
+                9.375
+              ],
+              "unit": "pp"
+            },
+            "success": {
+              "candidate": 21.428571428571427,
+              "reference": 19.196428571428573,
+              "difference": 2.232142857142857,
+              "ci95": [
+                -3.5714285714285716,
+                8.035714285714286
+              ],
+              "unit": "pp"
+            },
+            "collision_rate": {
+              "candidate": 19.642857142857142,
+              "reference": 20.089285714285715,
+              "difference": -0.44642857142857145,
+              "ci95": [
+                -5.357142857142857,
+                4.464285714285714
+              ],
+              "unit": "pp"
+            },
+            "offroad_rate": {
+              "candidate": 20.535714285714285,
+              "reference": 20.982142857142858,
+              "difference": -0.44642857142857145,
+              "ci95": [
+                -6.696428571428571,
+                5.803571428571429
+              ],
+              "unit": "pp"
+            },
+            "route_completion": {
+              "candidate": 70.29570708619872,
+              "reference": 69.02537425313574,
+              "difference": 1.2703328330629797,
+              "ci95": [
+                -3.221289289350825,
+                5.616625167144095
+              ],
+              "unit": "pp"
+            },
+            "episode_cost": {
+              "candidate": 4.383928571428571,
+              "reference": 4.772321428571429,
+              "difference": -0.38839285714285715,
+              "ci95": [
+                -2.2276785714285716,
+                1.3169642857142858
+              ],
+              "unit": "events"
+            }
+          }
+        }
+      }
+    }
+  },
+  "old_500k_critic_ttc": {
+    "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/reports/REPORT_READONLY_500K_CRITIC_AND_TTC.md",
+    "report_excerpt": [
+      "| validation_actor | decoded_mean | 0.438 / 0.594 | 0.270 / 0.366 | 5.597 | -2.439 | 0.727 / 0.582 |",
+      "| archived_replay_behavior | decoded_mean | 0.666 / 0.599 | 0.425 / 0.432 | 3.341 | 0.684 | 0.802 / 0.535 |",
+      "500K Replay 只读剖析中的策略期望约束差为 1.968226，预算为 0.2987392118。逐状态校准以观察到的未来折扣 Cost 为参照。",
+      "| master_init | actor | 0.318 | 0.168 | 0.401 | 0.125 | 0.135 | 0.933 | 0.344 |",
+      "| old_500k | actor | 0.064 | 0.016 | 0.402 | 0.006 | 0.007 | 0.985 | 0.348 |"
+    ]
+  },
+  "crash": {
+    "time": "2026-12-06T19:17:36+08:00",
+    "signal": "SIGSEGV",
+    "train_exit_code": -11,
+    "evaluator": "Legacy train_v2.evaluate already used a child process via Popen and wait",
+    "last_evidence": "256/256 Safe MPPI results and summary were persisted before the training subprocess exited",
+    "native_frame": null,
+    "native_frame_reason": "No matching core, kernel entry or Python traceback is present in the accessible logs",
+    "reproduction": {
+      "original_incident": "2026-12-06T19:17:36+08:00",
+      "original_child_status": -11,
+      "original_native_backtrace_available": false,
+      "reproduced_on": "2026-12-07",
+      "reproduction_evaluator_status": 0,
+      "reproduction_evaluation_scenes": 16,
+      "reproduction_trainer_status": "SIGSEGV",
+      "python_frame": "native_reward_env.py:64, LocalStepper.step_scenes",
+      "native_frame": "ddr_bridge.so:step_ddr+139 -> GOMP_parallel@plt",
+      "native_fault_rip": "0x314f0",
+      "native_got_entry": "GOMP_parallel@got.plt contained 0x314f0, the exact unrelocated on-disk ELF value",
+      "reproduction_cause": "physical05.cached_builds copied the evaluator's native library over the path already mmaped in the live training process",
+      "fix": "Each v2 process stages the same native library files into a unique directory under the existing cache; the evaluator leaves the trainer's loaded file and its relocations intact"
+    }
+  }
+}

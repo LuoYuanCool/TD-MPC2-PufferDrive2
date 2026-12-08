@@ -1,0 +1,1222 @@
+{
+  "step": 500000,
+  "seed": 1,
+  "horizon": 5,
+  "training": {
+    "step": 500000,
+    "updates": 499000,
+    "training_seconds": 67854.67279561798,
+    "elapsed_seconds_segment": 38568.08996064399,
+    "arm": "C",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+  },
+  "measurements": [
+    {
+      "label": "C",
+      "step": 100000,
+      "mode": "Actor-only",
+      "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/C_p1_bptt/evaluations/00100000/actor_only/summary.json",
+      "populations": {
+        "all": {
+          "n": 256,
+          "map_clusters": 256,
+          "bootstrap_draws": 20000,
+          "success_count": 44,
+          "safe_count": 37,
+          "metrics": {
+            "safe_success": {
+              "mean": 14.453125,
+              "lo": 10.15625,
+              "hi": 18.75
+            },
+            "success": {
+              "mean": 17.1875,
+              "lo": 12.890625,
+              "hi": 21.875
+            },
+            "collision_rate": {
+              "mean": 23.046875,
+              "lo": 17.96875,
+              "hi": 28.515625
+            },
+            "offroad_rate": {
+              "mean": 41.40625,
+              "lo": 35.546875,
+              "hi": 47.265625
+            },
+            "timeout_rate": {
+              "mean": 82.8125,
+              "lo": 78.125,
+              "hi": 87.109375
+            },
+            "episode_cost": {
+              "mean": 12.9296875,
+              "lo": 10.4609375,
+              "hi": 15.5078125
+            },
+            "discounted_episode_cost": {
+              "mean": 11.322478228954829,
+              "lo": 9.192610359030684,
+              "hi": 13.552109617743259
+            },
+            "route_completion": {
+              "mean": 0.4727504251317272,
+              "lo": 0.4305227738502119,
+              "hi": 0.5161662124872578
+            },
+            "average_speed": {
+              "mean": 2.97090166097751,
+              "lo": 2.6353270034732974,
+              "hi": 3.322119366361097
+            },
+            "ddr_episode_return": {
+              "mean": -6.494002385432696,
+              "lo": -7.834592138393114,
+              "hi": -5.212180628032779
+            },
+            "native_episode_return": {
+              "mean": -6.3904616687675695,
+              "lo": -7.6963069353822995,
+              "hi": -5.139179296301356
+            }
+          }
+        },
+        "outside": {
+          "n": 224,
+          "map_clusters": 224,
+          "bootstrap_draws": 20000,
+          "success_count": 12,
+          "safe_count": 8,
+          "metrics": {
+            "safe_success": {
+              "mean": 3.5714285714285716,
+              "lo": 1.3392857142857142,
+              "hi": 6.25
+            },
+            "success": {
+              "mean": 5.357142857142857,
+              "lo": 2.6785714285714284,
+              "hi": 8.482142857142858
+            },
+            "collision_rate": {
+              "mean": 26.339285714285715,
+              "lo": 20.535714285714285,
+              "hi": 32.142857142857146
+            },
+            "offroad_rate": {
+              "mean": 45.982142857142854,
+              "lo": 39.285714285714285,
+              "hi": 52.67857142857143
+            },
+            "timeout_rate": {
+              "mean": 94.64285714285714,
+              "lo": 91.51785714285714,
+              "hi": 97.32142857142857
+            },
+            "episode_cost": {
+              "mean": 14.763392857142858,
+              "lo": 12.03125,
+              "hi": 17.566964285714285
+            },
+            "discounted_episode_cost": {
+              "mean": 12.926582261662661,
+              "lo": 10.572085308765896,
+              "hi": 15.354429009210673
+            },
+            "route_completion": {
+              "mean": 0.3974290572934026,
+              "lo": 0.35807604337628,
+              "hi": 0.4376631885265871
+            },
+            "average_speed": {
+              "mean": 3.3953161839742974,
+              "lo": 3.041564250361802,
+              "hi": 3.76894685875004
+            },
+            "ddr_episode_return": {
+              "mean": -7.414700349806239,
+              "lo": -8.878578466218093,
+              "hi": -5.993627611413492
+            },
+            "native_episode_return": {
+              "mean": -7.446241907162936,
+              "lo": -8.854183252274186,
+              "hi": -6.069669876561301
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "C",
+      "step": 100000,
+      "mode": "H=5 P1 Safe MPPI",
+      "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/C_p1_bptt/evaluations/00100000/p1_safe_mppi/summary.json",
+      "populations": {
+        "all": {
+          "n": 256,
+          "map_clusters": 256,
+          "bootstrap_draws": 20000,
+          "success_count": 53,
+          "safe_count": 46,
+          "metrics": {
+            "safe_success": {
+              "mean": 17.96875,
+              "lo": 13.671875,
+              "hi": 22.65625
+            },
+            "success": {
+              "mean": 20.703125,
+              "lo": 16.015625,
+              "hi": 25.78125
+            },
+            "collision_rate": {
+              "mean": 19.921875,
+              "lo": 15.234375,
+              "hi": 25.0
+            },
+            "offroad_rate": {
+              "mean": 25.390625,
+              "lo": 20.3125,
+              "hi": 30.859375
+            },
+            "timeout_rate": {
+              "mean": 79.296875,
+              "lo": 74.21875,
+              "hi": 83.984375
+            },
+            "episode_cost": {
+              "mean": 5.734375,
+              "lo": 4.25390625,
+              "hi": 7.3515625
+            },
+            "discounted_episode_cost": {
+              "mean": 5.008295581609965,
+              "lo": 3.723359540291349,
+              "hi": 6.408185183825252
+            },
+            "route_completion": {
+              "mean": 0.5769749564207579,
+              "lo": 0.5376995828026778,
+              "hi": 0.6164025176221584
+            },
+            "average_speed": {
+              "mean": 3.7126892909949025,
+              "lo": 3.2615712333277402,
+              "hi": 4.202175494512335
+            },
+            "ddr_episode_return": {
+              "mean": -2.611998114421084,
+              "lo": -3.4491995840665832,
+              "hi": -1.8316040866760184
+            },
+            "native_episode_return": {
+              "mean": -2.825727712416697,
+              "lo": -3.651040619041834,
+              "hi": -2.0715702302910577
+            }
+          }
+        },
+        "outside": {
+          "n": 224,
+          "map_clusters": 224,
+          "bootstrap_draws": 20000,
+          "success_count": 21,
+          "safe_count": 17,
+          "metrics": {
+            "safe_success": {
+              "mean": 7.589285714285714,
+              "lo": 4.464285714285714,
+              "hi": 11.160714285714286
+            },
+            "success": {
+              "mean": 9.375,
+              "lo": 5.803571428571429,
+              "hi": 13.392857142857142
+            },
+            "collision_rate": {
+              "mean": 22.767857142857142,
+              "lo": 17.410714285714285,
+              "hi": 28.571428571428573
+            },
+            "offroad_rate": {
+              "mean": 27.678571428571427,
+              "lo": 21.875,
+              "hi": 33.482142857142854
+            },
+            "timeout_rate": {
+              "mean": 90.625,
+              "lo": 86.60714285714286,
+              "hi": 94.19642857142857
+            },
+            "episode_cost": {
+              "mean": 6.540178571428571,
+              "lo": 4.879464285714286,
+              "hi": 8.34375
+            },
+            "discounted_episode_cost": {
+              "mean": 5.71037352183996,
+              "lo": 4.271992345669332,
+              "hi": 7.2666877331256226
+            },
+            "route_completion": {
+              "mean": 0.5165428073380091,
+              "lo": 0.4771076890034972,
+              "hi": 0.5552302705539113
+            },
+            "average_speed": {
+              "mean": 4.2430734754227455,
+              "lo": 3.7628691039646305,
+              "hi": 4.758723447643459
+            },
+            "ddr_episode_return": {
+              "mean": -2.9781650068463086,
+              "lo": -3.926725884972213,
+              "hi": -2.101710309325986
+            },
+            "native_episode_return": {
+              "mean": -3.3722602427619393,
+              "lo": -4.285991222509953,
+              "hi": -2.535040821411929
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "C",
+      "step": 200000,
+      "mode": "Actor-only",
+      "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/C_p1_bptt/evaluations/00200000/actor_only/summary.json",
+      "populations": {
+        "all": {
+          "n": 256,
+          "map_clusters": 256,
+          "bootstrap_draws": 20000,
+          "success_count": 52,
+          "safe_count": 42,
+          "metrics": {
+            "safe_success": {
+              "mean": 16.40625,
+              "lo": 12.109375,
+              "hi": 21.09375
+            },
+            "success": {
+              "mean": 20.3125,
+              "lo": 15.625,
+              "hi": 25.390625
+            },
+            "collision_rate": {
+              "mean": 28.125,
+              "lo": 22.65625,
+              "hi": 33.59375
+            },
+            "offroad_rate": {
+              "mean": 52.34375,
+              "lo": 46.09375,
+              "hi": 58.59375
+            },
+            "timeout_rate": {
+              "mean": 79.6875,
+              "lo": 74.609375,
+              "hi": 84.375
+            },
+            "episode_cost": {
+              "mean": 12.85546875,
+              "lo": 10.80859375,
+              "hi": 14.97265625
+            },
+            "discounted_episode_cost": {
+              "mean": 11.288730176433099,
+              "lo": 9.503183217997616,
+              "hi": 13.139865466223284
+            },
+            "route_completion": {
+              "mean": 0.4732093856702799,
+              "lo": 0.4293133162026159,
+              "hi": 0.5184440196958121
+            },
+            "average_speed": {
+              "mean": 4.309891421884573,
+              "lo": 3.8972894834499074,
+              "hi": 4.72995945829554
+            },
+            "ddr_episode_return": {
+              "mean": -6.405860714347696,
+              "lo": -7.502038734843792,
+              "hi": -5.340157653083861
+            },
+            "native_episode_return": {
+              "mean": -6.454521112086862,
+              "lo": -7.5443144351983475,
+              "hi": -5.399351270498002
+            }
+          }
+        },
+        "outside": {
+          "n": 224,
+          "map_clusters": 224,
+          "bootstrap_draws": 20000,
+          "success_count": 20,
+          "safe_count": 13,
+          "metrics": {
+            "safe_success": {
+              "mean": 5.803571428571429,
+              "lo": 3.125,
+              "hi": 8.928571428571429
+            },
+            "success": {
+              "mean": 8.928571428571429,
+              "lo": 5.357142857142857,
+              "hi": 12.946428571428571
+            },
+            "collision_rate": {
+              "mean": 32.142857142857146,
+              "lo": 25.892857142857142,
+              "hi": 38.392857142857146
+            },
+            "offroad_rate": {
+              "mean": 58.482142857142854,
+              "lo": 51.785714285714285,
+              "hi": 64.73214285714286
+            },
+            "timeout_rate": {
+              "mean": 91.07142857142857,
+              "lo": 87.05357142857143,
+              "hi": 94.64285714285714
+            },
+            "episode_cost": {
+              "mean": 14.678571428571429,
+              "lo": 12.4375,
+              "hi": 16.94654017857142
+            },
+            "discounted_episode_cost": {
+              "mean": 12.888013058780684,
+              "lo": 10.929643644393463,
+              "hi": 14.877745575062017
+            },
+            "route_completion": {
+              "mean": 0.39795358362317695,
+              "lo": 0.35691343846509105,
+              "hi": 0.44027862594335093
+            },
+            "average_speed": {
+              "mean": 4.925590196439512,
+              "lo": 4.516094276638331,
+              "hi": 5.3525169418792595
+            },
+            "ddr_episode_return": {
+              "mean": -7.314015210904619,
+              "lo": -8.494731676424635,
+              "hi": -6.1422947864237685
+            },
+            "native_episode_return": {
+              "mean": -7.519452699527842,
+              "lo": -8.677594332384094,
+              "hi": -6.38208846664286
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "C",
+      "step": 200000,
+      "mode": "H=5 P1 Safe MPPI",
+      "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/C_p1_bptt/evaluations/00200000/p1_safe_mppi/summary.json",
+      "populations": {
+        "all": {
+          "n": 256,
+          "map_clusters": 256,
+          "bootstrap_draws": 20000,
+          "success_count": 53,
+          "safe_count": 42,
+          "metrics": {
+            "safe_success": {
+              "mean": 16.40625,
+              "lo": 12.109375,
+              "hi": 21.09375
+            },
+            "success": {
+              "mean": 20.703125,
+              "lo": 16.015625,
+              "hi": 25.78125
+            },
+            "collision_rate": {
+              "mean": 21.484375,
+              "lo": 16.40625,
+              "hi": 26.5625
+            },
+            "offroad_rate": {
+              "mean": 33.984375,
+              "lo": 28.125,
+              "hi": 39.84375
+            },
+            "timeout_rate": {
+              "mean": 79.296875,
+              "lo": 74.21875,
+              "hi": 83.984375
+            },
+            "episode_cost": {
+              "mean": 7.6796875,
+              "lo": 5.95693359375,
+              "hi": 9.539160156249991
+            },
+            "discounted_episode_cost": {
+              "mean": 6.748598278515893,
+              "lo": 5.254496765547153,
+              "hi": 8.364865845041795
+            },
+            "route_completion": {
+              "mean": 0.5858033502737213,
+              "lo": 0.548360832110069,
+              "hi": 0.6238322293035093
+            },
+            "average_speed": {
+              "mean": 3.895979697786737,
+              "lo": 3.4958097590683437,
+              "hi": 4.309634191521692
+            },
+            "ddr_episode_return": {
+              "mean": -3.641797014540664,
+              "lo": -4.622385038237575,
+              "hi": -2.7330418916555392
+            },
+            "native_episode_return": {
+              "mean": -3.8548553281771727,
+              "lo": -4.800302788585691,
+              "hi": -2.9757999510370525
+            }
+          }
+        },
+        "outside": {
+          "n": 224,
+          "map_clusters": 224,
+          "bootstrap_draws": 20000,
+          "success_count": 21,
+          "safe_count": 13,
+          "metrics": {
+            "safe_success": {
+              "mean": 5.803571428571429,
+              "lo": 3.125,
+              "hi": 8.928571428571429
+            },
+            "success": {
+              "mean": 9.375,
+              "lo": 5.803571428571429,
+              "hi": 13.392857142857142
+            },
+            "collision_rate": {
+              "mean": 24.553571428571427,
+              "lo": 19.196428571428573,
+              "hi": 30.357142857142858
+            },
+            "offroad_rate": {
+              "mean": 37.5,
+              "lo": 31.25,
+              "hi": 43.75
+            },
+            "timeout_rate": {
+              "mean": 90.625,
+              "lo": 86.60714285714286,
+              "hi": 94.19642857142857
+            },
+            "episode_cost": {
+              "mean": 8.763392857142858,
+              "lo": 6.807924107142857,
+              "hi": 10.834821428571429
+            },
+            "discounted_episode_cost": {
+              "mean": 7.69929088973245,
+              "lo": 6.004566137164901,
+              "hi": 9.489989741642926
+            },
+            "route_completion": {
+              "mean": 0.5266324003128243,
+              "lo": 0.48908497288102465,
+              "hi": 0.563463914550545
+            },
+            "average_speed": {
+              "mean": 4.452548226041985,
+              "lo": 4.045525707026124,
+              "hi": 4.88083578440841
+            },
+            "ddr_episode_return": {
+              "mean": -4.155094725159951,
+              "lo": -5.248518257978355,
+              "hi": -3.1183555122236903
+            },
+            "native_episode_return": {
+              "mean": -4.54840608934534,
+              "lo": -5.587962548069794,
+              "hi": -3.5618694078908932
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "C",
+      "step": 500000,
+      "mode": "Actor-only",
+      "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/C_p1_bptt/evaluations/00500000/actor_only/summary.json",
+      "populations": {
+        "all": {
+          "n": 256,
+          "map_clusters": 256,
+          "bootstrap_draws": 20000,
+          "success_count": 61,
+          "safe_count": 45,
+          "metrics": {
+            "safe_success": {
+              "mean": 17.578125,
+              "lo": 12.890625,
+              "hi": 22.265625
+            },
+            "success": {
+              "mean": 23.828125,
+              "lo": 18.75,
+              "hi": 28.916015624999147
+            },
+            "collision_rate": {
+              "mean": 24.609375,
+              "lo": 19.53125,
+              "hi": 30.078125
+            },
+            "offroad_rate": {
+              "mean": 40.234375,
+              "lo": 33.984375,
+              "hi": 46.09375
+            },
+            "timeout_rate": {
+              "mean": 76.171875,
+              "lo": 71.08398437500001,
+              "hi": 81.25
+            },
+            "episode_cost": {
+              "mean": 9.86328125,
+              "lo": 7.94140625,
+              "hi": 11.9140625
+            },
+            "discounted_episode_cost": {
+              "mean": 8.701674669676049,
+              "lo": 7.025658177745375,
+              "hi": 10.49476147053201
+            },
+            "route_completion": {
+              "mean": 0.6263378963903931,
+              "lo": 0.5864826424550561,
+              "hi": 0.6655971414899945
+            },
+            "average_speed": {
+              "mean": 4.049773331271774,
+              "lo": 3.6258606913148927,
+              "hi": 4.487604091608221
+            },
+            "ddr_episode_return": {
+              "mean": -4.62819855375771,
+              "lo": -5.695670813327862,
+              "hi": -3.6156639141540956
+            },
+            "native_episode_return": {
+              "mean": -4.813649818032083,
+              "lo": -5.85165228246233,
+              "hi": -3.834480770785136
+            }
+          }
+        },
+        "outside": {
+          "n": 224,
+          "map_clusters": 224,
+          "bootstrap_draws": 20000,
+          "success_count": 29,
+          "safe_count": 16,
+          "metrics": {
+            "safe_success": {
+              "mean": 7.142857142857143,
+              "lo": 4.017857142857143,
+              "hi": 10.714285714285714
+            },
+            "success": {
+              "mean": 12.946428571428571,
+              "lo": 8.482142857142858,
+              "hi": 17.410714285714285
+            },
+            "collision_rate": {
+              "mean": 28.125,
+              "lo": 22.321428571428573,
+              "hi": 33.92857142857143
+            },
+            "offroad_rate": {
+              "mean": 44.642857142857146,
+              "lo": 37.94642857142857,
+              "hi": 51.339285714285715
+            },
+            "timeout_rate": {
+              "mean": 87.05357142857143,
+              "lo": 82.58928571428571,
+              "hi": 91.51785714285714
+            },
+            "episode_cost": {
+              "mean": 11.258928571428571,
+              "lo": 9.147321428571429,
+              "hi": 13.567075892857133
+            },
+            "discounted_episode_cost": {
+              "mean": 9.931378193915483,
+              "lo": 8.084989186916179,
+              "hi": 11.948088839162308
+            },
+            "route_completion": {
+              "mean": 0.572957595874735,
+              "lo": 0.531285173410026,
+              "hi": 0.6131043253044234
+            },
+            "average_speed": {
+              "mean": 4.628312378596313,
+              "lo": 4.195401725429819,
+              "hi": 5.075046931244883
+            },
+            "ddr_episode_return": {
+              "mean": -5.282363328500307,
+              "lo": -6.4910784362656315,
+              "hi": -4.171560708780757
+            },
+            "native_episode_return": {
+              "mean": -5.6441712206080945,
+              "lo": -6.810671985113399,
+              "hi": -4.5724004549495625
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "C",
+      "step": 500000,
+      "mode": "H=5 P1 Safe MPPI",
+      "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/C_p1_bptt/evaluations/00500000/p1_safe_mppi/summary.json",
+      "populations": {
+        "all": {
+          "n": 256,
+          "map_clusters": 256,
+          "bootstrap_draws": 20000,
+          "success_count": 75,
+          "safe_count": 57,
+          "metrics": {
+            "safe_success": {
+              "mean": 22.265625,
+              "lo": 17.1875,
+              "hi": 27.34375
+            },
+            "success": {
+              "mean": 29.296875,
+              "lo": 23.828125,
+              "hi": 34.765625
+            },
+            "collision_rate": {
+              "mean": 17.578125,
+              "lo": 12.890625,
+              "hi": 22.265625
+            },
+            "offroad_rate": {
+              "mean": 19.140625,
+              "lo": 14.453125,
+              "hi": 23.828125
+            },
+            "timeout_rate": {
+              "mean": 70.703125,
+              "lo": 65.234375,
+              "hi": 76.171875
+            },
+            "episode_cost": {
+              "mean": 4.18359375,
+              "lo": 2.83203125,
+              "hi": 5.71484375
+            },
+            "discounted_episode_cost": {
+              "mean": 3.6393760034549674,
+              "lo": 2.480885696806623,
+              "hi": 4.96090151285417
+            },
+            "route_completion": {
+              "mean": 0.7289720247149374,
+              "lo": 0.6972343818161528,
+              "hi": 0.7611802626016343
+            },
+            "average_speed": {
+              "mean": 4.222546467608879,
+              "lo": 3.770987278584795,
+              "hi": 4.689256644364319
+            },
+            "ddr_episode_return": {
+              "mean": -1.546968758699137,
+              "lo": -2.349576241849859,
+              "hi": -0.8316902904089373
+            },
+            "native_episode_return": {
+              "mean": -1.9849953204583421,
+              "lo": -2.767983229241532,
+              "hi": -1.294196473340239
+            }
+          }
+        },
+        "outside": {
+          "n": 224,
+          "map_clusters": 224,
+          "bootstrap_draws": 20000,
+          "success_count": 43,
+          "safe_count": 27,
+          "metrics": {
+            "safe_success": {
+              "mean": 12.053571428571429,
+              "lo": 8.035714285714286,
+              "hi": 16.517857142857142
+            },
+            "success": {
+              "mean": 19.196428571428573,
+              "lo": 14.285714285714286,
+              "hi": 24.553571428571427
+            },
+            "collision_rate": {
+              "mean": 20.089285714285715,
+              "lo": 14.732142857142858,
+              "hi": 25.446428571428573
+            },
+            "offroad_rate": {
+              "mean": 20.982142857142858,
+              "lo": 15.625,
+              "hi": 26.339285714285715
+            },
+            "timeout_rate": {
+              "mean": 80.80357142857143,
+              "lo": 75.44642857142857,
+              "hi": 85.71428571428571
+            },
+            "episode_cost": {
+              "mean": 4.772321428571429,
+              "lo": 3.2410714285714284,
+              "hi": 6.477678571428571
+            },
+            "discounted_episode_cost": {
+              "mean": 4.15035828966282,
+              "lo": 2.8367497188015376,
+              "hi": 5.616408752212222
+            },
+            "route_completion": {
+              "mean": 0.6902537425313575,
+              "lo": 0.6554380691199486,
+              "hi": 0.7240730914117643
+            },
+            "average_speed": {
+              "mean": 4.825767391553005,
+              "lo": 4.3612977288007455,
+              "hi": 5.306576315272544
+            },
+            "ddr_episode_return": {
+              "mean": -1.763219795465797,
+              "lo": -2.6682336260259314,
+              "hi": -0.9505839066169379
+            },
+            "native_episode_return": {
+              "mean": -2.4114232233809623,
+              "lo": -3.2762759901925977,
+              "hi": -1.6348345355284621
+            }
+          }
+        }
+      }
+    }
+  ],
+  "archived_references": [
+    {
+      "label": "Structured TD-MPC2 MPPI 500K",
+      "step": 500000,
+      "mode": "MPPI",
+      "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_ddr_v1_struct_enc_10m/evaluations/mppi-00500000.json",
+      "populations": {
+        "all": {
+          "n": 256,
+          "map_clusters": 256,
+          "bootstrap_draws": 20000,
+          "success_count": 106,
+          "safe_count": 75,
+          "metrics": {
+            "safe_success": {
+              "mean": 29.296875,
+              "lo": 23.828125,
+              "hi": 35.15625
+            },
+            "success": {
+              "mean": 41.40625,
+              "lo": 35.546875,
+              "hi": 47.65625
+            },
+            "collision_rate": {
+              "mean": 25.78125,
+              "lo": 20.3125,
+              "hi": 31.25
+            },
+            "offroad_rate": {
+              "mean": 30.078125,
+              "lo": 24.609375,
+              "hi": 35.9375
+            },
+            "timeout_rate": {
+              "mean": 58.59375,
+              "lo": 52.34375,
+              "hi": 64.453125
+            },
+            "episode_cost": {
+              "mean": 8.4375,
+              "lo": 6.56640625,
+              "hi": 10.46484375
+            },
+            "route_completion": {
+              "mean": 0.7428049959910431,
+              "lo": 0.7039840867319106,
+              "hi": 0.7804820290791307
+            },
+            "average_speed": {
+              "mean": 4.689161506905305,
+              "lo": 4.220836269591412,
+              "hi": 5.172157343502975
+            },
+            "native_episode_return": {
+              "mean": -4.026528105525908,
+              "lo": -5.064735199106749,
+              "hi": -3.0668860134069145
+            }
+          }
+        },
+        "outside": {
+          "n": 224,
+          "map_clusters": 224,
+          "bootstrap_draws": 20000,
+          "success_count": 74,
+          "safe_count": 46,
+          "metrics": {
+            "safe_success": {
+              "mean": 20.535714285714285,
+              "lo": 15.178571428571429,
+              "hi": 25.892857142857142
+            },
+            "success": {
+              "mean": 33.035714285714285,
+              "lo": 27.232142857142858,
+              "hi": 39.285714285714285
+            },
+            "collision_rate": {
+              "mean": 29.464285714285715,
+              "lo": 23.660714285714285,
+              "hi": 35.714285714285715
+            },
+            "offroad_rate": {
+              "mean": 33.035714285714285,
+              "lo": 26.785714285714285,
+              "hi": 39.285714285714285
+            },
+            "timeout_rate": {
+              "mean": 66.96428571428571,
+              "lo": 60.714285714285715,
+              "hi": 72.76785714285714
+            },
+            "episode_cost": {
+              "mean": 9.629464285714286,
+              "lo": 7.495535714285714,
+              "hi": 11.884040178571418
+            },
+            "route_completion": {
+              "mean": 0.7060628525611924,
+              "lo": 0.6646518057435864,
+              "hi": 0.7471260073100212
+            },
+            "average_speed": {
+              "mean": 5.3590417221774915,
+              "lo": 4.874346323562477,
+              "hi": 5.85539344884495
+            },
+            "native_episode_return": {
+              "mean": -4.744603549172466,
+              "lo": -5.887677815791622,
+              "hi": -3.6603693259934627
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Structured SPOWL 10M Actor-only",
+      "step": 10000000,
+      "mode": "Actor-only",
+      "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/evaluations/actor_only/step-10000000.json",
+      "populations": {
+        "all": {
+          "n": 256,
+          "map_clusters": 256,
+          "bootstrap_draws": 20000,
+          "success_count": 166,
+          "safe_count": 119,
+          "metrics": {
+            "safe_success": {
+              "mean": 46.484375,
+              "lo": 40.234375,
+              "hi": 52.734375
+            },
+            "success": {
+              "mean": 64.84375,
+              "lo": 58.984375,
+              "hi": 70.703125
+            },
+            "collision_rate": {
+              "mean": 19.921875,
+              "lo": 15.234375,
+              "hi": 25.0
+            },
+            "offroad_rate": {
+              "mean": 13.671875,
+              "lo": 9.765625,
+              "hi": 17.96875
+            },
+            "timeout_rate": {
+              "mean": 35.15625,
+              "lo": 29.296875,
+              "hi": 41.015625
+            },
+            "episode_cost": {
+              "mean": 3.50390625,
+              "lo": 2.2890625,
+              "hi": 4.890625
+            },
+            "discounted_episode_cost": {
+              "mean": 3.151454531629394,
+              "lo": 2.0806479245247647,
+              "hi": 4.366379605835278
+            },
+            "route_completion": {
+              "mean": 0.8773973612451692,
+              "lo": 0.8483520143953596,
+              "hi": 0.9045217489400039
+            },
+            "average_speed": {
+              "mean": 5.537810155915522,
+              "lo": 5.118171597147349,
+              "hi": 5.959605796535044
+            },
+            "ddr_episode_return": {
+              "mean": -0.6422307742183445,
+              "lo": -1.4126295532249318,
+              "hi": 0.03910211197498909
+            },
+            "native_episode_return": {
+              "mean": -1.1667452983079514,
+              "lo": -1.8807519562720718,
+              "hi": -0.5458524777013309
+            }
+          }
+        },
+        "outside": {
+          "n": 224,
+          "map_clusters": 224,
+          "bootstrap_draws": 20000,
+          "success_count": 134,
+          "safe_count": 89,
+          "metrics": {
+            "safe_success": {
+              "mean": 39.732142857142854,
+              "lo": 33.482142857142854,
+              "hi": 45.982142857142854
+            },
+            "success": {
+              "mean": 59.82142857142857,
+              "lo": 53.57142857142857,
+              "hi": 66.07142857142857
+            },
+            "collision_rate": {
+              "mean": 22.767857142857142,
+              "lo": 17.410714285714285,
+              "hi": 28.125
+            },
+            "offroad_rate": {
+              "mean": 14.732142857142858,
+              "lo": 10.267857142857142,
+              "hi": 19.642857142857142
+            },
+            "timeout_rate": {
+              "mean": 40.17857142857143,
+              "lo": 33.92857142857143,
+              "hi": 46.42857142857143
+            },
+            "episode_cost": {
+              "mean": 3.9955357142857144,
+              "lo": 2.624888392857143,
+              "hi": 5.571540178571419
+            },
+            "discounted_episode_cost": {
+              "mean": 3.5927337504335926,
+              "lo": 2.3908643218973267,
+              "hi": 4.972887212711862
+            },
+            "route_completion": {
+              "mean": 0.8598826985659077,
+              "lo": 0.8276709329570453,
+              "hi": 0.8900300464000512
+            },
+            "average_speed": {
+              "mean": 6.328925892474882,
+              "lo": 5.943358152306777,
+              "hi": 6.710720648866336
+            },
+            "ddr_episode_return": {
+              "mean": -0.7294080917998952,
+              "lo": -1.6029923181700836,
+              "hi": 0.046249452042705655
+            },
+            "native_episode_return": {
+              "mean": -1.476280340923373,
+              "lo": -2.2902308861864165,
+              "hi": -0.7735414490258891
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Structured SPOWL 10M \u9690\u5f0f H=3 MPPI",
+      "step": 10000000,
+      "mode": "\u9690\u5f0f H=3 MPPI",
+      "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/evaluations/full_spowl/step-10000000.json",
+      "populations": {
+        "all": {
+          "n": 256,
+          "map_clusters": 256,
+          "bootstrap_draws": 20000,
+          "success_count": 184,
+          "safe_count": 127,
+          "metrics": {
+            "safe_success": {
+              "mean": 49.609375,
+              "lo": 43.359375,
+              "hi": 55.859375
+            },
+            "success": {
+              "mean": 71.875,
+              "lo": 66.40625,
+              "hi": 77.34375
+            },
+            "collision_rate": {
+              "mean": 21.875,
+              "lo": 16.796875,
+              "hi": 26.953125
+            },
+            "offroad_rate": {
+              "mean": 10.9375,
+              "lo": 7.421875,
+              "hi": 14.84375
+            },
+            "timeout_rate": {
+              "mean": 28.125,
+              "lo": 22.65625,
+              "hi": 33.59375
+            },
+            "episode_cost": {
+              "mean": 2.82421875,
+              "lo": 1.94921875,
+              "hi": 3.83984375
+            },
+            "discounted_episode_cost": {
+              "mean": 2.5709422511000954,
+              "lo": 1.7887826421169992,
+              "hi": 3.4730031975453644
+            },
+            "route_completion": {
+              "mean": 0.8926672179618625,
+              "lo": 0.8645769278826791,
+              "hi": 0.9182883783388546
+            },
+            "average_speed": {
+              "mean": 5.771517106744136,
+              "lo": 5.34230208568879,
+              "hi": 6.20189093086594
+            },
+            "ddr_episode_return": {
+              "mean": -0.25620611340588795,
+              "lo": -0.8348419230914773,
+              "hi": 0.2555289808100008
+            },
+            "native_episode_return": {
+              "mean": -0.8066181857878512,
+              "lo": -1.325970829610002,
+              "hi": -0.35878210304897407
+            }
+          }
+        },
+        "outside": {
+          "n": 224,
+          "map_clusters": 224,
+          "bootstrap_draws": 20000,
+          "success_count": 152,
+          "safe_count": 98,
+          "metrics": {
+            "safe_success": {
+              "mean": 43.75,
+              "lo": 37.5,
+              "hi": 50.44642857142857
+            },
+            "success": {
+              "mean": 67.85714285714286,
+              "lo": 61.607142857142854,
+              "hi": 73.66071428571429
+            },
+            "collision_rate": {
+              "mean": 25.0,
+              "lo": 19.642857142857142,
+              "hi": 30.803571428571427
+            },
+            "offroad_rate": {
+              "mean": 11.160714285714286,
+              "lo": 7.142857142857143,
+              "hi": 15.625
+            },
+            "timeout_rate": {
+              "mean": 32.142857142857146,
+              "lo": 26.339285714285715,
+              "hi": 38.392857142857146
+            },
+            "episode_cost": {
+              "mean": 3.2142857142857144,
+              "lo": 2.21875,
+              "hi": 4.370535714285714
+            },
+            "discounted_episode_cost": {
+              "mean": 2.924826858400109,
+              "lo": 2.036862245532171,
+              "hi": 3.948589782805331
+            },
+            "route_completion": {
+              "mean": 0.8773339633849859,
+              "lo": 0.8461738713031111,
+              "hi": 0.9063115694255347
+            },
+            "average_speed": {
+              "mean": 6.596019550564727,
+              "lo": 6.213712119711441,
+              "hi": 6.978960531657185
+            },
+            "ddr_episode_return": {
+              "mean": -0.28596606615598474,
+              "lo": -0.9431191140599696,
+              "hi": 0.3035884732167647
+            },
+            "native_episode_return": {
+              "mean": -1.0647064980432586,
+              "lo": -1.6488537580476499,
+              "hi": -0.5630634829451691
+            }
+          }
+        }
+      }
+    }
+  ],
+  "unavailable_references": []
+}

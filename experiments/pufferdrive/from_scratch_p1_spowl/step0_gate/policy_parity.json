@@ -1,0 +1,5 @@
+{
+  "native_fixed_eps_action_difference": 0.0,
+  "native_fixed_eps_entropy_difference": 0.0,
+  "N_latents": 16
+}

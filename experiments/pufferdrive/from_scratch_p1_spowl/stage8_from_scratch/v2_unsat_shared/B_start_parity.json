@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "initial": {
+    "differences": {
+      "model": 0.0,
+      "optim": 0.0,
+      "pi": 0.0,
+      "scale": 0.0,
+      "rng": 0.0,
+      "env": 0.0,
+      "collector": 0.0,
+      "buffer": 0.0,
+      "mean": 0.0
+    },
+    "steps": 1000,
+    "rows": 901,
+    "native_snapshot": true,
+    "same_background_RNN": true,
+    "replay_instantiated_independently": true
+  },
+  "gradient": {
+    "loss_abs": 0.0,
+    "action_max_abs": 0.0,
+    "five_channel_B": 7.450580596923828e-09,
+    "five_channel_C": 1.862645149230957e-08,
+    "four_way": 2.2351741790771484e-08,
+    "raw_cross_step": {
+      "B": {
+        "window": 0.0,
+        "terminal": 0.0
+      },
+      "C": {
+        "window": 0.0006968551315367222,
+        "terminal": 6.964995691305376e-08
+      }
+    }
+  }
+}

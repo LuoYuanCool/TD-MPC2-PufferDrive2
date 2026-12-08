@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "formal_updates": 0,
+  "initial_parity": {
+    "differences": {
+      "model": 0.0,
+      "optim": 0.0,
+      "pi": 0.0,
+      "scale": 0.0,
+      "rng": 0.0,
+      "env": 0.0,
+      "collector": 0.0,
+      "buffer": 0.0,
+      "mean": 0.0
+    },
+    "steps": 1000,
+    "rows": 901,
+    "native_snapshot": true,
+    "same_background_RNN": true,
+    "replay_instantiated_independently": true
+  },
+  "fp32_tanh": [
+    {
+      "mu_abs": 2.200000047683716,
+      "tanh": 0.9757431149482727,
+      "jacobian": 0.047925375401973724,
+      "presat_derivative": 0.13862945139408112,
+      "exact_zero": false
+    },
+    {
+      "mu_abs": 3.0,
+      "tanh": 0.9950547814369202,
+      "jacobian": 0.00986598152667284,
+      "presat_derivative": 1.5783514976501465,
+      "exact_zero": false
+    },
+    {
+      "mu_abs": 5.0,
+      "tanh": 0.9999092221260071,
+      "jacobian": 0.0001815475116018206,
+      "presat_derivative": 5.5999956130981445,
+      "exact_zero": false
+    },
+    {
+      "mu_abs": 9.0,
+      "tanh": 0.9999999403953552,
+      "jacobian": 1.1920928955078125e-07,
+      "presat_derivative": 13.600000381469727,
+      "exact_zero": false
+    },
+    {
+      "mu_abs": 25.0,
+      "tanh": 1.0,
+      "jacobian": 0.0,
+      "presat_derivative": 45.599998474121094,
+      "exact_zero": true
+    }
+  ],
+  "B_C_gradient": {
+    "channel_norms": {
+      "reward": 0.3023653030395508,
+      "geo": 0.29285839200019836,
+      "AL": 0.0,
+      "entropy": 0.015265470370650291,
+      "presat": 1.6419194892591804e-09
+    },
+    "rho_presat": 5.4302508206171444e-09,
+    "rho_presat_total": 2.68951449983598e-09,
+    "cos_presat_reward": -0.0023974960204213858,
+    "rho_geo": 0.9685581624962752,
+    "rho_AL": 0.0,
+    "cos_win_local_temporal": 0.9898989200592041,
+    "cos_window_terminal": -0.11796892434358597,
+    "term_q": 0.0,
+    "term_c": 0.010259058326482773,
+    "G_win_local": 0.27574989199638367,
+    "G_win_temporal": 0.3104618787765503,
+    "G_term_local": 0.0025434866547584534,
+    "G_term_temporal": 3.590929918573238e-05,
+    "g": -0.273747056722641,
+    "weight": 0.0,
+    "proof": {
+      "loss_abs": 0.0,
+      "action_max_abs": 0.0,
+      "five_channel_B": 7.450580596923828e-09,
+      "five_channel_C": 1.862645149230957e-08,
+      "four_way": 2.2351741790771484e-08,
+      "raw_cross_step": {
+        "B": {
+          "window": 0.0,
+          "terminal": 0.0
+        },
+        "C": {
+          "window": 0.0006968551315367222,
+          "terminal": 6.964995691305376e-08
+        }
+      }
+    }
+  },
+  "cuda_graph_equivalence": {
+    "B": {
+      "model": 7.450580596923828e-09,
+      "optim": 0.0,
+      "pi": 1.1641532182693481e-09,
+      "scale": 0.0,
+      "loss": 2.9802322387695312e-08
+    },
+    "C": {
+      "model": 1.1920928955078125e-07,
+      "optim": 0.0,
+      "pi": 8.346978574991226e-08,
+      "scale": 0.0,
+      "loss": 7.092952728271484e-06
+    }
+  },
+  "atomic_resume": {
+    "exact": true,
+    "continuous": 64,
+    "split": [
+      32,
+      32
+    ],
+    "updates": 64,
+    "differences": {
+      "model": 0.0,
+      "optim": 0.0,
+      "pi": 0.0,
+      "scale": 0.0,
+      "protocol": 0.0,
+      "arm": 0.0,
+      "step": 0.0,
+      "updates": 0.0,
+      "env": 0.0,
+      "collector": 0.0,
+      "buffer": 0.0,
+      "mean": 0.0,
+      "rng": 0.0,
+      "learning_rates": 0.0,
+      "v2_settings": 0.0
+    },
+    "graph_recaptured": true,
+    "frozen_settings": {
+      "version": "v2_unsat",
+      "H": 5,
+      "seed": 1,
+      "lambda_sat": 0.005,
+      "log_std_min": -5.0,
+      "log_std_max": -0.5,
+      "log_std_dif": 4.5,
+      "mu_margin": 2.2,
+      "softplus_beta": 5.0
+    }
+  },
+  "policy_output_parity": {
+    "actions": true,
+    "raw_tanh_exact": true,
+    "rng_next": true,
+    "entropy": true,
+    "scaled_entropy": true,
+    "std_bounds": [
+      -5.0,
+      -0.5
+    ],
+    "states": 256
+  }
+}

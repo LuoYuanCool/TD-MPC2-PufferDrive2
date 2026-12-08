@@ -1,0 +1,18 @@
+[Unit]
+Description=P1-SPOWL Stage 8 C-only training and validation (Seed 1, H=5)
+ConditionPathExists=/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/reports/engineering_preflight.json
+
+[Service]
+Type=simple
+WorkingDirectory=/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch
+ExecStart=/bin/bash /home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/run_preflight.sh pipeline.py --c-only
+StandardOutput=append:/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/reports/pipeline_c_only.log
+StandardError=inherit
+KillMode=mixed
+TimeoutStopSec=120
+Restart=on-failure
+RestartSec=45
+RestartPreventExitStatus=78
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,18 @@
+[Unit]
+Description=Resume the single-GPU From-Scratch P1-SPOWL Stage 8 experiment
+ConditionPathExists=/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/reports/engineering_preflight.json
+
+[Service]
+Type=simple
+WorkingDirectory=/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch
+ExecStart=/bin/bash /home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/boot_stage8.sh
+StandardOutput=append:/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/reports/pipeline.log
+StandardError=inherit
+KillMode=mixed
+TimeoutStopSec=120
+Restart=on-failure
+RestartSec=45
+RestartPreventExitStatus=1 78
+
+[Install]
+WantedBy=default.target
