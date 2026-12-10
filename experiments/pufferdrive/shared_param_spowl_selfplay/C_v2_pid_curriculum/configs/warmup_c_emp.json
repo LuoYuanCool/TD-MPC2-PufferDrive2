@@ -1,0 +1,24 @@
+{
+  "gamma_cost": 0.997,
+  "horizon": 3,
+  "replay_episodes_retained": 2418,
+  "eligible_episodes": 1667,
+  "legal_windows": 60482,
+  "window_state_occurrences": 241928,
+  "terminated_episodes": 1692,
+  "truncated_episodes": 1414,
+  "event_counts": {
+    "normal": 61013,
+    "collision": 2503,
+    "offroad": 1059
+  },
+  "sampler_weighting": "Equal eligible episodes, equal legal 4-step starts inside each, equal 4 positions (exact match to BatchedReplay.sample_updates & cost_budget.py).",
+  "c_emp_equal_episode": 1.157072742445252,
+  "c_emp_equal_window": 2.196928869993775,
+  "c_emp_t0_episode_mean": 1.8946642511494158,
+  "c_emp_adopted": 1.157072742445252,
+  "d_old_exact": 0.2987392118022703,
+  "d_start": 1.157072742445252,
+  "d_end": 0.578536371222626,
+  "curriculum_active": true
+}

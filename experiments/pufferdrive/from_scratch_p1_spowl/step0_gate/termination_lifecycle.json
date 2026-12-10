@@ -1,0 +1,72 @@
+{
+  "full_replay": {
+    "n": 40960,
+    "goal": 6610,
+    "terms": 247,
+    "disagreements": 6363,
+    "incidents": 751,
+    "incident_and_goal": 3,
+    "agreement": {
+      "N_scenes": 1008,
+      "mean": 0.8637823051290313,
+      "ci95": [
+        0.8431155451278219,
+        0.8837698310866093
+      ],
+      "percentiles": {
+        "5": 0.0,
+        "50": 1.0,
+        "95": 1.0,
+        "99": 1.0,
+        "100": 1.0
+      }
+    }
+  },
+  "original_life": {
+    "n": 25805,
+    "goal": 166,
+    "terms": 166,
+    "disagreements": 0,
+    "incidents": 599,
+    "incident_and_goal": 3,
+    "agreement": {
+      "N_scenes": 877,
+      "mean": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "percentiles": {
+        "5": 1.0,
+        "50": 1.0,
+        "95": 1.0,
+        "99": 1.0,
+        "100": 1.0
+      }
+    }
+  },
+  "respawn_life": {
+    "n": 15155,
+    "goal": 6444,
+    "terms": 81,
+    "disagreements": 6363,
+    "incidents": 152,
+    "incident_and_goal": 0,
+    "agreement": {
+      "N_scenes": 418,
+      "mean": 0.6545541946571766,
+      "ci95": [
+        0.6110913423933674,
+        0.6975052860453541
+      ],
+      "percentiles": {
+        "5": 0.0,
+        "50": 1.0,
+        "95": 1.0,
+        "99": 1.0,
+        "100": 1.0
+      }
+    }
+  },
+  "rule": "Native reach uses distance < 2 m, speed <= 100 m/s, and !current_goal_reached. Replay does not contain the post-respawn armed latch. Original-life eligible states have obs[6]==0. The physical actor explicitly uses phys.active at t=0 and never imagines respawn; native Replay keeps the exact terminated labels and incidents do not clear the imagined alive mask."
+}

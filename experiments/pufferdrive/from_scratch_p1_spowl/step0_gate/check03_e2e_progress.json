@@ -1,0 +1,47 @@
+{
+  "A": {
+    "n_steps": 256,
+    "planner": "full_spowl H3, implicit",
+    "seconds": 18.250026435001928,
+    "SPS": 14.027376941713069,
+    "time_hours": {
+      "200K_1seed": 3.9605092089847935,
+      "1M_3seeds": 59.4076381347719,
+      "2M_3seeds": 118.8152762695438
+    },
+    "temp_clone_updates_executed": 260,
+    "mode": "CapturedUpdate",
+    "new_episodes": 0,
+    "master_versions_unchanged": true
+  },
+  "B": {
+    "n_steps": 256,
+    "planner": "full_spowl H3, implicit",
+    "seconds": 31.567807977000484,
+    "SPS": 8.109527281289699,
+    "time_hours": {
+      "200K_1seed": 6.850652772786564,
+      "1M_3seeds": 102.75979159179845,
+      "2M_3seeds": 205.5195831835969
+    },
+    "temp_clone_updates_executed": 260,
+    "mode": "CapturedUpdate",
+    "new_episodes": 0,
+    "master_versions_unchanged": true
+  },
+  "C": {
+    "n_steps": 256,
+    "planner": "full_spowl H3, implicit",
+    "seconds": 39.4215281450015,
+    "SPS": 6.493913656983889,
+    "time_hours": {
+      "200K_1seed": 8.555019128689562,
+      "1M_3seeds": 128.32528693034342,
+      "2M_3seeds": 256.65057386068685
+    },
+    "temp_clone_updates_executed": 260,
+    "mode": "CapturedUpdate",
+    "new_episodes": 0,
+    "master_versions_unchanged": true
+  }
+}

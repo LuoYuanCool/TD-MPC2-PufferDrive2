@@ -1,0 +1,32 @@
+{
+  "/home/liangshuang/tdmpc2/tdmpc2": {
+    "files": 60,
+    "total_bytes": 2002342,
+    "max_mtime_ns": 1795260448812822238
+  },
+  "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/B_v2_unsat": {
+    "files": 66,
+    "total_bytes": 4011840543,
+    "max_mtime_ns": 1796649135034245329
+  },
+  "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/C_v2_unsat": {
+    "files": 67,
+    "total_bytes": 4454890184,
+    "max_mtime_ns": 1796623612482987259
+  },
+  "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/C_p1_bptt": {
+    "files": 122,
+    "total_bytes": 5561477889,
+    "max_mtime_ns": 1796538393768026139
+  },
+  "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/v2_unsat_shared": {
+    "files": 47,
+    "total_bytes": 8405880153,
+    "max_mtime_ns": 1796649147310649975
+  },
+  "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage8_from_scratch/reports/readonly_150k_and_ablations": {
+    "files": 659,
+    "total_bytes": 441120713,
+    "max_mtime_ns": 1796723983836221377
+  }
+}

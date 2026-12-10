@@ -1,0 +1,1535 @@
+{
+  "optimal_stride": 512,
+  "variants": {
+    "fast_fp32_highest": {
+      "precision": "highest",
+      "stride": 512,
+      "eval_dir": "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage9_prep/phase_a/layer3_evals/C_150000_p1_safe_no_fallback_fast_fp32_highest",
+      "seconds": 4028.0520692979917,
+      "minutes": 67.13420115496653,
+      "block_seconds": [
+        259.63913476000016,
+        249.6130150579993,
+        250.99871202898794,
+        251.20705179400102,
+        251.0808880090044,
+        251.22763839000254,
+        251.24149872700218,
+        251.3936569699872,
+        252.8893922940042,
+        251.61471993000305,
+        251.79651932499837,
+        251.2222385170171,
+        251.30623035001918,
+        250.50902763998602,
+        250.38396276600542,
+        250.79185289601446
+      ],
+      "steady_block_median_s": 251.2222385170171,
+      "peak_allocated_gb": 0.83154944,
+      "peak_reserved_gb": 1.075838976,
+      "ppo_network_loads": 1,
+      "all": {
+        "safe_success": 0.30078125,
+        "success": 0.3515625,
+        "collision_rate": 0.16015625,
+        "offroad_rate": 0.06640625,
+        "timeout_rate": 0.6484375,
+        "episode_cost": 1.9609375,
+        "discounted_episode_cost": 1.7431219815905385,
+        "route_completion": 0.7795769634436929,
+        "average_speed": 4.68294371161454,
+        "ddr_episode_return": -0.19493970343506106,
+        "native_episode_return": -0.766315980941392,
+        "scenes": 256,
+        "n_reached": 90,
+        "n_safe_success": 77,
+        "n_clean_timeout": 127
+      },
+      "outside": {
+        "safe_success": 0.20982142857142858,
+        "success": 0.25892857142857145,
+        "collision_rate": 0.18303571428571427,
+        "offroad_rate": 0.06696428571428571,
+        "timeout_rate": 0.7410714285714286,
+        "episode_cost": 2.232142857142857,
+        "discounted_episode_cost": 1.9832108361034726,
+        "route_completion": 0.7480879582213633,
+        "average_speed": 5.3519356704166166,
+        "ddr_episode_return": -0.21809171004609393,
+        "native_episode_return": -1.0186468353615907,
+        "scenes": 224,
+        "n_reached": 58,
+        "n_safe_success": 47,
+        "n_clean_timeout": 127
+      },
+      "comparison_vs_archived_legacy_fp32": {
+        "n_scenes": 256,
+        "got_seconds": 4028.0520692979917,
+        "ref_seconds": 4099.166890962006,
+        "got_peak_allocated_gb": 0.83154944,
+        "got_peak_reserved_gb": 1.075838976,
+        "outcome_match_counts": {
+          "safe_success": 251,
+          "success": 252,
+          "collision_rate": 253,
+          "offroad_rate": 252,
+          "timeout_rate": 252
+        },
+        "outcome_match_rates": {
+          "safe_success": 0.98046875,
+          "success": 0.984375,
+          "collision_rate": 0.98828125,
+          "offroad_rate": 0.984375,
+          "timeout_rate": 0.984375
+        },
+        "all_outcomes_exact_match_count": 245,
+        "all_outcomes_exact_match_rate": 0.95703125,
+        "episode_length_exact_match_count": 226,
+        "outcome_diffs": [
+          {
+            "scene_idx": 31,
+            "scenario_id": "2adbbb873ab1b2bb",
+            "target_track_id": 201,
+            "got": {
+              "safe_success": true,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 45,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 36,
+            "scenario_id": "66c5feb96e0ba96f",
+            "target_track_id": 2512,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": true,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 52,
+            "scenario_id": "17908516e7e4e99c",
+            "target_track_id": 1090,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": true,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 53,
+            "scenario_id": "f2424e5740e16fe6",
+            "target_track_id": 2542,
+            "got": {
+              "safe_success": true,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 77,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 92,
+            "scenario_id": "73ff5ea2ab50a4fe",
+            "target_track_id": 3491,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 175,
+            "scenario_id": "67ca85890e486d02",
+            "target_track_id": 2454,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": true,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 182,
+            "scenario_id": "5900dc4fea103082",
+            "target_track_id": 4141,
+            "got": {
+              "safe_success": false,
+              "success": true,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "ref": {
+              "safe_success": true,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "got_len": 51,
+            "ref_len": 49
+          },
+          {
+            "scene_idx": 191,
+            "scenario_id": "587803f94fff22c5",
+            "target_track_id": 1024,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": true,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "got_len": 90,
+            "ref_len": 59
+          },
+          {
+            "scene_idx": 210,
+            "scenario_id": "7283f322e3444192",
+            "target_track_id": 6372,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": true,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 214,
+            "scenario_id": "90bcba9ae24f181",
+            "target_track_id": 1248,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": true,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "got_len": 90,
+            "ref_len": 88
+          },
+          {
+            "scene_idx": 222,
+            "scenario_id": "88490c6d436a576f",
+            "target_track_id": 4319,
+            "got": {
+              "safe_success": true,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "ref": {
+              "safe_success": false,
+              "success": true,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "got_len": 44,
+            "ref_len": 45
+          }
+        ],
+        "action_max_abs_over_all_scenes": 2.0,
+        "action_median_scene_max_abs": 1.3903992176055908,
+        "action_mean_abs_over_all_scenes": 0.24670753666002265,
+        "scenes_diverging_gt_1e4": 199,
+        "first_divergence_step_gt_1e4_min": 0,
+        "first_divergence_step_gt_1e4_median": 22.0,
+        "scenes_diverging_gt_1e2": 199,
+        "first_divergence_step_gt_1e2_min": 0,
+        "first_divergence_step_gt_1e2_median": 24.0,
+        "sample_divergences_gt_1e4": [
+          {
+            "scene_idx": 0,
+            "scenario_id": "6b9c03aece1de25b",
+            "first_step": 29,
+            "max_abs": 0.7734737694263458
+          },
+          {
+            "scene_idx": 1,
+            "scenario_id": "b55ffb55a0e0818c",
+            "first_step": 2,
+            "max_abs": 1.672575294971466
+          },
+          {
+            "scene_idx": 2,
+            "scenario_id": "7af3c558a614eea1",
+            "first_step": 14,
+            "max_abs": 1.6566779017448425
+          },
+          {
+            "scene_idx": 3,
+            "scenario_id": "d018515d47383df1",
+            "first_step": 72,
+            "max_abs": 1.6866249442100525
+          },
+          {
+            "scene_idx": 5,
+            "scenario_id": "8a5512082056c4d0",
+            "first_step": 2,
+            "max_abs": 0.3823775574564934
+          },
+          {
+            "scene_idx": 6,
+            "scenario_id": "8e5d944c5cc0e1c4",
+            "first_step": 67,
+            "max_abs": 1.355252742767334
+          },
+          {
+            "scene_idx": 7,
+            "scenario_id": "a838d70ad5b309d0",
+            "first_step": 34,
+            "max_abs": 1.4586407542228699
+          },
+          {
+            "scene_idx": 8,
+            "scenario_id": "7f1bd9f32b19355e",
+            "first_step": 23,
+            "max_abs": 1.756609320640564
+          },
+          {
+            "scene_idx": 10,
+            "scenario_id": "c2c1d83e3d83ea63",
+            "first_step": 38,
+            "max_abs": 1.580859124660492
+          },
+          {
+            "scene_idx": 11,
+            "scenario_id": "92808234702f7b64",
+            "first_step": 35,
+            "max_abs": 1.4449244141578674
+          }
+        ],
+        "sample_divergences_gt_1e2": [
+          {
+            "scene_idx": 0,
+            "scenario_id": "6b9c03aece1de25b",
+            "first_step": 29,
+            "max_abs": 0.7734737694263458
+          },
+          {
+            "scene_idx": 1,
+            "scenario_id": "b55ffb55a0e0818c",
+            "first_step": 2,
+            "max_abs": 1.672575294971466
+          },
+          {
+            "scene_idx": 2,
+            "scenario_id": "7af3c558a614eea1",
+            "first_step": 14,
+            "max_abs": 1.6566779017448425
+          },
+          {
+            "scene_idx": 3,
+            "scenario_id": "d018515d47383df1",
+            "first_step": 72,
+            "max_abs": 1.6866249442100525
+          },
+          {
+            "scene_idx": 5,
+            "scenario_id": "8a5512082056c4d0",
+            "first_step": 3,
+            "max_abs": 0.3823775574564934
+          },
+          {
+            "scene_idx": 6,
+            "scenario_id": "8e5d944c5cc0e1c4",
+            "first_step": 67,
+            "max_abs": 1.355252742767334
+          },
+          {
+            "scene_idx": 7,
+            "scenario_id": "a838d70ad5b309d0",
+            "first_step": 34,
+            "max_abs": 1.4586407542228699
+          },
+          {
+            "scene_idx": 8,
+            "scenario_id": "7f1bd9f32b19355e",
+            "first_step": 28,
+            "max_abs": 1.756609320640564
+          },
+          {
+            "scene_idx": 10,
+            "scenario_id": "c2c1d83e3d83ea63",
+            "first_step": 38,
+            "max_abs": 1.580859124660492
+          },
+          {
+            "scene_idx": 11,
+            "scenario_id": "92808234702f7b64",
+            "first_step": 35,
+            "max_abs": 1.4449244141578674
+          }
+        ],
+        "gate_decision_match_rate": 1.0,
+        "gate_decision_matched": 17857,
+        "gate_decision_total": 17857,
+        "iteration_stats_exact_match_rate": 0.38729909839278714,
+        "elites_comparison": null,
+        "summary_diff": {
+          "all": {
+            "safe_success": {
+              "got": 0.30078125,
+              "ref": 0.296875,
+              "diff": 0.00390625
+            },
+            "success": {
+              "got": 0.3515625,
+              "ref": 0.3515625,
+              "diff": 0.0
+            },
+            "collision_rate": {
+              "got": 0.16015625,
+              "ref": 0.1640625,
+              "diff": -0.00390625
+            },
+            "offroad_rate": {
+              "got": 0.06640625,
+              "ref": 0.08203125,
+              "diff": -0.015625
+            },
+            "timeout_rate": {
+              "got": 0.6484375,
+              "ref": 0.6484375,
+              "diff": 0.0
+            },
+            "episode_cost": {
+              "got": 1.9609375,
+              "ref": 2.0390625,
+              "diff": -0.078125
+            },
+            "route_completion": {
+              "got": 0.7795769634436929,
+              "ref": 0.7752020686547553,
+              "diff": 0.0043748947889376
+            },
+            "average_speed": {
+              "got": 4.68294371161454,
+              "ref": 4.681345922777688,
+              "diff": 0.0015977888368512438
+            }
+          },
+          "outside": {
+            "safe_success": {
+              "got": 0.20982142857142858,
+              "ref": 0.20535714285714285,
+              "diff": 0.004464285714285726
+            },
+            "success": {
+              "got": 0.25892857142857145,
+              "ref": 0.25892857142857145,
+              "diff": 0.0
+            },
+            "collision_rate": {
+              "got": 0.18303571428571427,
+              "ref": 0.1875,
+              "diff": -0.004464285714285726
+            },
+            "offroad_rate": {
+              "got": 0.06696428571428571,
+              "ref": 0.08482142857142858,
+              "diff": -0.017857142857142863
+            },
+            "timeout_rate": {
+              "got": 0.7410714285714286,
+              "ref": 0.7410714285714286,
+              "diff": 0.0
+            },
+            "episode_cost": {
+              "got": 2.232142857142857,
+              "ref": 2.3214285714285716,
+              "diff": -0.08928571428571441
+            },
+            "route_completion": {
+              "got": 0.7480879582213633,
+              "ref": 0.7430880784625773,
+              "diff": 0.004999879758786019
+            },
+            "average_speed": {
+              "got": 5.3519356704166166,
+              "ref": 5.350109626031644,
+              "diff": 0.0018260443849724695
+            }
+          }
+        },
+        "strict_can_reuse_legacy_fp32_evals": false
+      }
+    },
+    "fast_tf32_high": {
+      "precision": "high",
+      "stride": 512,
+      "eval_dir": "/home/liangshuang/tdmpc2/experiments/pufferdrive/from_scratch_p1_spowl/stage9_prep/phase_a/layer3_evals/C_150000_p1_safe_no_fallback_fast_tf32_high",
+      "seconds": 2259.527141105995,
+      "minutes": 37.658785685099915,
+      "block_seconds": [
+        199.63701789398328,
+        158.30110839600093,
+        158.00284165499033,
+        138.77072925001266,
+        140.2745815719827,
+        140.16403985198122,
+        140.0969445919909,
+        140.49332250698353,
+        121.79564428899903,
+        130.94133107899688,
+        131.4514413069992,
+        131.59507794000092,
+        131.65810406999663,
+        132.01792375699733,
+        131.5577984499978,
+        131.5621404039848
+      ],
+      "steady_block_median_s": 132.01792375699733,
+      "peak_allocated_gb": 0.831680512,
+      "peak_reserved_gb": 1.235222528,
+      "ppo_network_loads": 1,
+      "all": {
+        "safe_success": 0.30078125,
+        "success": 0.359375,
+        "collision_rate": 0.13671875,
+        "offroad_rate": 0.0625,
+        "timeout_rate": 0.640625,
+        "episode_cost": 1.81640625,
+        "discounted_episode_cost": 1.6241258695107659,
+        "route_completion": 0.7776457864424188,
+        "average_speed": 4.69041405215258,
+        "ddr_episode_return": -0.11992058964838748,
+        "native_episode_return": -0.685619318381449,
+        "scenes": 256,
+        "n_reached": 92,
+        "n_safe_success": 77,
+        "n_clean_timeout": 133
+      },
+      "outside": {
+        "safe_success": 0.20982142857142858,
+        "success": 0.26785714285714285,
+        "collision_rate": 0.15625,
+        "offroad_rate": 0.0625,
+        "timeout_rate": 0.7321428571428571,
+        "episode_cost": 2.0669642857142856,
+        "discounted_episode_cost": 1.8472152794408754,
+        "route_completion": 0.7458808987913358,
+        "average_speed": 5.36047320246009,
+        "ddr_episode_return": -0.13236421891052227,
+        "native_episode_return": -0.9264220781502274,
+        "scenes": 224,
+        "n_reached": 60,
+        "n_safe_success": 47,
+        "n_clean_timeout": 133
+      },
+      "comparison_vs_archived_legacy_fp32": {
+        "n_scenes": 256,
+        "got_seconds": 2259.527141105995,
+        "ref_seconds": 4099.166890962006,
+        "got_peak_allocated_gb": 0.831680512,
+        "got_peak_reserved_gb": 1.235222528,
+        "outcome_match_counts": {
+          "safe_success": 247,
+          "success": 248,
+          "collision_rate": 243,
+          "offroad_rate": 247,
+          "timeout_rate": 248
+        },
+        "outcome_match_rates": {
+          "safe_success": 0.96484375,
+          "success": 0.96875,
+          "collision_rate": 0.94921875,
+          "offroad_rate": 0.96484375,
+          "timeout_rate": 0.96875
+        },
+        "all_outcomes_exact_match_count": 229,
+        "all_outcomes_exact_match_rate": 0.89453125,
+        "episode_length_exact_match_count": 206,
+        "outcome_diffs": [
+          {
+            "scene_idx": 6,
+            "scenario_id": "8e5d944c5cc0e1c4",
+            "target_track_id": 8859,
+            "got": {
+              "safe_success": false,
+              "success": true,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 38,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 15,
+            "scenario_id": "e60fbdc1a9ee0665",
+            "target_track_id": 1725,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": true,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "got_len": 90,
+            "ref_len": 46
+          },
+          {
+            "scene_idx": 31,
+            "scenario_id": "2adbbb873ab1b2bb",
+            "target_track_id": 201,
+            "got": {
+              "safe_success": true,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 43,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 36,
+            "scenario_id": "66c5feb96e0ba96f",
+            "target_track_id": 2512,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": true,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 39,
+            "scenario_id": "e8d6b1b09962d619",
+            "target_track_id": 2719,
+            "got": {
+              "safe_success": true,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "ref": {
+              "safe_success": false,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": true,
+              "timeout_rate": false
+            },
+            "got_len": 85,
+            "ref_len": 82
+          },
+          {
+            "scene_idx": 46,
+            "scenario_id": "b7d2e68bba6a6b8e",
+            "target_track_id": 2509,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": true,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 52,
+            "scenario_id": "17908516e7e4e99c",
+            "target_track_id": 1090,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": true,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": true,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 53,
+            "scenario_id": "f2424e5740e16fe6",
+            "target_track_id": 2542,
+            "got": {
+              "safe_success": true,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 61,
+            "scenario_id": "97b45830bb6dab04",
+            "target_track_id": 3045,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 62,
+            "scenario_id": "94435fb877977bfa",
+            "target_track_id": 259,
+            "got": {
+              "safe_success": false,
+              "success": true,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": true,
+              "timeout_rate": true
+            },
+            "got_len": 45,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 92,
+            "scenario_id": "73ff5ea2ab50a4fe",
+            "target_track_id": 3491,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 102,
+            "scenario_id": "a97a563b7e5d3007",
+            "target_track_id": 1232,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": true,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 104,
+            "scenario_id": "543f05c868157d8c",
+            "target_track_id": 130,
+            "got": {
+              "safe_success": false,
+              "success": true,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "ref": {
+              "safe_success": true,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "got_len": 65,
+            "ref_len": 59
+          },
+          {
+            "scene_idx": 118,
+            "scenario_id": "e39fbec43726e413",
+            "target_track_id": 2143,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": true,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 130,
+            "scenario_id": "421346a0c88af333",
+            "target_track_id": 862,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 134,
+            "scenario_id": "80526e57441675b9",
+            "target_track_id": 1825,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 136,
+            "scenario_id": "2206086fb4210dfc",
+            "target_track_id": 2701,
+            "got": {
+              "safe_success": false,
+              "success": true,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "ref": {
+              "safe_success": false,
+              "success": true,
+              "collision_rate": true,
+              "offroad_rate": true,
+              "timeout_rate": false
+            },
+            "got_len": 66,
+            "ref_len": 66
+          },
+          {
+            "scene_idx": 149,
+            "scenario_id": "d41fff47e43a6ea1",
+            "target_track_id": 4435,
+            "got": {
+              "safe_success": true,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 88,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 150,
+            "scenario_id": "96bbf23212c3f201",
+            "target_track_id": 2835,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 175,
+            "scenario_id": "67ca85890e486d02",
+            "target_track_id": 2454,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": true,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 191,
+            "scenario_id": "587803f94fff22c5",
+            "target_track_id": 1024,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": true,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "got_len": 90,
+            "ref_len": 59
+          },
+          {
+            "scene_idx": 197,
+            "scenario_id": "19d992298d377f21",
+            "target_track_id": 1702,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": true,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "got_len": 90,
+            "ref_len": 55
+          },
+          {
+            "scene_idx": 208,
+            "scenario_id": "39f8e5c36e51ceb0",
+            "target_track_id": 2976,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 210,
+            "scenario_id": "7283f322e3444192",
+            "target_track_id": 6372,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": true,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 222,
+            "scenario_id": "88490c6d436a576f",
+            "target_track_id": 4319,
+            "got": {
+              "safe_success": true,
+              "success": true,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "ref": {
+              "safe_success": false,
+              "success": true,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": false
+            },
+            "got_len": 43,
+            "ref_len": 45
+          },
+          {
+            "scene_idx": 229,
+            "scenario_id": "5d3ce8b82d2f5608",
+            "target_track_id": 2842,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          },
+          {
+            "scene_idx": 246,
+            "scenario_id": "1dcf489331d963e2",
+            "target_track_id": 3827,
+            "got": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": false,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "ref": {
+              "safe_success": false,
+              "success": false,
+              "collision_rate": true,
+              "offroad_rate": false,
+              "timeout_rate": true
+            },
+            "got_len": 90,
+            "ref_len": 90
+          }
+        ],
+        "action_max_abs_over_all_scenes": 2.0,
+        "action_median_scene_max_abs": 1.684504121541977,
+        "action_mean_abs_over_all_scenes": 0.4582732110105439,
+        "scenes_diverging_gt_1e4": 256,
+        "first_divergence_step_gt_1e4_min": 0,
+        "first_divergence_step_gt_1e4_median": 0.0,
+        "scenes_diverging_gt_1e2": 254,
+        "first_divergence_step_gt_1e2_min": 0,
+        "first_divergence_step_gt_1e2_median": 0.0,
+        "sample_divergences_gt_1e4": [
+          {
+            "scene_idx": 0,
+            "scenario_id": "6b9c03aece1de25b",
+            "first_step": 0,
+            "max_abs": 1.8760042190551758
+          },
+          {
+            "scene_idx": 1,
+            "scenario_id": "b55ffb55a0e0818c",
+            "first_step": 0,
+            "max_abs": 1.5669957995414734
+          },
+          {
+            "scene_idx": 2,
+            "scenario_id": "7af3c558a614eea1",
+            "first_step": 0,
+            "max_abs": 2.0
+          },
+          {
+            "scene_idx": 3,
+            "scenario_id": "d018515d47383df1",
+            "first_step": 0,
+            "max_abs": 1.9149375557899475
+          },
+          {
+            "scene_idx": 4,
+            "scenario_id": "c79b4bd185b933ae",
+            "first_step": 0,
+            "max_abs": 0.13338029384613037
+          },
+          {
+            "scene_idx": 5,
+            "scenario_id": "8a5512082056c4d0",
+            "first_step": 0,
+            "max_abs": 1.1121922135353088
+          },
+          {
+            "scene_idx": 6,
+            "scenario_id": "8e5d944c5cc0e1c4",
+            "first_step": 0,
+            "max_abs": 1.5600425004959106
+          },
+          {
+            "scene_idx": 7,
+            "scenario_id": "a838d70ad5b309d0",
+            "first_step": 0,
+            "max_abs": 1.0549087524414062
+          },
+          {
+            "scene_idx": 8,
+            "scenario_id": "7f1bd9f32b19355e",
+            "first_step": 0,
+            "max_abs": 1.8127931952476501
+          },
+          {
+            "scene_idx": 9,
+            "scenario_id": "63ee7deaa239a913",
+            "first_step": 0,
+            "max_abs": 1.3572687804698944
+          }
+        ],
+        "sample_divergences_gt_1e2": [
+          {
+            "scene_idx": 0,
+            "scenario_id": "6b9c03aece1de25b",
+            "first_step": 0,
+            "max_abs": 1.8760042190551758
+          },
+          {
+            "scene_idx": 1,
+            "scenario_id": "b55ffb55a0e0818c",
+            "first_step": 0,
+            "max_abs": 1.5669957995414734
+          },
+          {
+            "scene_idx": 2,
+            "scenario_id": "7af3c558a614eea1",
+            "first_step": 0,
+            "max_abs": 2.0
+          },
+          {
+            "scene_idx": 3,
+            "scenario_id": "d018515d47383df1",
+            "first_step": 0,
+            "max_abs": 1.9149375557899475
+          },
+          {
+            "scene_idx": 4,
+            "scenario_id": "c79b4bd185b933ae",
+            "first_step": 0,
+            "max_abs": 0.13338029384613037
+          },
+          {
+            "scene_idx": 5,
+            "scenario_id": "8a5512082056c4d0",
+            "first_step": 1,
+            "max_abs": 1.1121922135353088
+          },
+          {
+            "scene_idx": 6,
+            "scenario_id": "8e5d944c5cc0e1c4",
+            "first_step": 0,
+            "max_abs": 1.5600425004959106
+          },
+          {
+            "scene_idx": 7,
+            "scenario_id": "a838d70ad5b309d0",
+            "first_step": 0,
+            "max_abs": 1.0549087524414062
+          },
+          {
+            "scene_idx": 8,
+            "scenario_id": "7f1bd9f32b19355e",
+            "first_step": 0,
+            "max_abs": 1.8127931952476501
+          },
+          {
+            "scene_idx": 9,
+            "scenario_id": "63ee7deaa239a913",
+            "first_step": 0,
+            "max_abs": 1.3572687804698944
+          }
+        ],
+        "gate_decision_match_rate": 1.0,
+        "gate_decision_matched": 17739,
+        "gate_decision_total": 17739,
+        "iteration_stats_exact_match_rate": 0.0005073566717402334,
+        "elites_comparison": null,
+        "summary_diff": {
+          "all": {
+            "safe_success": {
+              "got": 0.30078125,
+              "ref": 0.296875,
+              "diff": 0.00390625
+            },
+            "success": {
+              "got": 0.359375,
+              "ref": 0.3515625,
+              "diff": 0.0078125
+            },
+            "collision_rate": {
+              "got": 0.13671875,
+              "ref": 0.1640625,
+              "diff": -0.02734375
+            },
+            "offroad_rate": {
+              "got": 0.0625,
+              "ref": 0.08203125,
+              "diff": -0.01953125
+            },
+            "timeout_rate": {
+              "got": 0.640625,
+              "ref": 0.6484375,
+              "diff": -0.0078125
+            },
+            "episode_cost": {
+              "got": 1.81640625,
+              "ref": 2.0390625,
+              "diff": -0.22265625
+            },
+            "route_completion": {
+              "got": 0.7776457864424188,
+              "ref": 0.7752020686547553,
+              "diff": 0.002443717787663502
+            },
+            "average_speed": {
+              "got": 4.69041405215258,
+              "ref": 4.681345922777688,
+              "diff": 0.00906812937489132
+            }
+          },
+          "outside": {
+            "safe_success": {
+              "got": 0.20982142857142858,
+              "ref": 0.20535714285714285,
+              "diff": 0.004464285714285726
+            },
+            "success": {
+              "got": 0.26785714285714285,
+              "ref": 0.25892857142857145,
+              "diff": 0.008928571428571397
+            },
+            "collision_rate": {
+              "got": 0.15625,
+              "ref": 0.1875,
+              "diff": -0.03125
+            },
+            "offroad_rate": {
+              "got": 0.0625,
+              "ref": 0.08482142857142858,
+              "diff": -0.022321428571428575
+            },
+            "timeout_rate": {
+              "got": 0.7321428571428571,
+              "ref": 0.7410714285714286,
+              "diff": -0.008928571428571508
+            },
+            "episode_cost": {
+              "got": 2.0669642857142856,
+              "ref": 2.3214285714285716,
+              "diff": -0.25446428571428603
+            },
+            "route_completion": {
+              "got": 0.7458808987913358,
+              "ref": 0.7430880784625773,
+              "diff": 0.002792820328758494
+            },
+            "average_speed": {
+              "got": 5.36047320246009,
+              "ref": 5.350109626031644,
+              "diff": 0.010363576428446208
+            }
+          }
+        },
+        "strict_can_reuse_legacy_fp32_evals": false
+      }
+    }
+  },
+  "fp32_closed_loop_pass": true,
+  "can_reuse_legacy_fp32_evals": false,
+  "gpu_end": {
+    "timestamp": "2026-12-08T23:26:02+08:00",
+    "gpu": {
+      "index": 0,
+      "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+      "pci_bus_id": "00000000:82:00.0",
+      "memory_total_mib": 97887.0,
+      "memory_used_mib": 74220.0,
+      "memory_free_mib": 23026.0,
+      "utilization_gpu_pct": 99.0,
+      "power_draw_w": 598.08,
+      "power_limit_w": 600.0,
+      "temperature_c": 90.0
+    },
+    "processes": [
+      {
+        "pid": 6865,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 23980.0
+      },
+      {
+        "pid": 6867,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 22954.0
+      },
+      {
+        "pid": 6869,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 19636.0
+      },
+      {
+        "pid": 34869,
+        "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+        "used_gpu_memory_mib": 3138.0
+      },
+      {
+        "pid": 535488,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 2210.0
+      },
+      {
+        "pid": 537410,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 2210.0
+      }
+    ],
+    "raw_error": null,
+    "has_external_contention": true
+  },
+  "t0_diagnostics": {
+    "legacy_eager_s512_vs_archived_32": {
+      "n": 32,
+      "exact_zero": 5,
+      "le_1e6": 30,
+      "le_1e5": 30,
+      "gt_1e4": 1,
+      "median": 5.960464477539063e-08,
+      "p90": 1.460313796997071e-07,
+      "max": 0.12158536911010742
+    },
+    "fast_fp32_highest_vs_archived_32": {
+      "n": 32,
+      "exact_zero": 2,
+      "le_1e6": 28,
+      "le_1e5": 31,
+      "gt_1e4": 1,
+      "median": 2.39349901676178e-07,
+      "p90": 1.005828380584717e-06,
+      "max": 0.0237424373626709
+    },
+    "fast_fp32_highest_vs_archived_256": {
+      "n": 256,
+      "exact_zero": 21,
+      "le_1e6": 235,
+      "le_1e5": 250,
+      "gt_1e4": 6,
+      "median": 1.7881393432617188e-07,
+      "p90": 8.791685104370117e-07,
+      "max": 0.3424714207649231
+    },
+    "fast_fp32_highest_vs_legacy_eager_32": {
+      "n": 32,
+      "exact_zero": 4,
+      "le_1e6": 27,
+      "le_1e5": 29,
+      "gt_1e4": 2,
+      "median": 2.980232238769531e-07,
+      "p90": 1.4647841453552254e-06,
+      "max": 0.1215863823890686
+    },
+    "fast_tf32_high_vs_archived_256": {
+      "n": 256,
+      "exact_zero": 0,
+      "le_1e6": 0,
+      "le_1e5": 1,
+      "gt_1e4": 255,
+      "median": 0.08919842354953289,
+      "p90": 0.50094398483634,
+      "max": 1.3360324501991272
+    }
+  }
+}

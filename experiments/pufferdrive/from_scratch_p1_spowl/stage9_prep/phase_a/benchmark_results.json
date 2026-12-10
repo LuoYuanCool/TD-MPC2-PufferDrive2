@@ -1,0 +1,3691 @@
+{
+  "results": {
+    "A/legacy_stage8_fp32": {
+      "arm": "A",
+      "variant": "legacy_stage8_fp32",
+      "precision": "highest",
+      "gpu_replay": false,
+      "compile_update": false,
+      "compile_planner": false,
+      "repeats": 3,
+      "ticks_per_repeat": 8,
+      "env_steps_per_repeat": 128,
+      "compile_warmup_seconds": 4.503875669994159,
+      "e2e_env_sps": {
+        "median": 12.456242212519523,
+        "p95": 13.29748425124653,
+        "mean": 12.766983912013117,
+        "min": 12.453753934636959,
+        "max": 13.390955588882864,
+        "raw": [
+          12.456242212519523,
+          12.453753934636959,
+          13.390955588882864
+        ]
+      },
+      "grad_update_sps": {
+        "median": 18.17440877474517,
+        "p95": 18.296449288281277,
+        "mean": 18.203937138158626,
+        "min": 18.127393294389865,
+        "max": 18.310009345340845,
+        "raw": [
+          18.127393294389865,
+          18.17440877474517,
+          18.310009345340845
+        ]
+      },
+      "single_update_ms": {
+        "median": 55.022422593992815,
+        "p95": 55.15085887977875,
+        "mean": 54.93416293241656,
+        "min": 54.61493662505745,
+        "max": 55.16512957819941,
+        "raw": [
+          55.16512957819941,
+          55.022422593992815,
+          54.61493662505745
+        ]
+      },
+      "online_planner_ms": {
+        "median": 379.3069770617876,
+        "p95": 379.31193994409114,
+        "mean": 379.21843741666333,
+        "min": 379.03584381274413,
+        "max": 379.3124913754582,
+        "raw": [
+          379.03584381274413,
+          379.3069770617876,
+          379.3124913754582
+        ]
+      },
+      "tick_breakdown_ms": {
+        "planner": {
+          "median": 390.67363800131716,
+          "p95": 407.13512979564257,
+          "mean": 374.6339631676771,
+          "min": 263.4488329931628,
+          "max": 447.9528020019643,
+          "raw": [
+            388.5934049903881,
+            447.9528020019643,
+            385.00126599683426,
+            301.0598109976854,
+            407.43217899580486,
+            400.17246699426323,
+            375.28548401314765,
+            327.00413701240905,
+            405.4518509947229,
+            399.8940330056939,
+            349.85374700045213,
+            400.8619320229627,
+            392.75387101224624,
+            379.11221900139935,
+            296.07442201813683,
+            405.0863299926277,
+            401.63144600228406,
+            369.9813410057686,
+            378.916928981198,
+            395.14462900115177,
+            395.1780399947893,
+            263.4488329931628,
+            396.18357399012893,
+            329.140368005028
+          ]
+        },
+        "env_and_replay_write": {
+          "median": 32.92672299721744,
+          "p95": 38.48875839175889,
+          "mean": 29.86913729182561,
+          "min": 18.06512600160204,
+          "max": 38.941686012549326,
+          "raw": [
+            18.45655098441057,
+            37.72761998698115,
+            33.01368199754506,
+            31.549043022096157,
+            33.02551998058334,
+            34.17104302207008,
+            33.12171500874683,
+            25.848521996522322,
+            33.00269701867364,
+            38.5191639943514,
+            32.91460499167442,
+            18.658202985534444,
+            32.938841002760455,
+            38.31645997706801,
+            28.37950599496253,
+            34.60280899889767,
+            22.6884970034007,
+            32.682418008334935,
+            18.06512600160204,
+            38.941686012549326,
+            33.306581986835226,
+            28.709869016893208,
+            19.741663010790944,
+            18.477473000530154
+          ]
+        },
+        "16_sequential_updates": {
+          "median": 849.5523025048897,
+          "p95": 960.6406606355448,
+          "mean": 849.8611679181826,
+          "min": 585.5137839971576,
+          "max": 989.726829022402,
+          "raw": [
+            826.8540780118201,
+            826.1827650130726,
+            921.986707020551,
+            913.491637998959,
+            795.886870007962,
+            887.4538569943979,
+            935.262797982432,
+            884.5313400088344,
+            800.1345839875285,
+            927.9625600029249,
+            915.919146995293,
+            820.1495390094351,
+            823.0071229918394,
+            989.726829022402,
+            911.6958990052808,
+            801.4865540026221,
+            836.8653549987357,
+            965.1191069860943,
+            862.2392500110436,
+            808.6001529882196,
+            898.4983770060353,
+            694.2663730005734,
+            585.5137839971576,
+            763.8333429931663
+          ]
+        }
+      },
+      "gpu_utilization_pct": {
+        "median": 98.625,
+        "p95": 98.7375,
+        "mean": 98.625,
+        "min": 98.5,
+        "max": 98.75,
+        "raw": [
+          98.5,
+          98.75,
+          98.625
+        ]
+      },
+      "peak_allocated_gb": 0.700316672,
+      "peak_reserved_gb": 1.497366528,
+      "stage9_500k_train_only_hours_from_e2e_sps_median": 11.150143560093461,
+      "stage9_500k_train_only_hours_from_e2e_sps_worst_repeat": 11.152371374755099,
+      "replay_vram_audit": null,
+      "gpu_snapshot_before": {
+        "timestamp": "2026-12-08T23:31:34+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 74220.0,
+          "memory_free_mib": 23026.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 594.21,
+          "power_limit_w": 600.0,
+          "temperature_c": 90.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      },
+      "gpu_snapshot_after": {
+        "timestamp": "2026-12-08T23:32:45+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 76399.0,
+          "memory_free_mib": 20847.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 590.41,
+          "power_limit_w": 600.0,
+          "temperature_c": 89.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 542114,
+            "process_name": "/home/liangshuang/tdmpc2/.venv/bin/python",
+            "used_gpu_memory_mib": 2174.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      }
+    },
+    "A/fast_fp32_highest": {
+      "arm": "A",
+      "variant": "fast_fp32_highest",
+      "precision": "highest",
+      "gpu_replay": true,
+      "compile_update": true,
+      "compile_planner": true,
+      "repeats": 3,
+      "ticks_per_repeat": 8,
+      "env_steps_per_repeat": 128,
+      "compile_warmup_seconds": 22.333350255008554,
+      "e2e_env_sps": {
+        "median": 20.15351325298392,
+        "p95": 20.314707720185943,
+        "mean": 20.0573434109246,
+        "min": 19.68589876324815,
+        "max": 20.332618216541725,
+        "raw": [
+          20.15351325298392,
+          20.332618216541725,
+          19.68589876324815
+        ]
+      },
+      "grad_update_sps": {
+        "median": 41.16015743380717,
+        "p95": 41.18495645306087,
+        "mean": 40.636553559673324,
+        "min": 39.561791345568196,
+        "max": 41.18771189964461,
+        "raw": [
+          39.561791345568196,
+          41.18771189964461,
+          41.16015743380717
+        ]
+      },
+      "single_update_ms": {
+        "median": 24.295339530908677,
+        "p95": 25.178756609329866,
+        "mean": 24.61711320302129,
+        "min": 24.279086015667417,
+        "max": 25.276914062487776,
+        "raw": [
+          25.276914062487776,
+          24.279086015667417,
+          24.295339530908677
+        ]
+      },
+      "online_planner_ms": {
+        "median": 234.21165637591912,
+        "p95": 277.64174126386933,
+        "mean": 250.1299348756826,
+        "min": 233.71084199970937,
+        "max": 282.46730625141936,
+        "raw": [
+          233.71084199970937,
+          234.21165637591912,
+          282.46730625141936
+        ]
+      },
+      "tick_breakdown_ms": {
+        "planner": {
+          "median": 291.2931955070235,
+          "p95": 318.38679206121014,
+          "mean": 293.732029623546,
+          "min": 280.76771399355493,
+          "max": 326.94009799160995,
+          "raw": [
+            286.25698998803273,
+            308.99693301762454,
+            290.4913400125224,
+            293.87451900402084,
+            296.2393030175008,
+            290.38353098439984,
+            282.5738009996712,
+            286.692319001304,
+            299.78063798625953,
+            296.3011559913866,
+            292.5328050041571,
+            287.9020480031613,
+            284.43718201015145,
+            288.59531198395416,
+            292.09505100152455,
+            320.0438260100782,
+            290.20685600698926,
+            286.41341099864803,
+            287.076848995639,
+            294.4286409765482,
+            294.115333002992,
+            326.94009799160995,
+            292.42305498337373,
+            280.76771399355493
+          ]
+        },
+        "env_and_replay_write": {
+          "median": 90.94101398659404,
+          "p95": 154.09377195319394,
+          "mean": 98.9866814573664,
+          "min": 79.7021790058352,
+          "max": 189.04122500680387,
+          "raw": [
+            91.3237820204813,
+            93.58479297952726,
+            90.9414259949699,
+            83.63836599164642,
+            85.15666800667532,
+            89.53915900201537,
+            99.22907297732309,
+            98.03823500988074,
+            79.7021790058352,
+            83.76986198709346,
+            89.08835699548945,
+            93.37281400803477,
+            95.68366999155842,
+            89.46859301067889,
+            85.3287540085148,
+            87.26152998860925,
+            93.44860399141908,
+            90.94060197821818,
+            91.55469099641778,
+            85.29772100155242,
+            83.52054000715725,
+            189.04122500680387,
+            152.34783201594837,
+            154.40187900094315
+          ]
+        },
+        "16_sequential_updates": {
+          "median": 400.7586925145006,
+          "p95": 435.2084458907484,
+          "mean": 404.82113046042895,
+          "min": 389.8425710212905,
+          "max": 453.10990800498985,
+          "raw": [
+            436.5450319892261,
+            389.8425710212905,
+            402.1770719846245,
+            395.1384320098441,
+            396.9166659808252,
+            410.17698700306937,
+            395.70269602700137,
+            453.10990800498985,
+            397.29098600219004,
+            406.0363630123902,
+            400.15317901270464,
+            398.56281797983684,
+            400.2813800179865,
+            395.30822000233456,
+            427.6344579993747,
+            403.175804996863,
+            401.9929459900595,
+            401.23600501101464,
+            395.206348010106,
+            402.14521100278944,
+            398.6783849832136,
+            395.58431701152585,
+            407.0920340018347,
+            405.71931199519895
+          ]
+        }
+      },
+      "gpu_utilization_pct": {
+        "median": 97.75,
+        "p95": 97.75,
+        "mean": 97.75,
+        "min": 97.75,
+        "max": 97.75,
+        "raw": [
+          97.75,
+          97.75,
+          97.75
+        ]
+      },
+      "peak_allocated_gb": 5.75773952,
+      "peak_reserved_gb": 6.572474368,
+      "stage9_500k_train_only_hours_from_e2e_sps_median": 6.891547252602474,
+      "stage9_500k_train_only_hours_from_e2e_sps_worst_repeat": 7.055247543392953,
+      "replay_vram_audit": {
+        "capacity": 1000000,
+        "bytes_per_row": 5065,
+        "total_bytes": 5065000000,
+        "total_gb": 5.065,
+        "total_gib": 4.717148840427399,
+        "gpu_total_gib": 94.96624755859375,
+        "gpu_free_before_alloc_gib": 21.2100830078125,
+        "reserved_training_mppi_gib": 5.0,
+        "headroom_after_replay_gib": 16.4929341673851,
+        "fits_with_reserve": true,
+        "fields": {
+          "action": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "anchor_first_lifecycle": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "clean_goal": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "cost": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "episode": {
+            "shape": [],
+            "dtype": "torch.int64",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "event": {
+            "shape": [],
+            "dtype": "torch.uint8",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "first_lifecycle": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "has_prev": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "initial_goal_distance": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "map_instance": {
+            "shape": [],
+            "dtype": "torch.int64",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "obs": {
+            "shape": [
+              1121
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4484,
+            "total_bytes_at_capacity": 4484000000,
+            "total_gb_at_capacity": 4.484,
+            "total_gib_at_capacity": 4.176050424575806
+          },
+          "partner_has": {
+            "shape": [
+              31
+            ],
+            "dtype": "torch.bool",
+            "bytes_per_row": 31,
+            "total_bytes_at_capacity": 31000000,
+            "total_gb_at_capacity": 0.031,
+            "total_gib_at_capacity": 0.028870999813079834
+          },
+          "partner_history": {
+            "shape": [
+              31,
+              4
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 496,
+            "total_bytes_at_capacity": 496000000,
+            "total_gb_at_capacity": 0.496,
+            "total_gib_at_capacity": 0.46193599700927734
+          },
+          "prev_action": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "reward": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "terminated": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "truncated": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          }
+        }
+      },
+      "gpu_snapshot_before": {
+        "timestamp": "2026-12-08T23:33:41+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 74220.0,
+          "memory_free_mib": 23026.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 600.01,
+          "power_limit_w": 600.0,
+          "temperature_c": 89.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      },
+      "gpu_snapshot_after": {
+        "timestamp": "2026-12-08T23:34:42+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 83457.0,
+          "memory_free_mib": 13790.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 597.09,
+          "power_limit_w": 600.0,
+          "temperature_c": 88.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543329,
+            "process_name": "/home/liangshuang/tdmpc2/.venv/bin/python",
+            "used_gpu_memory_mib": 7016.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      }
+    },
+    "A/fast_tf32_high": {
+      "arm": "A",
+      "variant": "fast_tf32_high",
+      "precision": "high",
+      "gpu_replay": true,
+      "compile_update": true,
+      "compile_planner": true,
+      "repeats": 3,
+      "ticks_per_repeat": 8,
+      "env_steps_per_repeat": 128,
+      "compile_warmup_seconds": 42.309392548020696,
+      "e2e_env_sps": {
+        "median": 38.7762296093766,
+        "p95": 39.08812505068816,
+        "mean": 38.1568381373118,
+        "min": 36.571504702836016,
+        "max": 39.12278009972278,
+        "raw": [
+          38.7762296093766,
+          39.12278009972278,
+          36.571504702836016
+        ]
+      },
+      "grad_update_sps": {
+        "median": 73.41843731762341,
+        "p95": 73.4547213883734,
+        "mean": 73.37374123487336,
+        "min": 73.24403343520659,
+        "max": 73.45875295179006,
+        "raw": [
+          73.41843731762341,
+          73.24403343520659,
+          73.45875295179006
+        ]
+      },
+      "single_update_ms": {
+        "median": 13.620556859223143,
+        "p95": 13.649745997190621,
+        "mean": 13.628875906306348,
+        "min": 13.613081624953338,
+        "max": 13.652989234742563,
+        "raw": [
+          13.620556859223143,
+          13.652989234742563,
+          13.613081624953338
+        ]
+      },
+      "online_planner_ms": {
+        "median": 87.34871981323522,
+        "p95": 89.68473056247603,
+        "mean": 88.0972709795363,
+        "min": 86.99880581298203,
+        "max": 89.94428731239168,
+        "raw": [
+          87.34871981323522,
+          89.94428731239168,
+          86.99880581298203
+        ]
+      },
+      "tick_breakdown_ms": {
+        "planner": {
+          "median": 85.53100250719581,
+          "p95": 101.30096656503156,
+          "mean": 86.75765304603071,
+          "min": 70.41950200800784,
+          "max": 113.10225698980503,
+          "raw": [
+            82.49459401122294,
+            83.10298199648969,
+            113.10225698980503,
+            91.94793200003915,
+            89.1619189933408,
+            81.85760900960304,
+            74.66099099838175,
+            76.07202301733196,
+            79.94203001726419,
+            88.10718401218764,
+            94.89243500865996,
+            96.42510901903734,
+            86.31976900505833,
+            75.58100001187995,
+            70.41950200800784,
+            72.34169798903167,
+            101.72735701780766,
+            94.22225001617335,
+            98.81200999370776,
+            94.7676679934375,
+            84.74223600933328,
+            71.86317601008341,
+            98.8847539993003,
+            80.73518797755241
+          ]
+        },
+        "env_and_replay_write": {
+          "median": 93.44521898310632,
+          "p95": 158.4080856948276,
+          "mean": 100.83584453604999,
+          "min": 80.71940499939956,
+          "max": 161.79202499915846,
+          "raw": [
+            92.42747898679227,
+            88.27722299611196,
+            111.06559299514629,
+            82.00870399014093,
+            85.45958600006998,
+            92.0040860073641,
+            99.8178769950755,
+            100.26374997687526,
+            94.46295897942036,
+            84.32366600027308,
+            81.7232069966849,
+            89.16190400486812,
+            92.11859898641706,
+            98.15585898468271,
+            106.0371009807568,
+            100.19280199776404,
+            100.96542397513986,
+            80.71940499939956,
+            82.03172500361688,
+            86.64103600312956,
+            94.7013070108369,
+            157.06360500189476,
+            158.64534699358046,
+            161.79202499915846
+          ]
+        },
+        "16_sequential_updates": {
+          "median": 232.24581700924318,
+          "p95": 234.516232398164,
+          "mean": 231.77431475172247,
+          "min": 226.24679800355807,
+          "max": 252.62514399946667,
+          "raw": [
+            229.13756599882618,
+            232.9955369932577,
+            232.2060200094711,
+            234.56316199735738,
+            232.28561400901526,
+            231.77833898807876,
+            232.71431899047457,
+            227.02970600221306,
+            226.60823102341965,
+            232.41486301412806,
+            232.91211598552763,
+            233.04065398406237,
+            227.42297299555503,
+            227.06042201025411,
+            227.8283660125453,
+            252.62514399946667,
+            226.24679800355807,
+            232.20050800591707,
+            232.3404340131674,
+            232.37673900439404,
+            231.8516529921908,
+            234.17469099513255,
+            226.51940101059154,
+            234.25029800273478
+          ]
+        }
+      },
+      "gpu_utilization_pct": {
+        "median": 98.0,
+        "p95": 98.0,
+        "mean": 97.83333333333333,
+        "min": 97.5,
+        "max": 98.0,
+        "raw": [
+          98.0,
+          98.0,
+          97.5
+        ]
+      },
+      "peak_allocated_gb": 5.67973888,
+      "peak_reserved_gb": 6.528434176,
+      "stage9_500k_train_only_hours_from_e2e_sps_median": 3.5818048915024923,
+      "stage9_500k_train_only_hours_from_e2e_sps_worst_repeat": 3.7977351497412806,
+      "replay_vram_audit": {
+        "capacity": 1000000,
+        "bytes_per_row": 5065,
+        "total_bytes": 5065000000,
+        "total_gb": 5.065,
+        "total_gib": 4.717148840427399,
+        "gpu_total_gib": 94.96624755859375,
+        "gpu_free_before_alloc_gib": 19.5889892578125,
+        "reserved_training_mppi_gib": 5.0,
+        "headroom_after_replay_gib": 14.871840417385101,
+        "fits_with_reserve": true,
+        "fields": {
+          "action": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "anchor_first_lifecycle": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "clean_goal": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "cost": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "episode": {
+            "shape": [],
+            "dtype": "torch.int64",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "event": {
+            "shape": [],
+            "dtype": "torch.uint8",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "first_lifecycle": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "has_prev": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "initial_goal_distance": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "map_instance": {
+            "shape": [],
+            "dtype": "torch.int64",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "obs": {
+            "shape": [
+              1121
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4484,
+            "total_bytes_at_capacity": 4484000000,
+            "total_gb_at_capacity": 4.484,
+            "total_gib_at_capacity": 4.176050424575806
+          },
+          "partner_has": {
+            "shape": [
+              31
+            ],
+            "dtype": "torch.bool",
+            "bytes_per_row": 31,
+            "total_bytes_at_capacity": 31000000,
+            "total_gb_at_capacity": 0.031,
+            "total_gib_at_capacity": 0.028870999813079834
+          },
+          "partner_history": {
+            "shape": [
+              31,
+              4
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 496,
+            "total_bytes_at_capacity": 496000000,
+            "total_gb_at_capacity": 0.496,
+            "total_gib_at_capacity": 0.46193599700927734
+          },
+          "prev_action": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "reward": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "terminated": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "truncated": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          }
+        }
+      },
+      "gpu_snapshot_before": {
+        "timestamp": "2026-12-08T23:34:47+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 76435.0,
+          "memory_free_mib": 20811.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 599.93,
+          "power_limit_w": 600.0,
+          "temperature_c": 89.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      },
+      "gpu_snapshot_after": {
+        "timestamp": "2026-12-08T23:35:49+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 83413.0,
+          "memory_free_mib": 13834.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 582.99,
+          "power_limit_w": 600.0,
+          "temperature_c": 89.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 544019,
+            "process_name": "/home/liangshuang/tdmpc2/.venv/bin/python",
+            "used_gpu_memory_mib": 6972.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      }
+    },
+    "B/legacy_stage8_fp32": {
+      "arm": "B",
+      "variant": "legacy_stage8_fp32",
+      "precision": "highest",
+      "gpu_replay": false,
+      "compile_update": false,
+      "compile_planner": false,
+      "repeats": 3,
+      "ticks_per_repeat": 8,
+      "env_steps_per_repeat": 128,
+      "compile_warmup_seconds": 7.170865960011724,
+      "e2e_env_sps": {
+        "median": 10.898496737400517,
+        "p95": 10.955586205000744,
+        "mean": 10.904570521948592,
+        "min": 10.853285349266713,
+        "max": 10.961929479178547,
+        "raw": [
+          10.853285349266713,
+          10.898496737400517,
+          10.961929479178547
+        ]
+      },
+      "grad_update_sps": {
+        "median": 14.900869693173465,
+        "p95": 15.36206519019247,
+        "mean": 15.008764842252171,
+        "min": 14.712115699277362,
+        "max": 15.413309134305692,
+        "raw": [
+          15.413309134305692,
+          14.712115699277362,
+          14.900869693173465
+        ]
+      },
+      "single_update_ms": {
+        "median": 67.11017682800957,
+        "p95": 67.88508797944814,
+        "mean": 66.65345354682965,
+        "min": 64.8789945939825,
+        "max": 67.97118921849687,
+        "raw": [
+          64.8789945939825,
+          67.97118921849687,
+          67.11017682800957
+        ]
+      },
+      "online_planner_ms": {
+        "median": 353.1887315621134,
+        "p95": 354.56174236842344,
+        "mean": 353.4814928122311,
+        "min": 352.5414477498998,
+        "max": 354.7142991246801,
+        "raw": [
+          352.5414477498998,
+          354.7142991246801,
+          353.1887315621134
+        ]
+      },
+      "tick_breakdown_ms": {
+        "planner": {
+          "median": 352.3074429976987,
+          "p95": 367.93659365794156,
+          "mean": 354.9404942107988,
+          "min": 337.0288440200966,
+          "max": 411.06282800319605,
+          "raw": [
+            348.88460900401697,
+            345.80480100703426,
+            357.1146230096929,
+            351.8326430057641,
+            411.06282800319605,
+            357.9996900225524,
+            345.010937016923,
+            352.4758580024354,
+            359.54196300008334,
+            349.2394050117582,
+            355.2676200051792,
+            352.1390279929619,
+            343.0524699797388,
+            364.9193579913117,
+            350.3052640007809,
+            352.6384760043584,
+            346.4613840042148,
+            350.968090002425,
+            360.23465197649784,
+            337.0288440200966,
+            368.46904701087624,
+            346.3241650024429,
+            354.00946298614144,
+            357.7866429986898
+          ]
+        },
+        "env_and_replay_write": {
+          "median": 27.04678851296194,
+          "p95": 33.17874625645345,
+          "mean": 27.475610168039566,
+          "min": 20.798162004211918,
+          "max": 36.9213699887041,
+          "raw": [
+            31.292638974264264,
+            26.420798007166013,
+            28.92667701235041,
+            28.693272004602477,
+            22.58952599368058,
+            23.00857097725384,
+            32.715951005229726,
+            26.629552012309432,
+            31.168898014584556,
+            28.940053016413003,
+            20.846070983679965,
+            30.760994995944202,
+            30.74324401677586,
+            22.41927699651569,
+            26.72357700066641,
+            26.506155991228297,
+            33.2604160066694,
+            22.75737200397998,
+            25.00488600344397,
+            32.322744984412566,
+            20.798162004211918,
+            36.9213699887041,
+            22.594436013605446,
+            27.370000025257468
+          ]
+        },
+        "16_sequential_updates": {
+          "median": 1075.7605010003317,
+          "p95": 1131.6852860953077,
+          "mean": 1084.5669769975455,
+          "min": 1063.0787789996248,
+          "max": 1133.8924340088852,
+          "raw": [
+            1125.2688280073926,
+            1073.9878519962076,
+            1072.7575289784,
+            1072.6077809813432,
+            1078.3663720067125,
+            1080.6385320029221,
+            1063.0787789996248,
+            1131.9467909925152,
+            1070.8701699913945,
+            1069.3785849725828,
+            1077.8420970018487,
+            1130.203425011132,
+            1068.9694629982114,
+            1078.0941089906264,
+            1068.7169180018827,
+            1133.8924340088852,
+            1067.5000580085907,
+            1077.5331500044558,
+            1072.7235290105455,
+            1123.7171959946863,
+            1079.2668869835325,
+            1066.1343570100144,
+            1077.6747339987196,
+            1068.4378719888628
+          ]
+        }
+      },
+      "gpu_utilization_pct": {
+        "median": 97.875,
+        "p95": 97.9875,
+        "mean": 97.875,
+        "min": 97.75,
+        "max": 98.0,
+        "raw": [
+          98.0,
+          97.875,
+          97.75
+        ]
+      },
+      "peak_allocated_gb": 0.73522432,
+      "peak_reserved_gb": 1.537212416,
+      "stage9_500k_train_only_hours_from_e2e_sps_median": 12.743857454419564,
+      "stage9_500k_train_only_hours_from_e2e_sps_worst_repeat": 12.796944373923857,
+      "replay_vram_audit": null,
+      "gpu_snapshot_before": {
+        "timestamp": "2026-12-08T23:35:55+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 76435.0,
+          "memory_free_mib": 20811.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 600.0,
+          "power_limit_w": 600.0,
+          "temperature_c": 89.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      },
+      "gpu_snapshot_after": {
+        "timestamp": "2026-12-08T23:37:09+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 78657.0,
+          "memory_free_mib": 18590.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 576.67,
+          "power_limit_w": 600.0,
+          "temperature_c": 88.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 545181,
+            "process_name": "/home/liangshuang/tdmpc2/.venv/bin/python",
+            "used_gpu_memory_mib": 2216.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      }
+    },
+    "B/fast_fp32_highest": {
+      "arm": "B",
+      "variant": "fast_fp32_highest",
+      "precision": "highest",
+      "gpu_replay": true,
+      "compile_update": true,
+      "compile_planner": true,
+      "repeats": 3,
+      "ticks_per_repeat": 8,
+      "env_steps_per_repeat": 128,
+      "compile_warmup_seconds": 26.340780679980526,
+      "e2e_env_sps": {
+        "median": 15.762311376394202,
+        "p95": 15.84953141869012,
+        "mean": 15.658694640696893,
+        "min": 15.354550011195705,
+        "max": 15.859222534500777,
+        "raw": [
+          15.762311376394202,
+          15.859222534500777,
+          15.354550011195705
+        ]
+      },
+      "grad_update_sps": {
+        "median": 26.05547724641975,
+        "p95": 26.22796336171326,
+        "mean": 25.94880508561901,
+        "min": 25.543809524802512,
+        "max": 26.24712848563476,
+        "raw": [
+          26.24712848563476,
+          25.543809524802512,
+          26.05547724641975
+        ]
+      },
+      "single_update_ms": {
+        "median": 38.37964626563917,
+        "p95": 39.071550248399944,
+        "mean": 38.542493520859956,
+        "min": 38.09940582823401,
+        "max": 39.1484284687067,
+        "raw": [
+          38.09940582823401,
+          39.1484284687067,
+          38.37964626563917
+        ]
+      },
+      "online_planner_ms": {
+        "median": 295.04040724896186,
+        "p95": 295.58530324902677,
+        "mean": 295.08191876993806,
+        "min": 294.55950181181834,
+        "max": 295.645847249034,
+        "raw": [
+          294.55950181181834,
+          295.04040724896186,
+          295.645847249034
+        ]
+      },
+      "tick_breakdown_ms": {
+        "planner": {
+          "median": 292.8858075028984,
+          "p95": 339.19858635927073,
+          "mean": 295.4854623361219,
+          "min": 276.6434280201793,
+          "max": 354.50734599726275,
+          "raw": [
+            293.53384699788876,
+            305.27283300762065,
+            297.7789740252774,
+            294.4008430058602,
+            276.6434280201793,
+            284.1823749768082,
+            293.74773701420054,
+            345.18548400956206,
+            297.5639320211485,
+            292.2454309882596,
+            280.2252589899581,
+            283.8616569933947,
+            290.2998130011838,
+            354.50734599726275,
+            298.67056899820454,
+            290.661242994247,
+            285.94554599840194,
+            281.72715500113554,
+            286.57482701237313,
+            293.7225050118286,
+            295.54130797623657,
+            290.05937100737356,
+            293.52618401753716,
+            285.773429000983
+          ]
+        },
+        "env_and_replay_write": {
+          "median": 91.95825850474648,
+          "p95": 157.98871725273784,
+          "mean": 99.63949229252951,
+          "min": 79.85019599436782,
+          "max": 162.4028730147984,
+          "raw": [
+            83.35057500516996,
+            117.98715297481976,
+            79.85019599436782,
+            90.28717697947286,
+            103.34942600456998,
+            95.1291210076306,
+            87.78764397720806,
+            94.12942701601423,
+            81.6923439851962,
+            92.30911801569164,
+            96.99265300878324,
+            93.18604701547883,
+            86.93494400358759,
+            84.20880601624958,
+            81.28446200862527,
+            91.60739899380133,
+            97.86055100266822,
+            97.2818529990036,
+            90.55834400351159,
+            88.1754049914889,
+            81.72926600673236,
+            162.4028730147984,
+            154.68051299103536,
+            158.572518004803
+          ]
+        },
+        "16_sequential_updates": {
+          "median": 622.7757454907987,
+          "p95": 667.4971153086516,
+          "mean": 626.5551606629742,
+          "min": 615.3757669962943,
+          "max": 685.0459479901474,
+          "raw": [
+            618.9048789965454,
+            626.2763330014423,
+            625.2057389938273,
+            628.024103003554,
+            619.8346599994693,
+            622.641397989355,
+            615.4521889984608,
+            617.1667479793541,
+            626.295371010201,
+            624.8370299872477,
+            623.0792989954352,
+            617.098366987193,
+            620.1810780039523,
+            616.2455159937963,
+            626.993963989662,
+            618.4722569887526,
+            622.4537730158772,
+            624.3354520120192,
+            685.0459479901474,
+            615.3757669962943,
+            625.1072839950211,
+            622.9100929922424,
+            620.9236669819802,
+            674.4629410095513
+          ]
+        }
+      },
+      "gpu_utilization_pct": {
+        "median": 98.0,
+        "p95": 98.0,
+        "mean": 97.95833333333333,
+        "min": 97.875,
+        "max": 98.0,
+        "raw": [
+          97.875,
+          98.0,
+          98.0
+        ]
+      },
+      "peak_allocated_gb": 5.794201088,
+      "peak_reserved_gb": 6.761218048,
+      "stage9_500k_train_only_hours_from_e2e_sps_median": 8.811454460726509,
+      "stage9_500k_train_only_hours_from_e2e_sps_worst_repeat": 9.045454851338441,
+      "replay_vram_audit": {
+        "capacity": 1000000,
+        "bytes_per_row": 5065,
+        "total_bytes": 5065000000,
+        "total_gb": 5.065,
+        "total_gib": 4.717148840427399,
+        "gpu_total_gib": 94.96624755859375,
+        "gpu_free_before_alloc_gib": 19.5460205078125,
+        "reserved_training_mppi_gib": 5.0,
+        "headroom_after_replay_gib": 14.828871667385101,
+        "fits_with_reserve": true,
+        "fields": {
+          "action": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "anchor_first_lifecycle": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "clean_goal": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "cost": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "episode": {
+            "shape": [],
+            "dtype": "torch.int64",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "event": {
+            "shape": [],
+            "dtype": "torch.uint8",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "first_lifecycle": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "has_prev": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "initial_goal_distance": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "map_instance": {
+            "shape": [],
+            "dtype": "torch.int64",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "obs": {
+            "shape": [
+              1121
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4484,
+            "total_bytes_at_capacity": 4484000000,
+            "total_gb_at_capacity": 4.484,
+            "total_gib_at_capacity": 4.176050424575806
+          },
+          "partner_has": {
+            "shape": [
+              31
+            ],
+            "dtype": "torch.bool",
+            "bytes_per_row": 31,
+            "total_bytes_at_capacity": 31000000,
+            "total_gb_at_capacity": 0.031,
+            "total_gib_at_capacity": 0.028870999813079834
+          },
+          "partner_history": {
+            "shape": [
+              31,
+              4
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 496,
+            "total_bytes_at_capacity": 496000000,
+            "total_gb_at_capacity": 0.496,
+            "total_gib_at_capacity": 0.46193599700927734
+          },
+          "prev_action": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "reward": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "terminated": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "truncated": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          }
+        }
+      },
+      "gpu_snapshot_before": {
+        "timestamp": "2026-12-08T23:37:14+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 76435.0,
+          "memory_free_mib": 20811.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 599.44,
+          "power_limit_w": 600.0,
+          "temperature_c": 88.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      },
+      "gpu_snapshot_after": {
+        "timestamp": "2026-12-08T23:38:29+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 83639.0,
+          "memory_free_mib": 13608.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 572.28,
+          "power_limit_w": 600.0,
+          "temperature_c": 87.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 545917,
+            "process_name": "/home/liangshuang/tdmpc2/.venv/bin/python",
+            "used_gpu_memory_mib": 7198.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      }
+    },
+    "B/fast_tf32_high": {
+      "arm": "B",
+      "variant": "fast_tf32_high",
+      "precision": "high",
+      "gpu_replay": true,
+      "compile_update": true,
+      "compile_planner": true,
+      "repeats": 3,
+      "ticks_per_repeat": 8,
+      "env_steps_per_repeat": 128,
+      "compile_warmup_seconds": 27.415490835992387,
+      "e2e_env_sps": {
+        "median": 27.783852842747372,
+        "p95": 28.009416821903102,
+        "mean": 27.462988504814774,
+        "min": 26.570633185443217,
+        "max": 28.034479486253737,
+        "raw": [
+          27.783852842747372,
+          28.034479486253737,
+          26.570633185443217
+        ]
+      },
+      "grad_update_sps": {
+        "median": 41.383397740924,
+        "p95": 41.4651371650279,
+        "mean": 40.92568541424902,
+        "min": 39.91943917856138,
+        "max": 41.474219323261664,
+        "raw": [
+          41.383397740924,
+          41.474219323261664,
+          39.91943917856138
+        ]
+      },
+      "single_update_ms": {
+        "median": 24.16427974958424,
+        "p95": 24.961834887471923,
+        "mean": 24.442031968495332,
+        "min": 24.11136403088676,
+        "max": 25.050452125015,
+        "raw": [
+          24.16427974958424,
+          24.11136403088676,
+          25.050452125015
+        ]
+      },
+      "online_planner_ms": {
+        "median": 86.13551368762273,
+        "p95": 89.85173057499196,
+        "mean": 87.50857922920356,
+        "min": 86.12558043751051,
+        "max": 90.26464356247743,
+        "raw": [
+          86.12558043751051,
+          90.26464356247743,
+          86.13551368762273
+        ]
+      },
+      "tick_breakdown_ms": {
+        "planner": {
+          "median": 84.57642450230196,
+          "p95": 96.1891744431341,
+          "mean": 84.30106091691414,
+          "min": 68.16518999403343,
+          "max": 96.60307699232362,
+          "raw": [
+            74.11637899349444,
+            82.77526500751264,
+            91.77146598813124,
+            96.60307699232362,
+            89.07871900009923,
+            84.37443399452604,
+            71.68978202389553,
+            75.70254101301543,
+            88.01653500995599,
+            91.49095299653709,
+            95.02616900135763,
+            91.49054600857198,
+            84.77841501007788,
+            78.39025798602961,
+            68.16518999403343,
+            73.26874800492078,
+            81.24615999986418,
+            94.55862798495218,
+            96.0632749774959,
+            93.12135202344507,
+            81.87850200920366,
+            68.88722500298172,
+            96.21139199589379,
+            74.52045098762028
+          ]
+        },
+        "env_and_replay_write": {
+          "median": 93.14461798931006,
+          "p95": 160.1622525093262,
+          "mean": 100.67612625061884,
+          "min": 78.20337600423954,
+          "max": 166.01811200962402,
+          "raw": [
+            99.76732000359334,
+            88.01657598814927,
+            82.74227901711129,
+            82.3296339949593,
+            86.31022099871188,
+            92.26920502260327,
+            100.70246999384835,
+            98.57446199748665,
+            98.47513900604099,
+            82.48722698772326,
+            78.5763029998634,
+            80.96811699215323,
+            90.27612800127827,
+            93.71105500031263,
+            104.57254099310376,
+            100.53038501064293,
+            93.5795919795055,
+            125.84317900473252,
+            78.20337600423954,
+            82.57256099022925,
+            92.70964399911463,
+            166.01811200962402,
+            160.876467009075,
+            156.1150370107498
+          ]
+        },
+        "16_sequential_updates": {
+          "median": 396.553713013418,
+          "p95": 403.036159700423,
+          "mean": 397.6203962508104,
+          "min": 386.6577430162579,
+          "max": 438.325833005365,
+          "raw": [
+            391.35923801222816,
+            393.97041901247576,
+            389.97081998968497,
+            398.1359640019946,
+            394.33283600374125,
+            400.86346698808484,
+            398.6584839876741,
+            438.325833005365,
+            388.82272597402334,
+            390.48303599702194,
+            394.50109799508937,
+            402.62355099548586,
+            399.21597798820585,
+            403.031075024046,
+            397.3367650178261,
+            387.9807720077224,
+            386.6577430162579,
+            401.93267998984084,
+            395.7706610090099,
+            399.7129479830619,
+            403.03705699625425,
+            394.40523501252756,
+            393.0190950050019,
+            398.74202900682576
+          ]
+        }
+      },
+      "gpu_utilization_pct": {
+        "median": 97.875,
+        "p95": 97.875,
+        "mean": 97.875,
+        "min": 97.875,
+        "max": 97.875,
+        "raw": [
+          97.875,
+          97.875,
+          97.875
+        ]
+      },
+      "peak_allocated_gb": 5.715534336,
+      "peak_reserved_gb": 6.729760768,
+      "stage9_500k_train_only_hours_from_e2e_sps_median": 4.998906727406746,
+      "stage9_500k_train_only_hours_from_e2e_sps_worst_repeat": 5.227157663859493,
+      "replay_vram_audit": {
+        "capacity": 1000000,
+        "bytes_per_row": 5065,
+        "total_bytes": 5065000000,
+        "total_gb": 5.065,
+        "total_gib": 4.717148840427399,
+        "gpu_total_gib": 94.96624755859375,
+        "gpu_free_before_alloc_gib": 19.5460205078125,
+        "reserved_training_mppi_gib": 5.0,
+        "headroom_after_replay_gib": 14.828871667385101,
+        "fits_with_reserve": true,
+        "fields": {
+          "action": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "anchor_first_lifecycle": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "clean_goal": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "cost": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "episode": {
+            "shape": [],
+            "dtype": "torch.int64",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "event": {
+            "shape": [],
+            "dtype": "torch.uint8",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "first_lifecycle": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "has_prev": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "initial_goal_distance": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "map_instance": {
+            "shape": [],
+            "dtype": "torch.int64",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "obs": {
+            "shape": [
+              1121
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4484,
+            "total_bytes_at_capacity": 4484000000,
+            "total_gb_at_capacity": 4.484,
+            "total_gib_at_capacity": 4.176050424575806
+          },
+          "partner_has": {
+            "shape": [
+              31
+            ],
+            "dtype": "torch.bool",
+            "bytes_per_row": 31,
+            "total_bytes_at_capacity": 31000000,
+            "total_gb_at_capacity": 0.031,
+            "total_gib_at_capacity": 0.028870999813079834
+          },
+          "partner_history": {
+            "shape": [
+              31,
+              4
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 496,
+            "total_bytes_at_capacity": 496000000,
+            "total_gb_at_capacity": 0.496,
+            "total_gib_at_capacity": 0.46193599700927734
+          },
+          "prev_action": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "reward": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "terminated": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "truncated": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          }
+        }
+      },
+      "gpu_snapshot_before": {
+        "timestamp": "2026-12-08T23:38:34+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 76435.0,
+          "memory_free_mib": 20811.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 600.07,
+          "power_limit_w": 600.0,
+          "temperature_c": 89.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      },
+      "gpu_snapshot_after": {
+        "timestamp": "2026-12-08T23:39:27+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 83611.0,
+          "memory_free_mib": 13636.0,
+          "utilization_gpu_pct": 97.0,
+          "power_draw_w": 562.71,
+          "power_limit_w": 600.0,
+          "temperature_c": 88.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 546515,
+            "process_name": "/home/liangshuang/tdmpc2/.venv/bin/python",
+            "used_gpu_memory_mib": 7168.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      }
+    },
+    "C/legacy_stage8_fp32": {
+      "arm": "C",
+      "variant": "legacy_stage8_fp32",
+      "precision": "highest",
+      "gpu_replay": false,
+      "compile_update": false,
+      "compile_planner": false,
+      "repeats": 3,
+      "ticks_per_repeat": 8,
+      "env_steps_per_repeat": 128,
+      "compile_warmup_seconds": 11.349458690005122,
+      "e2e_env_sps": {
+        "median": 9.595566925326244,
+        "p95": 9.620754210832478,
+        "mean": 9.600594726384324,
+        "min": 9.582664455715783,
+        "max": 9.62355279811095,
+        "raw": [
+          9.582664455715783,
+          9.62355279811095,
+          9.595566925326244
+        ]
+      },
+      "grad_update_sps": {
+        "median": 12.489470022943637,
+        "p95": 12.576861016588506,
+        "mean": 12.519680537401426,
+        "min": 12.483000462267146,
+        "max": 12.58657112699349,
+        "raw": [
+          12.58657112699349,
+          12.483000462267146,
+          12.489470022943637
+        ]
+      },
+      "single_update_ms": {
+        "median": 80.06744867179805,
+        "p95": 80.1047955498234,
+        "mean": 79.87538316137943,
+        "min": 79.44975560940293,
+        "max": 80.10894520293732,
+        "raw": [
+          79.44975560940293,
+          80.10894520293732,
+          80.06744867179805
+        ]
+      },
+      "online_planner_ms": {
+        "median": 353.5373473750951,
+        "p95": 354.31801688173437,
+        "mean": 353.61476847962575,
+        "min": 352.90220012575446,
+        "max": 354.4047579380276,
+        "raw": [
+          354.4047579380276,
+          352.90220012575446,
+          353.5373473750951
+        ]
+      },
+      "tick_breakdown_ms": {
+        "planner": {
+          "median": 352.5860410009045,
+          "p95": 397.5390384453931,
+          "mean": 357.4479040435108,
+          "min": 340.9300970088225,
+          "max": 406.5821210097056,
+          "raw": [
+            344.480202998966,
+            357.10981499869376,
+            341.4778780133929,
+            362.9579310072586,
+            347.9203350143507,
+            353.6837230203673,
+            351.80939600104466,
+            398.42770699760877,
+            350.3239300043788,
+            354.0117439988535,
+            406.5821210097056,
+            356.5885470015928,
+            347.1620199852623,
+            392.5032499828376,
+            346.94153600139543,
+            360.79741999856196,
+            346.5672669990454,
+            356.843599001877,
+            351.56344500137493,
+            349.8283100198023,
+            353.36268600076437,
+            346.74154699314386,
+            360.1351899851579,
+            340.9300970088225
+          ]
+        },
+        "env_and_replay_write": {
+          "median": 28.728146993671544,
+          "p95": 34.22608794644475,
+          "mean": 28.946702705676824,
+          "min": 24.608695995993912,
+          "max": 35.64269299386069,
+          "raw": [
+            28.687460988294333,
+            33.300666022114456,
+            30.123839009320363,
+            24.672895000549033,
+            28.564992011524737,
+            32.822961977217346,
+            26.774801983265206,
+            30.48916600528173,
+            26.752623001812026,
+            28.768832999048755,
+            30.152411985909566,
+            26.653934008209035,
+            28.656003007199615,
+            35.64269299386069,
+            28.7693309946917,
+            25.00988499377854,
+            28.81943399552256,
+            24.608695995993912,
+            29.01257498888299,
+            28.32452699658461,
+            24.989562982227653,
+            34.33465599664487,
+            25.178048002999276,
+            33.61086899531074
+          ]
+        },
+        "16_sequential_updates": {
+          "median": 1270.6014875002438,
+          "p95": 1327.98751660157,
+          "mean": 1279.8614302094695,
+          "min": 1255.6048590049613,
+          "max": 1335.961616015993,
+          "raw": [
+            1328.3608210040256,
+            1268.185631983215,
+            1265.4753899842035,
+            1320.4407519951928,
+            1276.0517699935008,
+            1255.6048590049613,
+            1285.9773900127038,
+            1259.6168930176646,
+            1276.0113260010257,
+            1259.5977150194813,
+            1271.0335600131657,
+            1260.5735689867288,
+            1274.2587079992518,
+            1277.0366740005556,
+            1270.169414987322,
+            1265.1688710029703,
+            1325.8721249876544,
+            1262.6365300093312,
+            1272.3940330033656,
+            1320.067319989903,
+            1267.4213040154427,
+            1259.3067820125725,
+            1335.961616015993,
+            1259.4512699870393
+          ]
+        }
+      },
+      "gpu_utilization_pct": {
+        "median": 98.0,
+        "p95": 98.0,
+        "mean": 97.95833333333333,
+        "min": 97.875,
+        "max": 98.0,
+        "raw": [
+          97.875,
+          98.0,
+          98.0
+        ]
+      },
+      "peak_allocated_gb": 0.73522432,
+      "peak_reserved_gb": 2.116026368,
+      "stage9_500k_train_only_hours_from_e2e_sps_median": 14.474276503904093,
+      "stage9_500k_train_only_hours_from_e2e_sps_worst_repeat": 14.49376522894378,
+      "replay_vram_audit": null,
+      "gpu_snapshot_before": {
+        "timestamp": "2026-12-08T23:39:32+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 76435.0,
+          "memory_free_mib": 20811.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 601.57,
+          "power_limit_w": 600.0,
+          "temperature_c": 89.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      },
+      "gpu_snapshot_after": {
+        "timestamp": "2026-12-08T23:40:58+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 79215.0,
+          "memory_free_mib": 18032.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 576.58,
+          "power_limit_w": 600.0,
+          "temperature_c": 89.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 547066,
+            "process_name": "/home/liangshuang/tdmpc2/.venv/bin/python",
+            "used_gpu_memory_mib": 2774.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      }
+    },
+    "C/fast_fp32_highest": {
+      "arm": "C",
+      "variant": "fast_fp32_highest",
+      "precision": "highest",
+      "gpu_replay": true,
+      "compile_update": true,
+      "compile_planner": true,
+      "repeats": 3,
+      "ticks_per_repeat": 8,
+      "env_steps_per_repeat": 128,
+      "compile_warmup_seconds": 34.31911988099455,
+      "e2e_env_sps": {
+        "median": 13.52707444422601,
+        "p95": 13.539119848057801,
+        "mean": 13.436109585691712,
+        "min": 13.24079608658779,
+        "max": 13.540458226261334,
+        "raw": [
+          13.52707444422601,
+          13.540458226261334,
+          13.24079608658779
+        ]
+      },
+      "grad_update_sps": {
+        "median": 20.21839581996846,
+        "p95": 20.59891307921309,
+        "mean": 20.326005308203083,
+        "min": 20.118427329956074,
+        "max": 20.64119277468472,
+        "raw": [
+          20.21839581996846,
+          20.118427329956074,
+          20.64119277468472
+        ]
+      },
+      "single_update_ms": {
+        "median": 49.45990814030665,
+        "p95": 49.681097849952494,
+        "mean": 49.20413177069349,
+        "min": 48.44681268741624,
+        "max": 49.70567448435759,
+        "raw": [
+          49.45990814030665,
+          49.70567448435759,
+          48.44681268741624
+        ]
+      },
+      "online_planner_ms": {
+        "median": 294.7805138737749,
+        "p95": 294.89986585576844,
+        "mean": 294.02106624972174,
+        "min": 292.3695576882892,
+        "max": 294.91312718710105,
+        "raw": [
+          294.91312718710105,
+          294.7805138737749,
+          292.3695576882892
+        ]
+      },
+      "tick_breakdown_ms": {
+        "planner": {
+          "median": 292.5364935072139,
+          "p95": 323.3988382024108,
+          "mean": 293.4985308384057,
+          "min": 277.6101900089998,
+          "max": 346.130231017014,
+          "raw": [
+            286.28453298006207,
+            346.130231017014,
+            298.7505840137601,
+            280.7934480078984,
+            294.2122439853847,
+            296.0299450205639,
+            282.24490099819377,
+            297.4477559910156,
+            277.6101900089998,
+            296.3008470251225,
+            327.38955100649036,
+            291.31723099271767,
+            293.7557560217101,
+            281.9457790174056,
+            300.78479897929356,
+            282.75614001904614,
+            294.1369900072459,
+            288.0350589985028,
+            287.27725899079815,
+            297.7857700025197,
+            278.2826870097779,
+            294.7126820217818,
+            285.6705150043126,
+            284.30984300212003
+          ]
+        },
+        "env_and_replay_write": {
+          "median": 93.1795090000378,
+          "p95": 157.93570144451223,
+          "mean": 98.82143324648496,
+          "min": 79.76167000015266,
+          "max": 159.06004098360427,
+          "raw": [
+            95.63277699635364,
+            92.34962199116126,
+            83.21135200094432,
+            99.18991499580443,
+            85.14535901485942,
+            86.10802798648365,
+            96.58420400228351,
+            79.8641330038663,
+            102.964591991622,
+            81.10856599523686,
+            95.50668598967604,
+            85.58350999373943,
+            87.56723999977112,
+            99.3048109812662,
+            83.30347400624305,
+            97.11771499132738,
+            83.17835198249668,
+            94.00939600891434,
+            91.39050901285373,
+            79.76167000015266,
+            100.98802699940279,
+            159.06004098360427,
+            158.59719799482264,
+            154.18722099275328
+          ]
+        },
+        "16_sequential_updates": {
+          "median": 787.5918450008612,
+          "p95": 855.4742170119425,
+          "mean": 798.3001587902739,
+          "min": 775.7736170024145,
+          "max": 857.8785299905576,
+          "raw": [
+            787.7596830076072,
+            779.7848320042249,
+            792.7170709881466,
+            779.148690024158,
+            786.1711559817195,
+            855.9236710134428,
+            775.8397859870456,
+            800.4055809869897,
+            782.6827810204122,
+            810.3739139914978,
+            787.4240069941152,
+            780.5804850067943,
+            796.1062519752886,
+            775.7736170024145,
+            852.3125970095862,
+            782.0431999862194,
+            785.3535620088223,
+            789.6896309976,
+            780.0194299779832,
+            857.8785299905576,
+            783.22980098892,
+            791.8232490192167,
+            793.2349740003701,
+            852.927311003441
+          ]
+        }
+      },
+      "gpu_utilization_pct": {
+        "median": 98.0,
+        "p95": 98.0,
+        "mean": 97.91666666666667,
+        "min": 97.75,
+        "max": 98.0,
+        "raw": [
+          97.75,
+          98.0,
+          98.0
+        ]
+      },
+      "peak_allocated_gb": 5.794121728,
+      "peak_reserved_gb": 7.335837696,
+      "stage9_500k_train_only_hours_from_e2e_sps_median": 10.267474276241096,
+      "stage9_500k_train_only_hours_from_e2e_sps_worst_repeat": 10.489466643895817,
+      "replay_vram_audit": {
+        "capacity": 1000000,
+        "bytes_per_row": 5065,
+        "total_bytes": 5065000000,
+        "total_gb": 5.065,
+        "total_gib": 4.717148840427399,
+        "gpu_total_gib": 94.96624755859375,
+        "gpu_free_before_alloc_gib": 19.5460205078125,
+        "reserved_training_mppi_gib": 5.0,
+        "headroom_after_replay_gib": 14.828871667385101,
+        "fits_with_reserve": true,
+        "fields": {
+          "action": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "anchor_first_lifecycle": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "clean_goal": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "cost": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "episode": {
+            "shape": [],
+            "dtype": "torch.int64",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "event": {
+            "shape": [],
+            "dtype": "torch.uint8",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "first_lifecycle": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "has_prev": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "initial_goal_distance": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "map_instance": {
+            "shape": [],
+            "dtype": "torch.int64",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "obs": {
+            "shape": [
+              1121
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4484,
+            "total_bytes_at_capacity": 4484000000,
+            "total_gb_at_capacity": 4.484,
+            "total_gib_at_capacity": 4.176050424575806
+          },
+          "partner_has": {
+            "shape": [
+              31
+            ],
+            "dtype": "torch.bool",
+            "bytes_per_row": 31,
+            "total_bytes_at_capacity": 31000000,
+            "total_gb_at_capacity": 0.031,
+            "total_gib_at_capacity": 0.028870999813079834
+          },
+          "partner_history": {
+            "shape": [
+              31,
+              4
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 496,
+            "total_bytes_at_capacity": 496000000,
+            "total_gb_at_capacity": 0.496,
+            "total_gib_at_capacity": 0.46193599700927734
+          },
+          "prev_action": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "reward": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "terminated": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "truncated": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          }
+        }
+      },
+      "gpu_snapshot_before": {
+        "timestamp": "2026-12-08T23:41:03+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 76435.0,
+          "memory_free_mib": 20811.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 599.53,
+          "power_limit_w": 600.0,
+          "temperature_c": 89.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      },
+      "gpu_snapshot_after": {
+        "timestamp": "2026-12-08T23:42:32+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 84189.0,
+          "memory_free_mib": 13058.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 573.18,
+          "power_limit_w": 600.0,
+          "temperature_c": 88.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 547843,
+            "process_name": "/home/liangshuang/tdmpc2/.venv/bin/python",
+            "used_gpu_memory_mib": 7748.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      }
+    },
+    "C/fast_tf32_high": {
+      "arm": "C",
+      "variant": "fast_tf32_high",
+      "precision": "high",
+      "gpu_replay": true,
+      "compile_update": true,
+      "compile_planner": true,
+      "repeats": 3,
+      "ticks_per_repeat": 8,
+      "env_steps_per_repeat": 128,
+      "compile_warmup_seconds": 35.175915019994136,
+      "e2e_env_sps": {
+        "median": 23.495015480971844,
+        "p95": 23.511713329775986,
+        "mean": 23.13465290774539,
+        "min": 22.39537459595455,
+        "max": 23.51356864630978,
+        "raw": [
+          23.51356864630978,
+          23.495015480971844,
+          22.39537459595455
+        ]
+      },
+      "grad_update_sps": {
+        "median": 32.585636322420946,
+        "p95": 32.59551426051636,
+        "mean": 32.340761839673554,
+        "min": 31.840037387406095,
+        "max": 32.596611809193625,
+        "raw": [
+          31.840037387406095,
+          32.585636322420946,
+          32.596611809193625
+        ]
+      },
+      "single_update_ms": {
+        "median": 30.688368031405844,
+        "p95": 31.335135270364844,
+        "mean": 30.9244671302622,
+        "min": 30.678035062464915,
+        "max": 31.406998296915845,
+        "raw": [
+          31.406998296915845,
+          30.688368031405844,
+          30.678035062464915
+        ]
+      },
+      "online_planner_ms": {
+        "median": 86.84220499890216,
+        "p95": 89.97798629425233,
+        "mean": 87.88244766644009,
+        "min": 86.47873156223795,
+        "max": 90.32640643818013,
+        "raw": [
+          90.32640643818013,
+          86.47873156223795,
+          86.84220499890216
+        ]
+      },
+      "tick_breakdown_ms": {
+        "planner": {
+          "median": 83.64146249368787,
+          "p95": 96.34891751484246,
+          "mean": 83.82252999945194,
+          "min": 69.32420501834713,
+          "max": 100.42478097602725,
+          "raw": [
+            80.03148599527776,
+            76.21932899928652,
+            91.78181699826382,
+            75.6575760024134,
+            80.65551400068216,
+            100.42478097602725,
+            69.32420501834713,
+            82.98780498444103,
+            92.30511300847866,
+            92.59405100601725,
+            83.56865399400704,
+            90.20945799420588,
+            76.43485500011593,
+            83.7142709933687,
+            97.01154101639986,
+            72.64753099298105,
+            85.55835898732767,
+            90.16375499777496,
+            70.68722401163541,
+            87.92864900897257,
+            90.1880860037636,
+            76.51619400712661,
+            78.12289200956002,
+            87.0075739803724
+          ]
+        },
+        "env_and_replay_write": {
+          "median": 90.90696199564263,
+          "p95": 156.65635341138113,
+          "mean": 100.3576215019469,
+          "min": 82.04561800812371,
+          "max": 163.34746399661526,
+          "raw": [
+            94.69615900889039,
+            97.7685049874708,
+            82.04561800812371,
+            98.18664801423438,
+            93.10216500307433,
+            84.52639801544137,
+            104.64925397536717,
+            88.71175898821093,
+            82.13129700743593,
+            112.84380100551061,
+            88.67196200299077,
+            84.56311200279742,
+            99.69459899002686,
+            88.04814299219288,
+            82.32818500255235,
+            102.03293000813574,
+            86.53219402185641,
+            83.94480601418763,
+            106.40365199651569,
+            84.68954599811696,
+            88.67314498638734,
+            163.34746399661526,
+            157.15373901184648,
+            153.83783500874415
+          ]
+        },
+        "16_sequential_updates": {
+          "median": 503.6885564913973,
+          "p95": 551.418030395871,
+          "mean": 507.4207113745312,
+          "min": 488.41318700578995,
+          "max": 560.9845719882287,
+          "raw": [
+            551.5004289918579,
+            492.82395699992776,
+            509.5811730134301,
+            492.5739979953505,
+            495.3457300143782,
+            507.02177800121717,
+            490.2901070017833,
+            498.38755701784976,
+            534.7465599770658,
+            489.3848289793823,
+            499.17928798822686,
+            506.56493499991484,
+            491.8596989882644,
+            500.45147401397116,
+            505.8956569992006,
+            489.420080994023,
+            560.9845719882287,
+            503.8602229906246,
+            488.41318700578995,
+            503.51688999217004,
+            504.7880320053082,
+            506.6697240108624,
+            503.88608800130896,
+            550.951105018612
+          ]
+        }
+      },
+      "gpu_utilization_pct": {
+        "median": 98.5,
+        "p95": 98.6125,
+        "mean": 98.33333333333333,
+        "min": 97.875,
+        "max": 98.625,
+        "raw": [
+          98.625,
+          97.875,
+          98.5
+        ]
+      },
+      "peak_allocated_gb": 5.715613696,
+      "peak_reserved_gb": 7.20371712,
+      "stage9_500k_train_only_hours_from_e2e_sps_median": 5.911419339194405,
+      "stage9_500k_train_only_hours_from_e2e_sps_worst_repeat": 6.201677417531452,
+      "replay_vram_audit": {
+        "capacity": 1000000,
+        "bytes_per_row": 5065,
+        "total_bytes": 5065000000,
+        "total_gb": 5.065,
+        "total_gib": 4.717148840427399,
+        "gpu_total_gib": 94.96624755859375,
+        "gpu_free_before_alloc_gib": 19.5460205078125,
+        "reserved_training_mppi_gib": 5.0,
+        "headroom_after_replay_gib": 14.828871667385101,
+        "fits_with_reserve": true,
+        "fields": {
+          "action": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "anchor_first_lifecycle": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "clean_goal": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "cost": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "episode": {
+            "shape": [],
+            "dtype": "torch.int64",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "event": {
+            "shape": [],
+            "dtype": "torch.uint8",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "first_lifecycle": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "has_prev": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          },
+          "initial_goal_distance": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "map_instance": {
+            "shape": [],
+            "dtype": "torch.int64",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "obs": {
+            "shape": [
+              1121
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4484,
+            "total_bytes_at_capacity": 4484000000,
+            "total_gb_at_capacity": 4.484,
+            "total_gib_at_capacity": 4.176050424575806
+          },
+          "partner_has": {
+            "shape": [
+              31
+            ],
+            "dtype": "torch.bool",
+            "bytes_per_row": 31,
+            "total_bytes_at_capacity": 31000000,
+            "total_gb_at_capacity": 0.031,
+            "total_gib_at_capacity": 0.028870999813079834
+          },
+          "partner_history": {
+            "shape": [
+              31,
+              4
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 496,
+            "total_bytes_at_capacity": 496000000,
+            "total_gb_at_capacity": 0.496,
+            "total_gib_at_capacity": 0.46193599700927734
+          },
+          "prev_action": {
+            "shape": [
+              2
+            ],
+            "dtype": "torch.float32",
+            "bytes_per_row": 8,
+            "total_bytes_at_capacity": 8000000,
+            "total_gb_at_capacity": 0.008,
+            "total_gib_at_capacity": 0.007450580596923828
+          },
+          "reward": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "terminated": {
+            "shape": [],
+            "dtype": "torch.float32",
+            "bytes_per_row": 4,
+            "total_bytes_at_capacity": 4000000,
+            "total_gb_at_capacity": 0.004,
+            "total_gib_at_capacity": 0.003725290298461914
+          },
+          "truncated": {
+            "shape": [],
+            "dtype": "torch.bool",
+            "bytes_per_row": 1,
+            "total_bytes_at_capacity": 1000000,
+            "total_gb_at_capacity": 0.001,
+            "total_gib_at_capacity": 0.0009313225746154785
+          }
+        }
+      },
+      "gpu_snapshot_before": {
+        "timestamp": "2026-12-08T23:42:37+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 76435.0,
+          "memory_free_mib": 20811.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 600.56,
+          "power_limit_w": 600.0,
+          "temperature_c": 89.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      },
+      "gpu_snapshot_after": {
+        "timestamp": "2026-12-08T23:43:42+08:00",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+          "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+          "pci_bus_id": "00000000:82:00.0",
+          "memory_total_mib": 97887.0,
+          "memory_used_mib": 84067.0,
+          "memory_free_mib": 13180.0,
+          "utilization_gpu_pct": 98.0,
+          "power_draw_w": 560.05,
+          "power_limit_w": 600.0,
+          "temperature_c": 87.0
+        },
+        "processes": [
+          {
+            "pid": 6865,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 23980.0
+          },
+          {
+            "pid": 6867,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 22954.0
+          },
+          {
+            "pid": 6869,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 19636.0
+          },
+          {
+            "pid": 34869,
+            "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+            "used_gpu_memory_mib": 3138.0
+          },
+          {
+            "pid": 535488,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 537410,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 543161,
+            "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+            "used_gpu_memory_mib": 2210.0
+          },
+          {
+            "pid": 548501,
+            "process_name": "/home/liangshuang/tdmpc2/.venv/bin/python",
+            "used_gpu_memory_mib": 7624.0
+          }
+        ],
+        "raw_error": null,
+        "has_external_contention": true
+      }
+    }
+  },
+  "gpu_start": {
+    "timestamp": "2026-12-08T23:31:34+08:00",
+    "gpu": {
+      "index": 0,
+      "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+      "pci_bus_id": "00000000:82:00.0",
+      "memory_total_mib": 97887.0,
+      "memory_used_mib": 74220.0,
+      "memory_free_mib": 23026.0,
+      "utilization_gpu_pct": 98.0,
+      "power_draw_w": 593.7,
+      "power_limit_w": 600.0,
+      "temperature_c": 90.0
+    },
+    "processes": [
+      {
+        "pid": 6865,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 23980.0
+      },
+      {
+        "pid": 6867,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 22954.0
+      },
+      {
+        "pid": 6869,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 19636.0
+      },
+      {
+        "pid": 34869,
+        "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+        "used_gpu_memory_mib": 3138.0
+      },
+      {
+        "pid": 535488,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 2210.0
+      },
+      {
+        "pid": 537410,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 2210.0
+      }
+    ],
+    "raw_error": null,
+    "has_external_contention": true
+  },
+  "gpu_end": {
+    "timestamp": "2026-12-08T23:43:45+08:00",
+    "gpu": {
+      "index": 0,
+      "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "uuid": "GPU-bb5138c2-a687-fffd-5731-2e707d1cfd97",
+      "pci_bus_id": "00000000:82:00.0",
+      "memory_total_mib": 97887.0,
+      "memory_used_mib": 76435.0,
+      "memory_free_mib": 20811.0,
+      "utilization_gpu_pct": 98.0,
+      "power_draw_w": 601.0,
+      "power_limit_w": 600.0,
+      "temperature_c": 88.0
+    },
+    "processes": [
+      {
+        "pid": 6865,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 23980.0
+      },
+      {
+        "pid": 6867,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 22954.0
+      },
+      {
+        "pid": 6869,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 19636.0
+      },
+      {
+        "pid": 34869,
+        "process_name": "/mnt/data16T/xgz/envs/q0-cu128/bin/python",
+        "used_gpu_memory_mib": 3138.0
+      },
+      {
+        "pid": 535488,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 2210.0
+      },
+      {
+        "pid": 537410,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 2210.0
+      },
+      {
+        "pid": 543161,
+        "process_name": "/home/data/zzh/TwoTeacher/envs/e3-student/bin/python",
+        "used_gpu_memory_mib": 2210.0
+      }
+    ],
+    "raw_error": null,
+    "has_external_contention": true
+  }
+}

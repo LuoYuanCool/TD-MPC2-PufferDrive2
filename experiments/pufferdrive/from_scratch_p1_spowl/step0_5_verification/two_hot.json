@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "samples": 1024,
+  "tolerances": {
+    "safe-eager": {
+      "target_max_abs": 0.0,
+      "downstream_logit_gradient_max_abs": 0.0,
+      "loss_abs": 0.0
+    },
+    "safe-compile": {
+      "target_max_abs": 0.0,
+      "downstream_logit_gradient_max_abs": 0.0,
+      "loss_abs": 0.0
+    }
+  },
+  "nonfinite_reproduction": {
+    "original-compile": {
+      "exit_code": 1,
+      "stderr_marker": "/tmp/from_scratch_p1_spowl_cache/inductor/sf/csfrbxz33jlcklmkocr4tbpdniaetmvtu5ynlga4ntba2xpyrghb.py:46: unknown: block: [1,0,0], thread: [47,0,0] Assertion `index out of bounds: 0 <= tmp21 < 101` failed.",
+      "expected_failure": true
+    },
+    "safe-compile": {
+      "exit_code": 1,
+      "stderr_marker": "/pytorch/aten/src/ATen/native/cuda/TensorCompare.cu:112: _assert_async_cuda_kernel: block: [0,0,0], thread: [0,0,0] Assertion `nonfinite two-hot training target` failed.",
+      "expected_failure": true
+    }
+  },
+  "historical_failure": "Triton indexed the 101-bin scatter with an out-of-range index. Historical scalar feed was not saved; the isolated NaN reproduction tests that mechanism without asserting the historical scalar was NaN."
+}

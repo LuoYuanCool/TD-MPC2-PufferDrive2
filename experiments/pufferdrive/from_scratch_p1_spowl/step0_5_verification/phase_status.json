@@ -1,0 +1,24 @@
+{
+  "time": "2026-12-05T03:26:40+08:00",
+  "step0_5": "STOP",
+  "selected_h": null,
+  "training_authorized": false,
+  "stage8_0": "NOT_STARTED",
+  "stage8_1_500k": "NOT_STARTED",
+  "stage8_1_1m": "NOT_STARTED",
+  "formal_optimizer_steps": 0,
+  "formal_trained_checkpoint_writes": 0,
+  "isolated_initialization_exists": true,
+  "gate": {
+    "5": {
+      "growth_ci_upper": 2.060194216762787,
+      "growth_status": "FAIL",
+      "physical_status": "PASS"
+    },
+    "3": {
+      "growth_ci_upper": 4.379469734230622,
+      "growth_status": "FAIL",
+      "physical_status": "PASS"
+    }
+  }
+}

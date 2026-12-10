@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-12-09T19:57:39+08:00",
+  "status": "PASS",
+  "elapsed_seconds": 18.9742024379957,
+  "precision": {
+    "float32_matmul_precision": "highest",
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "seed": 1
+  },
+  "checkpoint_10m": {
+    "path": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/checkpoints/resume.pt",
+    "step": 10000000,
+    "updates": 10000000,
+    "scale_value": 1.0085219144821167,
+    "lagrange_multiplier": 0.0,
+    "penalty_multiplier": 1.0,
+    "cost_limit": 0.2987392246723175
+  },
+  "warmstart_meta": {
+    "source_checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_spowl_ddr_v1_struct_enc_10m/checkpoints/resume.pt",
+    "source_step": 10000000,
+    "source_updates": 10000000,
+    "loaded_scale_value": 1.0085219144821167,
+    "lagrange_multiplier": 0.0,
+    "penalty_multiplier": 1.0,
+    "cost_limit": 0.2987392246723175,
+    "actor_update_count": 0,
+    "lr": 0.0001,
+    "enc_lr": 3e-05
+  },
+  "target_ddr_parity": {
+    "steps_checked": 16,
+    "envs_checked": 4,
+    "max_ddr_reward_abs_diff": 0.0,
+    "max_native_reward_abs_diff": 0.0,
+    "max_obs_abs_diff": 0.0,
+    "pass_1e6": true
+  },
+  "smoke_32_vector_steps": {
+    "vector_steps": 32,
+    "world_steps": 512,
+    "agent_transitions": 3552,
+    "mean_active_agents_per_env": 6.9375,
+    "distinct_obs_maps_checked": 15,
+    "distinct_action_maps_checked": 15,
+    "natural_committed_before_flush": 85,
+    "flushed_truncated_for_smoke": 107,
+    "replay_episodes": 192,
+    "replay_total_rows": 3744,
+    "replay_capacity": 1000000,
+    "replay_storage_device": "cuda:0",
+    "total_cost_events": 186,
+    "updates_verified": 8,
+    "update_losses": [
+      0.6030256152153015,
+      0.3651202917098999,
+      0.5865272879600525,
+      0.6661618947982788,
+      0.33306437730789185,
+      0.356244832277298,
+      0.3205159306526184,
+      0.43433520197868347
+    ],
+    "steady_update_sps_fp32": 34.070300915083365,
+    "estimated_200k_train_hours_this_gpu_load": 1.6306153471911482
+  },
+  "gpu_snapshot": {
+    "timestamp": "2026-12-09T19:57:39+08:00",
+    "index": 0,
+    "name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+    "memory_total_mib": 97887.0,
+    "memory_used_mib": 82213.0,
+    "memory_free_mib": 15033.0,
+    "utilization_gpu_pct": 99.0,
+    "power_draw_w": 535.8
+  }
+}
