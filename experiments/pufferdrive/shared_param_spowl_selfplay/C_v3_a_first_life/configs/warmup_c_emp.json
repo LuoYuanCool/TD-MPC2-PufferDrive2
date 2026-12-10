@@ -1,0 +1,49 @@
+{
+  "gamma_cost": 0.997,
+  "horizon": 3,
+  "replay_episodes_retained": 1483,
+  "eligible_episodes": 803,
+  "legal_windows": 37291,
+  "window_state_occurrences": 149164,
+  "terminated_episodes": 1325,
+  "truncated_episodes": 841,
+  "event_counts": {
+    "normal": 36308,
+    "collision": 2503,
+    "offroad": 766
+  },
+  "sampler_weighting": "Equal eligible episodes, equal legal 4-step starts inside each, equal 4 positions (exact match to BatchedReplay.sample_updates & cost_budget.py).",
+  "c_emp_equal_episode": 2.2159610203920073,
+  "c_emp_equal_window": 3.4026581266467533,
+  "c_emp_t0_episode_mean": 3.591288979634107,
+  "c_emp_adopted": 2.2159610203920073,
+  "lifecycle_costs": {
+    "first": {
+      "eligible_episodes": 803,
+      "c_emp": 2.2159610203920055
+    },
+    "second": {
+      "eligible_episodes": 549,
+      "c_emp": 0.25830308332201585
+    },
+    "third_plus": {
+      "eligible_episodes": 315,
+      "c_emp": 0.024175141389419553
+    },
+    "respawn": {
+      "eligible_episodes": 864,
+      "c_emp": 0.1729439378257568
+    },
+    "all": {
+      "eligible_episodes": 1667,
+      "c_emp": 1.1570727424452516
+    }
+  },
+  "c_emp_first": 2.2159610203920055,
+  "c_emp_respawn": 0.1729439378257568,
+  "c_emp_all": 1.1570727424452516,
+  "d_start": 2.2159610203920055,
+  "d_end": 1.1079805101960027,
+  "d_old_exact": 0.2987392118022703,
+  "curriculum_active": true
+}
