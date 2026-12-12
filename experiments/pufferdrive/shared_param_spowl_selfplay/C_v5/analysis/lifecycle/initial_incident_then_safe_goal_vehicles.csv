@@ -1,0 +1,4 @@
+source,step,mode,scene_set,map_id,scenario_id,track_id,is_target,start_goal_distance,reset_event,episode_length,success,collision_frames,offroad_frames,component_goal,reset_only_then_safe_goal
+best,150000,default_actor,independent,6563,886f146f306ecaf8,1668,True,30.167558670043945,2,52,True,0,0,0.0,True
+C_v4,200000,all_ppo,independent,6563,886f146f306ecaf8,1668,True,30.167558670043945,2,33,True,0,0,0.0,True
+C_v4,200000,default_actor,independent,6563,886f146f306ecaf8,1668,True,30.167558670043945,2,47,True,0,0,0.0,True

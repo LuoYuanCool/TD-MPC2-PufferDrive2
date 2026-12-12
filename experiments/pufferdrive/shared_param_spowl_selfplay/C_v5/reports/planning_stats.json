@@ -1,0 +1,56 @@
+{
+  "C_v4@200K": {
+    "target_safe_mppi": {
+      "batched_calls": 1440,
+      "choices": 14474,
+      "elapsed_seconds": 399.0806765356101,
+      "mean_batch_ms": 277.1393587052848,
+      "no_improvement": 0.002694486640393734,
+      "improvement": 279.245361328125,
+      "num_valid_policy_prior": 24.0,
+      "num_nonfinite_candidates": 0.0,
+      "reward_ci_low": 0.23749633133411407,
+      "reward_ci_high": 0.2611082196235657,
+      "cost_ci_low": 0.17275603115558624,
+      "cost_ci_high": 0.25762441754341125,
+      "plan_accepted": 0.7495509386062622,
+      "plan_rejected": 0.2504490911960602,
+      "policy_fallback": 0.2504490911960602,
+      "numeric_failure": 0.0,
+      "local_cost": 0.0969075858592987
+    },
+    "target_reward_mppi": {
+      "batched_calls": 1440,
+      "choices": 14409,
+      "elapsed_seconds": 217.64002574392362,
+      "mean_batch_ms": 151.13890676661362
+    }
+  },
+  "C@150K": {
+    "target_safe_mppi": {
+      "batched_calls": 1440,
+      "choices": 15879,
+      "elapsed_seconds": 266.6580842055846,
+      "mean_batch_ms": 185.17922514276708,
+      "no_improvement": 0.00173184706363827,
+      "improvement": 312.2184143066406,
+      "num_valid_policy_prior": 24.0,
+      "num_nonfinite_candidates": 0.0,
+      "reward_ci_low": 0.10774673521518707,
+      "reward_ci_high": 0.1764150857925415,
+      "cost_ci_low": 0.15804657340049744,
+      "cost_ci_high": 0.1973196566104889,
+      "plan_accepted": 0.6150261163711548,
+      "plan_rejected": 0.3849738538265228,
+      "policy_fallback": 0.3849738538265228,
+      "numeric_failure": 0.0,
+      "local_cost": 0.052775148302316666
+    },
+    "target_reward_mppi": {
+      "batched_calls": 1440,
+      "choices": 16443,
+      "elapsed_seconds": 150.4754818349029,
+      "mean_batch_ms": 104.49686238534923
+    }
+  }
+}

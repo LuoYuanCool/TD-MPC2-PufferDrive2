@@ -1,0 +1,34 @@
+{
+  "seed": 20261119,
+  "bootstrap_replicates": 20000,
+  "fixed_evaluation": {
+    "scenarios": 256,
+    "first_life_vehicles": 1802,
+    "outside_targets": 224
+  },
+  "selection": "Fixed 256 default_actor only. Highest accident-free arrivals, then fewest collision vehicles, fewest offroad vehicles, fewest events per km, earlier step. Report exact ties.",
+  "primary_effect": "safe arrival rate difference in percentage points, paired by scenario_id and track_id, bootstrap clusters are entire scenarios; keep vehicle-weighted denominators in each draw",
+  "rescue": "An unsafe or failed vehicle in the baseline becomes an accident-free arrival in the candidate. Ordinary arrival rescues are independently counted.",
+  "independent_evaluation": "Both routes at 200K only. No score on either replication suite used in selection.",
+  "distance_bins_m": [
+    0,
+    25,
+    50,
+    100,
+    150,
+    200
+  ],
+  "extra_groups": [
+    "<50",
+    "≥100",
+    "all"
+  ],
+  "comparisons": [
+    "Global-C_v4",
+    "Deadline-C_v4",
+    "Deadline-Global",
+    "Global-2B-PPO",
+    "Deadline-2B-PPO"
+  ],
+  "speed": "Use pre-zeroing physical speed in C_v6, additionally report legacy speed for historical comparisons."
+}

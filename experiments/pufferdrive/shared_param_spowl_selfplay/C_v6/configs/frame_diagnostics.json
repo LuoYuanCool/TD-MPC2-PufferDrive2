@@ -1,0 +1,13 @@
+{
+  "initial_high_speed_mps": 15,
+  "early_secs": 1,
+  "early_velocity_secs": 3,
+  "active_deceleration": "Mean longitudinal action < 0 and speed magnitude drop >= 0.5 m/s over the first second, or the shorter initial life. Also report the subset with a complete first second.",
+  "drop_mps": 0.5,
+  "speed_thresholds_mps": [10, 15, 20, 25],
+  "longitudinal_saturation": 0.95,
+  "limiter_priority": "Native curve and lead caps are bounded above by free speed. If ref==free, classify as free. Below free, keep ties separately.",
+  "progress_cap": "raw_progress>0 and raw_progress>=p_max. Report p_max=0 blocks separately.",
+  "principal_speeds": "Physical speeds measured before goal reset. Archived 2B-PPO has no frame trace. Legacy speeds remain available in the overall comparison.",
+  "trajectory": "First life only. Ended cars leave the frame average. Report active counts, within-frame speed minus own initial speed, and a common 3 s survivor sensitivity cohort."
+}

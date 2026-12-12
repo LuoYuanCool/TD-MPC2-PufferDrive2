@@ -1,0 +1,63 @@
+{
+  "cohorts": {
+    "prefix100k": {
+      "path": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/prefix/checkpoints/resume_100k.pt",
+      "steps": 100000,
+      "goal_distance_max_start_error_m": 3.0517578125e-05,
+      "goal_distance_p99_start_error_m": 1.52587890625e-05,
+      "full_episode_counts": {
+        "success": 3296,
+        "low_speed_timeout": 247,
+        "near_goal_timeout": 362,
+        "timeout_2_to_3m": 362,
+        "all_timeout": 5676
+      },
+      "sampled_episode_counts": {
+        "success": 128,
+        "low_speed_timeout": 128,
+        "near_goal_timeout": 128,
+        "timeout_2_to_3m": 128,
+        "all_timeout": 128
+      }
+    },
+    "B300k": {
+      "path": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/B/checkpoints/resume.pt",
+      "steps": 300000,
+      "goal_distance_max_start_error_m": 3.0517578125e-05,
+      "goal_distance_p99_start_error_m": 1.52587890625e-05,
+      "full_episode_counts": {
+        "success": 2733,
+        "low_speed_timeout": 1082,
+        "near_goal_timeout": 1286,
+        "timeout_2_to_3m": 1286,
+        "all_timeout": 9752
+      },
+      "sampled_episode_counts": {
+        "success": 128,
+        "low_speed_timeout": 128,
+        "near_goal_timeout": 128,
+        "timeout_2_to_3m": 128,
+        "all_timeout": 128
+      }
+    }
+  },
+  "weights": {
+    "C_v4@100K": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v4/checkpoints/step-00100000.pt",
+    "C_v4@200K": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v4/checkpoints/step-00200000.pt",
+    "prefix@100K": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/prefix/checkpoints/step-00100000.pt",
+    "B@200K": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/B/checkpoints/step-00200000.pt",
+    "B@300K": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/B/checkpoints/step-00300000.pt"
+  },
+  "episode_sampling_seed": 20261212,
+  "reward": "Recorded DDR-v3; actual actions and subsequent behavior are fixed by each FIFO.",
+  "cohorts_definition": {
+    "success": "Native first-life terminated (including concurrent timeout)",
+    "low_speed_timeout": "Pure timeout; mean speed magnitude across all post-action observations <1 m/s",
+    "near_goal_timeout": "Pure timeout, actual last goal distance <3m",
+    "timeout_2_to_3m": "Pure timeout, actual last goal distance in [2,3)m"
+  },
+  "aggregation": "Independently sample up to indicated complete episodes per stratum. Strata overlap. Every_pre_action weights frames equally; episode_start weights lives equally. Echoed n_episodes is the same for all scopes.",
+  "online": "Reward Q: stochastic training heads, evaluated deterministically as mean of five separately decoded online heads on in-cache executed action.",
+  "bootstrap": "16 repeated stochastic policy draws with min of two random target Q heads at the real pre-reset final observation. Each model and cohort reuses the same randomness. For each model hold the terminal estimate fixed between 0.95 and 0.99. This estimates expected bootstrap under the original update; the original historical draws were not saved.",
+  "shift": "Same-state same-action diagnostics; future behavior is the observed trajectory, not necessarily the policy of each queried model."
+}

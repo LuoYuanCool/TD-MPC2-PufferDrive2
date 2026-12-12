@@ -1,0 +1,11 @@
+{
+  "training_seconds_by_unique_segment": {
+    "prefix": 2808.382972035033,
+    "B": 5629.83237931598,
+    "A": 5520.144546779979,
+    "C": 8328.85525035503
+  },
+  "total_training_hours": 6.190893096801673,
+  "unique_gradient_updates": 800000,
+  "bootstrap_draws": 20000
+}

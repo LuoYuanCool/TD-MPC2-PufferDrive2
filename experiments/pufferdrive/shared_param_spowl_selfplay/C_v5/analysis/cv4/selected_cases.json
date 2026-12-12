@@ -1,0 +1,37 @@
+[
+  {
+    "label": "long distance, failed to enter 3m",
+    "map_id": 463,
+    "scenario_id": "73ff5ea2ab50a4fe",
+    "track_id": 3112,
+    "ref_turn_deg": 1.4157273769378662
+  },
+  {
+    "label": "near goal, low speed",
+    "map_id": 5464,
+    "scenario_id": "9caa66e19818ad62",
+    "track_id": 831,
+    "ref_turn_deg": 20.76129913330078
+  },
+  {
+    "label": "stationary with persistent nearby lead",
+    "map_id": 8818,
+    "scenario_id": "d2946a885ef1034b",
+    "track_id": 3364,
+    "ref_turn_deg": 78.06684112548828
+  },
+  {
+    "label": "turn along WOMD reference",
+    "map_id": 4585,
+    "scenario_id": "4f4ba26a88d4377",
+    "track_id": 8107,
+    "ref_turn_deg": 82.287841796875
+  },
+  {
+    "label": "200K safe arrival, 3M timeout in 2\u20133m",
+    "map_id": 2442,
+    "scenario_id": "a97a563b7e5d3007",
+    "track_id": 1231,
+    "ref_turn_deg": 7.745164394378662
+  }
+]

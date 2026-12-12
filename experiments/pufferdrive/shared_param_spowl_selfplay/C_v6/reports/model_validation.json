@@ -1,0 +1,103 @@
+{
+  "valid_pi": [
+    [
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "td_last_step_reward": [
+    7.650000095367432,
+    1.0,
+    1.0,
+    7.650000095367432
+  ],
+  "td_last_step_cost": [
+    14.960999488830566,
+    2.0,
+    2.0,
+    14.960999488830566
+  ],
+  "td_cases": [
+    "reached_first_ignore_later",
+    "reached_last",
+    "timeout_last",
+    "window_end_only"
+  ],
+  "actor_invalid_gradient_zero": true,
+  "analytic_tick_residual_cleared": true,
+  "budget_ratio_at_200k": 0.9897959183673469,
+  "beta_at_200k": 0.25,
+  "planner_cases": [
+    "expired",
+    "1_tick+residual",
+    "2_ticks",
+    "3_ticks",
+    "4_ticks_bootstrap",
+    "predicted_goal_at_1"
+  ],
+  "reward_mppi_score": [
+    0.0,
+    1.0,
+    1.9500000476837158,
+    2.8524999618530273,
+    8.854125022888184,
+    1.0
+  ],
+  "safe_mppi_score": [
+    0.0,
+    1.0,
+    1.9500000476837158,
+    2.8524999618530273,
+    8.854125022888184,
+    1.0
+  ],
+  "safe_mppi_cost": [
+    0.0,
+    2.0,
+    3.99399995803833,
+    5.982017993927002,
+    18.86536979675293,
+    2.0
+  ],
+  "network": {
+    "physical_latent_size": 512,
+    "static_condition_size": 31,
+    "analytic_clock_size": 1,
+    "horizon": 3,
+    "total_steps": 90,
+    "final_tau": 0.0,
+    "plans": {
+      "reward_mppi": [
+        2,
+        2
+      ],
+      "full_spowl": [
+        2,
+        2
+      ]
+    },
+    "targets_equal_at_initialization": true,
+    "reward_discount": 0.95,
+    "cost_discount": 0.997
+  }
+}

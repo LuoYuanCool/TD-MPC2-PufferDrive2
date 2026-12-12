@@ -1,0 +1,91 @@
+{
+  "rule": "Use fixed-256 default_actor all first-life vehicles. Maximize safe arrivals, break ties by fewer collision vehicles, then fewer offroad vehicles, then fewer joint collision/offroad events per km, then earlier training step. An exactly tied common checkpoint is listed once. Also report the nondominated set across the three vehicle rates.",
+  "branch": "C",
+  "step": 150000,
+  "checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/C/checkpoints/step-00150000.pt",
+  "best": {
+    "branch": "C",
+    "source": "C",
+    "step": 150000,
+    "scope": "all_agents",
+    "n_vehicles": 1802,
+    "n_scenes": 256,
+    "frames": 103343,
+    "distance_km": 63.14974742611433,
+    "collisions_per_km": 2.7236846861698263,
+    "offroads_per_km": 3.008721455652715,
+    "n_entered_5m": 1259,
+    "n_entered_3m": 1213,
+    "n_entered_3m_and_reached": 1140,
+    "near_goal_completion_rate": 0.9398186314921682,
+    "n_timeout_2_3m": 53,
+    "frames_2_3m": 6052,
+    "speed_2_3m": 2.1977691701502953,
+    "long_stationary_eligible": 1322,
+    "long_stationary_rate_among_eligible": 0.00832072617246596,
+    "stationary_frame_rate": 0.026803944147160426,
+    "lead_frames": 47372,
+    "lead_coverage": 0.45839582748710606,
+    "mean_lead_gap_m": 21.06379306934416,
+    "mean_ttc_risk": 0.035212463289032235,
+    "threat_rate": 0.08760148244196511,
+    "ttc_under_1s_rate": 0.03320979650290779,
+    "mean_comfort_cost": 0.4731403383242117,
+    "mean_abs_jerk": 46.750864632028645,
+    "mean_abs_steer_change": 0.2318976881971804,
+    "n_reached": 1140,
+    "reached_rate": 0.632630410654828,
+    "n_safe_success": 1045,
+    "safe_success_rate": 0.5799112097669257,
+    "n_collision": 137,
+    "collision_rate": 0.07602663706992231,
+    "n_offroad": 134,
+    "offroad_rate": 0.07436182019977802,
+    "n_timeout": 662,
+    "timeout_rate": 0.36736958934517205,
+    "n_dnf": 520,
+    "dnf_rate": 0.2885682574916759,
+    "n_long_stationary": 11,
+    "long_stationary_rate": 0.006104328523862375,
+    "route_completion": 0.8596797809807164,
+    "average_speed": 5.423414669858951,
+    "end_goal_distance": 15.708277465270152,
+    "min_goal_distance": 15.282299120443158,
+    "near_low_speed_seconds": 0.12480577136514782,
+    "episode_cost": 1.7591564927857937,
+    "ddr_v1_return": 0.44318694175438794,
+    "ddr_v2_return": 1.222321236981913,
+    "ddr_v3_return": 1.3560065410936353,
+    "native_return": -0.34305735561458145,
+    "collision_frames": 1373,
+    "offroad_frames": 1797,
+    "collision_events": 172,
+    "offroad_events": 190,
+    "collision_mean_duration_frames": 7.982558139534884,
+    "offroad_mean_duration_frames": 9.457894736842105,
+    "mean_collision_duration_frames": 7.982558139534884,
+    "mean_offroad_duration_frames": 9.457894736842105
+  },
+  "pareto": [
+    {
+      "branch": "A",
+      "step": 150000
+    },
+    {
+      "branch": "prefix",
+      "step": 100000
+    },
+    {
+      "branch": "B",
+      "step": 150000
+    },
+    {
+      "branch": "C",
+      "step": 150000
+    },
+    {
+      "branch": "C",
+      "step": 200000
+    }
+  ]
+}

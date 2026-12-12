@@ -1,0 +1,13 @@
+group,scenario_id,map_id,track_id,designated,continuation,steps,archive_steps,archive_success,cpu_success,archive_distance_absdiff,cpu_incident_frames,archive_incident_frames,aligned,fork_actor_max_distance_error
+lost,1a8056713997db80,3556,2004,True,prefix100,78,78,True,True,0.057799577713012695,0,0,False,0.0
+lost,3068b44a0e6d8317,349,909,True,prefix100,54,54,True,True,0.0078089237213134766,0,0,True,0.0
+lost,3120d73163b8e88d,2678,1452,True,prefix100,74,74,True,True,0.00047445297241188733,0,0,True,0.0
+lost,371cf035d676f2a7,2990,3299,True,prefix100,25,25,True,True,3.9696693420410156e-05,0,0,True,0.0
+both_success,e60fbdc1a9ee0665,7652,1725,True,prefix100,26,26,True,True,0.0011663436889648438,0,0,True,0.0
+both_timeout,115f889cc0f6cab5,8007,696,True,prefix100,90,90,False,False,0.17907333374023438,0,0,False,0.0
+lost,1a8056713997db80,3556,2004,True,B300,90,90,False,False,0.04707431793212846,0,0,False,0.0
+lost,3068b44a0e6d8317,349,909,True,B300,90,90,False,False,0.005027294158935547,0,0,True,0.0
+lost,3120d73163b8e88d,2678,1452,True,B300,90,90,False,False,0.12146592140197754,0,0,False,0.0
+lost,371cf035d676f2a7,2990,3299,True,B300,90,90,False,False,0.18830490112304688,0,0,False,0.0
+both_success,e60fbdc1a9ee0665,7652,1725,True,B300,66,66,True,True,0.0016678571701049805,0,0,True,0.0
+both_timeout,115f889cc0f6cab5,8007,696,True,B300,90,90,False,False,0.02313518524169922,0,0,False,0.0

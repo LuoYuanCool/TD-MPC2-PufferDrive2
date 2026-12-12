@@ -1,0 +1,212 @@
+{
+  "checkpoint_world_steps": 200000,
+  "replay_world_steps": 3252368,
+  "replay_occupied_rows": 1000000,
+  "horizon": 3,
+  "batch_size": 256,
+  "batches": 32,
+  "sample_seed": 20261212,
+  "gamma_cost": 0.997,
+  "cost_kind": "frame",
+  "n_distinct_sampled_episodes": 5323,
+  "sampled_windows": 8192,
+  "sampled_arrival_windows": 4686,
+  "sampled_timeout_windows": 3506,
+  "sampled_both_flags_windows": 179,
+  "theoretical_terminal_incidence": {
+    "global": {
+      "eligible_episodes": 15687,
+      "arrival_window_probability": 0.03338999287231299,
+      "arrival_actor_input_probability": 0.008347498218078248
+    },
+    "recent": {
+      "eligible_episodes": 3011,
+      "arrival_window_probability": 0.02808737379753183,
+      "arrival_actor_input_probability": 0.007021843449382958
+    },
+    "mixture_arrival_actor_input_probability": 0.007684670833730603
+  },
+  "sample_terminal_incidence": {
+    "n_actor_inputs": 32768,
+    "arrival_end_inputs": 244,
+    "fraction": 0.0074462890625,
+    "by_position": [
+      {
+        "t": 0,
+        "n": 0,
+        "denominator": 8192
+      },
+      {
+        "t": 1,
+        "n": 0,
+        "denominator": 8192
+      },
+      {
+        "t": 2,
+        "n": 0,
+        "denominator": 8192
+      },
+      {
+        "t": 3,
+        "n": 244,
+        "denominator": 8192
+      }
+    ],
+    "rho_weighted_reward_objective_fraction": 0.0019856770833333332
+  },
+  "by_outcome": {
+    "arrival_all_actor_inputs": {
+      "n": 18744,
+      "reward_q": 0.13475874066352844,
+      "cost_value": 0.13505412638187408,
+      "finite": 0.18428137083349874,
+      "boot": 0.18428137083349874,
+      "remaining_steps": 21.916133162612034,
+      "real_state_reward_q_matched": 0.10652121901512146,
+      "real_state_cost_value_matched": 0.13742515444755554,
+      "cost_value_minus_finite": -0.04922723385480902,
+      "cost_value_mae_vs_finite": 0.28250514004571203,
+      "real_state_cost_value_matched_minus_finite": -0.04685620573078617,
+      "real_state_cost_value_matched_mae_vs_finite": 0.2795517611458703,
+      "cost_value_minus_boot": -0.04922723385480902,
+      "cost_value_mae_vs_boot": 0.28250514004571203,
+      "real_state_cost_value_matched_minus_boot": -0.04685620573078617,
+      "real_state_cost_value_matched_mae_vs_boot": 0.2795517611458703
+    },
+    "arrival_actual_final_inputs": {
+      "n": 244,
+      "reward_q": 0.058263231068849564,
+      "cost_value": 0.12143786996603012,
+      "finite": 0.0,
+      "boot": 0.0,
+      "remaining_steps": 0.0,
+      "real_state_reward_q_matched": -0.02476782724261284,
+      "real_state_cost_value_matched": 0.14197736978530884,
+      "cost_value_minus_finite": 0.12143786943739006,
+      "cost_value_mae_vs_finite": 0.12143786943739006,
+      "real_state_cost_value_matched_minus_finite": 0.14197736544931522,
+      "real_state_cost_value_matched_mae_vs_finite": 0.14197736544931522,
+      "cost_value_minus_boot": 0.12143786943739006,
+      "cost_value_mae_vs_boot": 0.12143786943739006,
+      "real_state_cost_value_matched_minus_boot": 0.14197736544931522,
+      "real_state_cost_value_matched_mae_vs_boot": 0.14197736544931522
+    },
+    "arrival_before_final_inputs": {
+      "n": 18500,
+      "reward_q": 0.13576765358448029,
+      "cost_value": 0.13523371517658234,
+      "finite": 0.1867118926974649,
+      "boot": 0.1867118926974649,
+      "remaining_steps": 22.205189189189188,
+      "real_state_reward_q_matched": 0.10825280845165253,
+      "real_state_cost_value_matched": 0.13736514747142792,
+      "cost_value_minus_finite": -0.051478168190122346,
+      "cost_value_mae_vs_finite": 0.2846294867499516,
+      "real_state_cost_value_matched_minus_finite": -0.04934676742635075,
+      "real_state_cost_value_matched_mae_vs_finite": 0.28136625587830055,
+      "cost_value_minus_boot": -0.051478168190122346,
+      "cost_value_mae_vs_boot": 0.2846294867499516,
+      "real_state_cost_value_matched_minus_boot": -0.04934676742635075,
+      "real_state_cost_value_matched_mae_vs_boot": 0.28136625587830055
+    },
+    "timeout_all_actor_inputs": {
+      "n": 14024,
+      "reward_q": 0.19762593507766724,
+      "cost_value": 0.22888055443763733,
+      "finite": 0.6257626203187446,
+      "boot": 0.8074438008996482,
+      "remaining_steps": 45.068168853394184,
+      "real_state_reward_q_matched": 0.19396963715553284,
+      "real_state_cost_value_matched": 0.20289453864097595,
+      "cost_value_minus_finite": -0.3968820671317418,
+      "cost_value_mae_vs_finite": 0.74381568121284,
+      "real_state_cost_value_matched_minus_finite": -0.422868087548408,
+      "real_state_cost_value_matched_mae_vs_finite": 0.7173572000157004,
+      "cost_value_minus_boot": -0.5785632477126453,
+      "cost_value_mae_vs_boot": 0.7247272871165099,
+      "real_state_cost_value_matched_minus_boot": -0.6045492681293115,
+      "real_state_cost_value_matched_mae_vs_boot": 0.6975421959295302
+    },
+    "timeout_actual_final_inputs": {
+      "n": 39,
+      "reward_q": 0.1899740993976593,
+      "cost_value": 0.2601311206817627,
+      "finite": 0.0,
+      "boot": 0.17779776430091795,
+      "remaining_steps": 0.0,
+      "real_state_reward_q_matched": 0.1958596557378769,
+      "real_state_cost_value_matched": 0.18973034620285034,
+      "cost_value_minus_finite": 0.2601311213981647,
+      "cost_value_mae_vs_finite": 0.2601311213981647,
+      "real_state_cost_value_matched_minus_finite": 0.18973036291889656,
+      "real_state_cost_value_matched_mae_vs_finite": 0.18973036291889656,
+      "cost_value_minus_boot": 0.0823333570972467,
+      "cost_value_mae_vs_boot": 0.09386848190273994,
+      "real_state_cost_value_matched_minus_boot": 0.011932598617978586,
+      "real_state_cost_value_matched_mae_vs_boot": 0.0129492269972196
+    },
+    "timeout_before_final_inputs": {
+      "n": 13985,
+      "reward_q": 0.19764727354049683,
+      "cost_value": 0.2287934124469757,
+      "finite": 0.6275076859027583,
+      "boot": 0.8091996961751112,
+      "remaining_steps": 45.193850554165174,
+      "real_state_reward_q_matched": 0.19396436214447021,
+      "real_state_cost_value_matched": 0.2029312551021576,
+      "cost_value_minus_finite": -0.3987142812434806,
+      "cost_value_mae_vs_finite": 0.7451645333996668,
+      "real_state_cost_value_matched_minus_finite": -0.4245764421832471,
+      "real_state_cost_value_matched_mae_vs_finite": 0.7188285941270177,
+      "cost_value_minus_boot": -0.5804062915158335,
+      "cost_value_mae_vs_boot": 0.7264865644424546,
+      "real_state_cost_value_matched_minus_boot": -0.6062684524555999,
+      "real_state_cost_value_matched_mae_vs_boot": 0.699451321835026
+    }
+  },
+  "complete_episode_starts": {
+    "arrival": {
+      "complete_retained_episodes": 9762,
+      "n": 2048,
+      "cost_value": 0.16642282903194427,
+      "finite": 0.3015569690552054,
+      "boot": 0.3015569690552054,
+      "undiscounted_cost": 0.33154296875,
+      "steps": 41.90576171875,
+      "prediction_minus_finite": -0.13513413442986874,
+      "mae_vs_finite": 0.43186831448391405,
+      "prediction_minus_boot": -0.13513413442986874,
+      "mae_vs_boot": 0.43186831448391405
+    },
+    "timeout": {
+      "complete_retained_episodes": 6408,
+      "n": 2048,
+      "cost_value": 0.17075446248054504,
+      "finite": 1.2972004408130382,
+      "boot": 1.4823692220995586,
+      "undiscounted_cost": 1.47998046875,
+      "steps": 90.0,
+      "prediction_minus_finite": -1.1264459706709098,
+      "mae_vs_finite": 1.3728659404293628,
+      "prediction_minus_boot": -1.3116147519574302,
+      "mae_vs_boot": 1.4263410432475527
+    }
+  },
+  "actual_checkpoint_last_metrics": {
+    "cost_batch": 0.18238110840320587,
+    "policy_predicted_cost": 0.18238110840320587,
+    "reward_q_mean": 0.13118186593055725,
+    "actual_cost": 0.010416666977107525,
+    "cvalue_target": 0.1826041340827942
+  },
+  "interpretation": {
+    "snapshot": "Diagnostic draws from the saved global/recent equal mixture with a separate seed. Historical optimizer batches or actions are not logged; w.r.t. the old model update, latents and scores are computed with the same post-snapshot weights.",
+    "actor": "H+1 inputs are encode(obs_0), then H steps of learned dynamics with executed replay actions. Actor samples a fresh action at each input. Reward Q averages two sampled heads; unweighted CostValue averages five; reward objective weights rho^t.",
+    "final": "A true arrival flag indicates the real, outgoing row aligned to the Actor input. G_finite=0 at the last real observation. Separate real_state_* scores use the real encoder with common policy noise, Q head draw and dropout.",
+    "cost": "Finite uses saved outgoing labels up to the end of the recorded first life; excludes any cost on the transition that already led into the queried observation. For natural arrival the remaining target ends there. For timeout G_boot adds gamma_C^remaining times target five-head CostValue on the real outgoing final observation under a sampled policy action. It estimates continuation beyond recorded time; it is not an observed cost. Future actions in the finite return follow the replay behavior, not the newly sampled Actor actions.",
+    "real_q": "Reward Q is reported unscaled, before the historical Actor RunningScale. last_metrics.reward_q_mean if present reports horizon position 0 and should not be compared as a terminal mean."
+  },
+  "weights_path": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v4/checkpoints/step-00200000.pt",
+  "replay_path": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v4/checkpoints/resume.pt",
+  "same_checkpoint_and_replay": false
+}

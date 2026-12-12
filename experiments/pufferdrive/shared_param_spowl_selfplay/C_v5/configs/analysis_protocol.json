@@ -1,0 +1,10 @@
+{
+  "seed": 20261119,
+  "bootstrap_replicates": 20000,
+  "fixed_evaluation": {"scenarios": 256, "first_life_vehicles": 1802, "outside_targets": 224},
+  "selection": "Use fixed-256 default_actor all first-life vehicles. Maximize safe arrivals, break ties by fewer collision vehicles, then fewer offroad vehicles, then fewer joint collision/offroad events per km, then earlier training step. An exactly tied common checkpoint is listed once. Also report the nondominated set across the three vehicle rates.",
+  "primary_effect": "safe arrival rate difference in percentage points, paired by scenario_id and track_id, bootstrap clusters are entire scenarios; keep vehicle-weighted denominators in each draw",
+  "rescue": "An unsafe or failed vehicle in the baseline becomes an accident-free arrival in the candidate. Ordinary arrival rescues are independently counted.",
+  "independent_evaluation": "Selection uses only the fixed 256; independent outcomes cannot influence checkpoint choice.",
+  "distance_bins_m": [0, 3, 15, 25, 50, 100]
+}

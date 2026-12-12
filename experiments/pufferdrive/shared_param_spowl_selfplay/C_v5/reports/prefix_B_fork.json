@@ -1,0 +1,33 @@
+{
+  "checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/prefix/checkpoints/resume_100k.pt",
+  "fork_world_step": 100000,
+  "prefix_calibration": {
+    "c_emp": 0.6196226901158809,
+    "d_start": 0.6196226901158809,
+    "d_end": 0.30981134505794045,
+    "gamma_cost": 0.997,
+    "horizon": 3,
+    "eligible_episodes": 2674,
+    "legal_windows": 191756,
+    "window_state_occurrences": 767024,
+    "recent_rows": 200000,
+    "first_absolute_row": 454374,
+    "next_absolute_row": 654374,
+    "weighting": "complete recent first lives equally; legal starts equally; H+1 positions equally",
+    "cost_kind": "frame"
+  },
+  "actual_restore_log": "B restored /home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/prefix/checkpoints/resume_100k.pt at 100,000 updates",
+  "first_logged_update": 102000,
+  "first_logged_world_step": 102000,
+  "replay_rows": 667587,
+  "reward_discount": 0.99,
+  "cost_discount": 0.997,
+  "observed_post_fork_pid": {
+    "beta": 0.005,
+    "d_k": 0.6194962365056531,
+    "lambda_pid": 0.33156212326639833,
+    "lambda_eff": 0.0016578106163319917,
+    "cost_batch": 1.1735639572143555
+  },
+  "g_C_weighted": 0.0004926525916243192
+}

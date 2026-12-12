@@ -1,0 +1,85 @@
+{
+  "native_events_including_placeholder": [
+    0,
+    1,
+    1,
+    2,
+    2,
+    0,
+    2,
+    1,
+    0
+  ],
+  "replay": {
+    "frame": {
+      "training_labels": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "c_emp": 2.4457494957013672,
+      "transitions": 8,
+      "sampled_windows_verified": 32,
+      "restored_sampling_matches": true
+    },
+    "event": {
+      "training_labels": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "c_emp": 1.9054559551597006,
+      "transitions": 8,
+      "sampled_windows_verified": 32,
+      "restored_sampling_matches": true
+    }
+  },
+  "schedule": {
+    "A": {
+      "200000": {
+        "budget_fraction": 0.9897959183673469,
+        "beta": 0.25,
+        "lambda_eff_synthetic": 0.0
+      },
+      "300000": {
+        "budget_fraction": 0.9795918367346939,
+        "beta": 0.5,
+        "lambda_eff_synthetic": 0.0
+      }
+    },
+    "B": {
+      "200000": {
+        "budget_fraction": 0.9897959183673469,
+        "beta": 0.25,
+        "lambda_eff_synthetic": 0.11255227551020418
+      },
+      "300000": {
+        "budget_fraction": 0.9795918367346939,
+        "beta": 0.5,
+        "lambda_eff_synthetic": 0.24801159224489844
+      }
+    },
+    "C": {
+      "200000": {
+        "budget_fraction": 0.9897959183673469,
+        "beta": 0.25,
+        "lambda_eff_synthetic": 0.11255227551020418
+      },
+      "300000": {
+        "budget_fraction": 0.9795918367346939,
+        "beta": 0.5,
+        "lambda_eff_synthetic": 0.24801159224489844
+      }
+    }
+  }
+}

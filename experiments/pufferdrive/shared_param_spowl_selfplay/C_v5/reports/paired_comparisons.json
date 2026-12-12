@@ -1,0 +1,3222 @@
+{
+  "historical/target_reward_mppi-target_default": {
+    "vehicles": 224,
+    "scenes": 224,
+    "scope": "target_outside",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/baseline/evaluations/200000/target_reward_mppi_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/baseline/evaluations/200000/target_default_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 47.767857142857146,
+        "baseline": 54.91071428571429,
+        "delta": -7.142857142857146,
+        "ci95": [
+          -12.500000000000007,
+          -1.7857142857142847
+        ]
+      },
+      "reached_rate": {
+        "candidate": 61.16071428571429,
+        "baseline": 60.26785714285714,
+        "delta": 0.892857142857153,
+        "ci95": [
+          -3.5714285714285836,
+          5.357142857142861
+        ]
+      },
+      "collision_rate": {
+        "candidate": 6.25,
+        "baseline": 4.464285714285714,
+        "delta": 1.7857142857142856,
+        "ci95": [
+          -0.44642857142857206,
+          4.4642857142857135
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 21.428571428571427,
+        "baseline": 5.803571428571429,
+        "delta": 15.624999999999998,
+        "ci95": [
+          9.821428571428573,
+          21.42857142857143
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 38.839285714285715,
+        "baseline": 39.732142857142854,
+        "delta": -0.8928571428571388,
+        "ci95": [
+          -5.357142857142861,
+          3.5714285714285765
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 26.339285714285715,
+        "baseline": 35.267857142857146,
+        "delta": -8.92857142857143,
+        "ci95": [
+          -13.839285714285715,
+          -4.017857142857146
+        ]
+      },
+      "route_completion": {
+        "candidate": 86.40501557838745,
+        "baseline": 83.81789632355189,
+        "delta": 2.5871192548355566,
+        "ci95": [
+          -0.5272848301038222,
+          5.833766946420077
+        ]
+      },
+      "average_speed": {
+        "candidate": 6.365866033593425,
+        "baseline": 6.339721629914971,
+        "delta": 0.02614440367845461,
+        "ci95": [
+          -0.12133763821474604,
+          0.16813895458071343
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 2.0775062976078797,
+        "baseline": 1.3772178950735439,
+        "delta": 0.7002884025343359,
+        "ci95": [
+          -0.51362876125111,
+          1.9980273111737115
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 8.211096319116857,
+        "baseline": 3.6397901512657946,
+        "delta": 4.571306167851063,
+        "ci95": [
+          1.6873771150616048,
+          7.5540681810973025
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 1.4612222744689873,
+        "baseline": 1.7710756974562725,
+        "delta": -0.30985342298728513,
+        "ci95": [
+          -0.4696806514175829,
+          -0.15384606653557245
+        ]
+      },
+      "native_return": {
+        "candidate": -0.9662721987607823,
+        "baseline": 0.0008937479433045935,
+        "delta": -0.9671659467040868,
+        "ci95": [
+          -1.5538750596525925,
+          -0.4565188449311444
+        ]
+      },
+      "episode_cost": {
+        "candidate": 2.8705357142857144,
+        "baseline": 1.0803571428571428,
+        "delta": 1.7901785714285716,
+        "ci95": [
+          0.7901785714285714,
+          2.946428571428571
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 12,
+      "lost": 28,
+      "net": -16,
+      "both": 95,
+      "neither": 89
+    },
+    "arrivals": {
+      "rescued": 15,
+      "lost": 13,
+      "net": 2,
+      "both": 122,
+      "neither": 74
+    }
+  },
+  "historical/target_safe_mppi-target_default": {
+    "vehicles": 224,
+    "scenes": 224,
+    "scope": "target_outside",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/baseline/evaluations/200000/target_safe_mppi_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/baseline/evaluations/200000/target_default_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 54.91071428571429,
+        "baseline": 54.91071428571429,
+        "delta": 0.0,
+        "ci95": [
+          -3.125,
+          3.125
+        ]
+      },
+      "reached_rate": {
+        "candidate": 58.92857142857143,
+        "baseline": 60.26785714285714,
+        "delta": -1.3392857142857082,
+        "ci95": [
+          -4.910714285714278,
+          2.232142857142847
+        ]
+      },
+      "collision_rate": {
+        "candidate": 4.464285714285714,
+        "baseline": 4.464285714285714,
+        "delta": 0.0,
+        "ci95": [
+          -2.678571428571428,
+          2.678571428571428
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 5.803571428571429,
+        "baseline": 5.803571428571429,
+        "delta": 0.0,
+        "ci95": [
+          -3.124999999999999,
+          3.125
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 41.07142857142857,
+        "baseline": 39.732142857142854,
+        "delta": 1.3392857142857153,
+        "ci95": [
+          -2.232142857142854,
+          4.910714285714285
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 36.160714285714285,
+        "baseline": 35.267857142857146,
+        "delta": 0.8928571428571388,
+        "ci95": [
+          -1.7857142857142847,
+          3.5714285714285765
+        ]
+      },
+      "route_completion": {
+        "candidate": 84.55526082578857,
+        "baseline": 83.81789632355189,
+        "delta": 0.737364502236673,
+        "ci95": [
+          -1.845034292928417,
+          3.402080210223761
+        ]
+      },
+      "average_speed": {
+        "candidate": 6.229198100428228,
+        "baseline": 6.339721629914971,
+        "delta": -0.11052352948674304,
+        "ci95": [
+          -0.20357553403085168,
+          -0.025244072666744093
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 1.1959852853449202,
+        "baseline": 1.3772178950735439,
+        "delta": -0.18123260972862365,
+        "ci95": [
+          -1.1855921946384245,
+          0.7180416680351221
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 2.5913014515806605,
+        "baseline": 3.6397901512657946,
+        "delta": -1.0484886996851341,
+        "ci95": [
+          -2.9417207620449504,
+          0.5089822149901495
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 1.783224011051296,
+        "baseline": 1.7710756974562725,
+        "delta": 0.012148313595023552,
+        "ci95": [
+          -0.08536433402714487,
+          0.11427270971967318
+        ]
+      },
+      "native_return": {
+        "candidate": -0.10323051982434249,
+        "baseline": 0.0008937479433045935,
+        "delta": -0.10412426776764708,
+        "ci95": [
+          -0.42415256563723647,
+          0.19664314951539427
+        ]
+      },
+      "episode_cost": {
+        "candidate": 1.1696428571428572,
+        "baseline": 1.0803571428571428,
+        "delta": 0.08928571428571441,
+        "ci95": [
+          -0.5133928571428571,
+          0.7321428571428571
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 7,
+      "lost": 7,
+      "net": 0,
+      "both": 116,
+      "neither": 94
+    },
+    "arrivals": {
+      "rescued": 6,
+      "lost": 9,
+      "net": -3,
+      "both": 126,
+      "neither": 83
+    }
+  },
+  "historical/target_ppo-target_default": {
+    "vehicles": 224,
+    "scenes": 224,
+    "scope": "target_outside",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/baseline/evaluations/200000/target_ppo_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/baseline/evaluations/200000/target_default_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 69.19642857142857,
+        "baseline": 54.91071428571429,
+        "delta": 14.285714285714278,
+        "ci95": [
+          5.803571428571416,
+          22.767857142857153
+        ]
+      },
+      "reached_rate": {
+        "candidate": 91.07142857142857,
+        "baseline": 60.26785714285714,
+        "delta": 30.80357142857143,
+        "ci95": [
+          23.214285714285722,
+          38.39285714285714
+        ]
+      },
+      "collision_rate": {
+        "candidate": 21.428571428571427,
+        "baseline": 4.464285714285714,
+        "delta": 16.96428571428571,
+        "ci95": [
+          11.160714285714286,
+          22.767857142857142
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 3.571428571428571,
+        "baseline": 5.803571428571429,
+        "delta": -2.2321428571428577,
+        "ci95": [
+          -6.249999999999999,
+          1.3392857142857149
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 8.928571428571429,
+        "baseline": 39.732142857142854,
+        "delta": -30.803571428571423,
+        "ci95": [
+          -38.39285714285714,
+          -23.214285714285715
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 7.142857142857142,
+        "baseline": 35.267857142857146,
+        "delta": -28.125000000000004,
+        "ci95": [
+          -35.267857142857146,
+          -20.982142857142858
+        ]
+      },
+      "route_completion": {
+        "candidate": 91.67570100558888,
+        "baseline": 83.81789632355189,
+        "delta": 7.857804682036985,
+        "ci95": [
+          2.9582868536079716,
+          12.669859318555284
+        ]
+      },
+      "average_speed": {
+        "candidate": 11.343105746986819,
+        "baseline": 6.339721629914971,
+        "delta": 5.003384117071848,
+        "ci95": [
+          4.380528121703618,
+          5.637319667534777
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 4.229304019529922,
+        "baseline": 1.3772178950735439,
+        "delta": 2.8520861244563775,
+        "ci95": [
+          1.3640123024159276,
+          4.4016248399595765
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 0.8903797935852467,
+        "baseline": 3.6397901512657946,
+        "delta": -2.749410357680548,
+        "ci95": [
+          -5.528176768442302,
+          -0.494995261087793
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 1.0439402373290079,
+        "baseline": 1.7710756974562725,
+        "delta": -0.7271354601272646,
+        "ci95": [
+          -0.9323072483588816,
+          -0.5207353731510926
+        ]
+      },
+      "native_return": {
+        "candidate": 0.08456893717861506,
+        "baseline": 0.0008937479433045935,
+        "delta": 0.08367518923531048,
+        "ci95": [
+          -0.46279372213919595,
+          0.5523104824438476
+        ]
+      },
+      "episode_cost": {
+        "candidate": 1.6160714285714286,
+        "baseline": 1.0803571428571428,
+        "delta": 0.5357142857142858,
+        "ci95": [
+          -0.375,
+          1.5848214285714288
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 66,
+      "lost": 34,
+      "net": 32,
+      "both": 89,
+      "neither": 35
+    },
+    "arrivals": {
+      "rescued": 81,
+      "lost": 12,
+      "net": 69,
+      "both": 123,
+      "neither": 8
+    }
+  },
+  "historical/target_safe_mppi-target_reward_mppi": {
+    "vehicles": 224,
+    "scenes": 224,
+    "scope": "target_outside",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/baseline/evaluations/200000/target_safe_mppi_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/baseline/evaluations/200000/target_reward_mppi_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 54.91071428571429,
+        "baseline": 47.767857142857146,
+        "delta": 7.142857142857146,
+        "ci95": [
+          2.232142857142861,
+          12.05357142857143
+        ]
+      },
+      "reached_rate": {
+        "candidate": 58.92857142857143,
+        "baseline": 61.16071428571429,
+        "delta": -2.232142857142861,
+        "ci95": [
+          -6.25,
+          1.7857142857142918
+        ]
+      },
+      "collision_rate": {
+        "candidate": 4.464285714285714,
+        "baseline": 6.25,
+        "delta": -1.7857142857142856,
+        "ci95": [
+          -4.017857142857143,
+          0.0
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 5.803571428571429,
+        "baseline": 21.428571428571427,
+        "delta": -15.624999999999998,
+        "ci95": [
+          -21.428571428571423,
+          -10.267857142857142
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 41.07142857142857,
+        "baseline": 38.839285714285715,
+        "delta": 2.232142857142854,
+        "ci95": [
+          -1.7857142857142847,
+          6.25
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 36.160714285714285,
+        "baseline": 26.339285714285715,
+        "delta": 9.82142857142857,
+        "ci95": [
+          4.910714285714285,
+          14.732142857142861
+        ]
+      },
+      "route_completion": {
+        "candidate": 84.55526082578857,
+        "baseline": 86.40501557838745,
+        "delta": -1.8497547525988836,
+        "ci95": [
+          -4.440923812512295,
+          0.5785758109500942
+        ]
+      },
+      "average_speed": {
+        "candidate": 6.229198100428228,
+        "baseline": 6.365866033593425,
+        "delta": -0.13666793316519765,
+        "ci95": [
+          -0.24994607919621364,
+          -0.02124622050373309
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 1.1959852853449202,
+        "baseline": 2.0775062976078797,
+        "delta": -0.8815210122629595,
+        "ci95": [
+          -1.832980811099804,
+          -0.16722074403892684
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 2.5913014515806605,
+        "baseline": 8.211096319116857,
+        "delta": -5.619794867536196,
+        "ci95": [
+          -8.038112462182426,
+          -3.439935557229617
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 1.783224011051296,
+        "baseline": 1.4612222744689873,
+        "delta": 0.3220017365823087,
+        "ci95": [
+          0.19679082433311476,
+          0.4537239047077868
+        ]
+      },
+      "native_return": {
+        "candidate": -0.10323051982434249,
+        "baseline": -0.9662721987607823,
+        "delta": 0.8630416789364398,
+        "ci95": [
+          0.36468797554311455,
+          1.3913179055686162
+        ]
+      },
+      "episode_cost": {
+        "candidate": 1.1696428571428572,
+        "baseline": 2.8705357142857144,
+        "delta": -1.7008928571428572,
+        "ci95": [
+          -2.71875,
+          -0.7366071428571429
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 24,
+      "lost": 8,
+      "net": 16,
+      "both": 99,
+      "neither": 93
+    },
+    "arrivals": {
+      "rescued": 9,
+      "lost": 14,
+      "net": -5,
+      "both": 123,
+      "neither": 78
+    }
+  },
+  "historical/all_ppo-default_actor": {
+    "vehicles": 1802,
+    "scenes": 256,
+    "scope": "all_agents",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/baseline/evaluations/200000/all_ppo_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/baseline/evaluations/200000/default_actor_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 83.01886792452831,
+        "baseline": 66.09322974472808,
+        "delta": 16.92563817980023,
+        "ci95": [
+          11.79701853576464,
+          22.26657462529431
+        ]
+      },
+      "reached_rate": {
+        "candidate": 91.34295227524973,
+        "baseline": 69.25638179800222,
+        "delta": 22.086570477247506,
+        "ci95": [
+          17.449154589371982,
+          26.927482142404592
+        ]
+      },
+      "collision_rate": {
+        "candidate": 8.990011098779133,
+        "baseline": 3.3296337402885685,
+        "delta": 5.660377358490565,
+        "ci95": [
+          3.4502571693990025,
+          7.984818783225305
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 1.4983351831298557,
+        "baseline": 3.0521642619311873,
+        "delta": -1.5538290788013316,
+        "ci95": [
+          -2.4136086783815993,
+          -0.7434944237918217
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 8.657047724750278,
+        "baseline": 30.74361820199778,
+        "delta": -22.086570477247502,
+        "ci95": [
+          -26.92748214240459,
+          -17.449154589371986
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 7.158712541620421,
+        "baseline": 28.02441731409545,
+        "delta": -20.86570477247503,
+        "ci95": [
+          -25.565149448764547,
+          -16.24614709110867
+        ]
+      },
+      "route_completion": {
+        "candidate": 92.10112083117941,
+        "baseline": 88.31333443767645,
+        "delta": 3.7877863935029694,
+        "ci95": [
+          0.916714567338477,
+          6.65206609841275
+        ]
+      },
+      "average_speed": {
+        "candidate": 11.085314093846735,
+        "baseline": 6.253469935426238,
+        "delta": 4.831844158420497,
+        "ci95": [
+          4.238382032742295,
+          5.451986395970834
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 2.0467178422294756,
+        "baseline": 1.1842900529614213,
+        "delta": 0.8624277892680543,
+        "ci95": [
+          0.22357849786927994,
+          1.5664186054188445
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 0.3957741683869152,
+        "baseline": 1.93530325727842,
+        "delta": -1.5395290888915047,
+        "ci95": [
+          -2.334068762759183,
+          -0.8925285797984808
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 1.2983405282010765,
+        "baseline": 1.6299767260220495,
+        "delta": -0.331636197820973,
+        "ci95": [
+          -0.41457358372866504,
+          -0.24900436796869263
+        ]
+      },
+      "native_return": {
+        "candidate": 0.6159844040863195,
+        "baseline": 0.3863127721837863,
+        "delta": 0.2296716319025332,
+        "ci95": [
+          0.11733629889525096,
+          0.34009595096611545
+        ]
+      },
+      "episode_cost": {
+        "candidate": 0.5438401775804661,
+        "baseline": 0.48224195338512765,
+        "delta": 0.06159822419533845,
+        "ci95": [
+          -0.1346079905092103,
+          0.26048335557687835
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 513,
+      "lost": 208,
+      "net": 305,
+      "both": 983,
+      "neither": 98
+    },
+    "arrivals": {
+      "rescued": 517,
+      "lost": 119,
+      "net": 398,
+      "both": 1129,
+      "neither": 37
+    }
+  },
+  "best/target_efficiency-target_default": {
+    "vehicles": 224,
+    "scenes": 224,
+    "scope": "target_outside",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/best/evaluations/150000/target_efficiency_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/best/evaluations/150000/target_default_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 41.07142857142857,
+        "baseline": 43.30357142857143,
+        "delta": -2.232142857142861,
+        "ci95": [
+          -5.803571428571431,
+          1.3392857142857082
+        ]
+      },
+      "reached_rate": {
+        "candidate": 53.125,
+        "baseline": 54.46428571428571,
+        "delta": -1.3392857142857082,
+        "ci95": [
+          -4.464285714285708,
+          1.3392857142857224
+        ]
+      },
+      "collision_rate": {
+        "candidate": 11.607142857142858,
+        "baseline": 12.053571428571429,
+        "delta": -0.4464285714285712,
+        "ci95": [
+          -3.1250000000000018,
+          2.2321428571428577
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 11.607142857142858,
+        "baseline": 13.839285714285715,
+        "delta": -2.2321428571428577,
+        "ci95": [
+          -4.9107142857142865,
+          0.0
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 46.875,
+        "baseline": 45.535714285714285,
+        "delta": 1.3392857142857153,
+        "ci95": [
+          -1.3392857142857153,
+          4.464285714285708
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 37.05357142857143,
+        "baseline": 33.482142857142854,
+        "delta": 3.5714285714285765,
+        "ci95": [
+          0.8928571428571459,
+          6.25
+        ]
+      },
+      "route_completion": {
+        "candidate": 82.99110485364871,
+        "baseline": 82.2110494479341,
+        "delta": 0.7800554057146059,
+        "ci95": [
+          -0.3708535349462881,
+          2.1377253606985245
+        ]
+      },
+      "average_speed": {
+        "candidate": 5.196515652641971,
+        "baseline": 5.3494617841285494,
+        "delta": -0.1529461314865781,
+        "ci95": [
+          -0.1830544192090126,
+          -0.1237665817701613
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 4.250053239049338,
+        "baseline": 3.9706054150792456,
+        "delta": 0.2794478239700924,
+        "ci95": [
+          -0.8165284261784216,
+          1.5024306403608805
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 4.585583757921653,
+        "baseline": 5.845613527755556,
+        "delta": -1.2600297698339027,
+        "ci95": [
+          -4.700750813473598,
+          1.2054572584237166
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 1.7076466984894267,
+        "baseline": 1.3639648628128644,
+        "delta": 0.3436818356765623,
+        "ci95": [
+          0.22884567985812443,
+          0.4694792997535057
+        ]
+      },
+      "native_return": {
+        "candidate": -1.6561349395743719,
+        "baseline": -1.5121802500354014,
+        "delta": -0.1439546895389705,
+        "ci95": [
+          -0.5252044736433461,
+          0.22721813257825654
+        ]
+      },
+      "episode_cost": {
+        "candidate": 4.209821428571429,
+        "baseline": 3.9151785714285716,
+        "delta": 0.2946428571428572,
+        "ci95": [
+          -0.42410714285714324,
+          1.0446428571428568
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 5,
+      "lost": 10,
+      "net": -5,
+      "both": 87,
+      "neither": 122
+    },
+    "arrivals": {
+      "rescued": 4,
+      "lost": 7,
+      "net": -3,
+      "both": 115,
+      "neither": 98
+    }
+  },
+  "best/target_conservative-target_default": {
+    "vehicles": 224,
+    "scenes": 224,
+    "scope": "target_outside",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/best/evaluations/150000/target_conservative_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/best/evaluations/150000/target_default_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 43.75,
+        "baseline": 43.30357142857143,
+        "delta": 0.4464285714285694,
+        "ci95": [
+          -2.6785714285714235,
+          3.5714285714285694
+        ]
+      },
+      "reached_rate": {
+        "candidate": 53.125,
+        "baseline": 54.46428571428571,
+        "delta": -1.3392857142857082,
+        "ci95": [
+          -4.464285714285722,
+          1.7857142857142847
+        ]
+      },
+      "collision_rate": {
+        "candidate": 12.946428571428573,
+        "baseline": 12.053571428571429,
+        "delta": 0.8928571428571441,
+        "ci95": [
+          -0.8928571428571423,
+          2.678571428571429
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 15.178571428571427,
+        "baseline": 13.839285714285715,
+        "delta": 1.3392857142857117,
+        "ci95": [
+          -1.7857142857142883,
+          4.910714285714285
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 46.875,
+        "baseline": 45.535714285714285,
+        "delta": 1.3392857142857153,
+        "ci95": [
+          -1.7857142857142847,
+          4.464285714285715
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 32.589285714285715,
+        "baseline": 33.482142857142854,
+        "delta": -0.8928571428571388,
+        "ci95": [
+          -3.5714285714285694,
+          1.3392857142857153
+        ]
+      },
+      "route_completion": {
+        "candidate": 80.31481298787247,
+        "baseline": 82.2110494479341,
+        "delta": -1.8962364600616297,
+        "ci95": [
+          -4.010850672863559,
+          -0.13994378224216467
+        ]
+      },
+      "average_speed": {
+        "candidate": 5.596201149649104,
+        "baseline": 5.3494617841285494,
+        "delta": 0.24673936552055498,
+        "ci95": [
+          0.20296283694917253,
+          0.28880280494993427
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 3.5340183109847283,
+        "baseline": 3.9706054150792456,
+        "delta": -0.4365871040945173,
+        "ci95": [
+          -1.7865375091361284,
+          0.6318729196858188
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 4.819115878615539,
+        "baseline": 5.845613527755556,
+        "delta": -1.0264976491400173,
+        "ci95": [
+          -4.1368308109925085,
+          1.178866976811699
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 1.1273832991443464,
+        "baseline": 1.3639648628128644,
+        "delta": -0.236581563668518,
+        "ci95": [
+          -0.3382982973757506,
+          -0.13636161029979754
+        ]
+      },
+      "native_return": {
+        "candidate": -1.2549418201870768,
+        "baseline": -1.5121802500354014,
+        "delta": 0.25723842984832457,
+        "ci95": [
+          -0.05713866459810099,
+          0.5935154572738347
+        ]
+      },
+      "episode_cost": {
+        "candidate": 3.34375,
+        "baseline": 3.9151785714285716,
+        "delta": -0.5714285714285716,
+        "ci95": [
+          -1.245535714285714,
+          0.044642857142857206
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 6,
+      "lost": 5,
+      "net": 1,
+      "both": 92,
+      "neither": 121
+    },
+    "arrivals": {
+      "rescued": 5,
+      "lost": 8,
+      "net": -3,
+      "both": 114,
+      "neither": 97
+    }
+  },
+  "best/target_reward_mppi-target_default": {
+    "vehicles": 224,
+    "scenes": 224,
+    "scope": "target_outside",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/best/evaluations/150000/target_reward_mppi_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/best/evaluations/150000/target_default_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 28.57142857142857,
+        "baseline": 43.30357142857143,
+        "delta": -14.732142857142861,
+        "ci95": [
+          -20.089285714285722,
+          -9.375
+        ]
+      },
+      "reached_rate": {
+        "candidate": 40.625,
+        "baseline": 54.46428571428571,
+        "delta": -13.839285714285708,
+        "ci95": [
+          -19.196428571428577,
+          -8.482142857142861
+        ]
+      },
+      "collision_rate": {
+        "candidate": 20.535714285714285,
+        "baseline": 12.053571428571429,
+        "delta": 8.482142857142856,
+        "ci95": [
+          2.6785714285714306,
+          14.285714285714286
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 35.267857142857146,
+        "baseline": 13.839285714285715,
+        "delta": 21.42857142857143,
+        "ci95": [
+          14.732142857142858,
+          28.125
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 59.375,
+        "baseline": 45.535714285714285,
+        "delta": 13.839285714285715,
+        "ci95": [
+          8.482142857142861,
+          19.196428571428577
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 24.107142857142858,
+        "baseline": 33.482142857142854,
+        "delta": -9.374999999999996,
+        "ci95": [
+          -16.07142857142857,
+          -3.1249999999999964
+        ]
+      },
+      "route_completion": {
+        "candidate": 74.22682340711816,
+        "baseline": 82.2110494479341,
+        "delta": -7.9842260408159405,
+        "ci95": [
+          -11.786443207059909,
+          -4.3610854078499655
+        ]
+      },
+      "average_speed": {
+        "candidate": 5.525524520358256,
+        "baseline": 5.3494617841285494,
+        "delta": 0.17606273622970647,
+        "ci95": [
+          0.01346771113505878,
+          0.33942869330814907
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 6.251347902347101,
+        "baseline": 3.9706054150792456,
+        "delta": 2.2807424872678554,
+        "ci95": [
+          0.1508772559094101,
+          4.45885252625522
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 19.061487046500996,
+        "baseline": 5.845613527755556,
+        "delta": 13.21587351874544,
+        "ci95": [
+          7.630287025003018,
+          19.03735625497192
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 0.4363325533403598,
+        "baseline": 1.3639648628128644,
+        "delta": -0.9276323094725046,
+        "ci95": [
+          -1.140815772632705,
+          -0.7181412000904364
+        ]
+      },
+      "native_return": {
+        "candidate": -3.7949058891138097,
+        "baseline": -1.5121802500354014,
+        "delta": -2.282725639078408,
+        "ci95": [
+          -3.093907564832446,
+          -1.5265699332928493
+        ]
+      },
+      "episode_cost": {
+        "candidate": 7.848214285714286,
+        "baseline": 3.9151785714285716,
+        "delta": 3.933035714285714,
+        "ci95": [
+          2.4642857142857144,
+          5.513504464285705
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 6,
+      "lost": 39,
+      "net": -33,
+      "both": 58,
+      "neither": 121
+    },
+    "arrivals": {
+      "rescued": 5,
+      "lost": 36,
+      "net": -31,
+      "both": 86,
+      "neither": 97
+    }
+  },
+  "best/target_safe_mppi-target_default": {
+    "vehicles": 224,
+    "scenes": 224,
+    "scope": "target_outside",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/best/evaluations/150000/target_safe_mppi_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/best/evaluations/150000/target_default_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 41.964285714285715,
+        "baseline": 43.30357142857143,
+        "delta": -1.3392857142857153,
+        "ci95": [
+          -4.910714285714285,
+          2.232142857142854
+        ]
+      },
+      "reached_rate": {
+        "candidate": 53.57142857142857,
+        "baseline": 54.46428571428571,
+        "delta": -0.8928571428571388,
+        "ci95": [
+          -4.017857142857153,
+          2.232142857142861
+        ]
+      },
+      "collision_rate": {
+        "candidate": 12.5,
+        "baseline": 12.053571428571429,
+        "delta": 0.4464285714285712,
+        "ci95": [
+          -3.125,
+          4.017857142857142
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 13.839285714285715,
+        "baseline": 13.839285714285715,
+        "delta": 0.0,
+        "ci95": [
+          -4.017857142857144,
+          4.017857142857142
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 46.42857142857143,
+        "baseline": 45.535714285714285,
+        "delta": 0.8928571428571459,
+        "ci95": [
+          -2.232142857142861,
+          4.017857142857146
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 34.82142857142857,
+        "baseline": 33.482142857142854,
+        "delta": 1.3392857142857153,
+        "ci95": [
+          -2.6785714285714306,
+          5.8035714285714235
+        ]
+      },
+      "route_completion": {
+        "candidate": 81.80375518109784,
+        "baseline": 82.2110494479341,
+        "delta": -0.40729426683626,
+        "ci95": [
+          -2.9050955647096663,
+          2.049862688761476
+        ]
+      },
+      "average_speed": {
+        "candidate": 5.335519599967154,
+        "baseline": 5.3494617841285494,
+        "delta": -0.013942184161395588,
+        "ci95": [
+          -0.10643014862903413,
+          0.07699787821750742
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 3.8779455870251587,
+        "baseline": 3.9706054150792456,
+        "delta": -0.0926598280540869,
+        "ci95": [
+          -2.104765713058513,
+          1.5482895028306336
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 4.524269851529352,
+        "baseline": 5.845613527755556,
+        "delta": -1.3213436762262036,
+        "ci95": [
+          -4.6803159575749165,
+          1.1509946606954145
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 1.2874298094224805,
+        "baseline": 1.3639648628128644,
+        "delta": -0.07653505339038391,
+        "ci95": [
+          -0.2041432036530399,
+          0.05961516574729677
+        ]
+      },
+      "native_return": {
+        "candidate": -1.7039922883412026,
+        "baseline": -1.5121802500354014,
+        "delta": -0.1918120383058013,
+        "ci95": [
+          -0.7160182192281047,
+          0.29887311916132636
+        ]
+      },
+      "episode_cost": {
+        "candidate": 4.03125,
+        "baseline": 3.9151785714285716,
+        "delta": 0.11607142857142838,
+        "ci95": [
+          -0.875,
+          1.1607142857142856
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 7,
+      "lost": 10,
+      "net": -3,
+      "both": 87,
+      "neither": 120
+    },
+    "arrivals": {
+      "rescued": 6,
+      "lost": 8,
+      "net": -2,
+      "both": 114,
+      "neither": 96
+    }
+  },
+  "best/target_ppo-target_default": {
+    "vehicles": 224,
+    "scenes": 224,
+    "scope": "target_outside",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/best/evaluations/150000/target_ppo_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/best/evaluations/150000/target_default_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 67.41071428571429,
+        "baseline": 43.30357142857143,
+        "delta": 24.10714285714286,
+        "ci95": [
+          15.625,
+          32.589285714285715
+        ]
+      },
+      "reached_rate": {
+        "candidate": 92.41071428571429,
+        "baseline": 54.46428571428571,
+        "delta": 37.946428571428584,
+        "ci95": [
+          30.35714285714286,
+          45.535714285714285
+        ]
+      },
+      "collision_rate": {
+        "candidate": 24.107142857142858,
+        "baseline": 12.053571428571429,
+        "delta": 12.053571428571429,
+        "ci95": [
+          5.357142857142858,
+          18.75
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 4.464285714285714,
+        "baseline": 13.839285714285715,
+        "delta": -9.375,
+        "ci95": [
+          -14.285714285714285,
+          -4.910714285714286
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 7.5892857142857135,
+        "baseline": 45.535714285714285,
+        "delta": -37.94642857142857,
+        "ci95": [
+          -45.535714285714285,
+          -30.357142857142854
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 6.25,
+        "baseline": 33.482142857142854,
+        "delta": -27.232142857142854,
+        "ci95": [
+          -34.375,
+          -20.089285714285715
+        ]
+      },
+      "route_completion": {
+        "candidate": 92.77336436928151,
+        "baseline": 82.2110494479341,
+        "delta": 10.562314921347408,
+        "ci95": [
+          5.921676937071748,
+          15.116324470314183
+        ]
+      },
+      "average_speed": {
+        "candidate": 11.44690760093108,
+        "baseline": 5.3494617841285494,
+        "delta": 6.097445816802531,
+        "ci95": [
+          5.424972488416219,
+          6.791270356588488
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 5.304610173004241,
+        "baseline": 3.9706054150792456,
+        "delta": 1.3340047579249958,
+        "ci95": [
+          -1.1093711670001152,
+          3.76989583782845
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 0.9577768367924324,
+        "baseline": 5.845613527755556,
+        "delta": -4.887836690963123,
+        "ci95": [
+          -8.516467886750638,
+          -2.318752975305463
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 0.9675130993228124,
+        "baseline": 1.3639648628128644,
+        "delta": -0.39645176349005207,
+        "ci95": [
+          -0.6216307975550507,
+          -0.16992219129672484
+        ]
+      },
+      "native_return": {
+        "candidate": 0.01506309773742341,
+        "baseline": -1.5121802500354014,
+        "delta": 1.5272433477728247,
+        "ci95": [
+          0.8306791589776554,
+          2.2468798209881045
+        ]
+      },
+      "episode_cost": {
+        "candidate": 1.78125,
+        "baseline": 3.9151785714285716,
+        "delta": -2.1339285714285716,
+        "ci95": [
+          -3.5625,
+          -0.7678571428571428
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 80,
+      "lost": 26,
+      "net": 54,
+      "both": 71,
+      "neither": 47
+    },
+    "arrivals": {
+      "rescued": 96,
+      "lost": 11,
+      "net": 85,
+      "both": 111,
+      "neither": 6
+    }
+  },
+  "best/target_safe_mppi-target_reward_mppi": {
+    "vehicles": 224,
+    "scenes": 224,
+    "scope": "target_outside",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/best/evaluations/150000/target_safe_mppi_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/best/evaluations/150000/target_reward_mppi_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 41.964285714285715,
+        "baseline": 28.57142857142857,
+        "delta": 13.392857142857146,
+        "ci95": [
+          8.035714285714292,
+          18.75
+        ]
+      },
+      "reached_rate": {
+        "candidate": 53.57142857142857,
+        "baseline": 40.625,
+        "delta": 12.94642857142857,
+        "ci95": [
+          8.035714285714285,
+          18.303571428571423
+        ]
+      },
+      "collision_rate": {
+        "candidate": 12.5,
+        "baseline": 20.535714285714285,
+        "delta": -8.035714285714285,
+        "ci95": [
+          -13.392857142857142,
+          -3.125
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 13.839285714285715,
+        "baseline": 35.267857142857146,
+        "delta": -21.42857142857143,
+        "ci95": [
+          -28.124999999999996,
+          -15.178571428571427
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 46.42857142857143,
+        "baseline": 59.375,
+        "delta": -12.94642857142857,
+        "ci95": [
+          -18.303571428571423,
+          -8.035714285714285
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 34.82142857142857,
+        "baseline": 24.107142857142858,
+        "delta": 10.714285714285712,
+        "ci95": [
+          4.017857142857146,
+          17.410714285714285
+        ]
+      },
+      "route_completion": {
+        "candidate": 81.80375518109784,
+        "baseline": 74.22682340711816,
+        "delta": 7.57693177397968,
+        "ci95": [
+          4.543969208652357,
+          10.781685633491252
+        ]
+      },
+      "average_speed": {
+        "candidate": 5.335519599967154,
+        "baseline": 5.525524520358256,
+        "delta": -0.19000492039110206,
+        "ci95": [
+          -0.32790494556157906,
+          -0.0543949804294545
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 3.8779455870251587,
+        "baseline": 6.251347902347101,
+        "delta": -2.3734023153219423,
+        "ci95": [
+          -4.4234990579448965,
+          -0.42526799378530084
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 4.524269851529352,
+        "baseline": 19.061487046500996,
+        "delta": -14.537217194971644,
+        "ci95": [
+          -19.88235577453039,
+          -9.859266965707778
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 1.2874298094224805,
+        "baseline": 0.4363325533403598,
+        "delta": 0.8510972560821207,
+        "ci95": [
+          0.6679448099753788,
+          1.044093196460475
+        ]
+      },
+      "native_return": {
+        "candidate": -1.7039922883412026,
+        "baseline": -3.7949058891138097,
+        "delta": 2.0909136007726072,
+        "ci95": [
+          1.387605353959885,
+          2.8423193570149645
+        ]
+      },
+      "episode_cost": {
+        "candidate": 4.03125,
+        "baseline": 7.848214285714286,
+        "delta": -3.8169642857142856,
+        "ci95": [
+          -5.290178571428571,
+          -2.4330357142857144
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 35,
+      "lost": 5,
+      "net": 30,
+      "both": 59,
+      "neither": 125
+    },
+    "arrivals": {
+      "rescued": 33,
+      "lost": 4,
+      "net": 29,
+      "both": 87,
+      "neither": 100
+    }
+  },
+  "gamma/100000": {
+    "vehicles": 1802,
+    "scenes": 256,
+    "scope": "all_agents",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/prefix/evaluations/100000/default_actor_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v4/evaluations/100000/default_actor_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 39.34517203107658,
+        "baseline": 66.2597114317425,
+        "delta": -26.914539400665923,
+        "ci95": [
+          -30.69744910432176,
+          -23.113193850941194
+        ]
+      },
+      "reached_rate": {
+        "candidate": 42.508324084350726,
+        "baseline": 70.53274139844618,
+        "delta": -28.02441731409545,
+        "ci95": [
+          -31.89103370221328,
+          -24.133842377175412
+        ]
+      },
+      "collision_rate": {
+        "candidate": 5.382907880133185,
+        "baseline": 4.8834628190899005,
+        "delta": 0.4994450610432848,
+        "ci95": [
+          -1.0791561135540806,
+          2.0249484160699085
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 7.935627081021088,
+        "baseline": 4.716981132075472,
+        "delta": 3.218645948945616,
+        "ci95": [
+          1.7261188758669395,
+          4.747435030522665
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 57.491675915649274,
+        "baseline": 29.46725860155383,
+        "delta": 28.024417314095444,
+        "ci95": [
+          24.133842377175416,
+          31.891033702213278
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 48.39067702552719,
+        "baseline": 24.972253052164262,
+        "delta": 23.418423973362927,
+        "ci95": [
+          19.843480396552852,
+          26.979014375105077
+        ]
+      },
+      "route_completion": {
+        "candidate": 77.35643547344812,
+        "baseline": 89.66920910363478,
+        "delta": -12.312773630186669,
+        "ci95": [
+          -13.84652334081357,
+          -10.821446892764966
+        ]
+      },
+      "average_speed": {
+        "candidate": 4.842386319357137,
+        "baseline": 6.417274358765338,
+        "delta": -1.5748880394082017,
+        "ci95": [
+          -1.6841115792134276,
+          -1.4674814196829031
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 2.179934699221586,
+        "baseline": 1.8609727034212435,
+        "delta": 0.31896199580034224,
+        "ci95": [
+          -0.41432200732684965,
+          1.1228811208672531
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 4.122919974614739,
+        "baseline": 2.0598552824128267,
+        "delta": 2.063064692201912,
+        "ci95": [
+          1.018857123100134,
+          3.237557701875977
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 1.0269242990759249,
+        "baseline": 1.6166446962127095,
+        "delta": -0.5897203971367846,
+        "ci95": [
+          -0.6659886869296444,
+          -0.5138289890531657
+        ]
+      },
+      "native_return": {
+        "candidate": -0.5198880189958502,
+        "baseline": 0.17000405696907253,
+        "delta": -0.6898920759649227,
+        "ci95": [
+          -0.867535005000402,
+          -0.5188168787612623
+        ]
+      },
+      "episode_cost": {
+        "candidate": 1.5277469478357382,
+        "baseline": 0.9206437291897891,
+        "delta": 0.6071032186459491,
+        "ci95": [
+          0.2820199914747805,
+          0.9464536566759146
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 45,
+      "lost": 530,
+      "net": -485,
+      "both": 664,
+      "neither": 563
+    },
+    "arrivals": {
+      "rescued": 41,
+      "lost": 546,
+      "net": -505,
+      "both": 725,
+      "neither": 490
+    }
+  },
+  "gamma/200000": {
+    "vehicles": 1802,
+    "scenes": 256,
+    "scope": "all_agents",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/B/evaluations/200000/default_actor_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v4/evaluations/200000/default_actor_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 12.708102108768035,
+        "baseline": 66.09322974472808,
+        "delta": -53.385127635960046,
+        "ci95": [
+          -56.81063122923588,
+          -49.913113579666806
+        ]
+      },
+      "reached_rate": {
+        "candidate": 13.92896781354051,
+        "baseline": 69.25638179800222,
+        "delta": -55.327413984461714,
+        "ci95": [
+          -58.914762563018385,
+          -51.618035058671076
+        ]
+      },
+      "collision_rate": {
+        "candidate": 7.2697003329633745,
+        "baseline": 3.3296337402885685,
+        "delta": 3.940066592674806,
+        "ci95": [
+          2.065205260093168,
+          5.846014365394498
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 8.879023307436182,
+        "baseline": 3.0521642619311873,
+        "delta": 5.826859045504994,
+        "ci95": [
+          4.464796024722932,
+          7.223476297968397
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 86.07103218645949,
+        "baseline": 30.74361820199778,
+        "delta": 55.327413984461714,
+        "ci95": [
+          51.61803505867108,
+          58.91476256301837
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 72.91897891231964,
+        "baseline": 28.02441731409545,
+        "delta": 44.89456159822419,
+        "ci95": [
+          40.806127259923954,
+          48.87222278669646
+        ]
+      },
+      "route_completion": {
+        "candidate": 62.39084954060645,
+        "baseline": 88.31333443767645,
+        "delta": -25.922484897069992,
+        "ci95": [
+          -27.912480978858287,
+          -23.91769307863802
+        ]
+      },
+      "average_speed": {
+        "candidate": 4.547186413696127,
+        "baseline": 6.253469935426238,
+        "delta": -1.7062835217301107,
+        "ci95": [
+          -1.8062143783665765,
+          -1.608810229838465
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 3.392942090843656,
+        "baseline": 1.1842900529614213,
+        "delta": 2.2086520378822345,
+        "ci95": [
+          1.1886378178824957,
+          3.382953543357584
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 3.407758431851707,
+        "baseline": 1.93530325727842,
+        "delta": 1.4724551745732872,
+        "ci95": [
+          0.5567953812761526,
+          2.386128211325444
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 0.5945508234956597,
+        "baseline": 1.6299767260220495,
+        "delta": -1.0354259025263897,
+        "ci95": [
+          -1.1030005864609997,
+          -0.9668888483992453
+        ]
+      },
+      "native_return": {
+        "candidate": -0.7699218483216468,
+        "baseline": 0.3863127721837863,
+        "delta": -1.156234620505433,
+        "ci95": [
+          -1.2984127842349762,
+          -1.0187790804117451
+        ]
+      },
+      "episode_cost": {
+        "candidate": 1.3307436182019978,
+        "baseline": 0.48224195338512765,
+        "delta": 0.8485016648168702,
+        "ci95": [
+          0.6008084931880001,
+          1.1139455782312926
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 10,
+      "lost": 972,
+      "net": -962,
+      "both": 219,
+      "neither": 601
+    },
+    "arrivals": {
+      "rescued": 9,
+      "lost": 1006,
+      "net": -997,
+      "both": 242,
+      "neither": 545
+    }
+  },
+  "B-A/150000": {
+    "vehicles": 1802,
+    "scenes": 256,
+    "scope": "all_agents",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/B/evaluations/150000/default_actor_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/A/evaluations/150000/default_actor_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 27.58046614872364,
+        "baseline": 31.96448390677026,
+        "delta": -4.3840177580466175,
+        "ci95": [
+          -6.29371657754011,
+          -2.544236844474905
+        ]
+      },
+      "reached_rate": {
+        "candidate": 29.245283018867923,
+        "baseline": 33.684794672586015,
+        "delta": -4.4395116537180925,
+        "ci95": [
+          -6.434892126991629,
+          -2.526861791642308
+        ]
+      },
+      "collision_rate": {
+        "candidate": 5.771365149833518,
+        "baseline": 6.4927857935627085,
+        "delta": -0.7214206437291901,
+        "ci95": [
+          -2.084448325441693,
+          0.710780633676016
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 4.16204217536071,
+        "baseline": 6.381798002219756,
+        "delta": -2.2197558268590454,
+        "ci95": [
+          -3.3665046263679494,
+          -1.0944662938886665
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 70.75471698113208,
+        "baseline": 66.31520532741398,
+        "delta": 4.4395116537181,
+        "ci95": [
+          2.5268617916423133,
+          6.434892126991628
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 63.374028856825745,
+        "baseline": 56.548279689234185,
+        "delta": 6.82574916759156,
+        "ci95": [
+          4.710556186152104,
+          8.96991221391657
+        ]
+      },
+      "route_completion": {
+        "candidate": 70.88847904423231,
+        "baseline": 75.13577474471572,
+        "delta": -4.247295700483406,
+        "ci95": [
+          -5.680593408099735,
+          -2.7258264296561636
+        ]
+      },
+      "average_speed": {
+        "candidate": 4.381666691206996,
+        "baseline": 4.76169553073061,
+        "delta": -0.38002883952361444,
+        "ci95": [
+          -0.45680513954027124,
+          -0.3028931627299778
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 2.741160490372244,
+        "baseline": 2.492602183248474,
+        "delta": 0.24855830712377003,
+        "ci95": [
+          -0.6752293903610747,
+          1.3248535488827924
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 2.9934145232285854,
+        "baseline": 3.060536857912683,
+        "delta": -0.06712233468409767,
+        "ci95": [
+          -1.1780152246006885,
+          1.1454340878443885
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 0.8197679043807596,
+        "baseline": 0.9278977071043556,
+        "delta": -0.10812980272359596,
+        "ci95": [
+          -0.1554158456658962,
+          -0.06222290113065089
+        ]
+      },
+      "native_return": {
+        "candidate": -0.28548802131955114,
+        "baseline": -0.6928718933810394,
+        "delta": 0.40738387206148824,
+        "ci95": [
+          0.2582992483489878,
+          0.5659981038615118
+        ]
+      },
+      "episode_cost": {
+        "candidate": 0.8057713651498335,
+        "baseline": 1.6392896781354052,
+        "delta": -0.8335183129855717,
+        "ci95": [
+          -1.1422943270328316,
+          -0.5467911451650921
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 72,
+      "lost": 151,
+      "net": -79,
+      "both": 425,
+      "neither": 1154
+    },
+    "arrivals": {
+      "rescued": 81,
+      "lost": 161,
+      "net": -80,
+      "both": 446,
+      "neither": 1114
+    }
+  },
+  "C-B/150000": {
+    "vehicles": 1802,
+    "scenes": 256,
+    "scope": "all_agents",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/C/evaluations/150000/default_actor_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/B/evaluations/150000/default_actor_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 57.99112097669257,
+        "baseline": 27.58046614872364,
+        "delta": 30.41065482796893,
+        "ci95": [
+          26.96561200883617,
+          33.95812715662406
+        ]
+      },
+      "reached_rate": {
+        "candidate": 63.263041065482795,
+        "baseline": 29.245283018867923,
+        "delta": 34.01775804661487,
+        "ci95": [
+          30.459724211376734,
+          37.64044943820224
+        ]
+      },
+      "collision_rate": {
+        "candidate": 7.602663706992232,
+        "baseline": 5.771365149833518,
+        "delta": 1.8312985571587133,
+        "ci95": [
+          0.27777007029226863,
+          3.459642158449046
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 7.436182019977802,
+        "baseline": 4.16204217536071,
+        "delta": 3.2741398446170917,
+        "ci95": [
+          1.9878342656297758,
+          4.599106397182445
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 36.736958934517205,
+        "baseline": 70.75471698113208,
+        "delta": -34.01775804661487,
+        "ci95": [
+          -37.640449438202246,
+          -30.459724211376752
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 28.85682574916759,
+        "baseline": 63.374028856825745,
+        "delta": -34.517203107658155,
+        "ci95": [
+          -37.82443610926807,
+          -31.243356705882885
+        ]
+      },
+      "route_completion": {
+        "candidate": 85.96797809807161,
+        "baseline": 70.88847904423231,
+        "delta": 15.0794990538393,
+        "ci95": [
+          13.152869682442544,
+          16.954161074362993
+        ]
+      },
+      "average_speed": {
+        "candidate": 5.4234146698589525,
+        "baseline": 4.381666691206996,
+        "delta": 1.0417479786519568,
+        "ci95": [
+          0.9548973467313204,
+          1.1258739214061924
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 2.7236846861698263,
+        "baseline": 2.741160490372244,
+        "delta": -0.017475804202417677,
+        "ci95": [
+          -0.9920148782671533,
+          0.8771406504906659
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 3.008721455652715,
+        "baseline": 2.9934145232285854,
+        "delta": 0.015306932424129727,
+        "ci95": [
+          -1.2373229925712292,
+          1.1349086878174404
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 1.3560065410936355,
+        "baseline": 0.8197679043807596,
+        "delta": 0.5362386367128759,
+        "ci95": [
+          0.46239319018941566,
+          0.6121063281521142
+        ]
+      },
+      "native_return": {
+        "candidate": -0.34305735561458145,
+        "baseline": -0.28548802131955114,
+        "delta": -0.057569334295030306,
+        "ci95": [
+          -0.2559450756735662,
+          0.12415143807226489
+        ]
+      },
+      "episode_cost": {
+        "candidate": 1.7591564927857937,
+        "baseline": 0.8057713651498335,
+        "delta": 0.9533851276359602,
+        "ci95": [
+          0.6115898867817198,
+          1.3364154216830664
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 573,
+      "lost": 25,
+      "net": 548,
+      "both": 472,
+      "neither": 732
+    },
+    "arrivals": {
+      "rescued": 635,
+      "lost": 22,
+      "net": 613,
+      "both": 505,
+      "neither": 640
+    }
+  },
+  "B-A/200000": {
+    "vehicles": 1802,
+    "scenes": 256,
+    "scope": "all_agents",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/B/evaluations/200000/default_actor_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/A/evaluations/200000/default_actor_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 12.708102108768035,
+        "baseline": 14.6503884572697,
+        "delta": -1.942286348501666,
+        "ci95": [
+          -3.8254381916706395,
+          -0.11091246010145088
+        ]
+      },
+      "reached_rate": {
+        "candidate": 13.92896781354051,
+        "baseline": 15.316315205327413,
+        "delta": -1.3873473917869035,
+        "ci95": [
+          -3.327286422460971,
+          0.510515231011186
+        ]
+      },
+      "collision_rate": {
+        "candidate": 7.2697003329633745,
+        "baseline": 9.04550499445061,
+        "delta": -1.7758046614872356,
+        "ci95": [
+          -3.964278071709501,
+          0.32663284514543717
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 8.879023307436182,
+        "baseline": 9.766925638179801,
+        "delta": -0.8879023307436196,
+        "ci95": [
+          -2.3375142531356907,
+          0.5306635069903469
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 86.07103218645949,
+        "baseline": 84.68368479467259,
+        "delta": 1.3873473917869035,
+        "ci95": [
+          -0.5105152310111893,
+          3.3272864224609644
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 72.91897891231964,
+        "baseline": 68.53496115427303,
+        "delta": 4.38401775804661,
+        "ci95": [
+          1.7890387400956758,
+          7.055555555555557
+        ]
+      },
+      "route_completion": {
+        "candidate": 62.39084954060645,
+        "baseline": 67.71024019422448,
+        "delta": -5.319390653618029,
+        "ci95": [
+          -6.718560264700558,
+          -3.8792481012615507
+        ]
+      },
+      "average_speed": {
+        "candidate": 4.547186413696127,
+        "baseline": 4.515226749568913,
+        "delta": 0.03195966412721418,
+        "ci95": [
+          -0.048334254320002594,
+          0.11364756405676454
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 3.392942090843656,
+        "baseline": 3.6613821395127597,
+        "delta": -0.26844004866910387,
+        "ci95": [
+          -1.596829783791538,
+          1.0950296519216407
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 3.407758431851707,
+        "baseline": 4.020048145016051,
+        "delta": -0.6122897131643437,
+        "ci95": [
+          -1.5679917140716009,
+          0.3209007443366738
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 0.5945508234956597,
+        "baseline": 0.6194832789741701,
+        "delta": -0.024932455478510418,
+        "ci95": [
+          -0.07605713482946279,
+          0.02533097175275065
+        ]
+      },
+      "native_return": {
+        "candidate": -0.7699218483216468,
+        "baseline": -1.2030570070938311,
+        "delta": 0.43313515877218434,
+        "ci95": [
+          0.25581545040488984,
+          0.6179619355044147
+        ]
+      },
+      "episode_cost": {
+        "candidate": 1.3307436182019978,
+        "baseline": 2.307436182019978,
+        "delta": -0.97669256381798,
+        "ci95": [
+          -1.3343027862729646,
+          -0.6312110801132216
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 80,
+      "lost": 115,
+      "net": -35,
+      "both": 149,
+      "neither": 1458
+    },
+    "arrivals": {
+      "rescued": 94,
+      "lost": 119,
+      "net": -25,
+      "both": 157,
+      "neither": 1432
+    }
+  },
+  "C-B/200000": {
+    "vehicles": 1802,
+    "scenes": 256,
+    "scope": "all_agents",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/C/evaluations/200000/default_actor_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/B/evaluations/200000/default_actor_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 44.561598224195336,
+        "baseline": 12.708102108768035,
+        "delta": 31.8534961154273,
+        "ci95": [
+          28.466040649951402,
+          35.32111433016793
+        ]
+      },
+      "reached_rate": {
+        "candidate": 48.05771365149833,
+        "baseline": 13.92896781354051,
+        "delta": 34.12874583795782,
+        "ci95": [
+          30.679840216181326,
+          37.69758048869258
+        ]
+      },
+      "collision_rate": {
+        "candidate": 7.713651498335183,
+        "baseline": 7.2697003329633745,
+        "delta": 0.4439511653718089,
+        "ci95": [
+          -1.6711590296495942,
+          2.5419080728128414
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 7.380688124306327,
+        "baseline": 8.879023307436182,
+        "delta": -1.4983351831298544,
+        "ci95": [
+          -2.949208083014746,
+          0.0
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 51.94228634850167,
+        "baseline": 86.07103218645949,
+        "delta": -34.12874583795782,
+        "ci95": [
+          -37.69758048869259,
+          -30.679840216181326
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 41.84239733629301,
+        "baseline": 72.91897891231964,
+        "delta": -31.076581576026634,
+        "ci95": [
+          -35.11495474923535,
+          -27.247566785812015
+        ]
+      },
+      "route_completion": {
+        "candidate": 82.33342293501991,
+        "baseline": 62.39084954060645,
+        "delta": 19.942573394413458,
+        "ci95": [
+          17.825375680077514,
+          22.09344209813785
+        ]
+      },
+      "average_speed": {
+        "candidate": 4.905997444166197,
+        "baseline": 4.547186413696127,
+        "delta": 0.35881103047007024,
+        "ci95": [
+          0.26666980886587655,
+          0.453892848813723
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 3.212815579284563,
+        "baseline": 3.392942090843656,
+        "delta": -0.18012651155909287,
+        "ci95": [
+          -1.5041308091708878,
+          1.0460180619749784
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 3.084942322397615,
+        "baseline": 3.407758431851707,
+        "delta": -0.322816109454092,
+        "ci95": [
+          -1.1889391312803537,
+          0.5394578439664574
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 1.100320276143671,
+        "baseline": 0.5945508234956597,
+        "delta": 0.5057694526480113,
+        "ci95": [
+          0.43375959159505134,
+          0.5791954095817762
+        ]
+      },
+      "native_return": {
+        "candidate": -0.6856286856040296,
+        "baseline": -0.7699218483216468,
+        "delta": 0.08429316271761722,
+        "ci95": [
+          -0.13852953858983408,
+          0.2962830005098426
+        ]
+      },
+      "episode_cost": {
+        "candidate": 2.1076581576026636,
+        "baseline": 1.3307436182019978,
+        "delta": 0.7769145394006658,
+        "ci95": [
+          0.36406424869535536,
+          1.2136616150419635
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 589,
+      "lost": 15,
+      "net": 574,
+      "both": 214,
+      "neither": 984
+    },
+    "arrivals": {
+      "rescued": 634,
+      "lost": 19,
+      "net": 615,
+      "both": 232,
+      "neither": 917
+    }
+  },
+  "B-A/250000": {
+    "vehicles": 1802,
+    "scenes": 256,
+    "scope": "all_agents",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/B/evaluations/250000/default_actor_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/A/evaluations/250000/default_actor_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 15.538290788013317,
+        "baseline": 30.299667036625973,
+        "delta": -14.761376248612656,
+        "ci95": [
+          -17.57078740116303,
+          -11.988632270107418
+        ]
+      },
+      "reached_rate": {
+        "candidate": 17.258601553829077,
+        "baseline": 32.18645948945616,
+        "delta": -14.927857935627085,
+        "ci95": [
+          -17.794903581267214,
+          -12.160677524429971
+        ]
+      },
+      "collision_rate": {
+        "candidate": 8.157602663706992,
+        "baseline": 8.268590455049944,
+        "delta": -0.11098779134295178,
+        "ci95": [
+          -1.9494234636169399,
+          1.7438929811997985
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 9.433962264150944,
+        "baseline": 7.32519422863485,
+        "delta": 2.1087680355160936,
+        "ci95": [
+          0.4830788359171633,
+          3.7273710926815293
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 82.74139844617092,
+        "baseline": 67.81354051054383,
+        "delta": 14.927857935627088,
+        "ci95": [
+          12.160677524429973,
+          17.794903581267203
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 69.47835738068812,
+        "baseline": 55.77136514983352,
+        "delta": 13.706992230854603,
+        "ci95": [
+          10.348221901164525,
+          17.071693045629665
+        ]
+      },
+      "route_completion": {
+        "candidate": 65.19038505553223,
+        "baseline": 76.32601285977995,
+        "delta": -11.135627804247719,
+        "ci95": [
+          -12.999312172703515,
+          -9.295432504650632
+        ]
+      },
+      "average_speed": {
+        "candidate": 4.602893285334861,
+        "baseline": 4.754728900431138,
+        "delta": -0.1518356150962763,
+        "ci95": [
+          -0.23284550410174107,
+          -0.06935858527376207
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 3.4482478428495433,
+        "baseline": 4.054824054394288,
+        "delta": -0.6065762115447448,
+        "ci95": [
+          -2.2064888039375155,
+          0.9106151083865748
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 4.291487490009257,
+        "baseline": 2.8383768380760017,
+        "delta": 1.4531106519332555,
+        "ci95": [
+          0.5327939275761654,
+          2.476530672515604
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 0.6251097488844274,
+        "baseline": 0.8672497967801633,
+        "delta": -0.24214004789573595,
+        "ci95": [
+          -0.306122129316462,
+          -0.1771615498465488
+        ]
+      },
+      "native_return": {
+        "candidate": -0.8197489622721685,
+        "baseline": -0.7116012845574811,
+        "delta": -0.10814767771468747,
+        "ci95": [
+          -0.26887994768709983,
+          0.05856372192930399
+        ]
+      },
+      "episode_cost": {
+        "candidate": 1.572142064372919,
+        "baseline": 1.7658157602663707,
+        "delta": -0.19367369589345174,
+        "ci95": [
+          -0.5142551691729322,
+          0.11602181718809057
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 62,
+      "lost": 328,
+      "net": -266,
+      "both": 218,
+      "neither": 1194
+    },
+    "arrivals": {
+      "rescued": 72,
+      "lost": 341,
+      "net": -269,
+      "both": 239,
+      "neither": 1150
+    }
+  },
+  "C-B/250000": {
+    "vehicles": 1802,
+    "scenes": 256,
+    "scope": "all_agents",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/C/evaluations/250000/default_actor_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/B/evaluations/250000/default_actor_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 14.816870144284128,
+        "baseline": 15.538290788013317,
+        "delta": -0.7214206437291892,
+        "ci95": [
+          -3.3167692343967374,
+          1.7984256906674552
+        ]
+      },
+      "reached_rate": {
+        "candidate": 15.64927857935627,
+        "baseline": 17.258601553829077,
+        "delta": -1.609322974472807,
+        "ci95": [
+          -4.2987743902014515,
+          1.011755058572949
+        ]
+      },
+      "collision_rate": {
+        "candidate": 8.102108768035517,
+        "baseline": 8.157602663706992,
+        "delta": -0.055493895671475,
+        "ci95": [
+          -1.9273614672011554,
+          1.8567929150178977
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 10.266370699223087,
+        "baseline": 9.433962264150944,
+        "delta": 0.8324084350721428,
+        "ci95": [
+          -0.8849802526484977,
+          2.5909739584142093
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 84.35072142064372,
+        "baseline": 82.74139844617092,
+        "delta": 1.6093229744728035,
+        "ci95": [
+          -1.0117550585729387,
+          4.298774390201449
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 68.75693673695893,
+        "baseline": 69.47835738068812,
+        "delta": -0.7214206437291892,
+        "ci95": [
+          -3.7659384918812706,
+          2.2688622521416555
+        ]
+      },
+      "route_completion": {
+        "candidate": 64.59547298327129,
+        "baseline": 65.19038505553223,
+        "delta": -0.5949120722609393,
+        "ci95": [
+          -2.4408733454518297,
+          1.2259687635862995
+        ]
+      },
+      "average_speed": {
+        "candidate": 4.497882891865066,
+        "baseline": 4.602893285334861,
+        "delta": -0.10501039346979546,
+        "ci95": [
+          -0.20644697221544567,
+          0.0002457044430589122
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 3.362911849284342,
+        "baseline": 3.4482478428495433,
+        "delta": -0.08533599356520138,
+        "ci95": [
+          -1.140822027688061,
+          0.9414340681652098
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 4.03863712741157,
+        "baseline": 4.291487490009257,
+        "delta": -0.25285036259768745,
+        "ci95": [
+          -1.3477418328077928,
+          0.7443864148893329
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 0.6617520556452636,
+        "baseline": 0.6251097488844274,
+        "delta": 0.03664230676083624,
+        "ci95": [
+          -0.026978820222124215,
+          0.10002507580704056
+        ]
+      },
+      "native_return": {
+        "candidate": -1.2431498313947766,
+        "baseline": -0.8197489622721685,
+        "delta": -0.4234008691226081,
+        "ci95": [
+          -0.6469076491474347,
+          -0.21218338465964062
+        ]
+      },
+      "episode_cost": {
+        "candidate": 2.5011098779134295,
+        "baseline": 1.572142064372919,
+        "delta": 0.9289678135405106,
+        "ci95": [
+          0.5218771160834762,
+          1.3615966781306723
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 128,
+      "lost": 141,
+      "net": -13,
+      "both": 139,
+      "neither": 1394
+    },
+    "arrivals": {
+      "rescued": 134,
+      "lost": 163,
+      "net": -29,
+      "both": 148,
+      "neither": 1357
+    }
+  },
+  "B-A/300000": {
+    "vehicles": 1802,
+    "scenes": 256,
+    "scope": "all_agents",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/B/evaluations/300000/default_actor_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/A/evaluations/300000/default_actor_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 12.819089900110988,
+        "baseline": 15.09433962264151,
+        "delta": -2.2752497225305213,
+        "ci95": [
+          -4.411008589906404,
+          -0.15930548179619
+        ]
+      },
+      "reached_rate": {
+        "candidate": 13.485016648168703,
+        "baseline": 16.204217536071035,
+        "delta": -2.719200887902332,
+        "ci95": [
+          -4.955249989121447,
+          -0.5414111921285719
+        ]
+      },
+      "collision_rate": {
+        "candidate": 8.49056603773585,
+        "baseline": 7.436182019977802,
+        "delta": 1.0543840177580472,
+        "ci95": [
+          -0.7986405603389194,
+          2.9495306731486024
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 8.213096559378469,
+        "baseline": 11.154273029966703,
+        "delta": -2.9411764705882337,
+        "ci95": [
+          -4.5682521951840265,
+          -1.4124219913481313
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 86.5149833518313,
+        "baseline": 83.79578246392897,
+        "delta": 2.719200887902332,
+        "ci95": [
+          0.5414111921285677,
+          4.955249989121448
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 72.5860155382908,
+        "baseline": 68.31298557158712,
+        "delta": 4.273029966703675,
+        "ci95": [
+          1.5037593984962427,
+          7.06026597559826
+        ]
+      },
+      "route_completion": {
+        "candidate": 64.61819540448411,
+        "baseline": 67.09663876975878,
+        "delta": -2.4784433652746714,
+        "ci95": [
+          -4.066878372050407,
+          -0.8023761026947586
+        ]
+      },
+      "average_speed": {
+        "candidate": 4.353992563364626,
+        "baseline": 4.421553644435293,
+        "delta": -0.06756108107066705,
+        "ci95": [
+          -0.15782147277708006,
+          0.016557942463154035
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 4.193574380955347,
+        "baseline": 3.9675053268523497,
+        "delta": 0.2260690541029975,
+        "ci95": [
+          -1.3499908047666946,
+          1.7907187456591687
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 3.9660160812135845,
+        "baseline": 4.757845033396642,
+        "delta": -0.7918289521830579,
+        "ci95": [
+          -1.9435329300662754,
+          0.4045646956313975
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 0.5946026239110204,
+        "baseline": 0.6119270427702129,
+        "delta": -0.01732441885919256,
+        "ci95": [
+          -0.08063095741424592,
+          0.047688618840001584
+        ]
+      },
+      "native_return": {
+        "candidate": -0.9755097933878283,
+        "baseline": -1.1250421855276014,
+        "delta": 0.1495323921397731,
+        "ci95": [
+          -0.06381816681346893,
+          0.3643984537142698
+        ]
+      },
+      "episode_cost": {
+        "candidate": 1.9167591564927857,
+        "baseline": 2.297447280799112,
+        "delta": -0.38068812430632626,
+        "ci95": [
+          -0.8036591519612936,
+          0.03912919792783075
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 103,
+      "lost": 144,
+      "net": -41,
+      "both": 128,
+      "neither": 1427
+    },
+    "arrivals": {
+      "rescued": 108,
+      "lost": 157,
+      "net": -49,
+      "both": 135,
+      "neither": 1402
+    }
+  },
+  "C-B/300000": {
+    "vehicles": 1802,
+    "scenes": 256,
+    "scope": "all_agents",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/C/evaluations/300000/default_actor_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/B/evaluations/300000/default_actor_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 12.319644839067703,
+        "baseline": 12.819089900110988,
+        "delta": -0.4994450610432857,
+        "ci95": [
+          -2.8099560808040334,
+          1.6978169037103397
+        ]
+      },
+      "reached_rate": {
+        "candidate": 13.485016648168703,
+        "baseline": 13.485016648168703,
+        "delta": 0.0,
+        "ci95": [
+          -2.349232087026475,
+          2.2274652511577213
+        ]
+      },
+      "collision_rate": {
+        "candidate": 7.991120976692565,
+        "baseline": 8.49056603773585,
+        "delta": -0.4994450610432848,
+        "ci95": [
+          -2.523339970649781,
+          1.5535825426605048
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 6.992230854605993,
+        "baseline": 8.213096559378469,
+        "delta": -1.2208657047724758,
+        "ci95": [
+          -2.7100347513921204,
+          0.29838314094914015
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 86.5149833518313,
+        "baseline": 86.5149833518313,
+        "delta": 0.0,
+        "ci95": [
+          -2.2274652511577173,
+          2.3492320870264596
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 74.1953385127636,
+        "baseline": 72.5860155382908,
+        "delta": 1.6093229744728035,
+        "ci95": [
+          -1.2507124087290191,
+          4.533720947128512
+        ]
+      },
+      "route_completion": {
+        "candidate": 63.688726852158496,
+        "baseline": 64.61819540448411,
+        "delta": -0.9294685523256163,
+        "ci95": [
+          -2.661678174303559,
+          0.7601329663602405
+        ]
+      },
+      "average_speed": {
+        "candidate": 4.436240712214212,
+        "baseline": 4.353992563364626,
+        "delta": 0.08224814884958587,
+        "ci95": [
+          -0.024361360280503026,
+          0.19450457140447877
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 3.3900059768750257,
+        "baseline": 4.193574380955347,
+        "delta": -0.8035684040803215,
+        "ci95": [
+          -2.3380789135396616,
+          0.6807934116914862
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 2.5464833629108172,
+        "baseline": 3.9660160812135845,
+        "delta": -1.4195327183027673,
+        "ci95": [
+          -2.5262468866066055,
+          -0.4368270028974492
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 0.6471809606615515,
+        "baseline": 0.5946026239110204,
+        "delta": 0.05257833675053114,
+        "ci95": [
+          -0.0032794909418711157,
+          0.11064787763726765
+        ]
+      },
+      "native_return": {
+        "candidate": -1.0593822530284522,
+        "baseline": -0.9755097933878283,
+        "delta": -0.08387245964062395,
+        "ci95": [
+          -0.2906800673146271,
+          0.11705195808548984
+        ]
+      },
+      "episode_cost": {
+        "candidate": 2.1320754716981134,
+        "baseline": 1.9167591564927857,
+        "delta": 0.21531631520532768,
+        "ci95": [
+          -0.1749353338187825,
+          0.6257474287849585
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 105,
+      "lost": 114,
+      "net": -9,
+      "both": 117,
+      "neither": 1466
+    },
+    "arrivals": {
+      "rescued": 116,
+      "lost": 116,
+      "net": 0,
+      "both": 127,
+      "neither": 1443
+    }
+  },
+  "independent/best-C_v4@200K": {
+    "vehicles": 1691,
+    "scenes": 256,
+    "scope": "all_agents",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/independent/best/150000/default_actor_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/independent/C_v4/200000/default_actor_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 56.12063867534004,
+        "baseline": 65.34594914251922,
+        "delta": -9.225310467179177,
+        "ci95": [
+          -11.792481804274264,
+          -6.670404447000192
+        ]
+      },
+      "reached_rate": {
+        "candidate": 61.26552335895919,
+        "baseline": 69.18982850384387,
+        "delta": -7.924305144884677,
+        "ci95": [
+          -10.46303651624537,
+          -5.374499714122365
+        ]
+      },
+      "collision_rate": {
+        "candidate": 8.101714961561205,
+        "baseline": 4.139562389118864,
+        "delta": 3.962152572442341,
+        "ci95": [
+          2.2339404713951554,
+          5.717725355584976
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 5.79538734476641,
+        "baseline": 2.424600827912478,
+        "delta": 3.370786516853932,
+        "ci95": [
+          2.2099369257978183,
+          4.545454545454545
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 38.73447664104081,
+        "baseline": 30.81017149615612,
+        "delta": 7.924305144884688,
+        "ci95": [
+          5.374499714122354,
+          10.463036516245364
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 31.22412773506801,
+        "baseline": 28.38557066824364,
+        "delta": 2.838557066824368,
+        "ci95": [
+          0.4120070629782261,
+          5.241313482057173
+        ]
+      },
+      "route_completion": {
+        "candidate": 85.37967018922508,
+        "baseline": 88.59659589774533,
+        "delta": -3.2169257085202503,
+        "ci95": [
+          -4.690318837165458,
+          -1.6616348555540805
+        ]
+      },
+      "average_speed": {
+        "candidate": 5.759884764662512,
+        "baseline": 6.623430000793871,
+        "delta": -0.8635452361313583,
+        "ci95": [
+          -0.9720738815435549,
+          -0.7590625271767851
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 3.157716754469842,
+        "baseline": 1.3987546711862784,
+        "delta": 1.7589620832835635,
+        "ci95": [
+          0.7940628350141528,
+          2.863216205019753
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 2.0741864955831315,
+        "baseline": 1.1050161902371598,
+        "delta": 0.9691703053459717,
+        "ci95": [
+          0.2883331599223902,
+          1.5934394737517563
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 1.4973870961305813,
+        "baseline": 1.8008191993502392,
+        "delta": -0.30343210321965786,
+        "ci95": [
+          -0.37303043708073536,
+          -0.23668955892320237
+        ]
+      },
+      "native_return": {
+        "candidate": -0.2835769648624878,
+        "baseline": 0.42162124572353354,
+        "delta": -0.7051982105860213,
+        "ci95": [
+          -0.8819905094649992,
+          -0.5386857202302084
+        ]
+      },
+      "episode_cost": {
+        "candidate": 1.60969840331165,
+        "baseline": 0.4098166765227676,
+        "delta": 1.1998817267888824,
+        "ci95": [
+          0.8856760042595342,
+          1.5383743836530013
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 86,
+      "lost": 242,
+      "net": -156,
+      "both": 863,
+      "neither": 500
+    },
+    "arrivals": {
+      "rescued": 80,
+      "lost": 214,
+      "net": -134,
+      "both": 956,
+      "neither": 441
+    }
+  },
+  "independent/best-2B-PPO": {
+    "vehicles": 1691,
+    "scenes": 256,
+    "scope": "all_agents",
+    "candidate_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/independent/best/150000/default_actor_all_vehicles.csv",
+    "baseline_csv": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/C_v5/independent/C_v4/200000/all_ppo_all_vehicles.csv",
+    "metrics": {
+      "safe_success_rate": {
+        "candidate": 56.12063867534004,
+        "baseline": 82.85038438793613,
+        "delta": -26.729745712596092,
+        "ci95": [
+          -33.08391465275519,
+          -20.56071923960253
+        ]
+      },
+      "reached_rate": {
+        "candidate": 61.26552335895919,
+        "baseline": 92.66706091070373,
+        "delta": -31.401537551744532,
+        "ci95": [
+          -36.60546183814075,
+          -26.407570443199425
+        ]
+      },
+      "collision_rate": {
+        "candidate": 8.101714961561205,
+        "baseline": 10.34890597279716,
+        "delta": -2.247191011235955,
+        "ci95": [
+          -5.3046360800452526,
+          0.6909719708050325
+        ]
+      },
+      "offroad_rate": {
+        "candidate": 5.79538734476641,
+        "baseline": 1.537551744529864,
+        "delta": 4.257835600236546,
+        "ci95": [
+          2.949657798342009,
+          5.579419553071103
+        ]
+      },
+      "timeout_rate": {
+        "candidate": 38.73447664104081,
+        "baseline": 7.332939089296274,
+        "delta": 31.401537551744532,
+        "ci95": [
+          26.407570443199425,
+          36.60546183814074
+        ]
+      },
+      "dnf_rate": {
+        "candidate": 31.22412773506801,
+        "baseline": 5.677114133648729,
+        "delta": 25.54701360141928,
+        "ci95": [
+          20.756945260301435,
+          30.6208624891894
+        ]
+      },
+      "route_completion": {
+        "candidate": 85.37967018922508,
+        "baseline": 93.21000393130421,
+        "delta": -7.830333742079134,
+        "ci95": [
+          -11.00323401241406,
+          -4.6986560582465335
+        ]
+      },
+      "average_speed": {
+        "candidate": 5.759884764662512,
+        "baseline": 12.21879202021709,
+        "delta": -6.458907255554578,
+        "ci95": [
+          -7.157555401017836,
+          -5.797488766755999
+        ]
+      },
+      "collisions_per_km": {
+        "candidate": 3.157716754469842,
+        "baseline": 2.1789924633903253,
+        "delta": 0.9787242910795166,
+        "ci95": [
+          0.1097896272983854,
+          1.869156590605033
+        ]
+      },
+      "offroads_per_km": {
+        "candidate": 2.0741864955831315,
+        "baseline": 0.3082477143332655,
+        "delta": 1.765938781249866,
+        "ci95": [
+          1.2681851602939591,
+          2.3182151801319066
+        ]
+      },
+      "ddr_v3_return": {
+        "candidate": 1.4973870961305813,
+        "baseline": 1.3793277029547006,
+        "delta": 0.11805939317588066,
+        "ci95": [
+          0.010104403801850464,
+          0.22712290689558262
+        ]
+      },
+      "native_return": {
+        "candidate": -0.2835769648624878,
+        "baseline": 0.6422776194702701,
+        "delta": -0.9258545843327579,
+        "ci95": [
+          -1.1041816763505756,
+          -0.7528725514507231
+        ]
+      },
+      "episode_cost": {
+        "candidate": 1.60969840331165,
+        "baseline": 0.5138971023063276,
+        "delta": 1.0958013010053222,
+        "ci95": [
+          0.7694550686675572,
+          1.441890821348914
+        ]
+      }
+    },
+    "safe_arrivals": {
+      "rescued": 165,
+      "lost": 617,
+      "net": -452,
+      "both": 784,
+      "neither": 125
+    },
+    "arrivals": {
+      "rescued": 90,
+      "lost": 621,
+      "net": -531,
+      "both": 946,
+      "neither": 34
+    }
+  }
+}

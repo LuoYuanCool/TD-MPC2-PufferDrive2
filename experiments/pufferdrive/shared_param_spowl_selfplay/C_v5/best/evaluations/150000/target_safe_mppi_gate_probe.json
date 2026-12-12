@@ -1,0 +1,689 @@
+{
+  "sample_rule": "First 16 fixed scenes; first post-initial decision on an outside-start, first-life target rejected by ADM with finite alternative and action L2 >= 1e-5.",
+  "continuation": "Identical native source snapshot, mixed background and deterministic Actor continuation; only step zero target action differs. Native first life ends at goal or native truncation.",
+  "discount": 0.99,
+  "n": 15,
+  "n_higher_ddr": 2,
+  "n_higher_ddr_no_added_incident": 2,
+  "safe_rescued": 0,
+  "safe_lost": 0,
+  "mean_delta_discounted_ddr": -0.008176248292320904,
+  "mean_delta_native_incident_events": 0.0,
+  "cases": [
+    {
+      "lane": 3,
+      "tick": 1,
+      "track_id": 1601,
+      "scenario_id": "d018515d47383df1",
+      "map_id": 5560,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        -1.0,
+        0.024233371019363403
+      ],
+      "rejected_action": [
+        -0.8316770792007446,
+        -1.0
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.02984057553112507,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": 0.364700713866029,
+          "incident_frames": 38,
+          "incident_events": 1,
+          "success": false,
+          "safe_success": false,
+          "steps": 89
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": 0.3228634994630219,
+          "incident_frames": 36,
+          "incident_events": 1,
+          "success": false,
+          "safe_success": false,
+          "steps": 89
+        }
+      }
+    },
+    {
+      "lane": 6,
+      "tick": 1,
+      "track_id": 8859,
+      "scenario_id": "8e5d944c5cc0e1c4",
+      "map_id": 3223,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        1.0,
+        -0.4842652380466461
+      ],
+      "rejected_action": [
+        1.0,
+        -0.2476213574409485
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.004107685759663582,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": 1.4997258611708764,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": true,
+          "safe_success": true,
+          "steps": 30
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": 1.499024854153781,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": true,
+          "safe_success": true,
+          "steps": 30
+        }
+      }
+    },
+    {
+      "lane": 13,
+      "tick": 1,
+      "track_id": 147,
+      "scenario_id": "f5ad129b5d24a99a",
+      "map_id": 1465,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        1.0,
+        -0.9997913241386414
+      ],
+      "rejected_action": [
+        1.0,
+        -1.0
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.006482738070189953,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": -0.8621068792863645,
+          "incident_frames": 15,
+          "incident_events": 2,
+          "success": false,
+          "safe_success": false,
+          "steps": 89
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": -0.862298106979274,
+          "incident_frames": 15,
+          "incident_events": 2,
+          "success": false,
+          "safe_success": false,
+          "steps": 89
+        }
+      }
+    },
+    {
+      "lane": 2,
+      "tick": 2,
+      "track_id": 3696,
+      "scenario_id": "7af3c558a614eea1",
+      "map_id": 490,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        1.0,
+        -1.0
+      ],
+      "rejected_action": [
+        0.8302298188209534,
+        -1.0
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.001109629520215094,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": -0.2408189924023457,
+          "incident_frames": 9,
+          "incident_events": 1,
+          "success": true,
+          "safe_success": false,
+          "steps": 43
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": -0.2540686470865986,
+          "incident_frames": 10,
+          "incident_events": 1,
+          "success": true,
+          "safe_success": false,
+          "steps": 43
+        }
+      }
+    },
+    {
+      "lane": 5,
+      "tick": 2,
+      "track_id": 2139,
+      "scenario_id": "8a5512082056c4d0",
+      "map_id": 1167,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        -1.0,
+        0.051036279648542404
+      ],
+      "rejected_action": [
+        -1.0,
+        -0.03298347443342209
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.016744133085012436,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": 1.4121373122901866,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": false,
+          "safe_success": false,
+          "steps": 88
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": 1.4112627981859056,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": false,
+          "safe_success": false,
+          "steps": 88
+        }
+      }
+    },
+    {
+      "lane": 7,
+      "tick": 3,
+      "track_id": 4515,
+      "scenario_id": "a838d70ad5b309d0",
+      "map_id": 3687,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        -1.0,
+        -0.30861642956733704
+      ],
+      "rejected_action": [
+        -0.12254902720451355,
+        0.03704473376274109
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.03091439977288246,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": 1.4883711720718695,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": false,
+          "safe_success": false,
+          "steps": 87
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": 1.4894992744625908,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": false,
+          "safe_success": false,
+          "steps": 87
+        }
+      }
+    },
+    {
+      "lane": 8,
+      "tick": 3,
+      "track_id": 1191,
+      "scenario_id": "7f1bd9f32b19355e",
+      "map_id": 3387,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        1.0,
+        0.9513724446296692
+      ],
+      "rejected_action": [
+        0.3819422423839569,
+        -0.5611555576324463
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.003654605010524392,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": -0.07952424357304771,
+          "incident_frames": 1,
+          "incident_events": 1,
+          "success": true,
+          "safe_success": false,
+          "steps": 59
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": -0.08068428023730885,
+          "incident_frames": 1,
+          "incident_events": 1,
+          "success": true,
+          "safe_success": false,
+          "steps": 60
+        }
+      }
+    },
+    {
+      "lane": 9,
+      "tick": 3,
+      "track_id": 39,
+      "scenario_id": "63ee7deaa239a913",
+      "map_id": 7579,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        1.0,
+        -0.1439744234085083
+      ],
+      "rejected_action": [
+        0.46343937516212463,
+        -0.8824824094772339
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.003352569183334708,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": 0.3469914108447638,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": true,
+          "safe_success": true,
+          "steps": 10
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": 0.3446586202593201,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": true,
+          "safe_success": true,
+          "steps": 10
+        }
+      }
+    },
+    {
+      "lane": 12,
+      "tick": 4,
+      "track_id": 62,
+      "scenario_id": "11b7c415740971b0",
+      "map_id": 7464,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        1.0,
+        0.5603654384613037
+      ],
+      "rejected_action": [
+        0.3536221981048584,
+        -0.47256308794021606
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.002642813604325056,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": 1.5445874154998473,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": true,
+          "safe_success": true,
+          "steps": 80
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": 1.53908457101266,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": true,
+          "safe_success": true,
+          "steps": 81
+        }
+      }
+    },
+    {
+      "lane": 14,
+      "tick": 4,
+      "track_id": 109,
+      "scenario_id": "136e90da42a4dcc6",
+      "map_id": 3018,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        1.0,
+        -0.8932633399963379
+      ],
+      "rejected_action": [
+        0.7082020044326782,
+        -1.0
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.006717061623930931,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": -0.8401162743499234,
+          "incident_frames": 42,
+          "incident_events": 2,
+          "success": true,
+          "safe_success": false,
+          "steps": 54
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": -0.8452245962926974,
+          "incident_frames": 42,
+          "incident_events": 2,
+          "success": true,
+          "safe_success": false,
+          "steps": 55
+        }
+      }
+    },
+    {
+      "lane": 11,
+      "tick": 5,
+      "track_id": 1070,
+      "scenario_id": "92808234702f7b64",
+      "map_id": 4371,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        1.0,
+        0.9997356534004211
+      ],
+      "rejected_action": [
+        0.9379064440727234,
+        -0.5278451442718506
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.006644736044108868,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": 1.4067707256613688,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": true,
+          "safe_success": true,
+          "steps": 59
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": 1.4076026647077993,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": true,
+          "safe_success": true,
+          "steps": 59
+        }
+      }
+    },
+    {
+      "lane": 0,
+      "tick": 6,
+      "track_id": 1105,
+      "scenario_id": "6b9c03aece1de25b",
+      "map_id": 7199,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        1.0,
+        -0.11403272300958633
+      ],
+      "rejected_action": [
+        0.9529821872711182,
+        1.0
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.012299951165914536,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": 1.4880052179011836,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": true,
+          "safe_success": true,
+          "steps": 23
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": 1.4549846451916162,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": true,
+          "safe_success": true,
+          "steps": 23
+        }
+      }
+    },
+    {
+      "lane": 1,
+      "tick": 6,
+      "track_id": 680,
+      "scenario_id": "b55ffb55a0e0818c",
+      "map_id": 2538,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        -1.0,
+        0.3673432171344757
+      ],
+      "rejected_action": [
+        -0.45415544509887695,
+        -0.10834086686372757
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.008657318539917469,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": 1.3139477990133366,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": true,
+          "safe_success": true,
+          "steps": 43
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": 1.3051619891251423,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": true,
+          "safe_success": true,
+          "steps": 42
+        }
+      }
+    },
+    {
+      "lane": 10,
+      "tick": 6,
+      "track_id": 2248,
+      "scenario_id": "c2c1d83e3d83ea63",
+      "map_id": 8460,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        -1.0,
+        0.21064437925815582
+      ],
+      "rejected_action": [
+        -0.9728472828865051,
+        0.7053086161613464
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.016462916508316994,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": 1.5892673389603673,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": false,
+          "safe_success": false,
+          "steps": 84
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": 1.5795532915557382,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": false,
+          "safe_success": false,
+          "steps": 84
+        }
+      }
+    },
+    {
+      "lane": 15,
+      "tick": 10,
+      "track_id": 1725,
+      "scenario_id": "e60fbdc1a9ee0665",
+      "map_id": 7652,
+      "prefix_cost_frames": 0,
+      "condition": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fallback_action": [
+        -1.0,
+        0.08256992697715759
+      ],
+      "rejected_action": [
+        -0.36564597487449646,
+        0.020917139947414398
+      ],
+      "observed_fallback_step": {
+        "ddr": 0.013649475760757923,
+        "event": 0,
+        "reached": false
+      },
+      "replay_reward_error": 0.0,
+      "arms": {
+        "fallback_action": {
+          "discounted_ddr_v3_return": 1.114774336151555,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": true,
+          "safe_success": true,
+          "steps": 11
+        },
+        "rejected_action": {
+          "discounted_ddr_v3_return": 1.1126486119131926,
+          "incident_frames": 0,
+          "incident_events": 0,
+          "success": true,
+          "safe_success": true,
+          "steps": 11
+        }
+      }
+    }
+  ]
+}
