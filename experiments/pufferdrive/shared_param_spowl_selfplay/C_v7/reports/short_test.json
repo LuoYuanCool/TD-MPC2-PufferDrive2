@@ -1,0 +1,30 @@
+{
+  "D": {
+    "gradient_to_actor": 0.26241376996040344,
+    "outcome": 2.5379436016082764,
+    "td": 2.481276273727417
+  },
+  "C": {
+    "gradient_to_actor": 0.26338908076286316,
+    "outcome": 0.7087772488594055,
+    "td": 0.7091927528381348
+  },
+  "S": {
+    "d_k": 0.0989795918367347,
+    "ema_cost": 1.099,
+    "cost_batch": 100.0,
+    "e": 1.0000204081632653,
+    "I": 5.000102040816327e-05,
+    "D": 0.999,
+    "lam_k": 0.0,
+    "lambda_pid": 5.495060205102041,
+    "lambda_eff": 0.0,
+    "beta": 0.25,
+    "empirical_cost": 0.1,
+    "budget_active": true,
+    "lambda_eff_scheduled": 1.3737650512755102
+  },
+  "replay": "pass",
+  "boundaries": "pass",
+  "optimizer_updates": 0
+}

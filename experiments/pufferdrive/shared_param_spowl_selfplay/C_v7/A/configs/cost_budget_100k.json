@@ -1,0 +1,16 @@
+{
+  "c_emp": 0.522083701121488,
+  "d_start": 0.522083701121488,
+  "d_end": 0.261041850560744,
+  "gamma_cost": 0.997,
+  "horizon": 3,
+  "eligible_episodes": 3629,
+  "legal_windows": 188844,
+  "window_state_occurrences": 755376,
+  "valid_state_occurrences": 751747,
+  "recent_rows": 200000,
+  "first_absolute_row": 381531,
+  "next_absolute_row": 581531,
+  "weighting": "uniform complete recent first lives, uniform starts, ratio of valid sums/counts",
+  "cost_kind": "frame"
+}

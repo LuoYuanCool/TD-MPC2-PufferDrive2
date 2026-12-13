@@ -1,0 +1,85 @@
+{
+  "primary": "first-life goal without collision or offroad, pooled vehicle rate",
+  "main_step": 200000,
+  "groups": [
+    "D",
+    "C",
+    "B",
+    "A",
+    "R",
+    "S"
+  ],
+  "paired": [
+    "A-Global",
+    "B-A",
+    "C-B",
+    "D-C",
+    "R-S",
+    "R-Global"
+  ],
+  "extras": [
+    "D-C@300K",
+    "D-C@mean(200:25:300)K",
+    "each 200K-100K",
+    "C,D 300K-200K"
+  ],
+  "stratify_m": [
+    0,
+    25,
+    50,
+    100,
+    150,
+    200
+  ],
+  "aggregate_m": [
+    0,
+    50,
+    100
+  ],
+  "inference": "Seed 1, within-seed paired scenario cluster percentile intervals, no tuning or stopping on evaluations",
+  "bootstrap": {
+    "replicates": 20000,
+    "seed": 20261119,
+    "pair": [
+      "scenario_id",
+      "track_id"
+    ],
+    "unit": "scenario_id",
+    "shared_draws_across_models_and_nodes": true
+  },
+  "fixed": {
+    "scenarios": 256,
+    "vehicles": 1802,
+    "target_outside": 224,
+    "seed": 20261119,
+    "policy": "all-car deterministic default Actor"
+  },
+  "additional": {
+    "cohorts": [
+      "C_v5 independent",
+      "configs/fresh_validation.json"
+    ],
+    "models": [
+      "Global100",
+      "Global200",
+      "C200",
+      "D200",
+      "C300",
+      "D300",
+      "2B-PPO"
+    ]
+  },
+  "cross": "Global 100K/200K target x surrounding, same initial conditions, deterministic default",
+  "real_ranking": {
+    "steps": [
+      200000,
+      300000
+    ],
+    "snapshots": "Global100 fixed, long >=100m initial and first clean <=3m from outside goal with a legal action",
+    "candidates": "exact distinct C D Global100 Global200 mean and 2 stochastic actions each C D",
+    "continuation": "all Global100 mean after first candidate, identical per snapshot RNG",
+    "score": "0.99^(k-1) safe success else zero",
+    "ties": "exclude true ties, predicted ties 0.5"
+  },
+  "calibration": "own default all-car trajectories, clean decision states, D P_safe Brier, C/D discounted score MAE, D conditional time if P_safe>1e-6"
+}

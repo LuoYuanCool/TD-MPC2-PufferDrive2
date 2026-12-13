@@ -1,0 +1,1843 @@
+{
+  "available": true,
+  "count": 256,
+  "seed": 7122026,
+  "scenes": [
+    {
+      "map_id": 7593,
+      "scenario_id": "a4663264b7ecbed2",
+      "target_track_id": 3098,
+      "source_record": "validation/tfrecord-00113-of-00150_255"
+    },
+    {
+      "map_id": 3217,
+      "scenario_id": "74ee475c7e39e6ff",
+      "target_track_id": 2081,
+      "source_record": "validation/tfrecord-00048-of-00150_68"
+    },
+    {
+      "map_id": 5683,
+      "scenario_id": "126076463b9db216",
+      "target_track_id": 2174,
+      "source_record": "validation/tfrecord-00086-of-00150_162"
+    },
+    {
+      "map_id": 2712,
+      "scenario_id": "cbe71b934c2d0636",
+      "target_track_id": 4790,
+      "source_record": "validation/tfrecord-00041-of-00150_16"
+    },
+    {
+      "map_id": 7903,
+      "scenario_id": "de49508f92916b97",
+      "target_track_id": 15,
+      "source_record": "validation/tfrecord-00118-of-00150_106"
+    },
+    {
+      "map_id": 6602,
+      "scenario_id": "241ba1a5cf5f5df4",
+      "target_track_id": 1352,
+      "source_record": "validation/tfrecord-00098-of-00150_68"
+    },
+    {
+      "map_id": 872,
+      "scenario_id": "1744cae9fa2d2b5c",
+      "target_track_id": 2084,
+      "source_record": "validation/tfrecord-00013-of-00150_226"
+    },
+    {
+      "map_id": 8819,
+      "scenario_id": "ace309a2274759ed",
+      "target_track_id": 2923,
+      "source_record": "validation/tfrecord-00132-of-00150_15"
+    },
+    {
+      "map_id": 8279,
+      "scenario_id": "5ad289a0479226f5",
+      "target_track_id": 3046,
+      "source_record": "validation/tfrecord-00123-of-00150_6"
+    },
+    {
+      "map_id": 2979,
+      "scenario_id": "582145c47051dd2a",
+      "target_track_id": 1096,
+      "source_record": "validation/tfrecord-00044-of-00150_65"
+    },
+    {
+      "map_id": 9934,
+      "scenario_id": "d3bd84e97913fb6b",
+      "target_track_id": 1614,
+      "source_record": "validation/tfrecord-00149-of-00150_11"
+    },
+    {
+      "map_id": 2236,
+      "scenario_id": "d8cc6bb6221235ca",
+      "target_track_id": 860,
+      "source_record": "validation/tfrecord-00034-of-00150_135"
+    },
+    {
+      "map_id": 2020,
+      "scenario_id": "4396d15bef2686bc",
+      "target_track_id": 1371,
+      "source_record": "validation/tfrecord-00031-of-00150_10"
+    },
+    {
+      "map_id": 9127,
+      "scenario_id": "c4db49303b8d0557",
+      "target_track_id": 60,
+      "source_record": "validation/tfrecord-00136-of-00150_274"
+    },
+    {
+      "map_id": 4109,
+      "scenario_id": "4cc25c9623a0b63d",
+      "target_track_id": 330,
+      "source_record": "validation/tfrecord-00062-of-00150_262"
+    },
+    {
+      "map_id": 17,
+      "scenario_id": "437e96a164dc9202",
+      "target_track_id": 1436,
+      "source_record": "validation/tfrecord-00000-of-00150_170"
+    },
+    {
+      "map_id": 2147,
+      "scenario_id": "7142ea6fcbfc0ff6",
+      "target_track_id": 4764,
+      "source_record": "validation/tfrecord-00033-of-00150_10"
+    },
+    {
+      "map_id": 3423,
+      "scenario_id": "7761f0043d1b2667",
+      "target_track_id": 99,
+      "source_record": "validation/tfrecord-00051-of-00150_78"
+    },
+    {
+      "map_id": 3417,
+      "scenario_id": "fc2b6947f7075474",
+      "target_track_id": 2741,
+      "source_record": "validation/tfrecord-00051-of-00150_56"
+    },
+    {
+      "map_id": 4932,
+      "scenario_id": "7448ab130bd7080",
+      "target_track_id": 1816,
+      "source_record": "validation/tfrecord-00074-of-00150_6"
+    },
+    {
+      "map_id": 4690,
+      "scenario_id": "21c09df6ab40cbe5",
+      "target_track_id": 2130,
+      "source_record": "validation/tfrecord-00070-of-00150_75"
+    },
+    {
+      "map_id": 5604,
+      "scenario_id": "ec454c98d100632e",
+      "target_track_id": 1601,
+      "source_record": "validation/tfrecord-00085-of-00150_137"
+    },
+    {
+      "map_id": 4202,
+      "scenario_id": "499a2e3d60f875e9",
+      "target_track_id": 3420,
+      "source_record": "validation/tfrecord-00063-of-00150_85"
+    },
+    {
+      "map_id": 904,
+      "scenario_id": "99cc2b9ddb144163",
+      "target_track_id": 2371,
+      "source_record": "validation/tfrecord-00014-of-00150_118"
+    },
+    {
+      "map_id": 2081,
+      "scenario_id": "6d35155230721177",
+      "target_track_id": 2693,
+      "source_record": "validation/tfrecord-00031-of-00150_89"
+    },
+    {
+      "map_id": 6369,
+      "scenario_id": "13ace5f3a743e5fc",
+      "target_track_id": 1969,
+      "source_record": "validation/tfrecord-00095-of-00150_209"
+    },
+    {
+      "map_id": 9572,
+      "scenario_id": "b51cb165633af6c0",
+      "target_track_id": 229,
+      "source_record": "validation/tfrecord-00143-of-00150_188"
+    },
+    {
+      "map_id": 4782,
+      "scenario_id": "62edb338c4d60cc6",
+      "target_track_id": 255,
+      "source_record": "validation/tfrecord-00072-of-00150_246"
+    },
+    {
+      "map_id": 4258,
+      "scenario_id": "87d93b949cf53f31",
+      "target_track_id": 522,
+      "source_record": "validation/tfrecord-00064-of-00150_6"
+    },
+    {
+      "map_id": 6957,
+      "scenario_id": "fd99b28cd522c0b2",
+      "target_track_id": 3305,
+      "source_record": "validation/tfrecord-00104-of-00150_112"
+    },
+    {
+      "map_id": 9177,
+      "scenario_id": "1d04da6e967f0233",
+      "target_track_id": 249,
+      "source_record": "validation/tfrecord-00137-of-00150_212"
+    },
+    {
+      "map_id": 2848,
+      "scenario_id": "bdfe393cf331426d",
+      "target_track_id": 2710,
+      "source_record": "validation/tfrecord-00043-of-00150_124"
+    },
+    {
+      "map_id": 2208,
+      "scenario_id": "1e1853b1463f0700",
+      "target_track_id": 5760,
+      "source_record": "validation/tfrecord-00033-of-00150_5"
+    },
+    {
+      "map_id": 6365,
+      "scenario_id": "757cc8e02122b685",
+      "target_track_id": 3703,
+      "source_record": "validation/tfrecord-00095-of-00150_185"
+    },
+    {
+      "map_id": 618,
+      "scenario_id": "a89a0828a0f202a",
+      "target_track_id": 6372,
+      "source_record": "validation/tfrecord-00009-of-00150_53"
+    },
+    {
+      "map_id": 6853,
+      "scenario_id": "17c9ecc488335491",
+      "target_track_id": 1237,
+      "source_record": "validation/tfrecord-00102-of-00150_214"
+    },
+    {
+      "map_id": 9050,
+      "scenario_id": "e67a5b0ddf48950e",
+      "target_track_id": 1290,
+      "source_record": "validation/tfrecord-00135-of-00150_22"
+    },
+    {
+      "map_id": 7138,
+      "scenario_id": "84e0faf4a2e043dd",
+      "target_track_id": 88,
+      "source_record": "validation/tfrecord-00106-of-00150_78"
+    },
+    {
+      "map_id": 209,
+      "scenario_id": "3da5609343442fd3",
+      "target_track_id": 110,
+      "source_record": "validation/tfrecord-00003-of-00150_172"
+    },
+    {
+      "map_id": 7485,
+      "scenario_id": "a9ea20df45b58c09",
+      "target_track_id": 2496,
+      "source_record": "validation/tfrecord-00111-of-00150_99"
+    },
+    {
+      "map_id": 635,
+      "scenario_id": "9130b1a670b47e55",
+      "target_track_id": 2849,
+      "source_record": "validation/tfrecord-00010-of-00150_12"
+    },
+    {
+      "map_id": 9532,
+      "scenario_id": "7b7be48fe2b5f65b",
+      "target_track_id": 1280,
+      "source_record": "validation/tfrecord-00142-of-00150_59"
+    },
+    {
+      "map_id": 8415,
+      "scenario_id": "1952f5c5e883aee8",
+      "target_track_id": 1278,
+      "source_record": "validation/tfrecord-00125-of-00150_282"
+    },
+    {
+      "map_id": 1418,
+      "scenario_id": "63deef4413fac20",
+      "target_track_id": 4450,
+      "source_record": "validation/tfrecord-00022-of-00150_166"
+    },
+    {
+      "map_id": 2952,
+      "scenario_id": "381cbb472f68b5fb",
+      "target_track_id": 1619,
+      "source_record": "validation/tfrecord-00044-of-00150_220"
+    },
+    {
+      "map_id": 4521,
+      "scenario_id": "a1b7dd05fb38835",
+      "target_track_id": 629,
+      "source_record": "validation/tfrecord-00068-of-00150_266"
+    },
+    {
+      "map_id": 4922,
+      "scenario_id": "feee22707dc50790",
+      "target_track_id": 1059,
+      "source_record": "validation/tfrecord-00074-of-00150_282"
+    },
+    {
+      "map_id": 1479,
+      "scenario_id": "ef26ad5d27f24d31",
+      "target_track_id": 816,
+      "source_record": "validation/tfrecord-00023-of-00150_123"
+    },
+    {
+      "map_id": 4547,
+      "scenario_id": "9cc021f698d128be",
+      "target_track_id": 1521,
+      "source_record": "validation/tfrecord-00069-of-00150_10"
+    },
+    {
+      "map_id": 6542,
+      "scenario_id": "d97f4ad69b5fb087",
+      "target_track_id": 649,
+      "source_record": "validation/tfrecord-00097-of-00150_62"
+    },
+    {
+      "map_id": 3209,
+      "scenario_id": "cd875f1a083e6852",
+      "target_track_id": 1973,
+      "source_record": "validation/tfrecord-00048-of-00150_36"
+    },
+    {
+      "map_id": 4672,
+      "scenario_id": "d9fa3c35d17c5013",
+      "target_track_id": 1805,
+      "source_record": "validation/tfrecord-00070-of-00150_276"
+    },
+    {
+      "map_id": 8267,
+      "scenario_id": "2a05d68c6ff35501",
+      "target_track_id": 1723,
+      "source_record": "validation/tfrecord-00123-of-00150_270"
+    },
+    {
+      "map_id": 9767,
+      "scenario_id": "a52fa09b39825632",
+      "target_track_id": 1433,
+      "source_record": "validation/tfrecord-00146-of-00150_15"
+    },
+    {
+      "map_id": 1936,
+      "scenario_id": "d48f619bc98de4fb",
+      "target_track_id": 5162,
+      "source_record": "validation/tfrecord-00029-of-00150_48"
+    },
+    {
+      "map_id": 385,
+      "scenario_id": "f671e5efc34b441d",
+      "target_track_id": 2951,
+      "source_record": "validation/tfrecord-00005-of-00150_92"
+    },
+    {
+      "map_id": 2264,
+      "scenario_id": "d403dd3637e3ff0d",
+      "target_track_id": 22,
+      "source_record": "validation/tfrecord-00034-of-00150_24"
+    },
+    {
+      "map_id": 8127,
+      "scenario_id": "a2aabe494659a421",
+      "target_track_id": 643,
+      "source_record": "validation/tfrecord-00121-of-00150_232"
+    },
+    {
+      "map_id": 1835,
+      "scenario_id": "569e5f4a08b1119e",
+      "target_track_id": 963,
+      "source_record": "validation/tfrecord-00028-of-00150_145"
+    },
+    {
+      "map_id": 1399,
+      "scenario_id": "f8c69436535dac84",
+      "target_track_id": 244,
+      "source_record": "validation/tfrecord-00021-of-00150_85"
+    },
+    {
+      "map_id": 4683,
+      "scenario_id": "6f3cc561469df55a",
+      "target_track_id": 1418,
+      "source_record": "validation/tfrecord-00070-of-00150_54"
+    },
+    {
+      "map_id": 1303,
+      "scenario_id": "2f4092cf325d861",
+      "target_track_id": 21,
+      "source_record": "validation/tfrecord-00020-of-00150_220"
+    },
+    {
+      "map_id": 8306,
+      "scenario_id": "85379ef9179dd106",
+      "target_track_id": 727,
+      "source_record": "validation/tfrecord-00124-of-00150_153"
+    },
+    {
+      "map_id": 662,
+      "scenario_id": "4a1e4113094b226f",
+      "target_track_id": 5860,
+      "source_record": "validation/tfrecord-00010-of-00150_193"
+    },
+    {
+      "map_id": 1345,
+      "scenario_id": "f7be160eaa77f8cb",
+      "target_track_id": 226,
+      "source_record": "validation/tfrecord-00021-of-00150_160"
+    },
+    {
+      "map_id": 3726,
+      "scenario_id": "ee0559b8eb493a25",
+      "target_track_id": 10315,
+      "source_record": "validation/tfrecord-00056-of-00150_68"
+    },
+    {
+      "map_id": 7166,
+      "scenario_id": "b9aee6973440361e",
+      "target_track_id": 2004,
+      "source_record": "validation/tfrecord-00107-of-00150_172"
+    },
+    {
+      "map_id": 7156,
+      "scenario_id": "7ba4c2445115de89",
+      "target_track_id": 2855,
+      "source_record": "validation/tfrecord-00107-of-00150_14"
+    },
+    {
+      "map_id": 7560,
+      "scenario_id": "5e14f95aed843e44",
+      "target_track_id": 2539,
+      "source_record": "validation/tfrecord-00113-of-00150_149"
+    },
+    {
+      "map_id": 5147,
+      "scenario_id": "6d0db2d162cdad8",
+      "target_track_id": 3218,
+      "source_record": "validation/tfrecord-00078-of-00150_178"
+    },
+    {
+      "map_id": 3805,
+      "scenario_id": "19f767be9b5a3c39",
+      "target_track_id": 142,
+      "source_record": "validation/tfrecord-00058-of-00150_186"
+    },
+    {
+      "map_id": 1625,
+      "scenario_id": "75437102f2e4d929",
+      "target_track_id": 2957,
+      "source_record": "validation/tfrecord-00024-of-00150_90"
+    },
+    {
+      "map_id": 9220,
+      "scenario_id": "a844f65e7183e9e6",
+      "target_track_id": 1681,
+      "source_record": "validation/tfrecord-00138-of-00150_128"
+    },
+    {
+      "map_id": 5277,
+      "scenario_id": "920e5d0dd529eb23",
+      "target_track_id": 1274,
+      "source_record": "validation/tfrecord-00080-of-00150_203"
+    },
+    {
+      "map_id": 4825,
+      "scenario_id": "487481eca30bfefb",
+      "target_track_id": 1976,
+      "source_record": "validation/tfrecord-00073-of-00150_172"
+    },
+    {
+      "map_id": 7259,
+      "scenario_id": "78032a82c5542341",
+      "target_track_id": 157,
+      "source_record": "validation/tfrecord-00108-of-00150_296"
+    },
+    {
+      "map_id": 7725,
+      "scenario_id": "fcb6664723a4a435",
+      "target_track_id": 1922,
+      "source_record": "validation/tfrecord-00115-of-00150_218"
+    },
+    {
+      "map_id": 2328,
+      "scenario_id": "9d76d0aa8a180957",
+      "target_track_id": 5137,
+      "source_record": "validation/tfrecord-00035-of-00150_261"
+    },
+    {
+      "map_id": 9723,
+      "scenario_id": "37e6ba9909c3fe29",
+      "target_track_id": 1947,
+      "source_record": "validation/tfrecord-00145-of-00150_208"
+    },
+    {
+      "map_id": 6395,
+      "scenario_id": "d73f5251ef63505d",
+      "target_track_id": 918,
+      "source_record": "validation/tfrecord-00095-of-00150_59"
+    },
+    {
+      "map_id": 6839,
+      "scenario_id": "c295e0bd084d31d1",
+      "target_track_id": 2271,
+      "source_record": "validation/tfrecord-00102-of-00150_176"
+    },
+    {
+      "map_id": 7396,
+      "scenario_id": "29841cf3f6d0bf26",
+      "target_track_id": 3595,
+      "source_record": "validation/tfrecord-00110-of-00150_294"
+    },
+    {
+      "map_id": 4482,
+      "scenario_id": "1e8fe00aa40b12e7",
+      "target_track_id": 3712,
+      "source_record": "validation/tfrecord-00068-of-00150_123"
+    },
+    {
+      "map_id": 574,
+      "scenario_id": "de6cfd64b7ead2d7",
+      "target_track_id": 981,
+      "source_record": "validation/tfrecord-00009-of-00150_146"
+    },
+    {
+      "map_id": 9201,
+      "scenario_id": "f11a8725848a736e",
+      "target_track_id": 4374,
+      "source_record": "validation/tfrecord-00137-of-00150_59"
+    },
+    {
+      "map_id": 9859,
+      "scenario_id": "55eacf576c965772",
+      "target_track_id": 1211,
+      "source_record": "validation/tfrecord-00147-of-00150_279"
+    },
+    {
+      "map_id": 2607,
+      "scenario_id": "f4066def09f11dcf",
+      "target_track_id": 2108,
+      "source_record": "validation/tfrecord-00039-of-00150_253"
+    },
+    {
+      "map_id": 6923,
+      "scenario_id": "b43d6cd6c43fa75b",
+      "target_track_id": 1432,
+      "source_record": "validation/tfrecord-00103-of-00150_243"
+    },
+    {
+      "map_id": 9698,
+      "scenario_id": "3ff6cea600fcce64",
+      "target_track_id": 4519,
+      "source_record": "validation/tfrecord-00144-of-00150_94"
+    },
+    {
+      "map_id": 6293,
+      "scenario_id": "401be71f61221b3",
+      "target_track_id": 49,
+      "source_record": "validation/tfrecord-00094-of-00150_216"
+    },
+    {
+      "map_id": 9588,
+      "scenario_id": "4575eff177636e1f",
+      "target_track_id": 2091,
+      "source_record": "validation/tfrecord-00143-of-00150_231"
+    },
+    {
+      "map_id": 3901,
+      "scenario_id": "35b9443f822a7a51",
+      "target_track_id": 2427,
+      "source_record": "validation/tfrecord-00059-of-00150_288"
+    },
+    {
+      "map_id": 837,
+      "scenario_id": "d3f34f60ebe89cfd",
+      "target_track_id": 1451,
+      "source_record": "validation/tfrecord-00013-of-00150_102"
+    },
+    {
+      "map_id": 934,
+      "scenario_id": "cec3fdd14bbead93",
+      "target_track_id": 906,
+      "source_record": "validation/tfrecord-00014-of-00150_31"
+    },
+    {
+      "map_id": 1858,
+      "scenario_id": "99e358840255962c",
+      "target_track_id": 8179,
+      "source_record": "validation/tfrecord-00028-of-00150_24"
+    },
+    {
+      "map_id": 310,
+      "scenario_id": "5d3eed035cadc4ed",
+      "target_track_id": 72,
+      "source_record": "validation/tfrecord-00004-of-00150_300"
+    },
+    {
+      "map_id": 249,
+      "scenario_id": "f05d834dff14b738",
+      "target_track_id": 572,
+      "source_record": "validation/tfrecord-00003-of-00150_75"
+    },
+    {
+      "map_id": 4441,
+      "scenario_id": "6765c5ff70b2091c",
+      "target_track_id": 1329,
+      "source_record": "validation/tfrecord-00067-of-00150_240"
+    },
+    {
+      "map_id": 6008,
+      "scenario_id": "b9889a198ae2f362",
+      "target_track_id": 295,
+      "source_record": "validation/tfrecord-00090-of-00150_46"
+    },
+    {
+      "map_id": 7213,
+      "scenario_id": "1d0d106123615002",
+      "target_track_id": 743,
+      "source_record": "validation/tfrecord-00107-of-00150_90"
+    },
+    {
+      "map_id": 843,
+      "scenario_id": "b4105a43f14cbb73",
+      "target_track_id": 548,
+      "source_record": "validation/tfrecord-00013-of-00150_126"
+    },
+    {
+      "map_id": 8183,
+      "scenario_id": "b3d621e642e8edd7",
+      "target_track_id": 2133,
+      "source_record": "validation/tfrecord-00122-of-00150_174"
+    },
+    {
+      "map_id": 1436,
+      "scenario_id": "e5cdf551c5092cba",
+      "target_track_id": 1775,
+      "source_record": "validation/tfrecord-00022-of-00150_228"
+    },
+    {
+      "map_id": 5628,
+      "scenario_id": "2b48f4790165cdc9",
+      "target_track_id": 727,
+      "source_record": "validation/tfrecord-00085-of-00150_22"
+    },
+    {
+      "map_id": 5610,
+      "scenario_id": "9c04471b76591cec",
+      "target_track_id": 2121,
+      "source_record": "validation/tfrecord-00085-of-00150_160"
+    },
+    {
+      "map_id": 9083,
+      "scenario_id": "2fb5ce2ed9f80493",
+      "target_track_id": 2781,
+      "source_record": "validation/tfrecord-00135-of-00150_78"
+    },
+    {
+      "map_id": 5291,
+      "scenario_id": "e547aa86c78b9e9f",
+      "target_track_id": 471,
+      "source_record": "validation/tfrecord-00080-of-00150_257"
+    },
+    {
+      "map_id": 2299,
+      "scenario_id": "4432cc20b19d74d1",
+      "target_track_id": 198,
+      "source_record": "validation/tfrecord-00035-of-00150_141"
+    },
+    {
+      "map_id": 3675,
+      "scenario_id": "b515ed71c5c2b847",
+      "target_track_id": 2969,
+      "source_record": "validation/tfrecord-00056-of-00150_143"
+    },
+    {
+      "map_id": 5485,
+      "scenario_id": "2867a04d222d2fbf",
+      "target_track_id": 920,
+      "source_record": "validation/tfrecord-00083-of-00150_219"
+    },
+    {
+      "map_id": 3448,
+      "scenario_id": "50b4509a81758595",
+      "target_track_id": 257,
+      "source_record": "validation/tfrecord-00052-of-00150_217"
+    },
+    {
+      "map_id": 2044,
+      "scenario_id": "c3c4ef68af87710",
+      "target_track_id": 3587,
+      "source_record": "validation/tfrecord-00031-of-00150_200"
+    },
+    {
+      "map_id": 9563,
+      "scenario_id": "30c8c337951900b8",
+      "target_track_id": 876,
+      "source_record": "validation/tfrecord-00143-of-00150_162"
+    },
+    {
+      "map_id": 7193,
+      "scenario_id": "f48f05ddd45ad2fc",
+      "target_track_id": 1573,
+      "source_record": "validation/tfrecord-00107-of-00150_28"
+    },
+    {
+      "map_id": 2758,
+      "scenario_id": "eb27394d2a4df0e0",
+      "target_track_id": 1572,
+      "source_record": "validation/tfrecord-00041-of-00150_62"
+    },
+    {
+      "map_id": 9342,
+      "scenario_id": "85544b0c72263c01",
+      "target_track_id": 522,
+      "source_record": "validation/tfrecord-00140-of-00150_101"
+    },
+    {
+      "map_id": 9478,
+      "scenario_id": "fcfd12c46e5886ec",
+      "target_track_id": 2253,
+      "source_record": "validation/tfrecord-00142-of-00150_136"
+    },
+    {
+      "map_id": 2635,
+      "scenario_id": "485cf3ee5a4df644",
+      "target_track_id": 2355,
+      "source_record": "validation/tfrecord-00039-of-00150_90"
+    },
+    {
+      "map_id": 6866,
+      "scenario_id": "c525d7c17f4bd6ad",
+      "target_track_id": 2426,
+      "source_record": "validation/tfrecord-00102-of-00150_26"
+    },
+    {
+      "map_id": 6049,
+      "scenario_id": "d372aa3e807fab83",
+      "target_track_id": 2271,
+      "source_record": "validation/tfrecord-00091-of-00150_20"
+    },
+    {
+      "map_id": 3892,
+      "scenario_id": "e9b7259956a30376",
+      "target_track_id": 695,
+      "source_record": "validation/tfrecord-00059-of-00150_253"
+    },
+    {
+      "map_id": 8483,
+      "scenario_id": "ec8d9849c3bf2bae",
+      "target_track_id": 1865,
+      "source_record": "validation/tfrecord-00126-of-00150_47"
+    },
+    {
+      "map_id": 7280,
+      "scenario_id": "d3032c395b5d026b",
+      "target_track_id": 1150,
+      "source_record": "validation/tfrecord-00108-of-00150_81"
+    },
+    {
+      "map_id": 6087,
+      "scenario_id": "679ba9076c79be76",
+      "target_track_id": 2751,
+      "source_record": "validation/tfrecord-00091-of-00150_89"
+    },
+    {
+      "map_id": 4153,
+      "scenario_id": "e9ee0633643e076a",
+      "target_track_id": 2091,
+      "source_record": "validation/tfrecord-00063-of-00150_154"
+    },
+    {
+      "map_id": 2781,
+      "scenario_id": "8cacaa4e05ab269e",
+      "target_track_id": 145,
+      "source_record": "validation/tfrecord-00042-of-00150_15"
+    },
+    {
+      "map_id": 1246,
+      "scenario_id": "1d3ae3c9834230ca",
+      "target_track_id": 2508,
+      "source_record": "validation/tfrecord-00019-of-00150_20"
+    },
+    {
+      "map_id": 4465,
+      "scenario_id": "31d049d1c46ba0bf",
+      "target_track_id": 85,
+      "source_record": "validation/tfrecord-00067-of-00150_58"
+    },
+    {
+      "map_id": 8056,
+      "scenario_id": "168568d214e2f26c",
+      "target_track_id": 6073,
+      "source_record": "validation/tfrecord-00120-of-00150_237"
+    },
+    {
+      "map_id": 6339,
+      "scenario_id": "53bf43365ff7bdab",
+      "target_track_id": 1526,
+      "source_record": "validation/tfrecord-00095-of-00150_112"
+    },
+    {
+      "map_id": 6535,
+      "scenario_id": "14674525ac4509fe",
+      "target_track_id": 2903,
+      "source_record": "validation/tfrecord-00097-of-00150_310"
+    },
+    {
+      "map_id": 3997,
+      "scenario_id": "fa7b2bebac2a1d09",
+      "target_track_id": 1354,
+      "source_record": "validation/tfrecord-00061-of-00150_17"
+    },
+    {
+      "map_id": 2592,
+      "scenario_id": "59bf40e95510c634",
+      "target_track_id": 160,
+      "source_record": "validation/tfrecord-00039-of-00150_17"
+    },
+    {
+      "map_id": 227,
+      "scenario_id": "2049e2fa956d2e1",
+      "target_track_id": 4905,
+      "source_record": "validation/tfrecord-00003-of-00150_233"
+    },
+    {
+      "map_id": 6949,
+      "scenario_id": "82b9db21d4b405ec",
+      "target_track_id": 1899,
+      "source_record": "validation/tfrecord-00103-of-00150_82"
+    },
+    {
+      "map_id": 678,
+      "scenario_id": "ad9741c301d5dcfa",
+      "target_track_id": 136,
+      "source_record": "validation/tfrecord-00010-of-00150_258"
+    },
+    {
+      "map_id": 2527,
+      "scenario_id": "f23327341d7ac1ec",
+      "target_track_id": 163,
+      "source_record": "validation/tfrecord-00038-of-00150_199"
+    },
+    {
+      "map_id": 5399,
+      "scenario_id": "126c970b9995b1da",
+      "target_track_id": 1275,
+      "source_record": "validation/tfrecord-00081-of-00150_94"
+    },
+    {
+      "map_id": 6840,
+      "scenario_id": "3d5ecf4e15fb4a0",
+      "target_track_id": 6227,
+      "source_record": "validation/tfrecord-00102-of-00150_179"
+    },
+    {
+      "map_id": 955,
+      "scenario_id": "d749834df2d01f11",
+      "target_track_id": 2551,
+      "source_record": "validation/tfrecord-00015-of-00150_146"
+    },
+    {
+      "map_id": 8908,
+      "scenario_id": "71fc94cc4bf5099b",
+      "target_track_id": 1409,
+      "source_record": "validation/tfrecord-00133-of-00150_23"
+    },
+    {
+      "map_id": 2975,
+      "scenario_id": "f270c482da44e081",
+      "target_track_id": 2837,
+      "source_record": "validation/tfrecord-00044-of-00150_55"
+    },
+    {
+      "map_id": 3175,
+      "scenario_id": "4032250e2d804ace",
+      "target_track_id": 4142,
+      "source_record": "validation/tfrecord-00048-of-00150_118"
+    },
+    {
+      "map_id": 18,
+      "scenario_id": "eb2224f428612c8",
+      "target_track_id": 2009,
+      "source_record": "validation/tfrecord-00000-of-00150_175"
+    },
+    {
+      "map_id": 4034,
+      "scenario_id": "5bc0cd0e943c4e5d",
+      "target_track_id": 107,
+      "source_record": "validation/tfrecord-00061-of-00150_278"
+    },
+    {
+      "map_id": 9940,
+      "scenario_id": "d5e27082629a48bc",
+      "target_track_id": 154,
+      "source_record": "validation/tfrecord-00149-of-00150_133"
+    },
+    {
+      "map_id": 9365,
+      "scenario_id": "3eaeb9c89d3fa0ff",
+      "target_track_id": 2465,
+      "source_record": "validation/tfrecord-00140-of-00150_176"
+    },
+    {
+      "map_id": 6054,
+      "scenario_id": "5d3db5b1941ebe2f",
+      "target_track_id": 291,
+      "source_record": "validation/tfrecord-00091-of-00150_215"
+    },
+    {
+      "map_id": 1585,
+      "scenario_id": "befd8ce099e02c9",
+      "target_track_id": 731,
+      "source_record": "validation/tfrecord-00024-of-00150_210"
+    },
+    {
+      "map_id": 3787,
+      "scenario_id": "78db0f126042af00",
+      "target_track_id": 2174,
+      "source_record": "validation/tfrecord-00058-of-00150_10"
+    },
+    {
+      "map_id": 1586,
+      "scenario_id": "79e035fbe92f8a41",
+      "target_track_id": 3280,
+      "source_record": "validation/tfrecord-00024-of-00150_212"
+    },
+    {
+      "map_id": 5372,
+      "scenario_id": "4a2d226570a4fb59",
+      "target_track_id": 4863,
+      "source_record": "validation/tfrecord-00081-of-00150_272"
+    },
+    {
+      "map_id": 5181,
+      "scenario_id": "b55ed5a888f3d429",
+      "target_track_id": 51,
+      "source_record": "validation/tfrecord-00078-of-00150_48"
+    },
+    {
+      "map_id": 417,
+      "scenario_id": "76467b6d2ab058ec",
+      "target_track_id": 628,
+      "source_record": "validation/tfrecord-00006-of-00150_217"
+    },
+    {
+      "map_id": 4962,
+      "scenario_id": "12765e4349e052bb",
+      "target_track_id": 6219,
+      "source_record": "validation/tfrecord-00075-of-00150_199"
+    },
+    {
+      "map_id": 2275,
+      "scenario_id": "7a69931fc8677e33",
+      "target_track_id": 8335,
+      "source_record": "validation/tfrecord-00034-of-00150_35"
+    },
+    {
+      "map_id": 4119,
+      "scenario_id": "c98385efe209479b",
+      "target_track_id": 6301,
+      "source_record": "validation/tfrecord-00062-of-00150_38"
+    },
+    {
+      "map_id": 8654,
+      "scenario_id": "d0cbf29d6c292473",
+      "target_track_id": 1118,
+      "source_record": "validation/tfrecord-00129-of-00150_231"
+    },
+    {
+      "map_id": 3398,
+      "scenario_id": "d30d984344bcdd35",
+      "target_track_id": 211,
+      "source_record": "validation/tfrecord-00051-of-00150_223"
+    },
+    {
+      "map_id": 8366,
+      "scenario_id": "93bfeb7d8ba38587",
+      "target_track_id": 185,
+      "source_record": "validation/tfrecord-00124-of-00150_83"
+    },
+    {
+      "map_id": 6995,
+      "scenario_id": "6673ae6da84feb26",
+      "target_track_id": 253,
+      "source_record": "validation/tfrecord-00104-of-00150_263"
+    },
+    {
+      "map_id": 2605,
+      "scenario_id": "3ea00b46742f19bc",
+      "target_track_id": 255,
+      "source_record": "validation/tfrecord-00039-of-00150_237"
+    },
+    {
+      "map_id": 1199,
+      "scenario_id": "3be9c1e6a5aa3551",
+      "target_track_id": 3702,
+      "source_record": "validation/tfrecord-00018-of-00150_45"
+    },
+    {
+      "map_id": 8942,
+      "scenario_id": "1a8d630723fa3c38",
+      "target_track_id": 4499,
+      "source_record": "validation/tfrecord-00133-of-00150_55"
+    },
+    {
+      "map_id": 3631,
+      "scenario_id": "d247b413e5b6b72b",
+      "target_track_id": 3298,
+      "source_record": "validation/tfrecord-00055-of-00150_241"
+    },
+    {
+      "map_id": 6451,
+      "scenario_id": "1882a71c1098c263",
+      "target_track_id": 2920,
+      "source_record": "validation/tfrecord-00096-of-00150_244"
+    },
+    {
+      "map_id": 7266,
+      "scenario_id": "4f7c01a034877e56",
+      "target_track_id": 615,
+      "source_record": "validation/tfrecord-00108-of-00150_35"
+    },
+    {
+      "map_id": 9443,
+      "scenario_id": "1d66e85aab722ecb",
+      "target_track_id": 1358,
+      "source_record": "validation/tfrecord-00141-of-00150_25"
+    },
+    {
+      "map_id": 419,
+      "scenario_id": "d2261128f7cef279",
+      "target_track_id": 1335,
+      "source_record": "validation/tfrecord-00006-of-00150_224"
+    },
+    {
+      "map_id": 7864,
+      "scenario_id": "21550070147786ae",
+      "target_track_id": 3513,
+      "source_record": "validation/tfrecord-00117-of-00150_252"
+    },
+    {
+      "map_id": 3411,
+      "scenario_id": "9b85967371d026a3",
+      "target_track_id": 2256,
+      "source_record": "validation/tfrecord-00051-of-00150_40"
+    },
+    {
+      "map_id": 3949,
+      "scenario_id": "ad66a69e1408452",
+      "target_track_id": 825,
+      "source_record": "validation/tfrecord-00060-of-00150_261"
+    },
+    {
+      "map_id": 8761,
+      "scenario_id": "3f6ad6559f6f07f3",
+      "target_track_id": 441,
+      "source_record": "validation/tfrecord-00131-of-00150_176"
+    },
+    {
+      "map_id": 7909,
+      "scenario_id": "c670aaf7b21e81b",
+      "target_track_id": 3668,
+      "source_record": "validation/tfrecord-00118-of-00150_125"
+    },
+    {
+      "map_id": 6033,
+      "scenario_id": "b67090b6c7abcf7b",
+      "target_track_id": 7633,
+      "source_record": "validation/tfrecord-00091-of-00150_140"
+    },
+    {
+      "map_id": 1873,
+      "scenario_id": "caaa7c7d2708370e",
+      "target_track_id": 3212,
+      "source_record": "validation/tfrecord-00028-of-00150_68"
+    },
+    {
+      "map_id": 5807,
+      "scenario_id": "90f16c0488a4a73",
+      "target_track_id": 2027,
+      "source_record": "validation/tfrecord-00088-of-00150_135"
+    },
+    {
+      "map_id": 9139,
+      "scenario_id": "954cec786b29d097",
+      "target_track_id": 1170,
+      "source_record": "validation/tfrecord-00136-of-00150_46"
+    },
+    {
+      "map_id": 1346,
+      "scenario_id": "b4f48ef47d0c386a",
+      "target_track_id": 2138,
+      "source_record": "validation/tfrecord-00021-of-00150_172"
+    },
+    {
+      "map_id": 7012,
+      "scenario_id": "d287cf0c1279c696",
+      "target_track_id": 1408,
+      "source_record": "validation/tfrecord-00104-of-00150_76"
+    },
+    {
+      "map_id": 4847,
+      "scenario_id": "7e5ed03d96e7e9ea",
+      "target_track_id": 1329,
+      "source_record": "validation/tfrecord-00073-of-00150_268"
+    },
+    {
+      "map_id": 901,
+      "scenario_id": "49174637dafc4ea1",
+      "target_track_id": 1424,
+      "source_record": "validation/tfrecord-00014-of-00150_103"
+    },
+    {
+      "map_id": 2748,
+      "scenario_id": "195313a5a16d14ab",
+      "target_track_id": 128,
+      "source_record": "validation/tfrecord-00041-of-00150_30"
+    },
+    {
+      "map_id": 8573,
+      "scenario_id": "d2b84f837be8156b",
+      "target_track_id": 956,
+      "source_record": "validation/tfrecord-00128-of-00150_185"
+    },
+    {
+      "map_id": 5634,
+      "scenario_id": "6cff04987ee26eb6",
+      "target_track_id": 624,
+      "source_record": "validation/tfrecord-00085-of-00150_245"
+    },
+    {
+      "map_id": 7224,
+      "scenario_id": "d96c9b410f60672e",
+      "target_track_id": 3256,
+      "source_record": "validation/tfrecord-00108-of-00150_141"
+    },
+    {
+      "map_id": 4524,
+      "scenario_id": "eef2be577c8b5fb1",
+      "target_track_id": 1468,
+      "source_record": "validation/tfrecord-00068-of-00150_280"
+    },
+    {
+      "map_id": 1561,
+      "scenario_id": "1fac3d0f3acce209",
+      "target_track_id": 3738,
+      "source_record": "validation/tfrecord-00024-of-00150_139"
+    },
+    {
+      "map_id": 9305,
+      "scenario_id": "e2ef2cc47988a6ce",
+      "target_track_id": 2414,
+      "source_record": "validation/tfrecord-00139-of-00150_195"
+    },
+    {
+      "map_id": 9392,
+      "scenario_id": "da9f664280915c81",
+      "target_track_id": 1156,
+      "source_record": "validation/tfrecord-00140-of-00150_44"
+    },
+    {
+      "map_id": 7327,
+      "scenario_id": "68588a44fe790e21",
+      "target_track_id": 1029,
+      "source_record": "validation/tfrecord-00109-of-00150_290"
+    },
+    {
+      "map_id": 2349,
+      "scenario_id": "be849bf76144708c",
+      "target_track_id": 2996,
+      "source_record": "validation/tfrecord-00035-of-00150_84"
+    },
+    {
+      "map_id": 2698,
+      "scenario_id": "ba24d31994c6f48b",
+      "target_track_id": 2413,
+      "source_record": "validation/tfrecord-00041-of-00150_113"
+    },
+    {
+      "map_id": 5732,
+      "scenario_id": "8bffa45a22eb1a02",
+      "target_track_id": 4532,
+      "source_record": "validation/tfrecord-00087-of-00150_1"
+    },
+    {
+      "map_id": 8567,
+      "scenario_id": "d73b918138ddbaae",
+      "target_track_id": 1829,
+      "source_record": "validation/tfrecord-00128-of-00150_158"
+    },
+    {
+      "map_id": 1176,
+      "scenario_id": "558798413107fb",
+      "target_track_id": 1695,
+      "source_record": "validation/tfrecord-00018-of-00150_243"
+    },
+    {
+      "map_id": 7388,
+      "scenario_id": "b135c43fec5b8648",
+      "target_track_id": 499,
+      "source_record": "validation/tfrecord-00110-of-00150_264"
+    },
+    {
+      "map_id": 5962,
+      "scenario_id": "ed0dd67e0804c19",
+      "target_track_id": 2737,
+      "source_record": "validation/tfrecord-00090-of-00150_178"
+    },
+    {
+      "map_id": 4260,
+      "scenario_id": "be7f86baa77b9cf8",
+      "target_track_id": 619,
+      "source_record": "validation/tfrecord-00064-of-00150_68"
+    },
+    {
+      "map_id": 499,
+      "scenario_id": "d27cfbd016025e4e",
+      "target_track_id": 573,
+      "source_record": "validation/tfrecord-00007-of-00150_73"
+    },
+    {
+      "map_id": 3674,
+      "scenario_id": "69408a659444a78e",
+      "target_track_id": 4048,
+      "source_record": "validation/tfrecord-00056-of-00150_139"
+    },
+    {
+      "map_id": 8770,
+      "scenario_id": "fdb610e76ff32ebd",
+      "target_track_id": 235,
+      "source_record": "validation/tfrecord-00131-of-00150_206"
+    },
+    {
+      "map_id": 5156,
+      "scenario_id": "30ad8ae9bac734dc",
+      "target_track_id": 231,
+      "source_record": "validation/tfrecord-00078-of-00150_200"
+    },
+    {
+      "map_id": 4422,
+      "scenario_id": "577a48613d4e1ba8",
+      "target_track_id": 2465,
+      "source_record": "validation/tfrecord-00067-of-00150_180"
+    },
+    {
+      "map_id": 6194,
+      "scenario_id": "49febfdf53c2f630",
+      "target_track_id": 562,
+      "source_record": "validation/tfrecord-00093-of-00150_141"
+    },
+    {
+      "map_id": 8011,
+      "scenario_id": "d6c1dc01dfd89efd",
+      "target_track_id": 3238,
+      "source_record": "validation/tfrecord-00119-of-00150_285"
+    },
+    {
+      "map_id": 4069,
+      "scenario_id": "503ed5f40af44d33",
+      "target_track_id": 818,
+      "source_record": "validation/tfrecord-00062-of-00150_13"
+    },
+    {
+      "map_id": 7520,
+      "scenario_id": "90f19fc943cca63d",
+      "target_track_id": 1138,
+      "source_record": "validation/tfrecord-00112-of-00150_218"
+    },
+    {
+      "map_id": 2760,
+      "scenario_id": "84c2d6411a46cfd4",
+      "target_track_id": 3102,
+      "source_record": "validation/tfrecord-00041-of-00150_7"
+    },
+    {
+      "map_id": 922,
+      "scenario_id": "917f476b5fecbf32",
+      "target_track_id": 4383,
+      "source_record": "validation/tfrecord-00014-of-00150_25"
+    },
+    {
+      "map_id": 7492,
+      "scenario_id": "ab11ecf73b254a8f",
+      "target_track_id": 56,
+      "source_record": "validation/tfrecord-00112-of-00150_121"
+    },
+    {
+      "map_id": 6648,
+      "scenario_id": "922153554e1fbdbe",
+      "target_track_id": 1963,
+      "source_record": "validation/tfrecord-00099-of-00150_276"
+    },
+    {
+      "map_id": 4408,
+      "scenario_id": "d8d02bd06532f2a5",
+      "target_track_id": 324,
+      "source_record": "validation/tfrecord-00067-of-00150_1"
+    },
+    {
+      "map_id": 1963,
+      "scenario_id": "e44ce0d62879853c",
+      "target_track_id": 1178,
+      "source_record": "validation/tfrecord-00030-of-00150_146"
+    },
+    {
+      "map_id": 7757,
+      "scenario_id": "b06b6f0fb5cfc7df",
+      "target_track_id": 2966,
+      "source_record": "validation/tfrecord-00116-of-00150_116"
+    },
+    {
+      "map_id": 3296,
+      "scenario_id": "20f8f65c71d0960",
+      "target_track_id": 113,
+      "source_record": "validation/tfrecord-00050-of-00150_106"
+    },
+    {
+      "map_id": 8919,
+      "scenario_id": "5bb8ba975705af09",
+      "target_track_id": 7690,
+      "source_record": "validation/tfrecord-00133-of-00150_255"
+    },
+    {
+      "map_id": 5920,
+      "scenario_id": "a21316bd35b0d5c3",
+      "target_track_id": 337,
+      "source_record": "validation/tfrecord-00089-of-00150_287"
+    },
+    {
+      "map_id": 7373,
+      "scenario_id": "315e8f6ae34cdc94",
+      "target_track_id": 1062,
+      "source_record": "validation/tfrecord-00110-of-00150_214"
+    },
+    {
+      "map_id": 2618,
+      "scenario_id": "9d6662c1f6cfb51f",
+      "target_track_id": 126,
+      "source_record": "validation/tfrecord-00039-of-00150_302"
+    },
+    {
+      "map_id": 3897,
+      "scenario_id": "29dc002fece3428a",
+      "target_track_id": 1326,
+      "source_record": "validation/tfrecord-00059-of-00150_276"
+    },
+    {
+      "map_id": 2931,
+      "scenario_id": "3cee268f930a8b09",
+      "target_track_id": 472,
+      "source_record": "validation/tfrecord-00044-of-00150_147"
+    },
+    {
+      "map_id": 6507,
+      "scenario_id": "bf2b66eb2fd663e7",
+      "target_track_id": 2092,
+      "source_record": "validation/tfrecord-00097-of-00150_205"
+    },
+    {
+      "map_id": 8135,
+      "scenario_id": "fecd91885d858ab7",
+      "target_track_id": 2054,
+      "source_record": "validation/tfrecord-00121-of-00150_257"
+    },
+    {
+      "map_id": 2279,
+      "scenario_id": "cc4d77b65e434025",
+      "target_track_id": 783,
+      "source_record": "validation/tfrecord-00034-of-00150_46"
+    },
+    {
+      "map_id": 1894,
+      "scenario_id": "e18d00d79e1c2b67",
+      "target_track_id": 2465,
+      "source_record": "validation/tfrecord-00029-of-00150_133"
+    },
+    {
+      "map_id": 1588,
+      "scenario_id": "7b66b683e56a04d3",
+      "target_track_id": 415,
+      "source_record": "validation/tfrecord-00024-of-00150_215"
+    },
+    {
+      "map_id": 7780,
+      "scenario_id": "3bf603c2000046f4",
+      "target_track_id": 4054,
+      "source_record": "validation/tfrecord-00116-of-00150_212"
+    },
+    {
+      "map_id": 706,
+      "scenario_id": "8ac08a8152a62e3",
+      "target_track_id": 5954,
+      "source_record": "validation/tfrecord-00011-of-00150_150"
+    },
+    {
+      "map_id": 6396,
+      "scenario_id": "ce172403446a20cf",
+      "target_track_id": 6585,
+      "source_record": "validation/tfrecord-00095-of-00150_6"
+    },
+    {
+      "map_id": 6015,
+      "scenario_id": "e1b0b9c1fe5372af",
+      "target_track_id": 3402,
+      "source_record": "validation/tfrecord-00090-of-00150_86"
+    },
+    {
+      "map_id": 8096,
+      "scenario_id": "7eb7d2549f248a83",
+      "target_track_id": 467,
+      "source_record": "validation/tfrecord-00121-of-00150_102"
+    },
+    {
+      "map_id": 497,
+      "scenario_id": "a9b8d02caa481e4b",
+      "target_track_id": 6687,
+      "source_record": "validation/tfrecord-00007-of-00150_7"
+    },
+    {
+      "map_id": 1579,
+      "scenario_id": "e67c88c410429487",
+      "target_track_id": 2882,
+      "source_record": "validation/tfrecord-00024-of-00150_197"
+    },
+    {
+      "map_id": 9600,
+      "scenario_id": "4970462b235082bf",
+      "target_track_id": 488,
+      "source_record": "validation/tfrecord-00143-of-00150_269"
+    },
+    {
+      "map_id": 7099,
+      "scenario_id": "cac9eaae24ab5efc",
+      "target_track_id": 5711,
+      "source_record": "validation/tfrecord-00106-of-00150_18"
+    },
+    {
+      "map_id": 6642,
+      "scenario_id": "ebb2168cf9b08a97",
+      "target_track_id": 1098,
+      "source_record": "validation/tfrecord-00099-of-00150_258"
+    },
+    {
+      "map_id": 590,
+      "scenario_id": "e884eed1cf47970f",
+      "target_track_id": 1816,
+      "source_record": "validation/tfrecord-00009-of-00150_22"
+    },
+    {
+      "map_id": 9808,
+      "scenario_id": "8ed25b0107d7de06",
+      "target_track_id": 624,
+      "source_record": "validation/tfrecord-00146-of-00150_47"
+    },
+    {
+      "map_id": 3135,
+      "scenario_id": "b895fd0955b7016b",
+      "target_track_id": 339,
+      "source_record": "validation/tfrecord-00047-of-00150_223"
+    },
+    {
+      "map_id": 6661,
+      "scenario_id": "a987cb3921f17d8e",
+      "target_track_id": 80,
+      "source_record": "validation/tfrecord-00099-of-00150_60"
+    },
+    {
+      "map_id": 378,
+      "scenario_id": "5d710aa0c524f747",
+      "target_track_id": 1524,
+      "source_record": "validation/tfrecord-00005-of-00150_51"
+    },
+    {
+      "map_id": 9495,
+      "scenario_id": "2e45dbe55c28e3df",
+      "target_track_id": 1691,
+      "source_record": "validation/tfrecord-00142-of-00150_190"
+    },
+    {
+      "map_id": 9701,
+      "scenario_id": "750bcdc42105b583",
+      "target_track_id": 211,
+      "source_record": "validation/tfrecord-00144-of-00150_99"
+    },
+    {
+      "map_id": 6030,
+      "scenario_id": "f3973535ddd13a45",
+      "target_track_id": 5002,
+      "source_record": "validation/tfrecord-00091-of-00150_133"
+    },
+    {
+      "map_id": 4074,
+      "scenario_id": "dc39fb09a2037ce6",
+      "target_track_id": 399,
+      "source_record": "validation/tfrecord-00062-of-00150_152"
+    },
+    {
+      "map_id": 3759,
+      "scenario_id": "6851a270d400b126",
+      "target_track_id": 66,
+      "source_record": "validation/tfrecord-00057-of-00150_234"
+    },
+    {
+      "map_id": 8511,
+      "scenario_id": "bf406b49d9112aa7",
+      "target_track_id": 3999,
+      "source_record": "validation/tfrecord-00127-of-00150_166"
+    },
+    {
+      "map_id": 1299,
+      "scenario_id": "77d2e3cebaac0f79",
+      "target_track_id": 1664,
+      "source_record": "validation/tfrecord-00020-of-00150_199"
+    },
+    {
+      "map_id": 8407,
+      "scenario_id": "6d275dc3320aa91c",
+      "target_track_id": 1444,
+      "source_record": "validation/tfrecord-00125-of-00150_257"
+    },
+    {
+      "map_id": 5252,
+      "scenario_id": "41fb8ab67e068bcb",
+      "target_track_id": 2617,
+      "source_record": "validation/tfrecord-00080-of-00150_121"
+    },
+    {
+      "map_id": 7531,
+      "scenario_id": "a53ee26d0e545798",
+      "target_track_id": 3625,
+      "source_record": "validation/tfrecord-00112-of-00150_264"
+    },
+    {
+      "map_id": 6056,
+      "scenario_id": "cbd9895a04c97a3d",
+      "target_track_id": 34,
+      "source_record": "validation/tfrecord-00091-of-00150_228"
+    },
+    {
+      "map_id": 7050,
+      "scenario_id": "79e92b451e1891bd",
+      "target_track_id": 968,
+      "source_record": "validation/tfrecord-00105-of-00150_209"
+    },
+    {
+      "map_id": 4843,
+      "scenario_id": "5eb7a55fb5f1c12e",
+      "target_track_id": 1078,
+      "source_record": "validation/tfrecord-00073-of-00150_256"
+    },
+    {
+      "map_id": 9028,
+      "scenario_id": "e42de2e5ba442ef0",
+      "target_track_id": 2482,
+      "source_record": "validation/tfrecord-00135-of-00150_113"
+    }
+  ],
+  "map_ids": [
+    7593,
+    3217,
+    5683,
+    2712,
+    7903,
+    6602,
+    872,
+    8819,
+    8279,
+    2979,
+    9934,
+    2236,
+    2020,
+    9127,
+    4109,
+    17,
+    2147,
+    3423,
+    3417,
+    4932,
+    4690,
+    5604,
+    4202,
+    904,
+    2081,
+    6369,
+    9572,
+    4782,
+    4258,
+    6957,
+    9177,
+    2848,
+    2208,
+    6365,
+    618,
+    6853,
+    9050,
+    7138,
+    209,
+    7485,
+    635,
+    9532,
+    8415,
+    1418,
+    2952,
+    4521,
+    4922,
+    1479,
+    4547,
+    6542,
+    3209,
+    4672,
+    8267,
+    9767,
+    1936,
+    385,
+    2264,
+    8127,
+    1835,
+    1399,
+    4683,
+    1303,
+    8306,
+    662,
+    1345,
+    3726,
+    7166,
+    7156,
+    7560,
+    5147,
+    3805,
+    1625,
+    9220,
+    5277,
+    4825,
+    7259,
+    7725,
+    2328,
+    9723,
+    6395,
+    6839,
+    7396,
+    4482,
+    574,
+    9201,
+    9859,
+    2607,
+    6923,
+    9698,
+    6293,
+    9588,
+    3901,
+    837,
+    934,
+    1858,
+    310,
+    249,
+    4441,
+    6008,
+    7213,
+    843,
+    8183,
+    1436,
+    5628,
+    5610,
+    9083,
+    5291,
+    2299,
+    3675,
+    5485,
+    3448,
+    2044,
+    9563,
+    7193,
+    2758,
+    9342,
+    9478,
+    2635,
+    6866,
+    6049,
+    3892,
+    8483,
+    7280,
+    6087,
+    4153,
+    2781,
+    1246,
+    4465,
+    8056,
+    6339,
+    6535,
+    3997,
+    2592,
+    227,
+    6949,
+    678,
+    2527,
+    5399,
+    6840,
+    955,
+    8908,
+    2975,
+    3175,
+    18,
+    4034,
+    9940,
+    9365,
+    6054,
+    1585,
+    3787,
+    1586,
+    5372,
+    5181,
+    417,
+    4962,
+    2275,
+    4119,
+    8654,
+    3398,
+    8366,
+    6995,
+    2605,
+    1199,
+    8942,
+    3631,
+    6451,
+    7266,
+    9443,
+    419,
+    7864,
+    3411,
+    3949,
+    8761,
+    7909,
+    6033,
+    1873,
+    5807,
+    9139,
+    1346,
+    7012,
+    4847,
+    901,
+    2748,
+    8573,
+    5634,
+    7224,
+    4524,
+    1561,
+    9305,
+    9392,
+    7327,
+    2349,
+    2698,
+    5732,
+    8567,
+    1176,
+    7388,
+    5962,
+    4260,
+    499,
+    3674,
+    8770,
+    5156,
+    4422,
+    6194,
+    8011,
+    4069,
+    7520,
+    2760,
+    922,
+    7492,
+    6648,
+    4408,
+    1963,
+    7757,
+    3296,
+    8919,
+    5920,
+    7373,
+    2618,
+    3897,
+    2931,
+    6507,
+    8135,
+    2279,
+    1894,
+    1588,
+    7780,
+    706,
+    6396,
+    6015,
+    8096,
+    497,
+    1579,
+    9600,
+    7099,
+    6642,
+    590,
+    9808,
+    3135,
+    6661,
+    378,
+    9495,
+    9701,
+    6030,
+    4074,
+    3759,
+    8511,
+    1299,
+    8407,
+    5252,
+    7531,
+    6056,
+    7050,
+    4843,
+    9028
+  ],
+  "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/native_multiagent_phys_bptt_spowl/stage4_5_phys_bptt_mechanism/cache/unused_validation_candidates.csv",
+  "pre_screened_records": 7458,
+  "excluded_prior_ids": 1024,
+  "excluded_training_geometry": 0,
+  "eligible_count": 6434,
+  "exclusions": {
+    "native_training": {
+      "count": 10000,
+      "overlap_with_selected": 0
+    },
+    "fixed": {
+      "count": 256,
+      "overlap_with_selected": 0
+    },
+    "ppo_validation": {
+      "count": 894,
+      "overlap_with_selected": 0
+    },
+    "stage6_confirm": {
+      "count": 512,
+      "overlap_with_selected": 0
+    },
+    "C_v5_independent": {
+      "count": 256,
+      "overlap_with_selected": 0
+    },
+    "C_v6_fresh": {
+      "count": 256,
+      "overlap_with_selected": 0
+    },
+    "stage5_mppi_and_critic_cal": {
+      "count": 1280,
+      "overlap_with_selected": 0
+    },
+    "stage7_critic_calibration": {
+      "count": 3000,
+      "overlap_with_selected": 0
+    }
+  },
+  "selection": "Random shuffle before C_v7 training. First 256 eligible prescreened records. No score or return filtering.",
+  "geometry": "Duplicate training target initial position/velocity (0.1), orientation vector (0.01), valid path (0.1 m), or ordered endpoints (0.1 m) excluded.",
+  "independence_scope": "New relative to known training, validation and model-selection IDs. This pool was previously screened for target layout and starts outside 2 m. Different records may share an underlying drive log."
+}
