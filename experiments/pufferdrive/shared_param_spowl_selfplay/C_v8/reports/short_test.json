@@ -1,0 +1,66 @@
+{
+  "conditional_ce_errors_per_head": [
+    1.1920928955078125e-07,
+    1.1920928955078125e-07,
+    4.76837158203125e-07,
+    2.384185791015625e-07,
+    0.0
+  ],
+  "first_last_failure_timeout": true,
+  "invalid_prob_and_grad_zero": true,
+  "actor_gradient": 0.21897563338279724,
+  "E_max_error": 0.0,
+  "A_weight_sum": 1.265277624130249,
+  "L_ref": 35.960484219628185,
+  "resume": {
+    "D": {
+      "losses": {
+        "task_td": 0.9000021815299988,
+        "task_outcome": 0.5838191509246826,
+        "task_loss": 0.7419106960296631,
+        "consistency_loss": 0.0005562298465520144,
+        "reward_loss": 0.21064075827598572,
+        "value_loss": 0.3252621591091156,
+        "termination_loss": 0.0007613403722643852,
+        "cost_loss": 0.06592459231615067,
+        "cost_value_loss": 0.2470897138118744,
+        "total_loss": 0.17096874117851257,
+        "pi_loss": -0.27267199754714966,
+        "pi_unconstrained_loss": -0.28303954005241394,
+        "pi_scale": 1.8759713172912598,
+        "lambda_eff": 0.07754600296206028
+      },
+      "effective_states": 29,
+      "remaining": 0,
+      "joint_count": 22675,
+      "consumed": 1,
+      "delta_l2": 0.2094409167766571
+    },
+    "R": {
+      "losses": {
+        "task_td": 0.9000021815299988,
+        "task_outcome": 0.5838191509246826,
+        "task_loss": 0.7419106960296631,
+        "consistency_loss": 0.0005562298465520144,
+        "reward_loss": 0.21064075827598572,
+        "value_loss": 0.3252621591091156,
+        "termination_loss": 0.0007613403722643852,
+        "cost_loss": 0.06592459231615067,
+        "cost_value_loss": 0.2470897138118744,
+        "total_loss": 0.17096874117851257,
+        "pi_loss": -0.27267199754714966,
+        "pi_unconstrained_loss": -0.28303954005241394,
+        "pi_scale": 1.8759713172912598,
+        "lambda_eff": 0.07754600296206028
+      },
+      "effective_states": 29,
+      "remaining": 0,
+      "joint_count": 22675,
+      "consumed": 1,
+      "delta_l2": 0.2094409167766571
+    },
+    "max_delta_difference": 0.0,
+    "max_loss_difference": 0.0,
+    "sample": "same real D200K replay window batch and latest completed first life on independent copies"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "cohort": "fixed 256 validation scenarios, all 272 first-life vehicles starting >=100m. One common t0 and all still clean active at t40 of D0@275K and D0@300K, no outcome selection",
+  "eval_seed": 20261119,
+  "batch": 64,
+  "bootstrap": "20000 paired scenario_id cluster draws, all tracks, snapshots, candidates and repeats kept together",
+  "t4": "D0@200K reference and full 275/300K ego x others. Separately keep entire first joint action at D0@275K before crossing later policies",
+  "t5": "On both midpoints replay k=0,1,2,3 preceding observed actions with each model's own latent dynamics. Score the identical physical decision and deduplicated first actions. Use realized continuation of the source policy for on-trajectory estimates, D0@275K joint continuation for common branch labels.",
+  "t6_models": ["D300", "C300"],
+  "anchors": ["D200", "D250", "D275", "D300", "R300", "E300", "A300", "B300", "C300"],
+  "common_suffix": "D0@275K deterministic ego and peers, including first-step peers. All agents including D and C scored on this same pool. No action changes after first step except separate 3-step control.",
+  "step_l2": 0.1,
+  "random_repeats": 2,
+  "angle_stream": "SeedSequence([20261119, map_id, agent_slot, source_tick_code, repeat, step]). Same circular proposals for all gradients and models. Accept first feasible direction at matched radius.",
+  "boundary": "Symmetric radius min(0.10, feasible positive, feasible negative) in [-1,1]^2. When symmetric radius < 1e-5, retain the larger side only if >=1e-5. Record infeasible or sub-resolution side at zero, separately from matched two-sided results. Report one-sided and both-zero positions. Zero gradient yields zero displacement.",
+  "min_radius": 0.00001,
+  "tail": "Unperturbed actor first action, D275 continuation. Common coverage requires both base paths clean and active after 3 transitions. G1=local, G2/G3=derivative wrt first action of .99^h S_g(z_h,pi(z_h)) at h=1/3, differentiating through each frozen policy and dynamics. All intervention endings retained.",
+  "segment": "Independent 3-action open-loop contrast. First 3 ego decisions by each model under D275 peers on an unperturbed native trajectory. Compute local action derivatives at all three realized states. Replay the precomputed 3-action string with coordinated local perturbations. All return to D275 after 3. Exclude interventions following a decisive event. Do not use segment outcomes for Q ranking.",
+  "task_discount": 0.99,
+  "cost_discount": 0.997
+}

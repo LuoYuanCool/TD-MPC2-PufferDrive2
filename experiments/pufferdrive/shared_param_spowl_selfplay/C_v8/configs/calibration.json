@@ -1,0 +1,12 @@
+{
+  "default_closed_loop": "Fixed validation scenes, every vehicle's first life, deterministic current shared Actor, default preference. The separate held-out deployments do not inform calibration or model selection.",
+  "task_decisions": "All pre-action states through the first incident or goal or true time limit inclusive. Four exclusive outcomes, accident priority.",
+  "task_probability": "Total success mass of 93 joint classes, averaged after member decoding. Expected arrival time conditional on success and p_safe>1e-6, evaluated on true safe successes.",
+  "bins": "Ten equal width intervals [j/10,(j+1)/10), including 1 in last. High confidence p_safe>=0.8, separately >=0.9.",
+  "snapshots": "0,20,40,60 count executed actions BEFORE state. Common valid paired only. Distance pre-action, native speed after action before reset, radial progress per second, normalized actions.",
+  "incident_horizon": "All actual first-life action frames including after an incident. First incident frame counts as 1 step away. Instantaneous label either incident this frame, accumulated return G(t) = cost(t)+0.997*G(t+1).",
+  "cost_reference": "Deterministic D0@275K deployment with identical real states, actions, continuation and valid all-frame weights for every model. Also each model's own deployment. Evaluate five members independently prior to mean.",
+  "cost_empirical_weighting": "Eligible completed first lives weighted uniformly; all H=3 legal windows equally within each vehicle, ratio of sums over valid H+1 positions. Same weighting applied to all observed and predicted quantities within this stratum.",
+  "distribution": "D0@200,275,300K. Preference stream by seed+map+slot+lifecycle, 10% default otherwise uniform training bounds. Default or mixed fixed over three Gaussian repeats. For each repeat/tick/map batch reset torch seed and sample in fixed slot order to match common noise.",
+  "bootstrap": "20000 paired scenario draws with replacement, seed 20261119, percentile 95% CI. All track IDs, states and random repeats in same scene resampled together. Absolute probabilities, positive bias means overprediction."
+}
