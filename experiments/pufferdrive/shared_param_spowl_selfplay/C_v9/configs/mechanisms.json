@@ -1,0 +1,19 @@
+{
+  "protocol": "Read-only fixed-set first-life diagnostics, no parameter or EMA updates.",
+  "models": ["R", "A", "B", "C", "D"],
+  "steps": [200000, 300000],
+  "common_policy": "V8-A@300K fixed deterministic deployment, same states and executed actions including actual next actions",
+  "R": "Original cumulative readout. Report separate fixed-logit sensitivity and pre-incident task risk only. No P/M safety branches.",
+  "td_samples": 8,
+  "td_seed": 20261119,
+  "discount": 0.997,
+  "tail_min": 10.0,
+  "near_partner_m": 15.0,
+  "training_support": "Query each checkpoint using its own training target algorithm on fixed validation inputs. No fitting or model selection.",
+  "probability": "Outcome calibration uses P(G_c > 0) on every valid action. Compare task classes [90,91] on pre-incident states inclusive of first incident action.",
+  "normal": "No incident before or at any later action in the first life",
+  "ece_bins": 10,
+  "M": "Per-member conditional estimate, mean over five. Also report probability-weighted member mixture as M_mix solely for analysis.",
+  "gradient": "Normalized bounded action coordinates. Compare accumulated Q gradient, P-only and M-only gradients, M*dP and P*dM. Use deterministic policy Jacobian on own states only. No optimizer applied.",
+  "bootstrap": {"seed": 20261119, "unit": "whole scenario", "replicates": 20000}
+}

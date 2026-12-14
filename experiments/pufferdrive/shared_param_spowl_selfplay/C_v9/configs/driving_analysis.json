@@ -1,0 +1,25 @@
+{
+  "endpoint": 300000,
+  "nodes": [200000, 225000, 250000, 275000, 300000],
+  "training_seed": 1,
+  "cohorts": ["fixed", "independent", "fresh"],
+  "scopes": ["all_agents", "target_all", "target_outside"],
+  "bands": ["all", "<100", "≥100", "<25", "25–50", "50–100", "100–150", "150–200", "≥200"],
+  "design_order": ["A","B","C","D"],
+  "main_models": ["B","D"],
+  "reference": "V8-A driving records only; 200K common C_v7-D baseline. Reference holdouts available only at 200K and 300K.",
+  "pairs": ["B-A","D-C","C-A","D-B","A-R","B-R","C-R","D-R"],
+  "effects": {
+    "factorization": [-0.5,0.5,-0.5,0.5],
+    "probability_constraint": [-0.5,-0.5,0.5,0.5],
+    "interaction": [1,-1,-1,1]
+  },
+  "late_metrics": ["mean5","mean4","mean3","300K-225K","300K-200K","300K-275K"],
+  "bootstrap": {"n": 20000, "seed": 20261119, "pair": ["scenario_id","track_id"], "resample_unit": "scenario_id", "quantile": [0.025,0.975], "common_scenario_draws_per_cohort": true, "multiplicity_correction": false},
+  "rates": "Vehicle-weighted within each draw, unsmoothed. Events/km use ratio of totals. Risk, comfort, stationary share use total frames. Recompute ratios per node then average nodes equally.",
+  "episode_G0": "sum_t 0.997**t * incident[t] through the last first-life action inclusive",
+  "post_cost": "G_(first_incident_tick+1); zero if no incident or no following frame",
+  "repeat_events": "sum of same-type contiguous collision and offroad episode counts minus first counted event, lower bounded by zero",
+  "pareto": "minimize any incident rate and timeout rate on the fixed set, 300K",
+  "peak": "highest safe success across the 5 saved milestones, descriptive only"
+}

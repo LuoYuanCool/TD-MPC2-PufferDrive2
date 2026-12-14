@@ -1,0 +1,18 @@
+{
+  "seed": 20261119,
+  "batch": 64,
+  "reference": "V8-A at 300000. Fixed 256 default deterministic shared-policy scenes, pre-action observations, complete first lives",
+  "populations": "natural = all initial vehicles; clean_frame = independent simple sample of clean decisions; enriched = all available 1, 2, 10, 20, 30 transitions through first incident in the reference. Reuse duplicate snapshots. Never combine populations for fleet estimates.",
+  "clean_frame_count": 256,
+  "pre_incident_steps": [1, 2, 10, 20, 30],
+  "interaction_tags": "Overlapping descriptive geometric proxies only. Following: aligned car ahead within 25m and 2m laterally. Merge: lateral gap 2-8m, closing laterally within 3s at constant velocity, relative heading below 45deg, |x|<15m. Crossing: transverse road centerline within 15m and transverse partner within 20m. Long fast: starts >=100m and current speed >=15m/s.",
+  "cost_gamma": 0.997,
+  "radius": 0.1,
+  "min_gradient_norm": 1e-12,
+  "random_repeats": 2,
+  "actions": "First action only. Exact normalized L2=0.10 along raw decrease/increase gradient. Keep a blocked ray at baseline and disclose; separately estimate matched random effects for feasible rays, plus paired two-sided and common-feasibility effects. Feasible random directions uniform on the intersection of the circle and [-1,1]^2.",
+  "protocols": "common: reference joint first actions and deterministic V8-A continuation for all, replace target first action only. own: new model's deterministic policies for all on the very same reference snapshots, target anchor equals own action. All vehicles react normally after the first action. Common ranking uses unique union of four actor actions, reference, and every first-action intervention. Scores computed on same pool.",
+  "heads": "P, Q for all four; M (mean of conditional members) only B,D. Q = mean_i(P_i M_i) in B,D. Weighted gradient components stored separately.",
+  "probe": {"seed": 95041,"train_map_fraction": 0.8, "hidden": 128,"batch_size": 1024,"epochs": 3,"lr": 0.001,"classes": ["clean_continue","clean_end","incident_continue","incident_end"],"optimizer": "Adam, unweighted CE, all complete replay trajectories. No model selection. Split by training map before fitting; no validation frames."},
+  "bootstrap": "20000 paired scenario-level percentile draws over the fixed 256 scenes, common per-scene weights across candidates, models, outputs and intervention cohorts. Ratios on valid samples; no tied real pairs for ranking agreement. No-op and tied cases retained for population effects."
+}

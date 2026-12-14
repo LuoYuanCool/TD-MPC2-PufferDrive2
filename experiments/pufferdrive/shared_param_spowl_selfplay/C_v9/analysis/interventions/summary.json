@@ -1,0 +1,845 @@
+{
+  "n": 1802,
+  "n_reference_cost_match": 1792,
+  "n_reference_safe_match": 1800,
+  "primary_endpoint": "300K",
+  "unit": "raw fractional gains, positive = better",
+  "ranking_and_selection_improved": [],
+  "positive_cross_time_evidence": [],
+  "arms": {
+    "A_Q0": {
+      "effect": {
+        "cost_gain": 0.014460967500908771,
+        "cost_gain_lo": 0.002991246110645449,
+        "cost_gain_hi": 0.029339570843966194,
+        "incident_gain": -0.0005549389567147614,
+        "incident_gain_lo": -0.0017391556541914658,
+        "incident_gain_hi": 0.0,
+        "safe_gain": -0.0005549389567147614,
+        "safe_gain_lo": -0.0017391556541914658,
+        "safe_gain_hi": 0.0,
+        "avoided": 0.0,
+        "added": 1.0,
+        "cost_gain_both": 0.01493850021501014
+      },
+      "random": {
+        "cost_gain": 0.006936190585897646,
+        "cost_gain_lo": -0.010660888042981514,
+        "cost_gain_hi": 0.025524821228468518,
+        "incident_gain": -0.0004965243296921549,
+        "incident_gain_lo": -0.002310643013623605,
+        "incident_gain_hi": 0.001049317943336831,
+        "n": 1007.0
+      },
+      "own": {
+        "cost_gain": 0.020912061007745886,
+        "cost_gain_lo": -0.029620770672482564,
+        "cost_gain_hi": 0.07130449988497238,
+        "incident_gain": 0.0,
+        "incident_gain_lo": 0.0,
+        "incident_gain_hi": 0.0,
+        "safe_gain": -0.0005549389567147614,
+        "safe_gain_lo": -0.0017804154302670622,
+        "safe_gain_hi": 0.0
+      },
+      "selection": {
+        "mean_rank_accuracy": 0.5403049668338457,
+        "mean_rank_accuracy_lo": 0.4827948324914474,
+        "mean_rank_accuracy_hi": 0.5957506843620826,
+        "n_distinguishable": 196.0,
+        "n_pairs": 24724.0,
+        "incident_gain": -0.024972253052164262,
+        "incident_gain_lo": -0.03683958589888399,
+        "incident_gain_hi": -0.014207488602192274,
+        "cost_gain": -0.05329103270684632,
+        "cost_gain_lo": -0.12205352144141017,
+        "cost_gain_hi": 0.008118312485818019,
+        "safe_gain": -0.025527192008879023,
+        "safe_gain_lo": -0.03773584905660377,
+        "safe_gain_hi": -0.014442518775274409
+      },
+      "cross_time": {
+        "1": {
+          "cost_gain": -0.009591477461231462,
+          "cost_gain_lo": -0.0250945703938494,
+          "cost_gain_hi": 0.0029834446896857816,
+          "incident_gain": -0.0005549389567147614,
+          "incident_gain_lo": -0.0033277870216306157,
+          "incident_gain_hi": 0.0016269201163339486,
+          "safe_gain": -0.0005549389567147614,
+          "safe_gain_lo": -0.0033277870216306157,
+          "safe_gain_hi": 0.0016269201163339486
+        },
+        "3": {
+          "cost_gain": -0.01095459452561677,
+          "cost_gain_lo": -0.02408943274227818,
+          "cost_gain_hi": -0.0013411533813184836,
+          "incident_gain": 0.0,
+          "incident_gain_lo": -0.0016456390565002743,
+          "incident_gain_hi": 0.0016611295681063123,
+          "safe_gain": 0.0,
+          "safe_gain_lo": -0.0016456390565002743,
+          "safe_gain_hi": 0.0016611295681063123
+        }
+      }
+    },
+    "A_P0": {
+      "effect": {
+        "cost_gain": 0.008449742038460294,
+        "cost_gain_lo": 0.00041215811044286745,
+        "cost_gain_hi": 0.01886610434307823,
+        "incident_gain": 0.0,
+        "incident_gain_lo": 0.0,
+        "incident_gain_hi": 0.0,
+        "safe_gain": 0.0,
+        "safe_gain_lo": 0.0,
+        "safe_gain_hi": 0.0,
+        "avoided": 0.0,
+        "added": 0.0,
+        "cost_gain_both": 0.008449742038460294
+      },
+      "random": {
+        "cost_gain": -0.0016835510368534193,
+        "cost_gain_lo": -0.01584217976799855,
+        "cost_gain_hi": 0.011146459023814958,
+        "incident_gain": -0.001941747572815534,
+        "incident_gain_lo": -0.004024246182026702,
+        "incident_gain_hi": -0.00046209654157770234,
+        "n": 1030.0
+      },
+      "own": {
+        "cost_gain": 0.013470890496826008,
+        "cost_gain_lo": -0.06232089879149245,
+        "cost_gain_hi": 0.08930150205151349,
+        "incident_gain": -0.0005549389567147614,
+        "incident_gain_lo": -0.001763694366635543,
+        "incident_gain_hi": 0.0,
+        "safe_gain": 0.0,
+        "safe_gain_lo": 0.0,
+        "safe_gain_hi": 0.0
+      },
+      "selection": {
+        "mean_rank_accuracy": 0.6534709193245779,
+        "mean_rank_accuracy_lo": 0.5726135568864387,
+        "mean_rank_accuracy_hi": 0.7478288933648528,
+        "n_distinguishable": 104.0,
+        "n_pairs": 5330.0,
+        "incident_gain": 0.0022197558268590455,
+        "incident_gain_lo": -0.00234192037470726,
+        "incident_gain_hi": 0.0072626036495461715,
+        "cost_gain": 0.0150391153069162,
+        "cost_gain_lo": -0.029474271101099816,
+        "cost_gain_hi": 0.05905890029906169,
+        "safe_gain": 0.0011098779134295228,
+        "safe_gain_lo": -0.004098888251084736,
+        "safe_gain_hi": 0.0065148994787500615
+      },
+      "cross_time": {
+        "1": {
+          "cost_gain": -0.005584588768602641,
+          "cost_gain_lo": -0.01680417390233487,
+          "cost_gain_hi": 0.00418972647100893,
+          "incident_gain": 0.0,
+          "incident_gain_lo": 0.0,
+          "incident_gain_hi": 0.0,
+          "safe_gain": 0.0,
+          "safe_gain_lo": 0.0,
+          "safe_gain_hi": 0.0
+        },
+        "3": {
+          "cost_gain": -0.005526771536269028,
+          "cost_gain_lo": -0.015480442467678312,
+          "cost_gain_hi": 0.0030988360212989324,
+          "incident_gain": 0.0,
+          "incident_gain_lo": -0.0016181229773462784,
+          "incident_gain_hi": 0.0016629711751662971,
+          "safe_gain": 0.0,
+          "safe_gain_lo": -0.0016181229773462784,
+          "safe_gain_hi": 0.0016629711751662971
+        }
+      }
+    },
+    "B_Q0": {
+      "effect": {
+        "cost_gain": 0.004691070039619042,
+        "cost_gain_lo": 1.0600124020900237e-05,
+        "cost_gain_hi": 0.011399096917734487,
+        "incident_gain": 0.0005549389567147614,
+        "incident_gain_lo": 0.0,
+        "incident_gain_hi": 0.0017678516332929343,
+        "safe_gain": 0.0005549389567147614,
+        "safe_gain_lo": 0.0,
+        "safe_gain_hi": 0.0017678516332929343,
+        "avoided": 1.0,
+        "added": 0.0,
+        "cost_gain_both": 0.002807987279226096
+      },
+      "random": {
+        "cost_gain": 0.00780783517063866,
+        "cost_gain_lo": -0.009937802649483752,
+        "cost_gain_hi": 0.02734956688434082,
+        "incident_gain": 0.0015455950540958269,
+        "incident_gain_lo": -0.0016339869281045752,
+        "incident_gain_hi": 0.005645275195917613,
+        "n": 647.0
+      },
+      "own": {
+        "cost_gain": -0.0037684554514942547,
+        "cost_gain_lo": -0.01671341668095104,
+        "cost_gain_hi": 0.007208345146501078,
+        "incident_gain": -0.0005549389567147614,
+        "incident_gain_lo": -0.0017730496453900709,
+        "incident_gain_hi": 0.0,
+        "safe_gain": -0.0005549389567147614,
+        "safe_gain_lo": -0.0017730496453900709,
+        "safe_gain_hi": 0.0
+      },
+      "selection": {
+        "mean_rank_accuracy": 0.48374049506552336,
+        "mean_rank_accuracy_lo": 0.43425300994869265,
+        "mean_rank_accuracy_hi": 0.5368038580656892,
+        "n_distinguishable": 196.0,
+        "n_pairs": 24724.0,
+        "incident_gain": -0.0022197558268590455,
+        "incident_gain_lo": -0.006369511316472224,
+        "incident_gain_hi": 0.0017084282460136675,
+        "cost_gain": -0.0008749060034035506,
+        "cost_gain_lo": -0.040834739721495004,
+        "cost_gain_hi": 0.034210231835859674,
+        "safe_gain": -0.0022197558268590455,
+        "safe_gain_lo": -0.006329281007311564,
+        "safe_gain_hi": 0.0017006802721088435
+      },
+      "cross_time": {
+        "1": {
+          "cost_gain": -6.261460498401854e-05,
+          "cost_gain_lo": -0.00770493052473371,
+          "cost_gain_hi": 0.008621356987654389,
+          "incident_gain": -0.001664816870144284,
+          "incident_gain_lo": -0.004761904761904762,
+          "incident_gain_hi": 0.001005126540877943,
+          "safe_gain": -0.001664816870144284,
+          "safe_gain_lo": -0.004761904761904762,
+          "safe_gain_hi": 0.001005126540877943
+        },
+        "3": {
+          "cost_gain": 0.00038215665877539657,
+          "cost_gain_lo": -0.005523142249378027,
+          "cost_gain_hi": 0.006012719683832873,
+          "incident_gain": -0.001664816870144284,
+          "incident_gain_lo": -0.0037858301784748512,
+          "incident_gain_hi": 0.0,
+          "safe_gain": -0.0011098779134295228,
+          "safe_gain_lo": -0.0033917467495760316,
+          "safe_gain_hi": 0.0010941068748734923
+        }
+      }
+    },
+    "B_P0": {
+      "effect": {
+        "cost_gain": 0.0029511848969080586,
+        "cost_gain_lo": -0.002604749381055437,
+        "cost_gain_hi": 0.009403565671670402,
+        "incident_gain": 0.0,
+        "incident_gain_lo": -0.0016181229773462784,
+        "incident_gain_hi": 0.0016629711751662971,
+        "safe_gain": 0.0,
+        "safe_gain_lo": -0.0016181229773462784,
+        "safe_gain_hi": 0.0016629711751662971,
+        "avoided": 1.0,
+        "added": 1.0,
+        "cost_gain_both": 0.0015456348506164815
+      },
+      "random": {
+        "cost_gain": 0.000988705262313197,
+        "cost_gain_lo": -0.01563690830269856,
+        "cost_gain_hi": 0.01824169007375996,
+        "incident_gain": 0.0005959475566150178,
+        "incident_gain_lo": 0.0,
+        "incident_gain_hi": 0.0018844221105527637,
+        "n": 839.0
+      },
+      "own": {
+        "cost_gain": -0.0004954081746464296,
+        "cost_gain_lo": -0.016589902766368427,
+        "cost_gain_hi": 0.01292090593802942,
+        "incident_gain": 0.0005549389567147614,
+        "incident_gain_lo": 0.0,
+        "incident_gain_hi": 0.001768867924528302,
+        "safe_gain": 0.0005549389567147614,
+        "safe_gain_lo": 0.0,
+        "safe_gain_hi": 0.0017626321974148062
+      },
+      "selection": {
+        "mean_rank_accuracy": 0.6429643527204503,
+        "mean_rank_accuracy_lo": 0.5494814926606775,
+        "mean_rank_accuracy_hi": 0.745484213413519,
+        "n_distinguishable": 104.0,
+        "n_pairs": 5330.0,
+        "incident_gain": -0.001664816870144284,
+        "incident_gain_lo": -0.006135140597328839,
+        "incident_gain_hi": 0.002868617326448652,
+        "cost_gain": 0.009856287238095493,
+        "cost_gain_lo": -0.02060795740292398,
+        "cost_gain_hi": 0.041523892027279054,
+        "safe_gain": -0.001664816870144284,
+        "safe_gain_lo": -0.006183386718175864,
+        "safe_gain_hi": 0.002860411899313501
+      },
+      "cross_time": {
+        "1": {
+          "cost_gain": 0.00598762076903717,
+          "cost_gain_lo": -0.0010589272990961167,
+          "cost_gain_hi": 0.01436647911410184,
+          "incident_gain": 0.0005549389567147614,
+          "incident_gain_lo": 0.0,
+          "incident_gain_hi": 0.0017391304347826088,
+          "safe_gain": 0.0005549389567147614,
+          "safe_gain_lo": 0.0,
+          "safe_gain_hi": 0.0017391304347826088
+        },
+        "3": {
+          "cost_gain": 0.004219164652805084,
+          "cost_gain_lo": -0.001813943528707227,
+          "cost_gain_hi": 0.010481260336398344,
+          "incident_gain": 0.0,
+          "incident_gain_lo": 0.0,
+          "incident_gain_hi": 0.0,
+          "safe_gain": 0.0005549389567147614,
+          "safe_gain_lo": 0.0,
+          "safe_gain_hi": 0.0017636943666355408
+        }
+      }
+    },
+    "B_M0": {
+      "effect": {
+        "cost_gain": 0.005907754865355197,
+        "cost_gain_lo": -0.0020743477585664313,
+        "cost_gain_hi": 0.015757841527206797,
+        "incident_gain": 0.0,
+        "incident_gain_lo": 0.0,
+        "incident_gain_hi": 0.0,
+        "safe_gain": 0.0,
+        "safe_gain_lo": 0.0,
+        "safe_gain_hi": 0.0,
+        "avoided": 0.0,
+        "added": 0.0,
+        "cost_gain_both": 0.005907754865355197
+      },
+      "random": {
+        "cost_gain": 0.025406269935792612,
+        "cost_gain_lo": -0.02819384719569804,
+        "cost_gain_hi": 0.07868961403013837,
+        "incident_gain": 0.0035460992907801418,
+        "incident_gain_lo": -0.0038461538461538464,
+        "incident_gain_hi": 0.012861884102515592,
+        "n": 282.0
+      },
+      "own": {
+        "cost_gain": -0.0033773416591992727,
+        "cost_gain_lo": -0.012449399391460905,
+        "cost_gain_hi": 0.0022013582721397626,
+        "incident_gain": -0.0005549389567147614,
+        "incident_gain_lo": -0.0017730496453900709,
+        "incident_gain_hi": 0.0,
+        "safe_gain": -0.0005549389567147614,
+        "safe_gain_lo": -0.0017730496453900709,
+        "safe_gain_hi": 0.0
+      },
+      "selection": {
+        "mean_rank_accuracy": 0.4708414973703207,
+        "mean_rank_accuracy_lo": 0.4127049985118097,
+        "mean_rank_accuracy_hi": 0.5275523049047655,
+        "n_distinguishable": 115.0,
+        "n_pairs": 19394.0,
+        "incident_gain": -0.021087680355160933,
+        "incident_gain_lo": -0.031066988561474624,
+        "incident_gain_hi": -0.012074527318822397,
+        "cost_gain": -0.03665309582046388,
+        "cost_gain_lo": -0.09163308036518958,
+        "cost_gain_hi": 0.00582640960444771,
+        "safe_gain": -0.021087680355160933,
+        "safe_gain_lo": -0.03134109019364411,
+        "safe_gain_hi": -0.011869356175916064
+      }
+    },
+    "C_Q0": {
+      "effect": {
+        "cost_gain": 0.014243789000536324,
+        "cost_gain_lo": -0.002693923696109061,
+        "cost_gain_hi": 0.042601422860448206,
+        "incident_gain": 0.0,
+        "incident_gain_lo": -0.0016483743029922248,
+        "incident_gain_hi": 0.0016574814692650907,
+        "safe_gain": 0.0,
+        "safe_gain_lo": -0.0016483743029922248,
+        "safe_gain_hi": 0.0016574814692650907,
+        "avoided": 1.0,
+        "added": 1.0,
+        "cost_gain_both": 0.012881713215659193
+      },
+      "random": {
+        "cost_gain": 0.020051092891050806,
+        "cost_gain_lo": -0.038045551211253845,
+        "cost_gain_hi": 0.08774854258733734,
+        "incident_gain": -0.0010504201680672268,
+        "incident_gain_lo": -0.007575757575757576,
+        "incident_gain_hi": 0.0050916496945010185,
+        "n": 476.0
+      },
+      "own": {
+        "cost_gain": -0.002157467319235164,
+        "cost_gain_lo": -0.034969518194406655,
+        "cost_gain_hi": 0.026150852878015426,
+        "incident_gain": 0.0005549389567147614,
+        "incident_gain_lo": -0.0017615971814445098,
+        "incident_gain_hi": 0.0030380516722590344,
+        "safe_gain": 0.0005549389567147614,
+        "safe_gain_lo": -0.0011547510883588628,
+        "safe_gain_hi": 0.002597503952862945
+      },
+      "selection": {
+        "mean_rank_accuracy": 0.4520304157903252,
+        "mean_rank_accuracy_lo": 0.4062779373065375,
+        "mean_rank_accuracy_hi": 0.5008766569357413,
+        "n_distinguishable": 196.0,
+        "n_pairs": 24724.0,
+        "incident_gain": -0.0011098779134295228,
+        "incident_gain_lo": -0.005022321428571429,
+        "incident_gain_hi": 0.0026316135916410266,
+        "cost_gain": -0.003131949232675179,
+        "cost_gain_lo": -0.04593191425211205,
+        "cost_gain_hi": 0.03536475850221754,
+        "safe_gain": -0.001664816870144284,
+        "safe_gain_lo": -0.006500690831676747,
+        "safe_gain_hi": 0.002390914524805738
+      },
+      "cross_time": {
+        "1": {
+          "cost_gain": -0.025434601974693587,
+          "cost_gain_lo": -0.0684303943479392,
+          "cost_gain_hi": 0.0014703490999042293,
+          "incident_gain": -0.0022197558268590455,
+          "incident_gain_lo": -0.004608294930875576,
+          "incident_gain_hi": -0.0005307785230363756,
+          "safe_gain": -0.0022197558268590455,
+          "safe_gain_lo": -0.004608294930875576,
+          "safe_gain_hi": -0.0005307785230363756
+        },
+        "3": {
+          "cost_gain": -0.008551218025882736,
+          "cost_gain_lo": -0.03490969245363513,
+          "cost_gain_hi": 0.007982832421214382,
+          "incident_gain": -0.0005549389567147614,
+          "incident_gain_lo": -0.0025746652935118436,
+          "incident_gain_hi": 0.00117096018735363,
+          "safe_gain": 0.0,
+          "safe_gain_lo": -0.0022210191868714912,
+          "safe_gain_hi": 0.002240896358543417
+        }
+      }
+    },
+    "C_P0": {
+      "effect": {
+        "cost_gain": 0.00634696686961957,
+        "cost_gain_lo": -0.0008402307582644521,
+        "cost_gain_hi": 0.014860807976168351,
+        "incident_gain": -0.0011098779134295228,
+        "incident_gain_lo": -0.004076945100395393,
+        "incident_gain_hi": 0.0011435105774728416,
+        "safe_gain": -0.0011098779134295228,
+        "safe_gain_lo": -0.004076945100395393,
+        "safe_gain_hi": 0.0011435105774728416,
+        "avoided": 1.0,
+        "added": 3.0,
+        "cost_gain_both": 0.005960906538526736
+      },
+      "random": {
+        "cost_gain": 0.000687077534249026,
+        "cost_gain_lo": -0.013029348437204871,
+        "cost_gain_hi": 0.015058942118354216,
+        "incident_gain": -0.0018365472910927456,
+        "incident_gain_lo": -0.004411764705882353,
+        "incident_gain_hi": 0.0,
+        "n": 1089.0
+      },
+      "own": {
+        "cost_gain": 0.004732358188355472,
+        "cost_gain_lo": -0.01530324472396227,
+        "cost_gain_hi": 0.02787170821418143,
+        "incident_gain": 0.001664816870144284,
+        "incident_gain_lo": -0.0005711103859019336,
+        "incident_gain_hi": 0.004268943436499467,
+        "safe_gain": 0.0005549389567147614,
+        "safe_gain_lo": 0.0,
+        "safe_gain_hi": 0.0017678516332929343
+      },
+      "selection": {
+        "mean_rank_accuracy": 0.6011257035647279,
+        "mean_rank_accuracy_lo": 0.5133556837741668,
+        "mean_rank_accuracy_hi": 0.7020969753882814,
+        "n_distinguishable": 104.0,
+        "n_pairs": 5330.0,
+        "incident_gain": -0.0011098779134295228,
+        "incident_gain_lo": -0.006155567991046447,
+        "incident_gain_hi": 0.004025359798992975,
+        "cost_gain": 0.013480824239844404,
+        "cost_gain_lo": -0.030759454338729484,
+        "cost_gain_hi": 0.05693507530466021,
+        "safe_gain": -0.001664816870144284,
+        "safe_gain_lo": -0.007390562819783968,
+        "safe_gain_hi": 0.0038975501113585748
+      },
+      "cross_time": {
+        "1": {
+          "cost_gain": -0.0017069022958622977,
+          "cost_gain_lo": -0.009919551039114377,
+          "cost_gain_hi": 0.0058133334908585564,
+          "incident_gain": 0.0,
+          "incident_gain_lo": -0.002224694104560623,
+          "incident_gain_hi": 0.0022271714922048997,
+          "safe_gain": 0.0,
+          "safe_gain_lo": -0.002224694104560623,
+          "safe_gain_hi": 0.0022271714922048997
+        },
+        "3": {
+          "cost_gain": -0.0008040584504593295,
+          "cost_gain_lo": -0.008410523728070435,
+          "cost_gain_hi": 0.006037441588344907,
+          "incident_gain": 0.0005549389567147614,
+          "incident_gain_lo": -0.002190610511785623,
+          "incident_gain_hi": 0.0037333831376734215,
+          "safe_gain": 0.0005549389567147614,
+          "safe_gain_lo": -0.002190610511785623,
+          "safe_gain_hi": 0.0037333831376734215
+        }
+      }
+    },
+    "D_Q0": {
+      "effect": {
+        "cost_gain": 0.018005621201706644,
+        "cost_gain_lo": 0.001922568673322912,
+        "cost_gain_hi": 0.04034272196114488,
+        "incident_gain": 0.0,
+        "incident_gain_lo": -0.0016181229773462784,
+        "incident_gain_hi": 0.0016629711751662971,
+        "safe_gain": 0.0,
+        "safe_gain_lo": -0.0016181229773462784,
+        "safe_gain_hi": 0.0016629711751662971,
+        "avoided": 1.0,
+        "added": 1.0,
+        "cost_gain_both": 0.016600071155415067
+      },
+      "random": {
+        "cost_gain": 0.0287658065635059,
+        "cost_gain_lo": -0.0014240684299014362,
+        "cost_gain_hi": 0.06515758801850358,
+        "incident_gain": -0.0009541984732824427,
+        "incident_gain_lo": -0.003092783505154639,
+        "incident_gain_hi": 0.0,
+        "n": 524.0
+      },
+      "own": {
+        "cost_gain": -0.002975052653840454,
+        "cost_gain_lo": -0.0075415363426280975,
+        "cost_gain_hi": 0.0009781889777957578,
+        "incident_gain": -0.0011098779134295228,
+        "incident_gain_lo": -0.002793296089385475,
+        "incident_gain_hi": 0.0,
+        "safe_gain": 0.0,
+        "safe_gain_lo": -0.001634899669874814,
+        "safe_gain_hi": 0.0016620498614958448
+      },
+      "selection": {
+        "mean_rank_accuracy": 0.5069568031062934,
+        "mean_rank_accuracy_lo": 0.4595823997545543,
+        "mean_rank_accuracy_hi": 0.5592165256374662,
+        "n_distinguishable": 196.0,
+        "n_pairs": 24724.0,
+        "incident_gain": 0.0,
+        "incident_gain_lo": -0.003812636165577342,
+        "incident_gain_hi": 0.0037797486735907113,
+        "cost_gain": 0.008775537793424581,
+        "cost_gain_lo": -0.0326637847593527,
+        "cost_gain_hi": 0.04506561414372895,
+        "safe_gain": 0.0005549389567147614,
+        "safe_gain_lo": -0.0033463935891562425,
+        "safe_gain_hi": 0.004507105768772722
+      },
+      "cross_time": {
+        "1": {
+          "cost_gain": -0.021662600328332688,
+          "cost_gain_lo": -0.045746005902589815,
+          "cost_gain_hi": -0.0024572518079078133,
+          "incident_gain": -0.0005549389567147614,
+          "incident_gain_lo": -0.002565418163160595,
+          "incident_gain_hi": 0.0011675423234092236,
+          "safe_gain": -0.0005549389567147614,
+          "safe_gain_lo": -0.002565418163160595,
+          "safe_gain_hi": 0.0011675423234092236
+        },
+        "3": {
+          "cost_gain": -0.010236271860591176,
+          "cost_gain_lo": -0.030299397338902925,
+          "cost_gain_hi": 0.004485190401984099,
+          "incident_gain": 0.0011098779134295228,
+          "incident_gain_lo": 0.0,
+          "incident_gain_hi": 0.002807450996473383,
+          "safe_gain": 0.0011098779134295228,
+          "safe_gain_lo": 0.0,
+          "safe_gain_hi": 0.002807450996473383
+        }
+      }
+    },
+    "D_P0": {
+      "effect": {
+        "cost_gain": 0.007450597087089231,
+        "cost_gain_lo": -0.012570545424428288,
+        "cost_gain_hi": 0.026308934286059384,
+        "incident_gain": 0.0022197558268590455,
+        "incident_gain_lo": 0.0,
+        "incident_gain_hi": 0.005288277247558045,
+        "safe_gain": 0.0022197558268590455,
+        "safe_gain_lo": 0.0,
+        "safe_gain_hi": 0.005288277247558045,
+        "avoided": 4.0,
+        "added": 0.0,
+        "cost_gain_both": -0.0017428534962074817
+      },
+      "random": {
+        "cost_gain": -0.009796694813005236,
+        "cost_gain_lo": -0.054656260216421164,
+        "cost_gain_hi": 0.023974879445175533,
+        "incident_gain": 0.0020134228187919465,
+        "incident_gain_lo": -0.001965923984272608,
+        "incident_gain_hi": 0.006767079336271699,
+        "n": 745.0
+      },
+      "own": {
+        "cost_gain": -0.001132120980076249,
+        "cost_gain_lo": -0.029018256030226522,
+        "cost_gain_hi": 0.02917146557873342,
+        "incident_gain": -0.0005549389567147614,
+        "incident_gain_lo": -0.0017381480175323693,
+        "incident_gain_hi": 0.0,
+        "safe_gain": -0.0011098779134295228,
+        "safe_gain_lo": -0.002852253280091272,
+        "safe_gain_hi": 0.0
+      },
+      "selection": {
+        "mean_rank_accuracy": 0.6846153846153846,
+        "mean_rank_accuracy_lo": 0.5955087870050523,
+        "mean_rank_accuracy_hi": 0.7855011529300172,
+        "n_distinguishable": 104.0,
+        "n_pairs": 5330.0,
+        "incident_gain": 0.0011098779134295228,
+        "incident_gain_lo": -0.0027412280701754384,
+        "incident_gain_hi": 0.004890075264142431,
+        "cost_gain": 0.013711174874199438,
+        "cost_gain_lo": -0.028466197308142493,
+        "cost_gain_hi": 0.051428265879932177,
+        "safe_gain": 0.001664816870144284,
+        "safe_gain_lo": -0.0022484541877459247,
+        "safe_gain_hi": 0.0056179775280898875
+      },
+      "cross_time": {
+        "1": {
+          "cost_gain": -0.003581621538419372,
+          "cost_gain_lo": -0.023784011125410332,
+          "cost_gain_hi": 0.01903421813248854,
+          "incident_gain": -0.002774694783573807,
+          "incident_gain_lo": -0.006259803174959451,
+          "incident_gain_hi": 0.0,
+          "safe_gain": -0.002774694783573807,
+          "safe_gain_lo": -0.006259803174959451,
+          "safe_gain_hi": 0.0
+        },
+        "3": {
+          "cost_gain": -0.0026801011452326057,
+          "cost_gain_lo": -0.022756067033268282,
+          "cost_gain_hi": 0.01937632961896963,
+          "incident_gain": -0.0022197558268590455,
+          "incident_gain_lo": -0.00585480093676815,
+          "incident_gain_hi": 0.0011001100110011,
+          "safe_gain": -0.0022197558268590455,
+          "safe_gain_lo": -0.00585480093676815,
+          "safe_gain_hi": 0.0011001100110011
+        }
+      }
+    },
+    "D_M0": {
+      "effect": {
+        "cost_gain": 0.0028218299599649227,
+        "cost_gain_lo": -0.0037441906224550377,
+        "cost_gain_hi": 0.010818192476904558,
+        "incident_gain": -0.0005549389567147614,
+        "incident_gain_lo": -0.0025381678404331363,
+        "incident_gain_hi": 0.0011695906432748538,
+        "safe_gain": -0.0005549389567147614,
+        "safe_gain_lo": -0.0025381678404331363,
+        "safe_gain_hi": 0.0011695906432748538,
+        "avoided": 1.0,
+        "added": 2.0,
+        "cost_gain_both": 0.0022964946455507457
+      },
+      "random": {
+        "cost_gain": 0.0034077954303403054,
+        "cost_gain_lo": -0.08014366107760011,
+        "cost_gain_hi": 0.08365600115524566,
+        "incident_gain": -0.004132231404958678,
+        "incident_gain_lo": -0.018518518518518517,
+        "incident_gain_hi": 0.007272947925860528,
+        "n": 242.0
+      },
+      "own": {
+        "cost_gain": -0.00401158625725262,
+        "cost_gain_lo": -0.009204442026808944,
+        "cost_gain_hi": 0.00040129297139272356,
+        "incident_gain": -0.001664816870144284,
+        "incident_gain_lo": -0.003749330476700589,
+        "incident_gain_hi": 0.0,
+        "safe_gain": -0.0005549389567147614,
+        "safe_gain_lo": -0.0017391556541914658,
+        "safe_gain_hi": 0.0
+      },
+      "selection": {
+        "mean_rank_accuracy": 0.43376817572445087,
+        "mean_rank_accuracy_lo": 0.3805574956864323,
+        "mean_rank_accuracy_hi": 0.486702303671974,
+        "n_distinguishable": 115.0,
+        "n_pairs": 19394.0,
+        "incident_gain": 0.0,
+        "incident_gain_lo": -0.004326780187888916,
+        "incident_gain_hi": 0.004444506207152116,
+        "cost_gain": 0.006180515921190206,
+        "cost_gain_lo": -0.03461257609658811,
+        "cost_gain_hi": 0.04400377281396639,
+        "safe_gain": 0.0005549389567147614,
+        "safe_gain_lo": -0.004784816315305657,
+        "safe_gain_hi": 0.00572770564307721
+      }
+    }
+  },
+  "model_pairs": {
+    "B-A": {
+      "P0": {
+        "accuracy_diff": -0.01050656660412758,
+        "accuracy_diff_lo": -0.08680835255933993,
+        "accuracy_diff_hi": 0.06584585035225171,
+        "incident_gain": -0.00388457269700333,
+        "incident_gain_lo": -0.008975831315394736,
+        "incident_gain_hi": 0.0011068221834492525,
+        "cost_gain": -0.005182828068820703,
+        "cost_gain_lo": -0.04328039418603795,
+        "cost_gain_hi": 0.03627525261911861,
+        "safe_gain": -0.002774694783573807,
+        "safe_gain_lo": -0.007903219565049146,
+        "safe_gain_hi": 0.0021929824561403508
+      },
+      "Q0": {
+        "accuracy_diff": -0.05656447176832228,
+        "accuracy_diff_lo": -0.13761038615108068,
+        "accuracy_diff_hi": 0.02933013512567443,
+        "incident_gain": 0.022752497225305215,
+        "incident_gain_lo": 0.012889260967544914,
+        "incident_gain_hi": 0.03389854062049536,
+        "cost_gain": 0.05241612670344276,
+        "cost_gain_lo": -0.0002534939465962447,
+        "cost_gain_hi": 0.11689106109174334,
+        "safe_gain": 0.023307436182019976,
+        "safe_gain_lo": 0.013292950989149963,
+        "safe_gain_hi": 0.03453863117402029
+      }
+    },
+    "D-C": {
+      "P0": {
+        "accuracy_diff": 0.08348968105065666,
+        "accuracy_diff_lo": 0.00048705068385079586,
+        "accuracy_diff_hi": 0.17144482215227683,
+        "incident_gain": 0.0022197558268590455,
+        "incident_gain_lo": -0.0023095021767177257,
+        "incident_gain_hi": 0.007005324748278184,
+        "cost_gain": 0.00023035063435502968,
+        "cost_gain_lo": -0.02000239748950259,
+        "cost_gain_hi": 0.021365193932769398,
+        "safe_gain": 0.003329633740288568,
+        "safe_gain_lo": -0.0016375769438992222,
+        "safe_gain_hi": 0.008351926317300177
+      },
+      "Q0": {
+        "accuracy_diff": 0.05492638731596829,
+        "accuracy_diff_lo": 0.013643461470933961,
+        "accuracy_diff_hi": 0.09833309531707958,
+        "incident_gain": 0.0011098779134295228,
+        "incident_gain_lo": -0.0016000213447171826,
+        "incident_gain_hi": 0.003906304526102731,
+        "cost_gain": 0.011907487026099756,
+        "cost_gain_lo": -0.0008267590728256689,
+        "cost_gain_hi": 0.026392706264262867,
+        "safe_gain": 0.0022197558268590455,
+        "safe_gain_lo": -0.0005924258407616651,
+        "safe_gain_hi": 0.005417191495858614
+      }
+    },
+    "C-A": {
+      "P0": {
+        "accuracy_diff": -0.052345215759849906,
+        "accuracy_diff_lo": -0.12141525539470091,
+        "accuracy_diff_hi": 0.0161611847036257,
+        "incident_gain": -0.003329633740288568,
+        "incident_gain_lo": -0.008301166375869404,
+        "incident_gain_hi": 0.0011919128814934991,
+        "cost_gain": -0.0015582910670717987,
+        "cost_gain_lo": -0.04694789111795265,
+        "cost_gain_hi": 0.041879104526078424,
+        "safe_gain": -0.002774694783573807,
+        "safe_gain_lo": -0.007865757734661772,
+        "safe_gain_hi": 0.00218947152363667
+      },
+      "Q0": {
+        "accuracy_diff": -0.08827455104352047,
+        "accuracy_diff_lo": -0.1696209318713964,
+        "accuracy_diff_hi": -0.0035405316987590523,
+        "incident_gain": 0.02386237513873474,
+        "incident_gain_lo": 0.01387199839163651,
+        "incident_gain_hi": 0.03509827207511999,
+        "cost_gain": 0.05015908347417114,
+        "cost_gain_lo": -0.00227714765624431,
+        "cost_gain_hi": 0.11463524350265064,
+        "safe_gain": 0.02386237513873474,
+        "safe_gain_lo": 0.013888888888888888,
+        "safe_gain_hi": 0.035261849020769266
+      }
+    },
+    "D-B": {
+      "P0": {
+        "accuracy_diff": 0.04165103189493433,
+        "accuracy_diff_lo": -0.030408350056637,
+        "accuracy_diff_hi": 0.1169425624133637,
+        "incident_gain": 0.002774694783573807,
+        "incident_gain_lo": -0.0011001100110011,
+        "incident_gain_hi": 0.006872852233676976,
+        "cost_gain": 0.003854887636103937,
+        "cost_gain_lo": -0.019431122518790735,
+        "cost_gain_hi": 0.025240996473048657,
+        "safe_gain": 0.003329633740288568,
+        "safe_gain_lo": -0.0010804970286331713,
+        "safe_gain_hi": 0.007851934941110488
+      },
+      "Q0": {
+        "accuracy_diff": 0.0232163080407701,
+        "accuracy_diff_lo": -0.008995870712711532,
+        "accuracy_diff_hi": 0.0550541149038411,
+        "incident_gain": 0.0022197558268590455,
+        "incident_gain_lo": -0.0011123470522803114,
+        "incident_gain_hi": 0.005817404914263547,
+        "cost_gain": 0.00965044379682813,
+        "cost_gain_lo": -0.006960291508480663,
+        "cost_gain_hi": 0.029680628436391084,
+        "safe_gain": 0.002774694783573807,
+        "safe_gain_lo": -0.001110525034112665,
+        "safe_gain_hi": 0.006864988558352402
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "c_emp": 0.45951194999341066,
+  "d_start": 0.45951194999341066,
+  "d_end": 0.22975597499670533,
+  "gamma_cost": 0.997,
+  "horizon": 3,
+  "eligible_episodes": 3336,
+  "legal_windows": 189773,
+  "window_state_occurrences": 759092,
+  "recent_rows": 200000,
+  "first_absolute_row": 390219,
+  "next_absolute_row": 590219,
+  "weighting": "complete recent first lives equally; legal starts equally; H+1 positions equally"
+}
