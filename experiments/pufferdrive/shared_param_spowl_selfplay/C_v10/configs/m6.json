@@ -1,0 +1,15 @@
+{
+  "policy": "C_v8/A@300000",
+  "seed": 20261119,
+  "training_seed": 10603,
+  "horizons": {"H0": 0, "H1": 1, "H3": 3, "H5": 5, "H3-Drive": 3, "H3-Task": 3, "H3-stop": 3},
+  "joint_classes": ["no incident / not reached", "no incident / reached", "incident / not reached", "incident / reached"],
+  "probe": {"train_map_fraction": 0.80, "gradient_map_fraction": 0.10, "epochs": 3, "batch_size": 1024, "hidden": 256, "lr": 0.001, "probe_frames": 8192},
+  "discount_drive": 0.95, "discount_goal": 0.99,
+  "first_action": {"radius": 0.10, "min_gradient_norm": 1e-12, "random_repeats": 2, "batch": 64},
+  "actor": {"rms": 0.01, "random_repeats": 2, "states": "uniform actual decision rows from the reserved training-map partition", "rule": "one positive normalized raw gradient displacement, scalar bisection to matched action component RMS on frozen z, no optimizer updates"},
+  "stopping": "No drive after reach or expiry. No task after incident, reach or expiry. Keep differentiable same-step event marginals including survival factors in H3-stop. Detach only predicted state before all subsequent decisions, event/reward readouts and tail.",
+  "bootstrap": {"unit":"scenario_id", "draws":20000, "ci":0.95},
+  "outcome": "sum 0.95^t (DDR-v4 - r_goal) + m_i * 0.99^(n-1) * I(safe reach); zero-based time from intervention.",
+  "timing": "strict FP32 synchronized forward and autograd, excludes simulator, loading and encoder; shared GPU"
+}

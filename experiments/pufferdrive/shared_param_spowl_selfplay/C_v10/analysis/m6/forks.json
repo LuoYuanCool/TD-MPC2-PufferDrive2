@@ -1,0 +1,21 @@
+{
+  "forward_equal": true,
+  "n_snapshots": 2527,
+  "unique_first_actions": 24968,
+  "native_target_steps": 841650,
+  "fork_seconds": 200.1322733949637,
+  "historical_safe": 1641,
+  "current_safe": 1643,
+  "historical_changed_safe": 2,
+  "historical_changes": [
+    {
+      "scenario_id": "b7f119a6c0ca39c9",
+      "track_id": 1316
+    },
+    {
+      "scenario_id": "b7f119a6c0ca39c9",
+      "track_id": 1318
+    }
+  ],
+  "control_joint_mae": 0.0009367076004923896
+}

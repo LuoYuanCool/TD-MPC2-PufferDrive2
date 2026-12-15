@@ -1,0 +1,96 @@
+{
+  "formal_updates": 400000,
+  "seed": 1,
+  "formal_seconds": 6665.0,
+  "models": [
+    {
+      "group": "R",
+      "n_safe": 1534,
+      "long_safe": 173,
+      "safe92": false,
+      "long93": false,
+      "collision": false,
+      "offroad": false,
+      "timeout": false,
+      "stable": false
+    },
+    {
+      "group": "G",
+      "n_safe": 1508,
+      "long_safe": 240,
+      "safe92": false,
+      "long93": false,
+      "collision": false,
+      "offroad": false,
+      "timeout": false,
+      "stable": false
+    },
+    {
+      "group": "W",
+      "n_safe": 1543,
+      "long_safe": 220,
+      "safe92": false,
+      "long93": false,
+      "collision": false,
+      "offroad": false,
+      "timeout": false,
+      "stable": false
+    },
+    {
+      "group": "A",
+      "n_safe": 1612,
+      "long_safe": 243,
+      "safe92": false,
+      "long93": false,
+      "collision": false,
+      "offroad": false,
+      "timeout": false,
+      "stable": true
+    },
+    {
+      "group": "B",
+      "n_safe": 1610,
+      "long_safe": 241,
+      "safe92": false,
+      "long93": false,
+      "collision": false,
+      "offroad": false,
+      "timeout": false,
+      "stable": true
+    },
+    {
+      "group": "C",
+      "n_safe": 1636,
+      "long_safe": 254,
+      "safe92": false,
+      "long93": true,
+      "collision": false,
+      "offroad": false,
+      "timeout": true,
+      "stable": true
+    },
+    {
+      "group": "I",
+      "n_safe": 1621,
+      "long_safe": 254,
+      "safe92": false,
+      "long93": true,
+      "collision": false,
+      "offroad": false,
+      "timeout": false,
+      "stable": true
+    }
+  ],
+  "all_targets": [],
+  "groups": [
+    "R",
+    "G",
+    "W",
+    "A",
+    "B",
+    "C",
+    "I"
+  ],
+  "common_checkpoint": "shared/checkpoints/resume_250k.pt",
+  "pre_revision_excluded": true
+}

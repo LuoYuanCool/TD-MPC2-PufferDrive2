@@ -1,0 +1,12 @@
+{
+  "architecture":"frozen recipe V9-D (trainable, continued from shared 250K)",
+  "groups":"shared (200K->250K), R G W A B C I (250K->300K)",
+  "actors":"R=V9-D, A=base/(1+lambda), B=raw clean P, C=A+isolate TD/MC, I=R+isolate TD/MC, G=projection, W=permuted alignment",
+  "projection_columns":["step","c","used_c","kappa_used","w","norm_CS","norm_TL","extra","bound","cos_SL","lambda_eff","pi_grad","adam_step","projected","clipped"],
+  "permute":{"seed":10010,"block":5000,"window":"within global 128 and recent 128 separately, 20 draws at each R node, seed=10010+update"},
+  "M2":{"states":"4096 uniformly sampled clean pre-actions in shared fixed eval without replacement, numpy seed 10010","task":"negative normalized task, group conditional mean","risk":"clean P / b_P, group conditional mean","closed":[260000,280000,300000],"temporary_Adam_updates_per_node":3},
+  "M1":"Each group uses the same original denominator per channel. I_SL is the negative projection magnitude before multiplying lambda. Fixed diagnostic uses same 4096 states with deterministic actions. 200K lambda=0 denotes a latent gradient.",
+  "exposure":"adjacent 5000-step periods (lo,hi], counts and means over actual observations",
+  "statistics":"scene bootstrap only for driving outcomes, training snapshots descriptive and dependent",
+  "hypothesis":"online correction strength is compared to within-block shuffled strength with G and W norm and effective multiplier computed separately"
+}

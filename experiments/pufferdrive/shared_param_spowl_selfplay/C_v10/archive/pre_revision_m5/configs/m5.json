@@ -1,0 +1,23 @@
+{
+  "checkpoint": "C_v9/D/checkpoints/step-00250000.pt",
+  "seed": 10501,
+  "world_seed": 20261119,
+  "drive": "WOMD training pool, Global/default, frozen deterministic V9-D@250K all cars, clean decision rows of native first lives",
+  "maps_per_split": 768,
+  "sampling": "Scenario-disjoint train and heldout drawn without replacement before interaction. Uniform random priority over all clean decisions for natural. Then sample closings without reusing the identical natural snapshot.",
+  "natural_per_split": 2048,
+  "conflict_per_split": 1024,
+  "conflict": "Closing visible partner with observed constant-velocity time to closest center approach in (0,2] seconds and closest separation under 4m. No future labels.",
+  "seconds": 2.0,
+  "meters": 4.0,
+  "batch": 64,
+  "radius": 0.10,
+  "actions": "base, +/- longitudinal, +/- steering, feasible uniformly random angles twice at full radius, and one feasible draw for each shorter nonzero clipped radius. Deduplicate after float32 clipping. Match selected action length to random control within snapshot (no-op if zero). Random controls also enter pool.",
+  "gamma": 0.997,
+  "updates": 1024,
+  "fit_batch_snapshots": 32,
+  "lr": 0.0003,
+  "pair_coef": 1.0,
+  "holdout": "No validation tuning. Predicted ties select first, tied predictions worth half for rank. Real ties excluded from pair accuracy only.",
+  "bootstrap": {"unit":"scenario_id","draws":20000,"seed":10502,"ci":0.95}
+}

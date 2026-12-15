@@ -1,0 +1,18 @@
+{
+  "world_steps": 2942086,
+  "agent_steps": 29732434,
+  "forks": 80885,
+  "chunk_seconds": 630.3813822180964,
+  "grad_seconds": 2.351320441113785,
+  "setup_seconds": 5.5049430570797995,
+  "last_invocation_seconds": 636.3397044511512,
+  "stats_seconds": 12.688482132041827,
+  "peak_MiB": 320.1494140625,
+  "snapshots": 2527,
+  "natural_safe_diff": 2,
+  "natural_cost_diff": 10,
+  "natural_reference_safe": 1641,
+  "natural_replay_safe": 1643,
+  "all_safe_diff": 2,
+  "all_cost_diff": 12
+}

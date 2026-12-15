@@ -1,0 +1,15 @@
+{
+  "max_abs": {
+    "cost": 2.9802322387695312e-08,
+    "task": 1.6007106751203537e-10,
+    "projection": 2.2351741790771484e-08,
+    "actor_off": 3.41970007866621e-10
+  },
+  "long": 48,
+  "batch": 256,
+  "b_P": 0.0751953125,
+  "replay_capacity": 1000000,
+  "source": "initial_goal_distance",
+  "types": "V9-D",
+  "rows": 1031283
+}

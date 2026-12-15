@@ -1,0 +1,15 @@
+{
+  "experiment":"C_v10 revised M5, frozen first-action sensitivity",
+  "models":{"shared250":["shared",250000],"R275":["R",275000],"R300":["R",300000],"G300":["G",300000]},
+  "reference":"V8-A@300K deterministic all-car, C_v9/artifacts/interventions/snapshots.pt",
+  "seed":20261119,"batch":64,"radius":0.1,"cost_gamma":0.997,
+  "min_gradient_norm":1e-12,"random_repeats":2,
+  "directions":["P","Q","T93"],
+  "primary":"P = mean_i P_i. Q = mean_i (P_i M_i). T93 = Pr(first collision)+Pr(first offroad).",
+  "protocols":{"common":"snapshot reference actions and V8-A continuation, perturb only focal first action","own":"model deterministic full-fleet actions and continuation from identical snapshots"},
+  "populations":"Clean reference snapshots, natural initial, 256 sampled clean frames and pre-incident 1,2,10,20,30. Overlapping populations are kept separate. Stratify by first-life original distance at 100 m.",
+  "perturbation":"Normalized 2D action, exact L2 radius on feasible direction. Blocked or near-zero directions keep original action. Fixed random lottery in C_v9 intervention_probes. Compare matched random on valid directions and report overall effects retaining no-ops.",
+  "progress":"distance at snapshot minus last pre-reset distance, in m, divided by actual remaining execution seconds for m/s",
+  "paired_draws":20000,
+  "paired":["R275-shared250","R300-R275","G300-R300"]
+}

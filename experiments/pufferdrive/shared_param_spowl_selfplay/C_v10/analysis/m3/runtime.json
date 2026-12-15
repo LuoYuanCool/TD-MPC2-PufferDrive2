@@ -1,0 +1,11 @@
+{
+  "wall_seconds": 310.2009874600917,
+  "last_process_seconds": 317.4365986039629,
+  "batches": 77,
+  "maps": 1116,
+  "vehicles": 8071,
+  "gpu_bytes": 379115520,
+  "total_transitions": 6542974,
+  "first_life_transitions": 3699177,
+  "world_steps": 846910
+}
