@@ -1,0 +1,14 @@
+{
+  "b_Q": 0.3472900769847911,
+  "b_P": 0.0751953125,
+  "vehicles": 2048,
+  "short": 57,
+  "any_incident": 154,
+  "all_complete_fifo": {
+    "n": 23516,
+    "short": 703,
+    "b_Q": 1.1711677312850952,
+    "b_P": 0.13025174349379146
+  },
+  "history": "Most recent completed first lives at D200K. No minimum length. Native event on action row j+1."
+}
