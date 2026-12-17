@@ -1,0 +1,506 @@
+{
+  "parent": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_01/D/checkpoints/resume-00300000.pt",
+  "parent_stat": [
+    5060946757,
+    1797454004928065354
+  ],
+  "sha256": "a0e36aae4963d7bb4af0683c9939e27846647a30a2ec77088620b2c4201f6774",
+  "sources": {
+    "vehicle_v1/pilot_02_mppi/local02.py": "9c6319342bc98acb568bc08f2aa908d7f6ac9c4b44f759e01baaa8490db8dbde",
+    "vehicle_v1/pilot_02_mppi/run.sh": "8b01d4a86433b0465f0969d5f06f3921d2e80dd54afcc39fbaa8dbca7057740e",
+    "vehicle_v1/pilot_02_mppi/train02.py": "a2587e93a394d88a38b163940f50d466a7cf634a56ad2a6a45e7c62b317b1597",
+    "vehicle_v1/pilot_02_mppi/train_optim.py": "5d98587d773cb355a7de388c29bbb4d509d0556a46b778ca900c6b509627af00",
+    "vehicle_v1/pilot_02_mppi/train_marks.py": "22cc33433b53cd4d42ab76ca20afcd63a072f6e132316ceeffe430fff3daa73f",
+    "vehicle_v1/pilot_02_mppi/planner02.py": "5b9d325fac9814729793b4ec63733f7c58b6de34200f8414de79031964dd43a6",
+    "vehicle_v1/pilot_02_mppi/configs/search.json": "60a28f43688fefcd6003ac979b107a53c39aaa6bf98f36d59c8d2eaa61ae06f9",
+    "vehicle_v1/pilot_01/pilot_model.py": "f8d7a55a4bfa70e0356492d4016f982ab45c61690d404a963f1ec4eeba51d62e",
+    "vehicle_v1/pilot_01/train.py": "ec6d2000692259e7ed0c8d27b5d943c15cddc1d383050a7ee3f075ca57e75175",
+    "vehicle_v1/pilot_01/readout.py": "90bf32075c54af5aae12e37c805a4974c71120c78c7ed8a57031e6e8c60f5302",
+    "vehicle_v1/pilot_01/configs/experiment.json": "bbdb5f498bf242d7b6f5dd137a5c315264aa1679177346ca576e595118e66be1",
+    "vehicle_v1/env.py": "5db549d7558cdd8a052d4ce1a354ce608122ad14c27311ea1fc18cb6e37c9cf6",
+    "vehicle_v1/manifests/train.json": "21455bbf6372f43b1fec0a946500980743cd6f97363e490d02996f546ecf2442",
+    "vehicle_v1/manifests/fixed.json": "e124036ed5f93505bad88f5dd0abcc4eed143a38af9a19b14fa6446eb3586a3a",
+    "vehicle_v1/configs/training_scene_isolation.json": "5764fc2b5bccb4d40ce845a5e418272fe3bae57d0321f30d52631fedee83b68c",
+    "C_v12/learner.py": "37d39e2db693eed36f17a3bb08638dd91f57de89b99ce2f75c9cf9fa43171787",
+    "C_v12/cv12_model.py": "3641f0258bc726db6eecc2c864f2a0864bbb97584a4d3a0ab8e49b69667f676f",
+    "C_v12/cv12_replay.py": "b79dad46687522fa2751f58993d2611f1925f5e4588dcd8c1aa658ef8977fe54",
+    "C_v11/readout.py": "e45813bdb5d1e394bb85ace966437aa4ab2a12348c1a2ba84d9287a1bd0c9ff4",
+    "C_v11/imagination.py": "4b3211de6e4bc3c6722ccc0634562879f583f189f6c36177e03d26d4b77e4250",
+    "C_v9/cv9_model.py": "1958741e55dd7c798b896de9896d01c104c7d22a6d014c562163b4c1d7993d67",
+    "C_v4/replay.py": "3e01d9cdd429d4a376dbc5a45f415b6e6586f265584d46137da5f6b91584436a"
+  },
+  "original_budget": {
+    "end": 310000,
+    "reduced": true,
+    "source": "D@300K S minus A",
+    "rule": "D S-A safe < 0 and incident > 0 on all three cohorts AND upper 95% paired safe difference < 0 on at least one cohort",
+    "proof": [
+      {
+        "cohort": "fixed",
+        "safe_pp": -4.993160054719553,
+        "safe_upper_pp": -3.361945636623758,
+        "incident_pp": 4.445964432284542
+      },
+      {
+        "cohort": "independent",
+        "safe_pp": -4.826648538409231,
+        "safe_upper_pp": -3.0282122711474804,
+        "incident_pp": 4.7586675730795385
+      },
+      {
+        "cohort": "fresh",
+        "safe_pp": -5.196451204055776,
+        "safe_upper_pp": -3.380092531545421,
+        "incident_pp": 5.196451204055767
+      }
+    ]
+  },
+  "differences": {
+    "T0": "original stochastic Actor",
+    "T1": "same, S override on eligible assigned cars"
+  },
+  "T0": {
+    "experiment": "vehicle_v1/pilot_02_mppi",
+    "parallel_envs": 16,
+    "warmup_world_steps": 10000,
+    "updates_per_world_step": 1,
+    "batch_size": 256,
+    "horizon": 3,
+    "learning_rate": 0.0003,
+    "encoder_lr_scale": 0.3,
+    "latent_dim": 512,
+    "num_q": 5,
+    "grad_clip_norm": 20,
+    "tau": 0.01,
+    "reward_discount": 0.95,
+    "cost_discount": 0.997,
+    "replay_capacity": 1000000,
+    "recent_replay_rows": 200000,
+    "recent_replay_fraction": 0.5,
+    "safety_start": 100000,
+    "safety_full": 500000,
+    "budget_end_fraction": 0.5,
+    "preference_ranges": [
+      [
+        0.7,
+        1.3
+      ],
+      [
+        0.5,
+        1.5
+      ],
+      [
+        0.7,
+        1.3
+      ]
+    ],
+    "default_condition_probability": 0.1,
+    "flow_weight": 0.003,
+    "flow_forward_speed_threshold": 2.5,
+    "first_life_only": true,
+    "online_mppi": false,
+    "eval_seed": 20261119,
+    "total_experiment_updates": 20000,
+    "budget_end": 5000000,
+    "obs_dim": 1126,
+    "static_dim": 31,
+    "time_dim": 1,
+    "total_steps": 90,
+    "training_maps": 10000,
+    "done_value": "reached | true_time_limit",
+    "reward": "DDR-v4",
+    "reward_speed": {
+      "free_global": 30.0,
+      "deadline_min": 10.0,
+      "deadline_max": 30.0,
+      "required_gain": 1.4,
+      "min_remaining_s": 0.5,
+      "base_includes_initial_speed": true,
+      "progress_scale_m": 0.8,
+      "progress_limit": 3.75
+    },
+    "pid": {
+      "Kp": 0.5,
+      "Ki": 5e-05,
+      "Kd": 5.0,
+      "lambda_max": 10.0,
+      "ema": 0.01
+    },
+    "route": "Global",
+    "cost_kind": "frame",
+    "formal_new_updates": {
+      "T0": 10000,
+      "T1": 10000
+    },
+    "loss_coefficients": {
+      "consistency": 20.0,
+      "reward": 0.1,
+      "value": 0.1,
+      "termination": 1.0,
+      "cost": 0.1,
+      "cost_value": 0.1,
+      "task": 0.1
+    },
+    "task_ensemble": 5,
+    "task_hidden": [
+      512,
+      512
+    ],
+    "task_tau": 0.01,
+    "task_supervision_on_joint": {
+      "td": 0.5,
+      "outcome": 0.5
+    },
+    "task_supervision_other": {
+      "td": 1.0,
+      "outcome": 0.0
+    },
+    "task_init_seed_base": 970000,
+    "modes": {
+      "B": "fixed_length",
+      "D": "fixed_length"
+    },
+    "goal_discount": 0.99,
+    "L_ref": 35.960484219628185,
+    "design": {
+      "B": {
+        "factorized": true,
+        "constraint": "P",
+        "explicit": true,
+        "detach_safety": true,
+        "adjustment": "none",
+        "imagine_h": 3,
+        "reward_bptt": true,
+        "risk_bptt": false
+      },
+      "D": {
+        "factorized": true,
+        "constraint": "P",
+        "explicit": true,
+        "detach_safety": true,
+        "adjustment": "none",
+        "imagine_h": 3,
+        "reward_bptt": true,
+        "risk_bptt": true
+      }
+    },
+    "safety": {
+      "bins": 101,
+      "min": 0,
+      "max": 80,
+      "spacing": "linear",
+      "members": 5,
+      "td": 1.0,
+      "mc": 1.0,
+      "probability_coef": 0.1,
+      "cost_coef": 0.1,
+      "init_updates": 0,
+      "pid_vehicles": 2048,
+      "pid_refresh": "one update per vector tick with fresh completions; hold otherwise",
+      "pid_schedule": "1..100000 zero lambda; own feedback initial EMA at 100K; use absolute updates",
+      "mc_weight": "1 / (n_lives * L_ref)",
+      "diag_every_joint": 50,
+      "init_seed_base": 60420,
+      "b_P": 0.0751953125,
+      "normalized_budget": 1.0
+    },
+    "bootstrap": {
+      "seed": 20261119,
+      "reps": 20000,
+      "unit": "scenario"
+    },
+    "milestones": [
+      310000
+    ],
+    "architecture": "V9-D",
+    "training_order": [
+      "T0",
+      "T1"
+    ],
+    "distance_cut": 100,
+    "mechanism_interval": 2000,
+    "readout": {
+      "seed_base": 10602,
+      "epochs": 3,
+      "batch_size": 1024,
+      "hidden": 256,
+      "lr": 0.001,
+      "source": "own completed warmup first lives"
+    },
+    "primary": "fixed 300K safe vehicle arrival; protect accident and clean timeout; compare directions on independent and fresh",
+    "risk_discount": 1.0,
+    "base_rule": "V10-I",
+    "imagination_seed_base": 120000,
+    "historical_models": false,
+    "entropy_coef": 0.0001,
+    "seed": 1,
+    "methods": {
+      "T0": "D",
+      "T1": "D"
+    },
+    "dplus": {
+      "start": 100001,
+      "depths": [
+        1,
+        2
+      ],
+      "real_weight": 0.5,
+      "history_weight": 0.5,
+      "criterion": "one denominator per legal target, uniform over available previous states, real only without history"
+    },
+    "fixed_start": 100000,
+    "vehicle_only": true,
+    "group": "T0",
+    "method": "D",
+    "mode": "fixed_length",
+    "actor_constraint": true,
+    "route_end": 310000,
+    "start_updates": 300000,
+    "gamma_goal": 0.99,
+    "output_classes": 93,
+    "outcome_supervision": true,
+    "initialization": "pilot_01/D@300000",
+    "event_depth_supervision": false,
+    "factorized": true,
+    "constraint": "P",
+    "explicit": true,
+    "detach_safety": true,
+    "adjustment": "none",
+    "imagine_h": 3,
+    "reward_bptt": true,
+    "risk_bptt": true,
+    "parent": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_01/D/checkpoints/resume-00300000.pt",
+    "selection": {
+      "probability": 0.25,
+      "hash": "blake2b-64 big endian, vehicle_v1:1:slot:occurrence < 2^62",
+      "occurrence": "1-based, counted per environment at native scene_reset only",
+      "old_scenes": "actor",
+      "eligible": "active first and clean before action",
+      "random_actor_first": true,
+      "report_max_abs_gt": 1e-05
+    },
+    "collection": "stochastic_actor"
+  },
+  "T1": {
+    "experiment": "vehicle_v1/pilot_02_mppi",
+    "parallel_envs": 16,
+    "warmup_world_steps": 10000,
+    "updates_per_world_step": 1,
+    "batch_size": 256,
+    "horizon": 3,
+    "learning_rate": 0.0003,
+    "encoder_lr_scale": 0.3,
+    "latent_dim": 512,
+    "num_q": 5,
+    "grad_clip_norm": 20,
+    "tau": 0.01,
+    "reward_discount": 0.95,
+    "cost_discount": 0.997,
+    "replay_capacity": 1000000,
+    "recent_replay_rows": 200000,
+    "recent_replay_fraction": 0.5,
+    "safety_start": 100000,
+    "safety_full": 500000,
+    "budget_end_fraction": 0.5,
+    "preference_ranges": [
+      [
+        0.7,
+        1.3
+      ],
+      [
+        0.5,
+        1.5
+      ],
+      [
+        0.7,
+        1.3
+      ]
+    ],
+    "default_condition_probability": 0.1,
+    "flow_weight": 0.003,
+    "flow_forward_speed_threshold": 2.5,
+    "first_life_only": true,
+    "online_mppi": true,
+    "eval_seed": 20261119,
+    "total_experiment_updates": 20000,
+    "budget_end": 5000000,
+    "obs_dim": 1126,
+    "static_dim": 31,
+    "time_dim": 1,
+    "total_steps": 90,
+    "training_maps": 10000,
+    "done_value": "reached | true_time_limit",
+    "reward": "DDR-v4",
+    "reward_speed": {
+      "free_global": 30.0,
+      "deadline_min": 10.0,
+      "deadline_max": 30.0,
+      "required_gain": 1.4,
+      "min_remaining_s": 0.5,
+      "base_includes_initial_speed": true,
+      "progress_scale_m": 0.8,
+      "progress_limit": 3.75
+    },
+    "pid": {
+      "Kp": 0.5,
+      "Ki": 5e-05,
+      "Kd": 5.0,
+      "lambda_max": 10.0,
+      "ema": 0.01
+    },
+    "route": "Global",
+    "cost_kind": "frame",
+    "formal_new_updates": {
+      "T0": 10000,
+      "T1": 10000
+    },
+    "loss_coefficients": {
+      "consistency": 20.0,
+      "reward": 0.1,
+      "value": 0.1,
+      "termination": 1.0,
+      "cost": 0.1,
+      "cost_value": 0.1,
+      "task": 0.1
+    },
+    "task_ensemble": 5,
+    "task_hidden": [
+      512,
+      512
+    ],
+    "task_tau": 0.01,
+    "task_supervision_on_joint": {
+      "td": 0.5,
+      "outcome": 0.5
+    },
+    "task_supervision_other": {
+      "td": 1.0,
+      "outcome": 0.0
+    },
+    "task_init_seed_base": 970000,
+    "modes": {
+      "B": "fixed_length",
+      "D": "fixed_length"
+    },
+    "goal_discount": 0.99,
+    "L_ref": 35.960484219628185,
+    "design": {
+      "B": {
+        "factorized": true,
+        "constraint": "P",
+        "explicit": true,
+        "detach_safety": true,
+        "adjustment": "none",
+        "imagine_h": 3,
+        "reward_bptt": true,
+        "risk_bptt": false
+      },
+      "D": {
+        "factorized": true,
+        "constraint": "P",
+        "explicit": true,
+        "detach_safety": true,
+        "adjustment": "none",
+        "imagine_h": 3,
+        "reward_bptt": true,
+        "risk_bptt": true
+      }
+    },
+    "safety": {
+      "bins": 101,
+      "min": 0,
+      "max": 80,
+      "spacing": "linear",
+      "members": 5,
+      "td": 1.0,
+      "mc": 1.0,
+      "probability_coef": 0.1,
+      "cost_coef": 0.1,
+      "init_updates": 0,
+      "pid_vehicles": 2048,
+      "pid_refresh": "one update per vector tick with fresh completions; hold otherwise",
+      "pid_schedule": "1..100000 zero lambda; own feedback initial EMA at 100K; use absolute updates",
+      "mc_weight": "1 / (n_lives * L_ref)",
+      "diag_every_joint": 50,
+      "init_seed_base": 60420,
+      "b_P": 0.0751953125,
+      "normalized_budget": 1.0
+    },
+    "bootstrap": {
+      "seed": 20261119,
+      "reps": 20000,
+      "unit": "scenario"
+    },
+    "milestones": [
+      310000
+    ],
+    "architecture": "V9-D",
+    "training_order": [
+      "T0",
+      "T1"
+    ],
+    "distance_cut": 100,
+    "mechanism_interval": 2000,
+    "readout": {
+      "seed_base": 10602,
+      "epochs": 3,
+      "batch_size": 1024,
+      "hidden": 256,
+      "lr": 0.001,
+      "source": "own completed warmup first lives"
+    },
+    "primary": "fixed 300K safe vehicle arrival; protect accident and clean timeout; compare directions on independent and fresh",
+    "risk_discount": 1.0,
+    "base_rule": "V10-I",
+    "imagination_seed_base": 120000,
+    "historical_models": false,
+    "entropy_coef": 0.0001,
+    "seed": 1,
+    "methods": {
+      "T0": "D",
+      "T1": "D"
+    },
+    "dplus": {
+      "start": 100001,
+      "depths": [
+        1,
+        2
+      ],
+      "real_weight": 0.5,
+      "history_weight": 0.5,
+      "criterion": "one denominator per legal target, uniform over available previous states, real only without history"
+    },
+    "fixed_start": 100000,
+    "vehicle_only": true,
+    "group": "T1",
+    "method": "D",
+    "mode": "fixed_length",
+    "actor_constraint": true,
+    "route_end": 310000,
+    "start_updates": 300000,
+    "gamma_goal": 0.99,
+    "output_classes": 93,
+    "outcome_supervision": true,
+    "initialization": "pilot_01/D@300000",
+    "event_depth_supervision": false,
+    "factorized": true,
+    "constraint": "P",
+    "explicit": true,
+    "detach_safety": true,
+    "adjustment": "none",
+    "imagine_h": 3,
+    "reward_bptt": true,
+    "risk_bptt": true,
+    "parent": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_01/D/checkpoints/resume-00300000.pt",
+    "selection": {
+      "probability": 0.25,
+      "hash": "blake2b-64 big endian, vehicle_v1:1:slot:occurrence < 2^62",
+      "occurrence": "1-based, counted per environment at native scene_reset only",
+      "old_scenes": "actor",
+      "eligible": "active first and clean before action",
+      "random_actor_first": true,
+      "report_max_abs_gt": 1e-05
+    },
+    "collection": "S"
+  }
+}

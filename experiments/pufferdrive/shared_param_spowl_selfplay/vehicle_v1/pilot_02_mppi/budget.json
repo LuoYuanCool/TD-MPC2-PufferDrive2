@@ -1,0 +1,26 @@
+{
+  "end": 310000,
+  "reduced": true,
+  "source": "D@300K S minus A",
+  "rule": "D S-A safe < 0 and incident > 0 on all three cohorts AND upper 95% paired safe difference < 0 on at least one cohort",
+  "proof": [
+    {
+      "cohort": "fixed",
+      "safe_pp": -4.993160054719553,
+      "safe_upper_pp": -3.361945636623758,
+      "incident_pp": 4.445964432284542
+    },
+    {
+      "cohort": "independent",
+      "safe_pp": -4.826648538409231,
+      "safe_upper_pp": -3.0282122711474804,
+      "incident_pp": 4.7586675730795385
+    },
+    {
+      "cohort": "fresh",
+      "safe_pp": -5.196451204055776,
+      "safe_upper_pp": -3.380092531545421,
+      "incident_pp": 5.196451204055767
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "version":"vehicle_v1/pilot_02_mppi", "seed":1, "evaluation_seed":20261119,
+  "H":3, "iterations":2,"K":64,"elite":8,"baseline":1,"prior":7,"gaussian":56,
+  "noise":"BLAKE2b-64(1,cohort,scenario,track,life,tick), splitmix64 by round/candidate/h/action, inverse normal",
+  "init_std":0.2,"min_std":0.03,"max_std":0.40, "temperature_floor":0.0001,
+  "gamma_drive":0.95,"gamma_goal":0.99,"gamma_risk":1.0, "lambda_plan":0.015,"b_P":0.0751953125,
+  "collect_fraction":0.25,"full_end":330000,"short_end":310000,
+  "reduce_rule":"D S-A safe < 0 and incident > 0 on all three cohorts AND upper 95% paired safe difference < 0 on at least one cohort",
+  "bootstrap":{"unit":"scenario","draws":20000,"seed":20261119},
+  "condition":"default for evaluation; actual for collection",
+  "fp32":true,"accept":"strict improvement after rescoring final weighted mean, finite only",
+  "exclusion":"Only first life, clean before decision. Include first incident action. No planning after incident."
+}
