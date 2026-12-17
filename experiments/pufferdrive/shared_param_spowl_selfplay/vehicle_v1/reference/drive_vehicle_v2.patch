@@ -1,0 +1,109 @@
+--- a/drive.h
++++ b/drive.h
+@@ -489,6 +489,23 @@
+     return entities;
+ }
+ 
++// Only used in the isolated vehicle-only build. For maps with validated
++// same-tick velocity on continuous valid samples, including slow/reverse motion.
++#ifndef REPLAY_ENTRY_VELOCITY_VERIFIED
++#define REPLAY_ENTRY_VELOCITY_VERIFIED 0
++#endif
++static inline void set_replay_velocity(Entity *e, int t) {
++    bool contiguous = t > 0 && e->traj_valid[t-1];
++    // Enable at segment starts only if those velocities have causal provenance.
++    if (e->valid && (contiguous || REPLAY_ENTRY_VELOCITY_VERIFIED)) {
++        e->vx = e->traj_vx[t];
++        e->vy = e->traj_vy[t];
++        e->vz = e->traj_vz[t];
++    } else {
++        e->vx = e->vy = e->vz = 0.0f;  // unavailable, not a measured stop
++    }
++}
++
+ void set_start_position(Drive *env) {
+     for (int i = 0; i < env->num_entities; i++) {
+         int is_active = 0;
+@@ -544,6 +561,10 @@
+         e->jerk_lat = 0.0f;
+         e->steering_angle = 0.0f;
+         e->wheelbase = 0.6f * e->length;
++    }
++    for (int j = 0; j < env->expert_static_agent_count; ++j) {
++        Entity *e = &env->entities[env->expert_static_agent_indices[j]];
++        set_replay_velocity(e, env->init_steps);
+     }
+ }
+ 
+@@ -835,24 +856,16 @@
+ void move_expert(Drive *env, float *actions, int agent_idx) {
+     Entity *agent = &env->entities[agent_idx];
+     int t = env->timestep;
+-    if (t < 0 || t >= agent->array_size) {
+-        agent->x = INVALID_POSITION;
+-        agent->y = INVALID_POSITION;
+-        agent->z = 0.0f;
+-        agent->heading = 0.0f;
++    agent->valid = t >= 0 && t < agent->array_size && agent->traj_valid[t];
++    if (!agent->valid) {
++        agent->x = agent->y = INVALID_POSITION;
++        agent->z = agent->heading = 0.0f;
+         agent->heading_x = 1.0f;
+         agent->heading_y = 0.0f;
++        agent->vx = agent->vy = agent->vz = 0.0f;
+         return;
+     }
+-    if (agent->traj_valid && agent->traj_valid[t] == 0) {
+-        agent->x = INVALID_POSITION;
+-        agent->y = INVALID_POSITION;
+-        agent->z = 0.0f;
+-        agent->heading = 0.0f;
+-        agent->heading_x = 1.0f;
+-        agent->heading_y = 0.0f;
+-        return;
+-    }
++    set_replay_velocity(agent, t);
+     agent->x = agent->traj_x[t];
+     agent->y = agent->traj_y[t];
+     agent->z = agent->traj_z[t];
+@@ -1015,7 +1028,7 @@
+         if (index == agent_idx)
+             continue;
+         Entity *entity = &env->entities[index];
+-        if (entity->respawn_timestep != -1)
++        if (entity->x == INVALID_POSITION || entity->respawn_timestep != -1)
+             continue; // Skip respawning entities
+         float x1 = entity->x;
+         float y1 = entity->y;
+@@ -1365,7 +1378,12 @@
+             static_agent_indices[env->static_agent_count] = i;
+             env->static_agent_count++; // Includes expert replay and static agents
+             env->entities[i].active_agent = 0;
+-            if (env->entities[i].mark_as_expert == 1 || env->active_agent_count == control_limit) {
++            // For CONTROL_VEHICLES, replay all admitted background tracks.
++            // Eligibility and scene capacity stay native. No future motion test.
++            bool replay = env->control_mode == CONTROL_VEHICLES
++                ? (entity->type == VEHICLE || entity->type == PEDESTRIAN || entity->type == CYCLIST)
++                : (entity->mark_as_expert == 1 || env->active_agent_count == control_limit);
++            if (replay) {
+                 expert_static_agent_indices[env->expert_static_agent_count] = i;
+                 env->expert_static_agent_count++;
+                 env->entities[i].mark_as_expert = 1;
+@@ -1871,7 +1889,7 @@
+             Entity *other_entity = &env->entities[index];
+             if (ego_entity->respawn_timestep != -1)
+                 continue;
+-            if (other_entity->respawn_timestep != -1)
++            if (other_entity->x == INVALID_POSITION || other_entity->respawn_timestep != -1)
+                 continue;
+             // Store original relative positions
+             float dx = other_entity->x - ego_entity->x;
+@@ -2091,7 +2109,7 @@
+     // Move static experts
+     for (int i = 0; i < env->expert_static_agent_count; i++) {
+         int expert_idx = env->expert_static_agent_indices[i];
+-        if (env->entities[expert_idx].x == INVALID_POSITION)
++        if (env->entities[expert_idx].removed || env->entities[expert_idx].stopped)
+             continue;
+         move_expert(env, env->actions, expert_idx);
+     }

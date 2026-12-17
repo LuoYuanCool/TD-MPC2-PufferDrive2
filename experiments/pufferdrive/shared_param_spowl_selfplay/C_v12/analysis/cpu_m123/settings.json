@@ -1,0 +1,17 @@
+{
+  "experiment": "C_v12",
+  "snapshot_date_local": "2026-12-16",
+  "seed": 1213,
+  "device": "cpu",
+  "nice": 15,
+  "threads": 2,
+  "main": "D1",
+  "rollout": ["D1@300000", "B1@300000", "R1@300000"],
+  "proxy": ["D1@300000", "D1@200000", "D1@100000", "B1@300000", "R1@300000"],
+  "native": {"source": "C_v12/build/native", "route": "Global", "evaluation": true, "condition_mode": "default", "scenario_batch": 16, "seed": 20261119, "dt": 0.1, "max_steps": 90},
+  "fixed": {"source": "native_multiagent_spowl_ddr_v1_struct_enc_10m/configs/validation-map-ids.json", "scenes": 256, "vehicles": 1802, "long": 272},
+  "M1": {"moving_mps": 1.0, "zero_mps": 0.05, "max_diff_mps": 100, "window_actions": [10,20], "reward_difference": 1e-7},
+  "M2": {"batches": 32, "full": 128, "recent": 128, "recent_rows": 200000, "actor_saturation": 0.99, "weak": 1e-7, "clip": 20, "virtual_steps_per_arm": 1},
+  "M3": {"split": "split.csv", "train": 1638, "dev": 205, "test": 205, "input": "physical 512 + previous actions + presence, current context and task-specific query", "groups": ["P1","P2","P4","P4-shuffle"], "hidden": 128, "activation": "ReLU", "epochs": 10, "batch_size": 512, "optimizer": "Adam", "lr": 0.001},
+  "draws": 20000, "ap_draws": 2000
+}

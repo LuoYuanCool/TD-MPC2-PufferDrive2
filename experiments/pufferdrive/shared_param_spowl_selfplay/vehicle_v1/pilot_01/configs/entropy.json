@@ -1,0 +1,7 @@
+{
+  "choice": "old",
+  "implementation": "C_v12",
+  "entropy_coef": 0.0001,
+  "decision": "按用户最终指令锁定 C_v12 原熵定义和原熵系数。C_v13 已由用户取消，不参与选择或启动判定。",
+  "applies_to": ["common", "B", "D", "Dplus"]
+}
