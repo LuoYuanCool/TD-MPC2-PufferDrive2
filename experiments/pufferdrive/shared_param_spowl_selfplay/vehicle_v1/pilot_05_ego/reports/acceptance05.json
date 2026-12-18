@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "source": {
+    "source": "/home/liangshuang/pufferdrive/PufferDrive/pufferlib/ocean/drive/drive.h",
+    "binding": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_05_ego/build/native/binding.cpython-310-x86_64-linux-gnu.so",
+    "bridge": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_05_ego/build/native/ddr_bridge_all.so",
+    "allocator": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_05_ego/build/native/all_agents_env.py",
+    "snapshot": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_05_ego/build/native/native_state.so",
+    "drive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_05_ego/build/native/drive.py",
+    "sizes": [
+      376,
+      248
+    ],
+    "cols": 53
+  },
+  "identities": [
+    {
+      "map_id": 7199,
+      "scenario_id": "6b9c03aece1de25b",
+      "target_track_id": 1105,
+      "target_entity_index": 32,
+      "sdc_index": 32,
+      "target_is_sdc": true,
+      "target_entity_type": 1,
+      "controlled_agents": 1,
+      "valid_controlled_agents": 1,
+      "ppo_agents": 0,
+      "noncontrolled_agents": 20,
+      "native_replay_agents": 20
+    },
+    {
+      "map_id": 2538,
+      "scenario_id": "b55ffb55a0e0818c",
+      "target_track_id": 680,
+      "target_entity_index": 37,
+      "sdc_index": 37,
+      "target_is_sdc": true,
+      "target_entity_type": 1,
+      "controlled_agents": 1,
+      "valid_controlled_agents": 1,
+      "ppo_agents": 0,
+      "noncontrolled_agents": 21,
+      "native_replay_agents": 21
+    },
+    {
+      "map_id": 4394,
+      "scenario_id": "8ac277c695408068",
+      "target_track_id": 4141,
+      "target_entity_index": 97,
+      "sdc_index": 97,
+      "target_is_sdc": true,
+      "target_entity_type": 1,
+      "controlled_agents": 1,
+      "valid_controlled_agents": 1,
+      "ppo_agents": 0,
+      "noncontrolled_agents": 31,
+      "native_replay_agents": 31
+    },
+    {
+      "map_id": 6075,
+      "scenario_id": "c79b4bd185b933ae",
+      "target_track_id": 4638,
+      "target_entity_index": 169,
+      "sdc_index": 169,
+      "target_is_sdc": true,
+      "target_entity_type": 1,
+      "controlled_agents": 1,
+      "valid_controlled_agents": 1,
+      "ppo_agents": 0,
+      "noncontrolled_agents": 31,
+      "native_replay_agents": 31
+    }
+  ],
+  "control_mode": "control_sdc_only",
+  "actor_input": 1126,
+  "dt": 0.1,
+  "max_steps": 90,
+  "goal_radius": 2.0,
+  "background_actions": 0,
+  "count_order": [
+    "vehicle",
+    "pedestrian",
+    "cyclist"
+  ],
+  "real_background_valid_frames": [
+    857,
+    58,
+    2
+  ],
+  "real_visible_rows": [
+    704,
+    57,
+    2
+  ],
+  "real_invalid_frames": 47,
+  "real_reentries": 1,
+  "max_position_error_m": 0,
+  "max_velocity_error_mps": 0.0,
+  "goal_positions_exact": true,
+  "map_2538_ego_displacement_from_log_at_t21_m": 8.809835433959961,
+  "synthetic_contacts": {
+    "vehicle": true,
+    "pedestrian": true,
+    "cyclist": true
+  },
+  "preclear_terminal_motion": true,
+  "same_frame_incident_before_goal": true
+}

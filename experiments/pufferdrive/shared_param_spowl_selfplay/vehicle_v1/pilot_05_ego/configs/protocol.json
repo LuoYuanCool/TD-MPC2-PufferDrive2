@@ -1,0 +1,16 @@
+{
+  "training_group": "R0-LR",
+  "parent": "pilot_03_actor/R0@330000",
+  "updates": 20000,
+  "sole_training_change": "pi_optim.lr 3e-4 to 1e-4 retaining Adam moments and clock",
+  "evaluation_seed": 20261119,
+  "sets": ["fixed", "independent", "fresh"],
+  "ego": {"330000":["raw"],"340000":["raw","ema"],"345000":["raw","ema"],"350000":["raw","ema"]},
+  "selfplay": {"350000":["raw","ema"]},
+  "primary": "WOMD log replay SDC first-life safe arrival for outside starts (>=2m)",
+  "candidate_gate": "350K outside safe above R0 and all SDC incident fraction no higher than R0, then highest outside safe; fall back to R0",
+  "bootstrap": {"n":20000,"unit":"scenario","strata":"cohort","seed":20261119},
+  "ego_control":"control_sdc_only","dt":0.1,"steps":90,"goal_radius":2,"preference":[1,1,1],"deterministic":true,
+  "comfort":"absolute finite differences of native pre-clear velocity projected on the pre-action SDC axes; jerk and steering rate exclude first action; frame-weighted",
+  "latency":"synchronous wall milliseconds for calls with up to 16 live SDCs, one sample per call"
+}

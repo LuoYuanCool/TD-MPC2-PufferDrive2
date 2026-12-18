@@ -1,0 +1,92 @@
+{
+  "eligible": [
+    "raw350",
+    "ema350"
+  ],
+  "recommended": [
+    "ema350"
+  ],
+  "peak_intermediate": [
+    "raw345"
+  ],
+  "scores": {
+    "R0": {
+      "outside_n": 736,
+      "outside_safe_n": 586,
+      "outside_safe_pct": 79.61956521739131,
+      "all_n": 768,
+      "all_incident_n": 125,
+      "outside_incident_n": 122
+    },
+    "raw350": {
+      "outside_n": 736,
+      "outside_safe_n": 593,
+      "outside_safe_pct": 80.57065217391305,
+      "all_n": 768,
+      "all_incident_n": 102,
+      "outside_incident_n": 99,
+      "safe_better": true,
+      "accidents_not_higher": true
+    },
+    "ema350": {
+      "outside_n": 736,
+      "outside_safe_n": 620,
+      "outside_safe_pct": 84.23913043478261,
+      "all_n": 768,
+      "all_incident_n": 86,
+      "outside_incident_n": 83,
+      "safe_better": true,
+      "accidents_not_higher": true
+    },
+    "raw340": {
+      "outside_n": 736,
+      "outside_safe_n": 594,
+      "outside_safe_pct": 80.70652173913044,
+      "all_n": 768,
+      "all_incident_n": 115,
+      "outside_incident_n": 112
+    },
+    "ema340": {
+      "outside_n": 736,
+      "outside_safe_n": 621,
+      "outside_safe_pct": 84.375,
+      "all_n": 768,
+      "all_incident_n": 88,
+      "outside_incident_n": 85
+    },
+    "raw345": {
+      "outside_n": 736,
+      "outside_safe_n": 623,
+      "outside_safe_pct": 84.64673913043478,
+      "all_n": 768,
+      "all_incident_n": 89,
+      "outside_incident_n": 86
+    },
+    "ema345": {
+      "outside_n": 736,
+      "outside_safe_n": 617,
+      "outside_safe_pct": 83.83152173913044,
+      "all_n": 768,
+      "all_incident_n": 100,
+      "outside_incident_n": 97
+    }
+  },
+  "selection_rule": "350K only, outside SDC safe rate strictly above R0 and all SDC accident rate no higher, maximize outside SDC safe rate.",
+  "thresholds": {
+    "95": {
+      "min_safe_n": 700,
+      "extra_safe_n": 80,
+      "pp_required": 10.76086956521739
+    },
+    "98": {
+      "min_safe_n": 722,
+      "extra_safe_n": 102,
+      "pp_required": 13.76086956521739
+    },
+    "99": {
+      "min_safe_n": 729,
+      "extra_safe_n": 109,
+      "pp_required": 14.76086956521739
+    }
+  }
+}

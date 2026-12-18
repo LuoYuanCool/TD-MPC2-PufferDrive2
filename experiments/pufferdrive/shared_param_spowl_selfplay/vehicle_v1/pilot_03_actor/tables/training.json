@@ -1,0 +1,108 @@
+{
+  "R0": {
+    "counts": {
+      "gradient_updates": 330000,
+      "total_world_steps": 340000,
+      "vector_steps": 21250,
+      "new_updates": 20000,
+      "new_world_steps": 20000,
+      "new_agent_transitions": 132510,
+      "new_replay_transitions": 80381,
+      "new_vector_steps": 1250,
+      "replay_inherited_steps": 1838,
+      "replay_current_steps": 78543
+    },
+    "collection": {
+      "new_scenes": 320,
+      "selected": 95,
+      "selected_fraction": 0.296875,
+      "first_life_steps": 79942,
+      "planning_batches": 1250,
+      "calls": 21031,
+      "valid": 21031,
+      "accepted": 20962,
+      "nonzero": 20956,
+      "changed": 20948,
+      "changed_fraction": 0.9960534449146498,
+      "change_threshold": 1e-05
+    },
+    "training": {
+      "vehicles": 1880,
+      "incidents": 153,
+      "incident_rate": 0.08138297872340426,
+      "feedback_batches": 971,
+      "final_window": 2048,
+      "final_p_obs": 0.0810546875,
+      "mean_lambda_eff": 0.06807068989098682,
+      "final_lambda_eff": 0.0703614805150663
+    },
+    "learning_rates": {
+      "encoder": 8.999999999999999e-05,
+      "model": 0.0003,
+      "actor": 0.0003,
+      "readout": 0.001
+    },
+    "timing": {
+      "train_seconds": 1954.6206692617852,
+      "planning_seconds": 129.41456207656302,
+      "readout_seconds": 36.06962087041139,
+      "checkpoint_seconds": 125.58207578689326,
+      "wall_seconds": 2091.147857076023,
+      "downtime_seconds": 0.0,
+      "updates_per_train_second": 10.232164385918182
+    }
+  },
+  "R1": {
+    "counts": {
+      "gradient_updates": 330000,
+      "total_world_steps": 340000,
+      "vector_steps": 21250,
+      "new_updates": 20000,
+      "new_world_steps": 20000,
+      "new_agent_transitions": 133501,
+      "new_replay_transitions": 80187,
+      "new_vector_steps": 1250,
+      "replay_inherited_steps": 1838,
+      "replay_current_steps": 78349
+    },
+    "collection": {
+      "new_scenes": 323,
+      "selected": 95,
+      "selected_fraction": 0.29411764705882354,
+      "first_life_steps": 80346,
+      "planning_batches": 1211,
+      "calls": 20738,
+      "valid": 20738,
+      "accepted": 20643,
+      "nonzero": 20638,
+      "changed": 20627,
+      "changed_fraction": 0.9946475069919953,
+      "change_threshold": 1e-05
+    },
+    "training": {
+      "vehicles": 1909,
+      "incidents": 156,
+      "incident_rate": 0.08171817705605029,
+      "feedback_batches": 952,
+      "final_window": 2048,
+      "final_p_obs": 0.0810546875,
+      "mean_lambda_eff": 0.06415249601010087,
+      "final_lambda_eff": 0.06583973648589125
+    },
+    "learning_rates": {
+      "encoder": 8.999999999999999e-05,
+      "model": 0.0003,
+      "actor": 0.0003,
+      "readout": 0.001
+    },
+    "timing": {
+      "train_seconds": 2065.7409003360663,
+      "planning_seconds": 132.30291214736644,
+      "readout_seconds": 41.52147699302434,
+      "checkpoint_seconds": 113.91684891306795,
+      "wall_seconds": 2192.5277331409743,
+      "downtime_seconds": 0.0,
+      "updates_per_train_second": 9.681756311619859
+    }
+  }
+}

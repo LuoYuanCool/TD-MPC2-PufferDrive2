@@ -1,0 +1,62 @@
+{
+  "identity": {
+    "step": 330000,
+    "variant": "raw",
+    "weight": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_03_actor/R0/checkpoints/step-00330000.pt",
+    "weight_id": "e32c78396b1b400effa5738576e53181",
+    "seed": 20261119,
+    "controller": "SDC only",
+    "background": "WOMD / vehicle_v1",
+    "preference": [
+      1,
+      1,
+      1
+    ],
+    "planner": false,
+    "code": {
+      "build05.py": "738bed021faba109ec65e87440ae6669",
+      "ego05.h": "f931dfd89a8e9fb8367c4dc7e88b77f8",
+      "env05.py": "f3254d3c0310076557cb7d26007c1dc5",
+      "eval05.py": "756b6938ad8c7e04bc2b4afec3507e3e",
+      "policy05.py": "d16c5145d770d8028eca638d58563678"
+    },
+    "cohort": "fixed",
+    "manifest": [
+      "b35425d520fa9c69e45f6bd3e554ed3f",
+      "fc017d3043f8be0a6b4e244543321dcd"
+    ]
+  },
+  "gradient_updates": 330000,
+  "readout_updates": 330000,
+  "actor_updates": 330000,
+  "paths": {
+    "source": "/home/liangshuang/pufferdrive/PufferDrive/pufferlib/ocean/drive/drive.h",
+    "binding": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_05_ego/build/native/binding.cpython-310-x86_64-linux-gnu.so",
+    "bridge": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_05_ego/build/native/ddr_bridge_all.so",
+    "allocator": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_05_ego/build/native/all_agents_env.py",
+    "snapshot": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_05_ego/build/native/native_state.so",
+    "drive": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_05_ego/build/native/drive.py",
+    "sizes": [
+      376,
+      248
+    ],
+    "cols": 53
+  },
+  "n": 3,
+  "calls": 52,
+  "frames": 103,
+  "replay_entries": 72,
+  "n_safe": 2,
+  "n_incident": 1,
+  "n_dnf": 0,
+  "n_outside": 3,
+  "safe_outside": 2,
+  "obs_width": 1126,
+  "action_range": [
+    -1.0,
+    1.0
+  ],
+  "seconds": 2.975491146906279,
+  "device": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+  "passed": true
+}

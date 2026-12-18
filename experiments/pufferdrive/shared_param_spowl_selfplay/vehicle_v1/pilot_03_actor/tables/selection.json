@@ -1,0 +1,28 @@
+{
+  "recommended": "R0",
+  "checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_03_actor/R0/checkpoints/step-00330000.pt",
+  "checks": {
+    "R0": {
+      "success": true,
+      "incidents": true,
+      "first_off": true,
+      "long_success": true
+    },
+    "R1": {
+      "success": false,
+      "incidents": false,
+      "first_off": false,
+      "long_success": false
+    }
+  },
+  "eligible": [
+    "R0"
+  ],
+  "bootstrap": {
+    "unit": "scenario",
+    "draws": 20000,
+    "seed": 20261119
+  },
+  "primary": "R1-R0",
+  "endpoint": 330000
+}

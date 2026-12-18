@@ -1,0 +1,1110 @@
+{
+  "M25": {
+    "current": {
+      "start": 330000,
+      "end": 350000,
+      "counts": {
+        "new_updates": 20000,
+        "new_world_steps": 20000,
+        "new_agent_transitions": 139917,
+        "new_replay_transitions": 85164,
+        "new_vector_steps": 1250,
+        "completed_first_lives": 2009
+      },
+      "collection": {
+        "new_scenes": 318,
+        "selected": 77,
+        "first_life_steps": 85503,
+        "eligible": 21642,
+        "planning_batches": 1244,
+        "calls": 21642,
+        "accepted": 21567,
+        "valid": 21642,
+        "nonzero": 21563,
+        "changed": 21556,
+        "selected_fraction": 0.24213836477987422,
+        "changed_fraction": 0.9960262452638389,
+        "changed_first_fraction": 0.25210811316561993
+      },
+      "sampling": {
+        "global": {
+          "windows": 2560000,
+          "transitions": 7680000,
+          "replaced_steps_histogram": [
+            2451258,
+            317,
+            1028,
+            107397
+          ],
+          "any_replaced_fraction": 0.04247734375,
+          "new": 1229605,
+          "selected": 340443,
+          "clean": 1174504,
+          "called": 325992,
+          "valid": 325992,
+          "changed": 324564,
+          "nonzero": 324653,
+          "new_fraction": 0.16010481770833335,
+          "selected_fraction": 0.044328515625,
+          "clean_fraction": 0.15293020833333335,
+          "called_fraction": 0.042446875,
+          "valid_fraction": 0.042446875,
+          "changed_fraction": 0.0422609375,
+          "nonzero_fraction": 0.04227252604166667
+        },
+        "recent": {
+          "windows": 2560000,
+          "transitions": 7680000,
+          "replaced_steps_histogram": [
+            1994249,
+            1585,
+            5307,
+            558859
+          ],
+          "any_replaced_fraction": 0.220996484375,
+          "new": 6387330,
+          "selected": 1770057,
+          "clean": 6106477,
+          "called": 1696119,
+          "valid": 1696119,
+          "changed": 1688776,
+          "nonzero": 1689256,
+          "new_fraction": 0.83168359375,
+          "selected_fraction": 0.230476171875,
+          "clean_fraction": 0.7951141927083333,
+          "called_fraction": 0.220848828125,
+          "valid_fraction": 0.220848828125,
+          "changed_fraction": 0.21989270833333333,
+          "nonzero_fraction": 0.21995520833333335
+        },
+        "combined": {
+          "windows": 5120000,
+          "transitions": 15360000,
+          "replaced_steps_histogram": [
+            4445507,
+            1902,
+            6335,
+            666256
+          ],
+          "any_replaced_fraction": 0.1317369140625,
+          "new": 7616935,
+          "selected": 2110500,
+          "clean": 7280981,
+          "called": 2022111,
+          "valid": 2022111,
+          "changed": 2013340,
+          "nonzero": 2013909,
+          "new_fraction": 0.49589420572916665,
+          "selected_fraction": 0.13740234375,
+          "clean_fraction": 0.4740222005208333,
+          "called_fraction": 0.1316478515625,
+          "valid_fraction": 0.1316478515625,
+          "changed_fraction": 0.13107682291666667,
+          "nonzero_fraction": 0.1311138671875
+        }
+      },
+      "learning_rates": {
+        "encoder": 8.999999999999999e-05,
+        "main": 0.0003,
+        "actor": 0.0003,
+        "readout": 0.001
+      },
+      "timing": {
+        "train_seconds": 1900.5246364311315,
+        "planning_seconds": 123.8828313028207,
+        "readout_seconds": 34.56875268134475,
+        "checkpoint_seconds": 111.7592023240868,
+        "wall_seconds": 2036.4386116409441,
+        "downtime_seconds": 0.0,
+        "eval_seconds": 0.0,
+        "ema_seconds": 1.249662653928623,
+        "ema_io_seconds": 1.1843102551065385
+      },
+      "ema_count": 20000
+    },
+    "cumulative": {
+      "start": 300000,
+      "end": 350000,
+      "counts": {
+        "new_updates": 50000,
+        "new_world_steps": 50000,
+        "new_agent_transitions": 336959,
+        "new_replay_transitions": 206318,
+        "new_vector_steps": 3125,
+        "completed_first_lives": 4764
+      },
+      "collection": {
+        "new_scenes": 791,
+        "selected": 215,
+        "first_life_steps": 205478,
+        "eligible": 50971,
+        "planning_batches": 3112,
+        "calls": 50971,
+        "accepted": 50770,
+        "valid": 50971,
+        "nonzero": 50752,
+        "changed": 50735,
+        "selected_fraction": 0.2718078381795196,
+        "changed_fraction": 0.9953699162268741,
+        "changed_first_fraction": 0.2469120781786858
+      },
+      "sampling": {
+        "global": {
+          "windows": 6400000,
+          "transitions": 19200000,
+          "replaced_steps_histogram": [
+            6241044,
+            488,
+            1582,
+            156886
+          ],
+          "any_replaced_fraction": 0.024836875,
+          "new": 1871430,
+          "selected": 497271,
+          "clean": 1787102,
+          "called": 476558,
+          "valid": 476558,
+          "changed": 474310,
+          "nonzero": 474434,
+          "new_fraction": 0.0974703125,
+          "selected_fraction": 0.02589953125,
+          "clean_fraction": 0.09307822916666667,
+          "called_fraction": 0.024820729166666666,
+          "valid_fraction": 0.024820729166666666,
+          "changed_fraction": 0.024703645833333333,
+          "nonzero_fraction": 0.024710104166666667
+        },
+        "recent": {
+          "windows": 6400000,
+          "transitions": 19200000,
+          "replaced_steps_histogram": [
+            5569824,
+            2514,
+            8438,
+            819224
+          ],
+          "any_replaced_fraction": 0.129715,
+          "new": 9778568,
+          "selected": 2596053,
+          "clean": 9341770,
+          "called": 2489074,
+          "valid": 2489074,
+          "changed": 2477062,
+          "nonzero": 2477765,
+          "new_fraction": 0.5093004166666667,
+          "selected_fraction": 0.13521109375,
+          "clean_fraction": 0.48655052083333333,
+          "called_fraction": 0.12963927083333332,
+          "valid_fraction": 0.12963927083333332,
+          "changed_fraction": 0.12901364583333333,
+          "nonzero_fraction": 0.12905026041666667
+        },
+        "combined": {
+          "windows": 12800000,
+          "transitions": 38400000,
+          "replaced_steps_histogram": [
+            11810868,
+            3002,
+            10020,
+            976110
+          ],
+          "any_replaced_fraction": 0.0772759375,
+          "new": 11649998,
+          "selected": 3093324,
+          "clean": 11128872,
+          "called": 2965632,
+          "valid": 2965632,
+          "changed": 2951372,
+          "nonzero": 2952199,
+          "new_fraction": 0.3033853645833333,
+          "selected_fraction": 0.0805553125,
+          "clean_fraction": 0.289814375,
+          "called_fraction": 0.07723,
+          "valid_fraction": 0.07723,
+          "changed_fraction": 0.07685864583333334,
+          "nonzero_fraction": 0.07688018229166667
+        }
+      },
+      "learning_rates": {
+        "encoder": 8.999999999999999e-05,
+        "main": 0.0003,
+        "actor": 0.0003,
+        "readout": 0.001
+      },
+      "timing": {
+        "train_seconds": 4648.687509210897,
+        "planning_seconds": 306.47966715472285,
+        "readout_seconds": 85.15854552826285,
+        "checkpoint_seconds": 244.11144290911034,
+        "wall_seconds": 4970.724001568975,
+        "downtime_seconds": 0.0,
+        "eval_seconds": 14.733989658998325,
+        "ema_seconds": 1.249662653928623,
+        "ema_io_seconds": 1.1843102551065385
+      },
+      "ema_count": 20000
+    },
+    "segments": [
+      {
+        "group": "T1",
+        "start": 300000,
+        "end": 310000,
+        "log_dir": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_02_mppi/T1/logs",
+        "counts": {
+          "new_updates": 10000,
+          "new_world_steps": 10000,
+          "new_agent_transitions": 64532,
+          "new_replay_transitions": 40773,
+          "new_vector_steps": 625,
+          "completed_first_lives": 875
+        },
+        "collection": {
+          "new_scenes": 153,
+          "selected": 43,
+          "first_life_steps": 40033,
+          "eligible": 8298,
+          "planning_batches": 618,
+          "calls": 8298,
+          "accepted": 8241,
+          "valid": 8298,
+          "nonzero": 8233,
+          "changed": 8231
+        },
+        "sample_counts": {
+          "global": {
+            "new": 67468,
+            "selected": 15324,
+            "clean": 64955,
+            "called": 14705,
+            "valid": 14705,
+            "changed": 14616,
+            "nonzero": 14616,
+            "hist0": 1275094,
+            "hist1": 28,
+            "hist2": 46,
+            "hist3": 4832
+          },
+          "recent": {
+            "new": 359484,
+            "selected": 79662,
+            "clean": 345735,
+            "called": 76531,
+            "valid": 76531,
+            "changed": 75923,
+            "nonzero": 75942,
+            "hist0": 1254489,
+            "hist1": 116,
+            "hist2": 378,
+            "hist3": 25017
+          }
+        },
+        "timing": {
+          "train_seconds": 793.5422035179799,
+          "planning_seconds": 53.18227377533913,
+          "readout_seconds": 14.520171976506713,
+          "checkpoint_seconds": 6.770164798130281,
+          "wall_seconds": 843.137532852008,
+          "downtime_seconds": 0.0,
+          "eval_seconds": 14.733989658998325,
+          "ema_seconds": 0.0,
+          "ema_io_seconds": 0.0
+        },
+        "ema_count": 0,
+        "learning_rates": {
+          "encoder": 8.999999999999999e-05,
+          "main": 0.0003,
+          "actor": 0.0003,
+          "readout": 0.001
+        }
+      },
+      {
+        "group": "R0",
+        "start": 310000,
+        "end": 330000,
+        "log_dir": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_03_actor/R0/logs",
+        "counts": {
+          "new_updates": 20000,
+          "new_world_steps": 20000,
+          "new_agent_transitions": 132510,
+          "new_replay_transitions": 80381,
+          "new_vector_steps": 1250,
+          "completed_first_lives": 1880
+        },
+        "collection": {
+          "new_scenes": 320,
+          "selected": 95,
+          "first_life_steps": 79942,
+          "eligible": 21031,
+          "planning_batches": 1250,
+          "calls": 21031,
+          "accepted": 20962,
+          "valid": 21031,
+          "nonzero": 20956,
+          "changed": 20948
+        },
+        "sample_counts": {
+          "global": {
+            "new": 574357,
+            "selected": 141504,
+            "clean": 547643,
+            "called": 135861,
+            "valid": 135861,
+            "changed": 135130,
+            "nonzero": 135165,
+            "hist0": 2514692,
+            "hist1": 143,
+            "hist2": 508,
+            "hist3": 44657
+          },
+          "recent": {
+            "new": 3031754,
+            "selected": 746334,
+            "clean": 2889558,
+            "called": 716424,
+            "valid": 716424,
+            "changed": 712363,
+            "nonzero": 712567,
+            "hist0": 2321086,
+            "hist1": 813,
+            "hist2": 2753,
+            "hist3": 235348
+          }
+        },
+        "timing": {
+          "train_seconds": 1954.6206692617852,
+          "planning_seconds": 129.41456207656302,
+          "readout_seconds": 36.06962087041139,
+          "checkpoint_seconds": 125.58207578689326,
+          "wall_seconds": 2091.147857076023,
+          "downtime_seconds": 0.0,
+          "eval_seconds": 0.0,
+          "ema_seconds": 0.0,
+          "ema_io_seconds": 0.0
+        },
+        "ema_count": 0,
+        "learning_rates": {
+          "encoder": 8.999999999999999e-05,
+          "main": 0.0003,
+          "actor": 0.0003,
+          "readout": 0.001
+        }
+      },
+      {
+        "group": "M25",
+        "start": 330000,
+        "end": 350000,
+        "log_dir": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_04_collection/M25/logs",
+        "counts": {
+          "new_updates": 20000,
+          "new_world_steps": 20000,
+          "new_agent_transitions": 139917,
+          "new_replay_transitions": 85164,
+          "new_vector_steps": 1250,
+          "completed_first_lives": 2009
+        },
+        "collection": {
+          "new_scenes": 318,
+          "selected": 77,
+          "first_life_steps": 85503,
+          "eligible": 21642,
+          "planning_batches": 1244,
+          "calls": 21642,
+          "accepted": 21567,
+          "valid": 21642,
+          "nonzero": 21563,
+          "changed": 21556
+        },
+        "sample_counts": {
+          "global": {
+            "new": 1229605,
+            "selected": 340443,
+            "clean": 1174504,
+            "called": 325992,
+            "valid": 325992,
+            "changed": 324564,
+            "nonzero": 324653,
+            "hist0": 2451258,
+            "hist1": 317,
+            "hist2": 1028,
+            "hist3": 107397
+          },
+          "recent": {
+            "new": 6387330,
+            "selected": 1770057,
+            "clean": 6106477,
+            "called": 1696119,
+            "valid": 1696119,
+            "changed": 1688776,
+            "nonzero": 1689256,
+            "hist0": 1994249,
+            "hist1": 1585,
+            "hist2": 5307,
+            "hist3": 558859
+          }
+        },
+        "timing": {
+          "train_seconds": 1900.5246364311315,
+          "planning_seconds": 123.8828313028207,
+          "readout_seconds": 34.56875268134475,
+          "checkpoint_seconds": 111.7592023240868,
+          "wall_seconds": 2036.4386116409441,
+          "downtime_seconds": 0.0,
+          "eval_seconds": 0.0,
+          "ema_seconds": 1.249662653928623,
+          "ema_io_seconds": 1.1843102551065385
+        },
+        "ema_count": 20000,
+        "learning_rates": {
+          "encoder": 8.999999999999999e-05,
+          "main": 0.0003,
+          "actor": 0.0003,
+          "readout": 0.001
+        }
+      }
+    ],
+    "evaluation": {
+      "cells": [
+        {
+          "step": 340000,
+          "cohort": "fixed",
+          "variant": "raw",
+          "seconds": 31.03745156095829
+        },
+        {
+          "step": 340000,
+          "cohort": "fixed",
+          "variant": "ema",
+          "seconds": 20.13085069099907
+        },
+        {
+          "step": 340000,
+          "cohort": "independent",
+          "variant": "raw",
+          "seconds": 30.80220721103251
+        },
+        {
+          "step": 340000,
+          "cohort": "independent",
+          "variant": "ema",
+          "seconds": 19.500619902973995
+        },
+        {
+          "step": 340000,
+          "cohort": "fresh",
+          "variant": "raw",
+          "seconds": 28.3914951949846
+        },
+        {
+          "step": 340000,
+          "cohort": "fresh",
+          "variant": "ema",
+          "seconds": 19.107054125051945
+        },
+        {
+          "step": 345000,
+          "cohort": "fixed",
+          "variant": "raw",
+          "seconds": 18.904185311985202
+        },
+        {
+          "step": 345000,
+          "cohort": "fixed",
+          "variant": "ema",
+          "seconds": 19.691034408053383
+        },
+        {
+          "step": 345000,
+          "cohort": "independent",
+          "variant": "raw",
+          "seconds": 18.83962160500232
+        },
+        {
+          "step": 345000,
+          "cohort": "independent",
+          "variant": "ema",
+          "seconds": 18.858917700010352
+        },
+        {
+          "step": 345000,
+          "cohort": "fresh",
+          "variant": "raw",
+          "seconds": 19.435009710956365
+        },
+        {
+          "step": 345000,
+          "cohort": "fresh",
+          "variant": "ema",
+          "seconds": 18.844796477933414
+        },
+        {
+          "step": 350000,
+          "cohort": "fixed",
+          "variant": "raw",
+          "seconds": 17.909763796022162
+        },
+        {
+          "step": 350000,
+          "cohort": "fixed",
+          "variant": "ema",
+          "seconds": 18.361868149018846
+        },
+        {
+          "step": 350000,
+          "cohort": "independent",
+          "variant": "raw",
+          "seconds": 18.358110820059665
+        },
+        {
+          "step": 350000,
+          "cohort": "independent",
+          "variant": "ema",
+          "seconds": 17.972038715030067
+        },
+        {
+          "step": 350000,
+          "cohort": "fresh",
+          "variant": "raw",
+          "seconds": 18.353318253997713
+        },
+        {
+          "step": 350000,
+          "cohort": "fresh",
+          "variant": "ema",
+          "seconds": 18.822992497007363
+        }
+      ],
+      "total_seconds": 373.32133613107726,
+      "raw_seconds": 202.03116346499883,
+      "raw_cells": 9,
+      "ema_seconds": 171.29017266607843,
+      "ema_cells": 9
+    }
+  },
+  "A0": {
+    "current": {
+      "start": 310000,
+      "end": 350000,
+      "counts": {
+        "new_updates": 40000,
+        "new_world_steps": 40000,
+        "new_agent_transitions": 270258,
+        "new_replay_transitions": 163613,
+        "new_vector_steps": 2500,
+        "completed_first_lives": 3811
+      },
+      "collection": {
+        "new_scenes": 628,
+        "selected": 171,
+        "first_life_steps": 163912,
+        "eligible": 43442,
+        "planning_batches": 0,
+        "calls": 0,
+        "accepted": 0,
+        "valid": 0,
+        "nonzero": 0,
+        "changed": 0,
+        "selected_fraction": 0.27229299363057324,
+        "changed_fraction": null,
+        "changed_first_fraction": 0.0
+      },
+      "sampling": {
+        "global": {
+          "windows": 5120000,
+          "transitions": 15360000,
+          "replaced_steps_histogram": [
+            5120000,
+            0,
+            0,
+            0
+          ],
+          "any_replaced_fraction": 0.0,
+          "new": 1799772,
+          "selected": 540546,
+          "clean": 1717364,
+          "called": 0,
+          "valid": 0,
+          "changed": 0,
+          "nonzero": 0,
+          "new_fraction": 0.11717265625,
+          "selected_fraction": 0.035191796875,
+          "clean_fraction": 0.11180755208333333,
+          "called_fraction": 0.0,
+          "valid_fraction": 0.0,
+          "changed_fraction": 0.0,
+          "nonzero_fraction": 0.0
+        },
+        "recent": {
+          "windows": 5120000,
+          "transitions": 15360000,
+          "replaced_steps_histogram": [
+            5120000,
+            0,
+            0,
+            0
+          ],
+          "any_replaced_fraction": 0.0,
+          "new": 9434015,
+          "selected": 2830329,
+          "clean": 9001991,
+          "called": 0,
+          "valid": 0,
+          "changed": 0,
+          "nonzero": 0,
+          "new_fraction": 0.6141936848958334,
+          "selected_fraction": 0.1842662109375,
+          "clean_fraction": 0.5860671223958334,
+          "called_fraction": 0.0,
+          "valid_fraction": 0.0,
+          "changed_fraction": 0.0,
+          "nonzero_fraction": 0.0
+        },
+        "combined": {
+          "windows": 10240000,
+          "transitions": 30720000,
+          "replaced_steps_histogram": [
+            10240000,
+            0,
+            0,
+            0
+          ],
+          "any_replaced_fraction": 0.0,
+          "new": 11233787,
+          "selected": 3370875,
+          "clean": 10719355,
+          "called": 0,
+          "valid": 0,
+          "changed": 0,
+          "nonzero": 0,
+          "new_fraction": 0.36568317057291666,
+          "selected_fraction": 0.10972900390625,
+          "clean_fraction": 0.3489373372395833,
+          "called_fraction": 0.0,
+          "valid_fraction": 0.0,
+          "changed_fraction": 0.0,
+          "nonzero_fraction": 0.0
+        }
+      },
+      "learning_rates": {
+        "encoder": 8.999999999999999e-05,
+        "main": 0.0003,
+        "actor": 0.0003,
+        "readout": 0.001
+      },
+      "timing": {
+        "train_seconds": 3733.422652479261,
+        "planning_seconds": 0.0,
+        "readout_seconds": 72.73435255774854,
+        "checkpoint_seconds": 225.92444800795056,
+        "wall_seconds": 3982.089207312907,
+        "downtime_seconds": 0.0,
+        "eval_seconds": 0.0,
+        "ema_seconds": 1.4533947859518233,
+        "ema_io_seconds": 1.1789574241265655
+      },
+      "ema_count": 20000
+    },
+    "cumulative": {
+      "start": 300000,
+      "end": 350000,
+      "counts": {
+        "new_updates": 50000,
+        "new_world_steps": 50000,
+        "new_agent_transitions": 334998,
+        "new_replay_transitions": 205209,
+        "new_vector_steps": 3125,
+        "completed_first_lives": 4697
+      },
+      "collection": {
+        "new_scenes": 783,
+        "selected": 214,
+        "first_life_steps": 204685,
+        "eligible": 55157,
+        "planning_batches": 0,
+        "calls": 0,
+        "accepted": 0,
+        "valid": 0,
+        "nonzero": 0,
+        "changed": 0,
+        "selected_fraction": 0.27330779054916987,
+        "changed_fraction": null,
+        "changed_first_fraction": 0.0
+      },
+      "sampling": {
+        "global": {
+          "windows": 6400000,
+          "transitions": 19200000,
+          "replaced_steps_histogram": [
+            6400000,
+            0,
+            0,
+            0
+          ],
+          "any_replaced_fraction": 0.0,
+          "new": 1868495,
+          "selected": 561720,
+          "clean": 1783172,
+          "called": 0,
+          "valid": 0,
+          "changed": 0,
+          "nonzero": 0,
+          "new_fraction": 0.09731744791666666,
+          "selected_fraction": 0.02925625,
+          "clean_fraction": 0.09287354166666667,
+          "called_fraction": 0.0,
+          "valid_fraction": 0.0,
+          "changed_fraction": 0.0,
+          "nonzero_fraction": 0.0
+        },
+        "recent": {
+          "windows": 6400000,
+          "transitions": 19200000,
+          "replaced_steps_histogram": [
+            6400000,
+            0,
+            0,
+            0
+          ],
+          "any_replaced_fraction": 0.0,
+          "new": 9799901,
+          "selected": 2944242,
+          "clean": 9352943,
+          "called": 0,
+          "valid": 0,
+          "changed": 0,
+          "nonzero": 0,
+          "new_fraction": 0.5104115104166667,
+          "selected_fraction": 0.1533459375,
+          "clean_fraction": 0.48713244791666666,
+          "called_fraction": 0.0,
+          "valid_fraction": 0.0,
+          "changed_fraction": 0.0,
+          "nonzero_fraction": 0.0
+        },
+        "combined": {
+          "windows": 12800000,
+          "transitions": 38400000,
+          "replaced_steps_histogram": [
+            12800000,
+            0,
+            0,
+            0
+          ],
+          "any_replaced_fraction": 0.0,
+          "new": 11668396,
+          "selected": 3505962,
+          "clean": 11136115,
+          "called": 0,
+          "valid": 0,
+          "changed": 0,
+          "nonzero": 0,
+          "new_fraction": 0.30386447916666665,
+          "selected_fraction": 0.09130109375,
+          "clean_fraction": 0.2900029947916667,
+          "called_fraction": 0.0,
+          "valid_fraction": 0.0,
+          "changed_fraction": 0.0,
+          "nonzero_fraction": 0.0
+        }
+      },
+      "learning_rates": {
+        "encoder": 8.999999999999999e-05,
+        "main": 0.0003,
+        "actor": 0.0003,
+        "readout": 0.001
+      },
+      "timing": {
+        "train_seconds": 4483.564798871521,
+        "planning_seconds": 0.0,
+        "readout_seconds": 87.39226405039427,
+        "checkpoint_seconds": 239.24007951002568,
+        "wall_seconds": 4776.503049581894,
+        "downtime_seconds": 0.0,
+        "eval_seconds": 24.029920291970484,
+        "ema_seconds": 1.4533947859518233,
+        "ema_io_seconds": 1.1789574241265655
+      },
+      "ema_count": 20000
+    },
+    "segments": [
+      {
+        "group": "T0",
+        "start": 300000,
+        "end": 310000,
+        "log_dir": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_02_mppi/T0/logs",
+        "counts": {
+          "new_updates": 10000,
+          "new_world_steps": 10000,
+          "new_agent_transitions": 64740,
+          "new_replay_transitions": 41596,
+          "new_vector_steps": 625,
+          "completed_first_lives": 886
+        },
+        "collection": {
+          "new_scenes": 155,
+          "selected": 43,
+          "first_life_steps": 40773,
+          "eligible": 11715,
+          "planning_batches": 0,
+          "calls": 0,
+          "accepted": 0,
+          "valid": 0,
+          "nonzero": 0,
+          "changed": 0
+        },
+        "sample_counts": {
+          "global": {
+            "new": 68723,
+            "selected": 21174,
+            "clean": 65808,
+            "called": 0,
+            "valid": 0,
+            "changed": 0,
+            "nonzero": 0,
+            "hist0": 1280000,
+            "hist1": 0,
+            "hist2": 0,
+            "hist3": 0
+          },
+          "recent": {
+            "new": 365886,
+            "selected": 113913,
+            "clean": 350952,
+            "called": 0,
+            "valid": 0,
+            "changed": 0,
+            "nonzero": 0,
+            "hist0": 1280000,
+            "hist1": 0,
+            "hist2": 0,
+            "hist3": 0
+          }
+        },
+        "timing": {
+          "train_seconds": 750.1421463922597,
+          "planning_seconds": 0.0,
+          "readout_seconds": 14.657911492645741,
+          "checkpoint_seconds": 13.31563150207512,
+          "wall_seconds": 794.4138422689866,
+          "downtime_seconds": 0.0,
+          "eval_seconds": 24.029920291970484,
+          "ema_seconds": 0.0,
+          "ema_io_seconds": 0.0
+        },
+        "ema_count": 0,
+        "learning_rates": {
+          "encoder": 8.999999999999999e-05,
+          "main": 0.0003,
+          "actor": 0.0003,
+          "readout": 0.001
+        }
+      },
+      {
+        "group": "A0",
+        "start": 310000,
+        "end": 350000,
+        "log_dir": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_04_collection/A0/logs",
+        "counts": {
+          "new_updates": 40000,
+          "new_world_steps": 40000,
+          "new_agent_transitions": 270258,
+          "new_replay_transitions": 163613,
+          "new_vector_steps": 2500,
+          "completed_first_lives": 3811
+        },
+        "collection": {
+          "new_scenes": 628,
+          "selected": 171,
+          "first_life_steps": 163912,
+          "eligible": 43442,
+          "planning_batches": 0,
+          "calls": 0,
+          "accepted": 0,
+          "valid": 0,
+          "nonzero": 0,
+          "changed": 0
+        },
+        "sample_counts": {
+          "global": {
+            "new": 1799772,
+            "selected": 540546,
+            "clean": 1717364,
+            "called": 0,
+            "valid": 0,
+            "changed": 0,
+            "nonzero": 0,
+            "hist0": 5120000,
+            "hist1": 0,
+            "hist2": 0,
+            "hist3": 0
+          },
+          "recent": {
+            "new": 9434015,
+            "selected": 2830329,
+            "clean": 9001991,
+            "called": 0,
+            "valid": 0,
+            "changed": 0,
+            "nonzero": 0,
+            "hist0": 5120000,
+            "hist1": 0,
+            "hist2": 0,
+            "hist3": 0
+          }
+        },
+        "timing": {
+          "train_seconds": 3733.422652479261,
+          "planning_seconds": 0.0,
+          "readout_seconds": 72.73435255774854,
+          "checkpoint_seconds": 225.92444800795056,
+          "wall_seconds": 3982.089207312907,
+          "downtime_seconds": 0.0,
+          "eval_seconds": 0.0,
+          "ema_seconds": 1.4533947859518233,
+          "ema_io_seconds": 1.1789574241265655
+        },
+        "ema_count": 20000,
+        "learning_rates": {
+          "encoder": 8.999999999999999e-05,
+          "main": 0.0003,
+          "actor": 0.0003,
+          "readout": 0.001
+        }
+      }
+    ],
+    "evaluation": {
+      "cells": [
+        {
+          "step": 330000,
+          "cohort": "fixed",
+          "variant": "raw",
+          "seconds": 18.291519272024743
+        },
+        {
+          "step": 330000,
+          "cohort": "independent",
+          "variant": "raw",
+          "seconds": 18.26470108900685
+        },
+        {
+          "step": 330000,
+          "cohort": "fresh",
+          "variant": "raw",
+          "seconds": 18.42551582294982
+        },
+        {
+          "step": 340000,
+          "cohort": "fixed",
+          "variant": "raw",
+          "seconds": 19.111891601001844
+        },
+        {
+          "step": 340000,
+          "cohort": "fixed",
+          "variant": "ema",
+          "seconds": 18.509212944074534
+        },
+        {
+          "step": 340000,
+          "cohort": "independent",
+          "variant": "raw",
+          "seconds": 18.428874401957728
+        },
+        {
+          "step": 340000,
+          "cohort": "independent",
+          "variant": "ema",
+          "seconds": 18.533722592052072
+        },
+        {
+          "step": 340000,
+          "cohort": "fresh",
+          "variant": "raw",
+          "seconds": 18.63776701199822
+        },
+        {
+          "step": 340000,
+          "cohort": "fresh",
+          "variant": "ema",
+          "seconds": 18.86651149392128
+        },
+        {
+          "step": 345000,
+          "cohort": "fixed",
+          "variant": "raw",
+          "seconds": 18.155326681910083
+        },
+        {
+          "step": 345000,
+          "cohort": "fixed",
+          "variant": "ema",
+          "seconds": 18.982897061039694
+        },
+        {
+          "step": 345000,
+          "cohort": "independent",
+          "variant": "raw",
+          "seconds": 18.158233882975765
+        },
+        {
+          "step": 345000,
+          "cohort": "independent",
+          "variant": "ema",
+          "seconds": 18.711482319049537
+        },
+        {
+          "step": 345000,
+          "cohort": "fresh",
+          "variant": "raw",
+          "seconds": 17.581952929962426
+        },
+        {
+          "step": 345000,
+          "cohort": "fresh",
+          "variant": "ema",
+          "seconds": 18.828258200897835
+        },
+        {
+          "step": 350000,
+          "cohort": "fixed",
+          "variant": "raw",
+          "seconds": 18.23958207096439
+        },
+        {
+          "step": 350000,
+          "cohort": "fixed",
+          "variant": "ema",
+          "seconds": 19.067218214040622
+        },
+        {
+          "step": 350000,
+          "cohort": "independent",
+          "variant": "raw",
+          "seconds": 18.507530260947533
+        },
+        {
+          "step": 350000,
+          "cohort": "independent",
+          "variant": "ema",
+          "seconds": 18.56284938089084
+        },
+        {
+          "step": 350000,
+          "cohort": "fresh",
+          "variant": "raw",
+          "seconds": 18.267572163953446
+        },
+        {
+          "step": 350000,
+          "cohort": "fresh",
+          "variant": "ema",
+          "seconds": 19.75153261597734
+        }
+      ],
+      "total_seconds": 389.8841520115966,
+      "raw_seconds": 220.07046718965285,
+      "raw_cells": 12,
+      "ema_seconds": 169.81368482194375,
+      "ema_cells": 9
+    }
+  }
+}

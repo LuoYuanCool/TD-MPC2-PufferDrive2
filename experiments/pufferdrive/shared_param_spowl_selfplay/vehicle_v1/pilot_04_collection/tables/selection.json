@@ -1,0 +1,261 @@
+{
+  "recommended": "R0",
+  "raw_recommended": "R0",
+  "group": "R0",
+  "step": 330000,
+  "variant": "raw",
+  "checkpoint": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_03_actor/R0/checkpoints/step-00330000.pt",
+  "ema_checkpoint": null,
+  "resume": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_03_actor/R0/checkpoints/resume-00330000.pt",
+  "highest": "M25_ema",
+  "highest_ties": [
+    "M25_ema"
+  ],
+  "checks": {
+    "M25_raw": {
+      "success": false,
+      "incidents": false,
+      "first_off": false,
+      "long_success": false
+    },
+    "A0_raw": {
+      "success": false,
+      "incidents": false,
+      "first_off": false,
+      "long_success": false
+    },
+    "M25_ema": {
+      "success": false,
+      "incidents": true,
+      "first_off": true,
+      "long_success": false
+    },
+    "A0_ema": {
+      "success": false,
+      "incidents": false,
+      "first_off": true,
+      "long_success": false
+    }
+  },
+  "eligible": [],
+  "limits": {
+    "success": 4138,
+    "incidents": 268,
+    "first_off": 91,
+    "long_success": 834
+  },
+  "stage_goal": 4151,
+  "flags": {
+    "M25_raw-A0_raw": {
+      "opposite": false,
+      "improved_sets": [
+        "fixed",
+        "independent",
+        "fresh"
+      ],
+      "by_set": {
+        "fixed": {
+          "endpoint": 4.0,
+          "mean": 8.0,
+          "opposite": false
+        },
+        "independent": {
+          "endpoint": 23.0,
+          "mean": 20.0,
+          "opposite": false
+        },
+        "fresh": {
+          "endpoint": 19.0,
+          "mean": 15.0,
+          "opposite": false
+        },
+        "pooled": {
+          "endpoint": 46.0,
+          "mean": 43.0,
+          "opposite": false
+        }
+      },
+      "only_one_improved": false
+    },
+    "M25_ema-M25_raw": {
+      "opposite": false,
+      "improved_sets": [
+        "fixed",
+        "independent",
+        "fresh"
+      ],
+      "by_set": {
+        "fixed": {
+          "endpoint": 60.0,
+          "mean": 36.33333333,
+          "opposite": false
+        },
+        "independent": {
+          "endpoint": 64.0,
+          "mean": 35.33333333,
+          "opposite": false
+        },
+        "fresh": {
+          "endpoint": 69.0,
+          "mean": 46.33333333,
+          "opposite": false
+        },
+        "pooled": {
+          "endpoint": 193.0,
+          "mean": 118.0,
+          "opposite": false
+        }
+      },
+      "only_one_improved": false
+    },
+    "A0_ema-A0_raw": {
+      "opposite": false,
+      "improved_sets": [
+        "fixed",
+        "independent",
+        "fresh"
+      ],
+      "by_set": {
+        "fixed": {
+          "endpoint": 54.0,
+          "mean": 37.0,
+          "opposite": false
+        },
+        "independent": {
+          "endpoint": 69.0,
+          "mean": 45.66666667,
+          "opposite": false
+        },
+        "fresh": {
+          "endpoint": 83.0,
+          "mean": 48.33333333,
+          "opposite": false
+        },
+        "pooled": {
+          "endpoint": 206.0,
+          "mean": 131.0,
+          "opposite": false
+        }
+      },
+      "only_one_improved": false
+    },
+    "M25_raw-R0": {
+      "opposite": false,
+      "improved_sets": [],
+      "by_set": {
+        "fixed": {
+          "endpoint": -58.0,
+          "mean": -25.33333333,
+          "opposite": false
+        },
+        "independent": {
+          "endpoint": -73.0,
+          "mean": -44.66666667,
+          "opposite": false
+        },
+        "fresh": {
+          "endpoint": -72.0,
+          "mean": -42.33333333,
+          "opposite": false
+        },
+        "pooled": {
+          "endpoint": -203.0,
+          "mean": -112.33333333,
+          "opposite": false
+        }
+      },
+      "only_one_improved": false
+    },
+    "A0_raw-R0": {
+      "opposite": false,
+      "improved_sets": [],
+      "by_set": {
+        "fixed": {
+          "endpoint": -62.0,
+          "mean": -33.33333333,
+          "opposite": false
+        },
+        "independent": {
+          "endpoint": -96.0,
+          "mean": -64.66666667,
+          "opposite": false
+        },
+        "fresh": {
+          "endpoint": -91.0,
+          "mean": -57.33333333,
+          "opposite": false
+        },
+        "pooled": {
+          "endpoint": -249.0,
+          "mean": -155.33333333,
+          "opposite": false
+        }
+      },
+      "only_one_improved": false
+    },
+    "M25_ema-R0": {
+      "opposite": true,
+      "improved_sets": [
+        "fixed"
+      ],
+      "by_set": {
+        "fixed": {
+          "endpoint": 2.0,
+          "mean": 11.0,
+          "opposite": false
+        },
+        "independent": {
+          "endpoint": -9.0,
+          "mean": -9.33333333,
+          "opposite": false
+        },
+        "fresh": {
+          "endpoint": -3.0,
+          "mean": 4.0,
+          "opposite": true
+        },
+        "pooled": {
+          "endpoint": -10.0,
+          "mean": 5.66666667,
+          "opposite": true
+        }
+      },
+      "only_one_improved": true
+    },
+    "A0_ema-R0": {
+      "opposite": false,
+      "improved_sets": [],
+      "by_set": {
+        "fixed": {
+          "endpoint": -8.0,
+          "mean": 3.66666667,
+          "opposite": true
+        },
+        "independent": {
+          "endpoint": -27.0,
+          "mean": -19.0,
+          "opposite": false
+        },
+        "fresh": {
+          "endpoint": -8.0,
+          "mean": -9.0,
+          "opposite": false
+        },
+        "pooled": {
+          "endpoint": -43.0,
+          "mean": -24.33333333,
+          "opposite": false
+        }
+      },
+      "only_one_improved": false
+    }
+  },
+  "bootstrap": {
+    "unit": "scenario",
+    "draws": 20000,
+    "seed": 20261119
+  },
+  "primary_collection": "M25_raw-A0_raw",
+  "primary_ema": "M25_ema-M25_raw",
+  "endpoint": 350000
+}

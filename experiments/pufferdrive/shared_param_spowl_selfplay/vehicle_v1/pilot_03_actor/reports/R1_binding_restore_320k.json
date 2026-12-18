@@ -1,0 +1,21 @@
+{
+  "group": "R1",
+  "source": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_03_actor/R1/checkpoints/resume-00320000.pt",
+  "restored_at": 320000,
+  "pid": 3115333,
+  "learner": "C_v12.learner.Learner",
+  "update": "C_v12.learner.Learner.update",
+  "objectives": "objective03.objectives",
+  "bound_to_live_learner": true,
+  "alpha": 0.19543223046678104,
+  "actor_updates": 320000,
+  "pid_updates": 320000,
+  "readout_updates": 320000,
+  "planner": "Planner",
+  "replay_cursor": 468319,
+  "optimizer_exact": true,
+  "added_updates": 0,
+  "added_world_steps": 0,
+  "isolated_logs": true,
+  "pass": true
+}
