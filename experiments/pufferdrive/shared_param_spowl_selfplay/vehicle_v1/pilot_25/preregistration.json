@@ -1,0 +1,146 @@
+{
+  "runs": [
+    "P25A-20261225-s1",
+    "P25B-20261225-s1"
+  ],
+  "parent": "/home/liangshuang/tdmpc2/experiments/pufferdrive/shared_param_spowl_selfplay/vehicle_v1/pilot_20/D/pilot_01/common/checkpoints/resume-00100000.pt",
+  "input_sha": [
+    "d092282d24796d4f7f600e0bbcd78e8455cadd62430a308f151b6c3426a2603f",
+    "84c0a751618bf45122227b2570e5860a18a7b79c6dd5a097c20f0dfd1a775ce3",
+    "afbb01b6b1d842a10f48ace6e74d80464306e334199816d86d900490c514f206",
+    "2226987a037e1e7b48e5aa9a1f6f910024b09e0e03b3c33dd9f6fd247e48d54f",
+    "b4b4e03278874611584ea9bf59473a7654038bd7800a1d2c5730ee42a52442b8",
+    "bd1ec28ddfa2a22f97cf2e198b66003332b61f5cf526f6fe11a7996be308cfa7"
+  ],
+  "seed": 1,
+  "master": 20261225,
+  "eval": 20261119,
+  "start": 100001,
+  "end": 140000,
+  "slots": 2500,
+  "guards_B": 40000,
+  "shadow": 256,
+  "original_actor": true,
+  "inherit": "D,H3,PID,CE,pairs,F sparse,old entropy",
+  "disabled": [
+    "U",
+    "E",
+    "single-rescue",
+    "plan24"
+  ],
+  "source": "legal 5476 only",
+  "data": {
+    "budget": [
+      696,
+      144
+    ],
+    "split": [
+      40,
+      56,
+      48
+    ],
+    "batch": [
+      8,
+      8
+    ],
+    "max_per_quarter": 1,
+    "anchors": [
+      8,
+      4,
+      4
+    ],
+    "bystanders": 8,
+    "follow": [
+      1,
+      5,
+      10
+    ],
+    "priority": "D top4 and T equal ranks",
+    "conditional": 0.25
+  },
+  "A": [
+    "BCE2",
+    "SmoothL1(0.05)",
+    0.07071067811865475
+  ],
+  "B": {
+    "eps": 0.05,
+    "limits": [
+      0.003,
+      0.02,
+      0.01,
+      0.15
+    ],
+    "alpha": [
+      1,
+      0.5,
+      0.25,
+      0
+    ],
+    "calibration": [
+      1,
+      1.5,
+      2
+    ],
+    "trigger": "zero fraction >.2 or majority blocked on valid violation, only on wire",
+    "grid": [
+      "N",
+      "K",
+      "J",
+      "0.9J+0.1M",
+      "0.1M"
+    ],
+    "step": [
+      1,
+      0.25
+    ],
+    "margin": 0.001,
+    "tail": 0.05
+  },
+  "stop": {
+    "both": [
+      110000,
+      120000
+    ],
+    "recheck": {
+      "dev": [
+        607,
+        132
+      ],
+      "diagnostic": [
+        385,
+        101
+      ],
+      "confirmed": true
+    }
+  },
+  "dev": [
+    102,
+    105,
+    110,
+    120,
+    130,
+    140
+  ],
+  "diag": [
+    110,
+    120,
+    130,
+    140
+  ],
+  "extra": [
+    115,
+    125,
+    135
+  ],
+  "confirm": [
+    130,
+    140
+  ],
+  "metrics": "paired per map success and accidents, gain loss stable recovery, conversion, 10000 percentile bootstrap",
+  "alarm": "all missed steps fatal; absent supply, rejected, 64-step gaps investigate",
+  "restart": "latest valid whole boundary, no repeat",
+  "python": "3.10.12",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8"
+}

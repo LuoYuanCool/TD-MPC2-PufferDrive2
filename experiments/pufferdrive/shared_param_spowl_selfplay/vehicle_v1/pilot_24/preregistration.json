@@ -1,0 +1,155 @@
+{
+  "run_id": "P24C-20261224-seed1",
+  "parent": 100000,
+  "arm": "P24C",
+  "mode": "D",
+  "U": false,
+  "E": false,
+  "RNG": {
+    "parent": 1,
+    "master": 20261224,
+    "plan": 20261225,
+    "probe": 20261226,
+    "refresh": 20261227,
+    "search": 20261228,
+    "probe_eval": 20261229,
+    "bootstrap": 20261224,
+    "env": 20261119
+  },
+  "P0": {
+    "arms": [
+      "A",
+      "B",
+      "C"
+    ],
+    "updates": 512,
+    "maps": 8,
+    "frames": 8,
+    "lr": 0.0003,
+    "clip_axis": 14.14213562373095,
+    "future": [
+      0,
+      0,
+      0.25
+    ],
+    "eval": [
+      256,
+      512
+    ],
+    "diagnostic_only": true,
+    "training_handover": "fixed subset of legal regressed histories, same trajectories for each arm"
+  },
+  "data": {
+    "budget": 696,
+    "new": 144,
+    "explore_per_cycle": 64,
+    "release": 48,
+    "follow": 32,
+    "search_max": 1300,
+    "attempts": 8,
+    "new_test": 64,
+    "selection": "one clean terminal trajectory per map, rank by 90% mix then actual help then index. no outcomes from eval",
+    "schedule": "4/8 windows around handover interval, others rotate progression, equal map weights. current path overrides prior if successful, keep repeat separately",
+    "future": [
+      1,
+      1,
+      1,
+      0.5,
+      0.5,
+      0.5,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ]
+  },
+  "P1": {
+    "start": 100001,
+    "end": 140000,
+    "slots": 2500,
+    "period": 16,
+    "per_cycle": [
+      62,
+      63
+    ],
+    "threshold": 56,
+    "alert_gap": 64,
+    "clip_axis": 0.07071067811865475,
+    "retain": 0.05,
+    "future": 0.25,
+    "probe_effect": "parameter > max(1e-9, 5*recomputed noise), action > 1e-6",
+    "ck": [
+      100016,
+      101008,
+      102000,
+      105008,
+      110000,
+      120000,
+      130000,
+      140000
+    ],
+    "obs": [
+      101000,
+      102000,
+      105000,
+      110000,
+      120000,
+      130000,
+      140000
+    ],
+    "average": [
+      [
+        110000,
+        120000,
+        130000
+      ],
+      [
+        120000,
+        130000,
+        140000
+      ]
+    ],
+    "confirm": [
+      130000,
+      140000
+    ],
+    "fixed_avg": [
+      80000,
+      90000,
+      100000
+    ]
+  },
+  "stop": {
+    "require_both": [
+      110000,
+      120000
+    ],
+    "minimum_loss_accident_dev": [
+      39,
+      24
+    ],
+    "minimum_loss_accident_diagnostic": [
+      26,
+      16
+    ],
+    "reevaluate": true,
+    "default": 140000,
+    "score_gate": false
+  },
+  "original": "d092282d24796d4f7f600e0bbcd78e8455cadd62430a308f151b6c3426a2603f  ../pilot_20/D/pilot_01/common/checkpoints/resume-00100000.pt\n84c0a751618bf45122227b2570e5860a18a7b79c6dd5a097c20f0dfd1a775ce3  ../pilot_20/bulk/D/pairs/99000.pt\nafbb01b6b1d842a10f48ace6e74d80464306e334199816d86d900490c514f206  ../pilot_22/bulk/Common/pairs/100000.pt\n2226987a037e1e7b48e5aa9a1f6f910024b09e0e03b3c33dd9f6fd247e48d54f  ../pilot_22/split.json\n",
+  "files": {
+    "control24.py": "431bd83e73ac7acd0c1885a2428af86fe4acc7513632537a32d7fbeff87fdae4",
+    "prepare24.py": "409a9e691cd53c222fb9b5d1987e1f6173a3555ea90115d0d99c9e9990a01895",
+    "plan24.py": "a7792bdd35eb9ff1e0691757079f22a9eb75266d5474fbc51161dbdf30ef0f9c",
+    "pilot24_readout.py": "90f8a26783ecfa9385d2bc5ebfe22df46ec309efb972130caace56baa38670ee",
+    "rosters/probe.json": "1b2452d085b7e0fb356c955bedc5c9b4fac17f519adbd76d532ed07921535442",
+    "rosters/probe.csv": "fca380ef51ee973b80f4369c8be103ce5f1961d05d7463ca22dfb301c4912270",
+    "rosters/legal.json": "b4b4e03278874611584ea9bf59473a7654038bd7800a1d2c5730ee42a52442b8",
+    "rosters/split.csv": "bd1ec28ddfa2a22f97cf2e198b66003332b61f5cf526f6fe11a7996be308cfa7",
+    "split.json": "2226987a037e1e7b48e5aa9a1f6f910024b09e0e03b3c33dd9f6fd247e48d54f",
+    "evidence/orig.sha": "edb079a46f8c2f38d1e49e03b3f6d401c09af75882d75bb07fc588d118046af3",
+    "fast/parent.pt": "51d3478501b508c9f6fa0e975f6b81a279c2ea09c63b02f917631c604eded6fe"
+  }
+}

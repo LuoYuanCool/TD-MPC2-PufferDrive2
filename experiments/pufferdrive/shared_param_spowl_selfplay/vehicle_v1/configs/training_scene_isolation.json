@@ -1,0 +1,10 @@
+{
+  "training_numeric_ids": 10000,
+  "unique_training_headers": 10000,
+  "fixed_validation_scenarios": 256,
+  "excluded_validation_overlap": 0,
+  "excluded_duplicate_train_ids": 0,
+  "missing_paths": 0,
+  "candidate_maps": 10000,
+  "identity": "16-byte WOMD scenario_id in binary header; numeric IDs are split-local"
+}

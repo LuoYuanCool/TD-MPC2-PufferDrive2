@@ -1,0 +1,17 @@
+{
+  "pilot": "Pilot20",
+  "priority": [
+    "D"
+  ],
+  "intent": "直接跑D主线",
+  "actual": [
+    "Off reproduction to step 5000 in a complete 5008 vector",
+    "A, B disposable first step only",
+    "D disposable 16+16 vs formal D 32",
+    "D only for 50k gate against H, then full 350k, EMA and I909"
+  ],
+  "start": "direct.sh",
+  "gpu": "shared",
+  "scope": "No A, B, C 50k branches before D. H is the sole early reference.",
+  "limits": "D alone cannot isolate effects of ranking, rescue or retention on driving."
+}

@@ -1,0 +1,67 @@
+{
+  "model": "D300",
+  "actor_size": 545796,
+  "step": 300000,
+  "pid": {
+    "vehicles": 29176,
+    "refreshes": 14244,
+    "at": 299985,
+    "q_obs": 0.6062941980489995,
+    "p_obs": 0.09033203125,
+    "feedback": 1.2012987012987013,
+    "d_k": 0.9795918367346939,
+    "feedback_d_k": 0.9795933673469388,
+    "ema_cost": 1.2133597110081984,
+    "e": 0.2337663436612596,
+    "I": 0.03296652151441797,
+    "D": 0.0,
+    "lam_k": 0.07491922730902345,
+    "lambda_pid": 0.14984969334504777,
+    "lambda_eff": 0.07491922730902345,
+    "beta": 0.4999625,
+    "nominal_beta": 0.5,
+    "violation": 0.22170686456400746,
+    "window_n": 2048,
+    "pid_refreshes": 9783
+  },
+  "scale": 2.2377569675445557,
+  "risk_scale": 0.0751953125,
+  "adam": [
+    {
+      "lr": 0.0003,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-05,
+      "weight_decay": 0,
+      "amsgrad": false,
+      "maximize": false,
+      "foreach": null,
+      "capturable": true,
+      "differentiable": false,
+      "fused": null,
+      "decoupled_weight_decay": false,
+      "params": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "replay_rows": 1404304,
+  "world": 310000,
+  "rho": 0.5,
+  "entropy": 0.0001,
+  "clip": 20,
+  "discount": 0.95,
+  "torch": "2.7.1+cu128",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+}

@@ -1,0 +1,13 @@
+{
+  "seed": 911,
+  "lr": 3e-05,
+  "updates": 1024,
+  "warm": 256,
+  "n_demo": 64,
+  "n_ref": 64,
+  "weight_ref": 32.0,
+  "clip_norm": 1.0,
+  "query_cap": 4,
+  "primary": "last actor, no post-selection",
+  "base": "350K EMA"
+}

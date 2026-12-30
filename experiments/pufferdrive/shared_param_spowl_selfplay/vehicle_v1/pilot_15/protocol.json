@@ -1,0 +1,20 @@
+{
+  "shuffle":15001, "train":3072,"valid":2048,"blind":2048,
+  "teacher_order":["D300","C275","C300","P350"],"single":"D300",
+  "scale_screen":"First 24 I909 failures in train; report adaptation separately",
+  "matched_lengths_by_old_rank_block":[30,6,40,15],
+  "selection":"Only multi. Per parent and map prefer actual handback, longest executed T then lowest rank. No averaging.",
+  "prefix":"All 0..T, re-use base at k=0",
+  "windows":[3,5],"stride":1,"short":"whole segment",
+  "gate":"at least 50 distinct rescued maps and 25 with nonconstant w5 per parent, exact reference checks and matched sampling",
+  "D_condition":"teacher following the replaced window, actual Actor after T; assesses necessity in successful context. Only train if above gate passes.",
+  "B":"uniform","C":"1+delta","D":"1+mean covering 5-step C_teacher","E":"shuffle D within map using [15002,seed,map_id]",
+  "normalize":"sum one per segment including constant segments",
+  "updates":256,"steps_start":2560,"maps_per_update":16,"keep":[16,48],"keep_factor":32,
+  "checkpoints":"all terminal; no selection",
+  "primary":"paired map mean across three parents. Improvement needs positive D-A, D-B and D-E on valid WOMD across all parents and pooled lower bounds above zero with improved autonomous train reproduction",
+  "safety":"D vs A and B. No positive pooled point change in first accident rate on valid WOMD or self; paired 95% upper bound <= +0.5 percentage points. Check both components separately.",
+  "replication":"report all arms on P15-held-back blind train subset after valid, no changes. External replication only if internal efficacy and safety pass.",
+  "cross":"I909 successful segments, identical tape through k then hand to I910/I911, all k",
+  "mechanism":"autonomous, exact original entry, new entry plus original tape, original entry plus 1,3,6,10,15,half,T (deduplicated); first terminal event"
+}

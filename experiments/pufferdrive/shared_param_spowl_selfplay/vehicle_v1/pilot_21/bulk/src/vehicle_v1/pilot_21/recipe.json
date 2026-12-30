@@ -1,0 +1,55 @@
+{
+  "name": "Pilot21-stage1",
+  "groups": {
+    "D20": "verified historical",
+    "A": "2+2 and 10k dedup, MODE=D from P20",
+    "D": "2+2, bidirectional handoff, hidden demonstration replacing BC, joint mean correction replacing broad retention"
+  },
+  "shared": "real H3 suffix eligibility enforced at candidate assembly for both, simulated intervened outcomes only with no future assistance after query. Original RL and safety schedule. Train-only new data. Historical 10k-map RL exposure and prior confirm use disclosed.",
+  "schedule": "100000 parent. Explicit 120000, then each own 140000 resume. Fixed dev each 5000. Primary nodes 110000 120000 130000 140000. Stop if both comparisons both 110/120 significantly accident worse and reproduced diagnostically.",
+  "nodes": [
+    110000,
+    120000,
+    130000,
+    140000
+  ],
+  "seed": 1,
+  "rank": [
+    0.2,
+    0.3,
+    10,
+    1e-9,
+    5
+  ],
+  "seg": [
+    8,
+    0.5,
+    0.05,
+    0.1,
+    0.1,
+    0.25
+  ],
+  "axes": "L2 of native action derivatives after native objective reduction, EMA .05 at checks, same derivative normalization, joint hidden cap 10%",
+  "solve": [
+    1,
+    0.25,
+    4,
+    0.25,
+    0.1,
+    0.25,
+    0.15,
+    0.25,
+    250
+  ],
+  "extras": [
+    36,
+    32,
+    16,
+    12
+  ],
+  "budget": "600 base, D up to 96 regular additional. Max 12 rounds of 64 scenes for supply; supplemental runs capped at 2304. Up to 64 additional one-axis probes in one round if <2 verified guards. Include additional evidence and replay costs. Matched compute sensitivity at last shared available 5k checkpoints under common cumulative simulator steps if imbalance >5%.",
+  "tests": "All absolute & relative thresholds in baseline. Confirm 512 only after complete screen. D success strictly higher and accidents no higher vs both. Paired map bootstrap 10000 seed 20261223, percentile. Both success lower bounds >0 or one stratified review (if contains zero). No seed claims.",
+  "exceptions": "Halt for invalid channels, reject uncommitted records. Retry only from committed state. No scientific rollback. Same eligible packets reuse only if sha identical. Active counterexamples, distance and FP32 above noise audited. Score before formal launch requires independent recompute and fairness review.",
+  "probes": "Fixed H50 diagnostic, diagnostic roster 512 new probes per arm at 140k. Use D20,A,D for common-policy continuations. All weak train maps in past.json from <=99k. 5k training-side follow-up on fixed weak subset chosen deterministically prior. Interventions excluded from autonomous evaluation.",
+  "formal": "Only with PASS; fresh seed1 once and optional standard seed909, target 2919/3072."
+}

@@ -1,0 +1,130 @@
+{
+  "experiment": "Pilot20",
+  "seed": 1,
+  "correction": 909,
+  "formal": 350000,
+  "zero": "zero/pilot_01/common/checkpoints/resume.pt",
+  "warmup": 10000,
+  "preregistered": "before Pilot20 optimization",
+  "pool": "split.json",
+  "rosters": "eval/rosters/lock.json",
+  "groups": {
+    "H": "Pilot18 baseline",
+    "A": "clean B1 and uniform CE",
+    "B": "A + rank",
+    "C": "B + rescue",
+    "D": "C + encoder and policy retention, primary"
+  },
+  "chain": [
+    "common@100k",
+    "D@300k",
+    "T1@310k",
+    "R0@330k",
+    "R0-LR@350k"
+  ],
+  "sample": {
+    "selfplay": 256,
+    "zero": 512,
+    "regular": [
+      128,
+      32,
+      32
+    ],
+    "runs": [
+      1624,
+      600
+    ],
+    "limit": 211024,
+    "extra": 64,
+    "diagnostic": 512,
+    "confirm": 512
+  },
+  "rank": {
+    "coefficient": 0.2,
+    "ce_relative": 0.1,
+    "clip": 0.3,
+    "ema_update": 0.05,
+    "eps": 1e-10,
+    "maxscale": 10,
+    "adam_floor": 1e-9,
+    "noise_multiple": 5,
+    "opportunities": 5600,
+    "schedule": "k+1+64j, j in [0,15], k%1000=0",
+    "reuse": 4,
+    "mindelta": 0.000001,
+    "early": 12,
+    "total": 4200,
+    "late": 1200,
+    "gap": 128,
+    "distinct": 3,
+    "per10k": [
+      120,
+      20,
+      20,
+      5,
+      5
+    ],
+    "median": 0.05,
+    "frequent_cap": 0.1
+  },
+  "ce_age": 2000,
+  "rescue": {
+    "beta": 0.05,
+    "clip": 0.1
+  },
+  "retention": {
+    "age": 8000,
+    "check_every": 16,
+    "maps": 4,
+    "states": 5,
+    "clip": 0.05,
+    "threshold": 0.05,
+    "directed": 0.25
+  },
+  "steps": [
+    10000,
+    20000,
+    30000,
+    40000,
+    50000,
+    100000,
+    120000,
+    200000,
+    250000,
+    260000,
+    270000,
+    280000,
+    290000,
+    300000,
+    310000,
+    320000,
+    330000,
+    340000,
+    350000
+  ],
+  "gate": {
+    "nodes": [
+      30000,
+      40000,
+      50000
+    ],
+    "paired": [
+      "D-H",
+      "D-C",
+      "C-B",
+      "B-A",
+      "D-A"
+    ],
+    "diagnostic": "fixed H50k diagnostic boundary pairs and Pilot19 recorded B1@10k frozen evaluation only",
+    "holdout": "repeat uncertain contrasts on 512 confirmation maps",
+    "harm": "replicated 95% paired CI strictly adverse vs H in crashes or success, loss of triple-pass or old success to crash, or jointly worse boundary rescue discrimination and autonomous rescue conversion. Additional D vs C retention and C vs B rescue contrasts checked separately. Unresolved and no clear harm continues D, C.",
+    "bootstrap": 10000,
+    "stable_gain": "online + corrected positive lower bound for success with non-increasing crashes on main and pooled external, then repeat with independent paired seed"
+  },
+  "endpoints": [
+    "350k online primary",
+    "350k inference EMA",
+    "EMA+I909 2560"
+  ],
+  "goal": 2765
+}

@@ -1,0 +1,220 @@
+{
+ "version": "Pilot22-v1",
+ "run_id": "P22-seed1-20261224-100k",
+ "base": "D",
+ "seed": 1,
+ "parent": "d092282d24796d4f7f600e0bbcd78e8455cadd62430a308f151b6c3426a2603f",
+ "prompt": "evidence/protocol.txt (entire ten chapters normative)",
+ "order": [
+  "U",
+  "F",
+  "E",
+  "UE"
+ ],
+ "start": 100000,
+ "boundaries": [
+  110000,
+  120000,
+  130000,
+  140000
+ ],
+ "cuts": [
+  120000,
+  140000
+ ],
+ "stages": [
+  0,
+  100000,
+  300000,
+  310000,
+  330000,
+  350000
+ ],
+ "arms": {
+  "F": [
+   false,
+   false
+  ],
+  "U": [
+   true,
+   false
+  ],
+  "E": [
+   false,
+   true
+  ],
+  "UE": [
+   true,
+   true
+  ]
+ },
+ "formulas": {
+  "U": "0.5 * (BCEWithLogits(2*longitudinal_mean,(teach_u+1)/2) + huber(tanh(steering_mean),teach_s,beta=.05))",
+  "cap": 0.1,
+  "pi_keep": 0.05,
+  "E": "per map then frame mean; only harmful axes; first acceptable full then half limited correction",
+  "enc": 0.05,
+  "trigger": 0.05,
+  "worse": 1e-06,
+  "accept": 1e-06,
+  "bg": "per-axis mean absolute change <=1.05*noE + 1e-6, 16 uniform frames",
+  "effective": "impact > max(5*noise,1e-9), noise<=1e-6",
+  "tol_action": 1e-06,
+  "rank": "16 at 1+64j, every k >=12, gap<=128, 120/10k & 20 per side, 5 maps, .20 target, median>=.05, max<=.30, at cap <.10",
+  "Umin": "1/k,40/10k,5 maps, confirmed action improvement each 10k",
+  "Echeck": "(S-1) mod 16=0; 625/10k; investigate 2 consecutive empty k; real protection both decades"
+ },
+ "reference": "F required. Query action can be controlled. No later external control. For invalid windows take nearest unused legal window then nearest legal with replacement. No training on initial 256 in fork supervision. Native RL unchanged.",
+ "panel": {
+  "runs": 3176,
+  "steps": 137531,
+  "sha": "66d537fdf687f42fd1fa30efd301f4f9d51ea01efd26704e088aac5d60ae8834",
+  "groups": {
+   "other": 52,
+   "fragile": 60,
+   "saturated": 21,
+   "stable": 116,
+   "ordinary": 7
+  }
+ },
+ "panel_rule": "Map-equal. Prelocked 21 large, 7 ordinary, 60 fragile, 116 stable. 109/119 ->110/120. Pooled endpoint MAE on original targets strictly lower vs F and one saturated case reduces error by >1e-6 off platform or independently succeeds. Report changed continuation separately. E needs net positive gain and post Actor retained vs noE on accepted events averaged per map, real both decades, fragile losses and crashes both <=F with one strict. Same tests 129/139 ->130/140.",
+ "harms": "paired map 95% lower accident difference >0 at both raw endpoints plus same direction diagnostic; implementation review",
+ "bootstrap": [
+  20261224,
+  10000,
+  2.5,
+  97.5
+ ],
+ "budget": {
+  "regular": 600,
+  "zero": 1624,
+  "E": [
+   48,
+   24,
+   24
+  ],
+  "supplement": "12 original rounds; total <= regular+2400",
+  "incremental_max": 120000
+ },
+ "early": "Do not combine if either single fails. UE early raw floor 571, param 633, safety and attainability, no bypass. All joint rules sections 7-9 before any formal warmup.",
+ "raw": [
+  2506,
+  571,
+  560,
+  68,
+  65,
+  56
+ ],
+ "param": [
+  2644,
+  633,
+  450,
+  40
+ ],
+ "F_gain": [
+  31,
+  1
+ ],
+ "release": "no launch without complete stage1 PASS",
+ "refusals": [
+  "steer as U",
+  "missing U",
+  "missing stage",
+  "call-only E",
+  "clock",
+  "cross-wired",
+  "parent",
+  "duplicate",
+  "32 only",
+  "future",
+  "skipped Adam"
+ ],
+ "environment": {
+  "python": "3.10.12 (main, Nov  4 2025, 08:48:33) [GCC 11.4.0]",
+  "executable": "/home/liangshuang/tdmpc2/.venv/bin/python",
+  "platform": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+  "versions": {
+   "torch": "2.7.1+cu128",
+   "numpy": "1.26.4",
+   "tensordict": "0.8.3",
+   "torchrl": "0.8.1"
+  },
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 580.95.05, 97887 MiB"
+ },
+ "hashes": {
+  "pilot22.py": "a909d767a5aa4d08c844fd57b7ff7ecfcc17ae5d85720d13cf7d8f95a607eb38",
+  "fork22.py": "8998ab6024b5e64682993adcd8932cc04b0e32c159f1459acd6c4cf8ee1a9abb",
+  "worker22.py": "5f96afa20fbd324c5b56eb4370ae6151b5576170d6c2e31e141b1ae28da02f7f",
+  "panel22.py": "728579812ba9964ed4b20c94ce42c4b8d3974653247d241a4d92ea8a52295ee5",
+  "eval22.py": "75324c8704c67b8b9a41193c09caf6d07739fecbd0c688c4253eb0aab6689e62",
+  "run.sh": "5dd3a9fd55c4c41cf66fac529af021f69d4b3b04a5866e1b0cfe15a7b8b837fe",
+  "cmd.sh": "f9ac77793962d3ad93e98f006127f6022c6a68a797dcc2053be2da74b6af5435",
+  "extra20.py": "6724557b005fc8bfcb950ce416360b3bbcf9ea3ea286234eb69575ecd0b07314",
+  "worker.py": "6d32c71992c7932331f4ad0ed38d9732e0616e55920d5bcae48dd78c2ffab63f",
+  "proof.py": "3b55a4d78d457d6f2fa0afbcfb9e86ad313f83010db116c266242e96664a9405",
+  "audit20.py": "eb40f6656b61a7d8be321e7016a29baa3a42562b5ab9448e3fddfe9dbfa09196",
+  "audit22.py": "7b55b92625399a2bf7d652ae8c94852cf707cfdff4f8b2ed03c9d5dd0260db50",
+  "gate22.py": "fc135ac258b00042280220931568e42e5edd09c17753c7e2d04edad7032c0662",
+  "rolling.py": "8901d0c0e5ff4d72aaec9186c9912c0e9e17a3e977f1daee86ac4e97c0b4e159",
+  "locate.py": "13c7a8dc755c344314091540bbe7f3ecb39c570713984bde67cf548fb02cb90d",
+  "collect17.py": "a9e2b91c5e983ab9bcd20a0ea132da7474114d6957e0cd60b3de2ec5b442b987",
+  "cohorts17.py": "3d0ad9d2d570cb3efc25c358ae4efc26bdb9283f8fccb78ca94222f58d91c9ce",
+  "split.json": "2226987a037e1e7b48e5aa9a1f6f910024b09e0e03b3c33dd9f6fd247e48d54f",
+  "rosters/split.csv": "bd1ec28ddfa2a22f97cf2e198b66003332b61f5cf526f6fe11a7996be308cfa7",
+  "rosters/panel.csv": "218c63c895078322a1c0dad98af4a9ccbd3fc154bea643c8bff513b93903a4f7",
+  "bulk/panel.pt": "66d537fdf687f42fd1fa30efd301f4f9d51ea01efd26704e088aac5d60ae8834",
+  "evidence/parent.json": "ac9ebc2063900ea3104211b2e1371bea651f96df19f576e2e21ac865d72ca863",
+  "evidence/parent.sha": "1ec1cc00a6c0a94010f3be6e0146fdfd4a73697fce2810b10690d8448c13d674",
+  "evidence/baseline.json": "abe1a3ba87e83d47a4aa0ba58f4c9542956e39b20e1eacb05273c23e86711f79",
+  "evidence/restart.json": "8e356e9a28456378e5d4868e9fac438f8b902587044c37a5ddea98414760b3a2",
+  "evidence/changed.json": "059790b4372184a7c88f2f31545d663703d4145b36eb85e175a203c3d353c381",
+  "evidence/old.json": "63e38fa6cea9f226be05fb7bb24d1e1f6760dce5b55df3b45e911e649cce62a2",
+  "evidence/upstream.sha": "5374cb0ab7f44dd206a3c9a4e6c3ea72d7ece982ed58bab3da1e1975edfb6ff1",
+  "evidence/protocol.txt": "23cf7b8ec60c8469888ef90f3f7e74f0793f1a719235b9a179e43972287fc1a7",
+  "evidence/pilot22_screen.py": "aff4fb49b2446ad719cfd1c18507889586adf7aa9839050583a41829ebbe92eb",
+  "bulk/Common/pairs/100000.pt": "afbb01b6b1d842a10f48ace6e74d80464306e334199816d86d900490c514f206",
+  "bulk/Common/pairs/100000.ce.json": "838e2dcdc402bb97acde482bdea41c70faa9e702b8c729bbecfafb2b19d0c601",
+  "bulk/Common/pairs/100000.trace.json": "c7298fb30d57c295c2cccbbe0ab9345ba249d5dd1be4d93a01a5527bb7a71f8e",
+  "eval/rosters/test.csv": "66749396353dd9094ff5efd445520ca5381052ef2a4635c6cc8d0ba253ee5f18",
+  "eval/rosters/holdout.csv": "19302a7386f53a48469ef31103c69641e97bcd60a5f20593a3d1aeb9d5fd1e3f",
+  "eval/rosters/extra.csv": "e76e6a1893faa2986fb0268f4877aa72ec7af253a03053966b5ccc06b3266531",
+  "eval/rosters/lock.json": "eae570dd027dedf0093c55f3654b402b3b7134c9a5cd38a63a2c24eae0e31dce",
+  "eval/rosters/dev.csv": "3d5824523af8070489610f5299fae6f76b7709269f40d36b46966d52770754a6",
+  "eval/rosters/replication.csv": "c5ea0bd2fd0e3f542f9a484e2560e20730057ad7be78e799e54f6100e46457ed",
+  "eval/rosters/unseen.csv": "e50285c0f72039155d123361b78d873c330515ac5dfb9ae9994b33457882ad47",
+  "dev/D20/20000.csv": "6ed2dc3f464c7e36dab74b8a6d788c9a7d4d1e201b82723fbb7433f402231aa6",
+  "dev/D20/110000.csv": "b69931f1b22b0c7cd9e096703d15152ec96aef463fd647763007e5ac0fa5a436",
+  "dev/D20/120000.csv": "105b704f5039282361ce2170098cf2ea88322ef430c3073d1ab75d94f54269fb",
+  "dev/D20/40000.csv": "0a3382e9e87fc388e82d3ec00cdfb550a08c8be6eb4dce395b13e48a0084c662",
+  "dev/D20/10000.csv": "9e61f515d2d4ee98b6b461261a66ec4130f8cf678edbbcf2ac6ce037cbcf7e6b",
+  "dev/D20/100000.csv": "47029b0cf3a8986159c9ace4c3dc5fbe9cf257a30dbfc623a2c18ca65372cddb",
+  "dev/D20/130000.csv": "3b848ae6af0011f79cf41819bda64f145662930b64c7518c4b2875d813f4ea3d",
+  "dev/D20/90000.csv": "95670f9bede042703ef564b0ec2a530104faaa400a7cc9fa0b3a28cd7d756962",
+  "dev/D20/70000.csv": "5908a1b020dfac5ee0d233faee056996452ec4b29ae50ee907b05db4a19523ef",
+  "dev/D20/80000.csv": "284fddb06713f26d6a69fb55f892c53574fb14cca096429bde71bd109fabaced",
+  "dev/D20/50000.csv": "e5bbb64e1e9ef959b5003313725c091a4290ffa49ace32f5d745f4d1ec1a84ad",
+  "dev/D20/140000.csv": "c752ea4d602cdc62bd7fec773607638cb26d0c934ced155f611f538d451c7cfd",
+  "dev/D20/60000.csv": "ecef5187b1520c60974f3b96350e65724b5092b9a7edf3b8d53ab81ecf04fe7e",
+  "dev/D20/30000.csv": "f005e2eca7511364a74a959d14c4eb2d3f45ed86f49d108ab7119696290d71d4",
+  "F/pilot_01/train.py": "202a73e4105a8a2e88ae5b93da8713ae005bdd1c587121a7908efa831e32e0e2",
+  "F/pilot_01/readout.py": "90bf32075c54af5aae12e37c805a4974c71120c78c7ed8a57031e6e8c60f5302",
+  "F/pilot_01/pilot_model.py": "efa6225c527703dd82eb4e70e670d43db8476b28f6ef6b3125604c925573d09d",
+  "F/pilot_01/configs/experiment.json": "bbdb5f498bf242d7b6f5dd137a5c315264aa1679177346ca576e595118e66be1",
+  "F/pilot_02_mppi/train02.py": "c8c7a46b01e0541ee658fe0e86b0095cb70f73ace37e0df707ceee3c1c44bc6c",
+  "U/pilot_01/train.py": "202a73e4105a8a2e88ae5b93da8713ae005bdd1c587121a7908efa831e32e0e2",
+  "U/pilot_01/readout.py": "90bf32075c54af5aae12e37c805a4974c71120c78c7ed8a57031e6e8c60f5302",
+  "U/pilot_01/pilot_model.py": "efa6225c527703dd82eb4e70e670d43db8476b28f6ef6b3125604c925573d09d",
+  "U/pilot_01/configs/experiment.json": "bbdb5f498bf242d7b6f5dd137a5c315264aa1679177346ca576e595118e66be1",
+  "U/pilot_02_mppi/train02.py": "c8c7a46b01e0541ee658fe0e86b0095cb70f73ace37e0df707ceee3c1c44bc6c",
+  "E/pilot_01/train.py": "202a73e4105a8a2e88ae5b93da8713ae005bdd1c587121a7908efa831e32e0e2",
+  "E/pilot_01/readout.py": "90bf32075c54af5aae12e37c805a4974c71120c78c7ed8a57031e6e8c60f5302",
+  "E/pilot_01/pilot_model.py": "efa6225c527703dd82eb4e70e670d43db8476b28f6ef6b3125604c925573d09d",
+  "E/pilot_01/configs/experiment.json": "bbdb5f498bf242d7b6f5dd137a5c315264aa1679177346ca576e595118e66be1",
+  "E/pilot_02_mppi/train02.py": "c8c7a46b01e0541ee658fe0e86b0095cb70f73ace37e0df707ceee3c1c44bc6c",
+  "UE/pilot_01/train.py": "202a73e4105a8a2e88ae5b93da8713ae005bdd1c587121a7908efa831e32e0e2",
+  "UE/pilot_01/readout.py": "90bf32075c54af5aae12e37c805a4974c71120c78c7ed8a57031e6e8c60f5302",
+  "UE/pilot_01/pilot_model.py": "efa6225c527703dd82eb4e70e670d43db8476b28f6ef6b3125604c925573d09d",
+  "UE/pilot_01/configs/experiment.json": "bbdb5f498bf242d7b6f5dd137a5c315264aa1679177346ca576e595118e66be1",
+  "UE/pilot_02_mppi/train02.py": "c8c7a46b01e0541ee658fe0e86b0095cb70f73ace37e0df707ceee3c1c44bc6c"
+ }
+}
